@@ -122,81 +122,67 @@
   ],
   "players": [
     {
-      "id": "231182",
-      "name": "Kai Havertz",
+      "id": "196176",
+      "name": "David Raya",
       "club": "Arsenal",
       "clubId": "359",
-      "path": "/scores/football/players/kai-havertz-231182/"
+      "path": "/scores/football/players/david-raya-196176/"
     },
     {
-      "id": "258906",
-      "name": "Viktor Gyökeres",
+      "id": "241077",
+      "name": "Ben White",
       "club": "Arsenal",
       "clubId": "359",
-      "path": "/scores/football/players/viktor-gyokeres-258906/"
+      "path": "/scores/football/players/ben-white-241077/"
     },
     {
-      "id": "280555",
-      "name": "Bukayo Saka",
+      "id": "292062",
+      "name": "Piero Hincapié",
       "club": "Arsenal",
       "clubId": "359",
-      "path": "/scores/football/players/bukayo-saka-280555/"
+      "path": "/scores/football/players/piero-hincapie-292062/"
     },
     {
-      "id": "293236",
-      "name": "Noni Madueke",
+      "id": "209581",
+      "name": "Mikel Merino",
       "club": "Arsenal",
       "clubId": "359",
-      "path": "/scores/football/players/noni-madueke-293236/"
+      "path": "/scores/football/players/mikel-merino-209581/"
     },
     {
-      "id": "234306",
-      "name": "Federico Chiesa",
+      "id": "303748",
+      "name": "Florian Wirtz",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/federico-chiesa-234306/"
+      "path": "/scores/football/players/florian-wirtz-303748/"
     },
     {
-      "id": "235662",
-      "name": "Alexander Isak",
+      "id": "397545",
+      "name": "Víctor Muñoz",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/alexander-isak-235662/"
+      "path": "/scores/football/players/victor-munoz-397545/"
     },
     {
-      "id": "249524",
-      "name": "Cody Gakpo",
+      "id": "356075",
+      "name": "Trey Nyoni",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/cody-gakpo-249524/"
+      "path": "/scores/football/players/trey-nyoni-356075/"
     },
     {
-      "id": "304901",
-      "name": "Hugo Ekitike",
+      "id": "196876",
+      "name": "Alisson Becker",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/hugo-ekitike-304901/"
+      "path": "/scores/football/players/alisson-becker-196876/"
     },
     {
-      "id": "253989",
-      "name": "Erling Haaland",
+      "id": "285450",
+      "name": "Enzo Fernández",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/erling-haaland-253989/"
-    },
-    {
-      "id": "268641",
-      "name": "Iliman Ndiaye",
-      "club": "Manchester City",
-      "clubId": "382",
-      "path": "/scores/football/players/iliman-ndiaye-268641/"
-    },
-    {
-      "id": "273292",
-      "name": "Antoine Semenyo",
-      "club": "Manchester City",
-      "clubId": "382",
-      "path": "/scores/football/players/antoine-semenyo-273292/"
+      "path": "/scores/football/players/enzo-fernandez-285450/"
     },
     {
       "id": "283672",
@@ -206,60 +192,74 @@
       "path": "/scores/football/players/jeremy-doku-283672/"
     },
     {
-      "id": "230945",
-      "name": "Marcus Rashford",
+      "id": "217092",
+      "name": "Gianluigi Donnarumma",
+      "club": "Manchester City",
+      "clubId": "382",
+      "path": "/scores/football/players/gianluigi-donnarumma-217092/"
+    },
+    {
+      "id": "303785",
+      "name": "Matheus Nunes",
+      "club": "Manchester City",
+      "clubId": "382",
+      "path": "/scores/football/players/matheus-nunes-303785/"
+    },
+    {
+      "id": "301425",
+      "name": "Senne Lammens",
       "club": "Manchester United",
       "clubId": "360",
-      "path": "/scores/football/players/marcus-rashford-230945/"
+      "path": "/scores/football/players/senne-lammens-301425/"
     },
     {
-      "id": "259902",
-      "name": "Matheus Cunha",
+      "id": "340206",
+      "name": "Leny Yoro",
       "club": "Manchester United",
       "clubId": "360",
-      "path": "/scores/football/players/matheus-cunha-259902/"
+      "path": "/scores/football/players/leny-yoro-340206/"
     },
     {
-      "id": "271170",
-      "name": "Bryan Mbeumo",
+      "id": "167127",
+      "name": "Luke Shaw",
       "club": "Manchester United",
       "clubId": "360",
-      "path": "/scores/football/players/bryan-mbeumo-271170/"
+      "path": "/scores/football/players/luke-shaw-167127/"
     },
     {
-      "id": "276327",
-      "name": "Joshua Zirkzee",
+      "id": "328466",
+      "name": "Kobbie Mainoo",
       "club": "Manchester United",
       "clubId": "360",
-      "path": "/scores/football/players/joshua-zirkzee-276327/"
+      "path": "/scores/football/players/kobbie-mainoo-328466/"
     },
     {
-      "id": "115271",
-      "name": "Danny Welbeck",
+      "id": "158626",
+      "name": "Emiliano Martínez",
       "club": "Chelsea",
       "clubId": "363",
-      "path": "/scores/football/players/danny-welbeck-115271/"
+      "path": "/scores/football/players/emiliano-martinez-158626/"
     },
     {
-      "id": "256115",
-      "name": "Pedro Neto",
+      "id": "308947",
+      "name": "Malo Gusto",
       "club": "Chelsea",
       "clubId": "363",
-      "path": "/scores/football/players/pedro-neto-256115/"
+      "path": "/scores/football/players/malo-gusto-308947/"
     },
     {
-      "id": "284960",
-      "name": "João Pedro",
+      "id": "300331",
+      "name": "Pep Chavarría",
       "club": "Chelsea",
       "clubId": "363",
-      "path": "/scores/football/players/joao-pedro-284960/"
+      "path": "/scores/football/players/pep-chavarria-300331/"
     },
     {
-      "id": "304871",
-      "name": "Emmanuel Emegha",
+      "id": "308217",
+      "name": "Romeo Lavia",
       "club": "Chelsea",
       "clubId": "363",
-      "path": "/scores/football/players/emmanuel-emegha-304871/"
+      "path": "/scores/football/players/romeo-lavia-308217/"
     },
     {
       "id": "156799",
@@ -290,25 +290,18 @@
       "path": "/scores/football/players/savio-304470/"
     },
     {
-      "id": "134283",
-      "name": "Thibaut Courtois",
+      "id": "310452",
+      "name": "Arda Güler",
       "club": "Real Madrid",
       "clubId": "86",
-      "path": "/scores/football/players/thibaut-courtois-134283/"
+      "path": "/scores/football/players/arda-guler-310452/"
     },
     {
-      "id": "235818",
-      "name": "Federico Valverde",
+      "id": "402479",
+      "name": "Yan Diomande",
       "club": "Real Madrid",
       "clubId": "86",
-      "path": "/scores/football/players/federico-valverde-235818/"
-    },
-    {
-      "id": "259910",
-      "name": "Marc Cucurella",
-      "club": "Real Madrid",
-      "clubId": "86",
-      "path": "/scores/football/players/marc-cucurella-259910/"
+      "path": "/scores/football/players/yan-diomande-402479/"
     },
     {
       "id": "285150",
@@ -318,60 +311,67 @@
       "path": "/scores/football/players/eduardo-camavinga-285150/"
     },
     {
-      "id": "217289",
-      "name": "Gabriel Jesus",
+      "id": "169438",
+      "name": "Antonio Rüdiger",
+      "club": "Real Madrid",
+      "clubId": "86",
+      "path": "/scores/football/players/antonio-rudiger-169438/"
+    },
+    {
+      "id": "297362",
+      "name": "Joan García",
       "club": "Barcelona",
       "clubId": "83",
-      "path": "/scores/football/players/gabriel-jesus-217289/"
+      "path": "/scores/football/players/joan-garcia-297362/"
     },
     {
-      "id": "231050",
-      "name": "Raphinha",
+      "id": "231692",
+      "name": "Jules Koundé",
       "club": "Barcelona",
       "clubId": "83",
-      "path": "/scores/football/players/raphinha-231050/"
+      "path": "/scores/football/players/jules-kounde-231692/"
     },
     {
-      "id": "268782",
-      "name": "Anthony Gordon",
+      "id": "312015",
+      "name": "Gerard Martín",
       "club": "Barcelona",
       "clubId": "83",
-      "path": "/scores/football/players/anthony-gordon-268782/"
+      "path": "/scores/football/players/gerard-martin-312015/"
     },
     {
-      "id": "274913",
-      "name": "Karim Adeyemi",
+      "id": "250465",
+      "name": "Pedri",
       "club": "Barcelona",
       "clubId": "83",
-      "path": "/scores/football/players/karim-adeyemi-274913/"
+      "path": "/scores/football/players/pedri-250465/"
     },
     {
-      "id": "188230",
-      "name": "Alexander Sørloth",
+      "id": "149622",
+      "name": "Jan Oblak",
       "club": "Atlético Madrid",
       "clubId": "1068",
-      "path": "/scores/football/players/alexander-s-rloth-188230/"
+      "path": "/scores/football/players/jan-oblak-149622/"
     },
     {
-      "id": "229645",
-      "name": "Ademola Lookman",
+      "id": "206474",
+      "name": "Marcos Llorente",
       "club": "Atlético Madrid",
       "clubId": "1068",
-      "path": "/scores/football/players/ademola-lookman-229645/"
+      "path": "/scores/football/players/marcos-llorente-206474/"
     },
     {
-      "id": "273499",
-      "name": "Jonathan David",
+      "id": "166396",
+      "name": "Alejandro Grimaldo",
       "club": "Atlético Madrid",
       "clubId": "1068",
-      "path": "/scores/football/players/jonathan-david-273499/"
+      "path": "/scores/football/players/alejandro-grimaldo-166396/"
     },
     {
-      "id": "277206",
-      "name": "Julián Álvarez",
+      "id": "336634",
+      "name": "Pablo Barrios",
       "club": "Atlético Madrid",
       "clubId": "1068",
-      "path": "/scores/football/players/julian-alvarez-277206/"
+      "path": "/scores/football/players/pablo-barrios-336634/"
     },
     {
       "id": "142200",
@@ -672,24 +672,6 @@
       "path": "/scores/football/matches/barcelona-vs-atletico-madrid-401882700/"
     },
     {
-      "eventId": "401933719",
-      "leagueId": "mls",
-      "label": "New England Revolution vs Philadelphia Union",
-      "path": "/scores/football/matches/new-england-revolution-vs-philadelphia-union-401933719/"
-    },
-    {
-      "eventId": "401933735",
-      "leagueId": "mls",
-      "label": "St. Louis CITY SC vs LAFC",
-      "path": "/scores/football/matches/st-louis-city-sc-vs-lafc-401933735/"
-    },
-    {
-      "eventId": "401933715",
-      "leagueId": "mls",
-      "label": "San Jose Earthquakes vs Houston Dynamo FC",
-      "path": "/scores/football/matches/san-jose-earthquakes-vs-houston-dynamo-fc-401933715/"
-    },
-    {
       "eventId": "401878326",
       "leagueId": "scottish",
       "label": "Dundee vs Celtic",
@@ -730,6 +712,24 @@
       "leagueId": "ligamx",
       "label": "Toluca vs Cruz Azul",
       "path": "/scores/football/matches/toluca-vs-cruz-azul-401931984/"
+    },
+    {
+      "eventId": "401933719",
+      "leagueId": "mls",
+      "label": "New England Revolution vs Philadelphia Union",
+      "path": "/scores/football/matches/new-england-revolution-vs-philadelphia-union-401933719/"
+    },
+    {
+      "eventId": "401933735",
+      "leagueId": "mls",
+      "label": "St. Louis CITY SC vs LAFC",
+      "path": "/scores/football/matches/st-louis-city-sc-vs-lafc-401933735/"
+    },
+    {
+      "eventId": "401933715",
+      "leagueId": "mls",
+      "label": "San Jose Earthquakes vs Houston Dynamo FC",
+      "path": "/scores/football/matches/san-jose-earthquakes-vs-houston-dynamo-fc-401933715/"
     },
     {
       "eventId": "401841338",
@@ -997,39 +997,39 @@
       ]
     },
     {
-      "slug": "preview-chelsea-crystal-palace-401879222",
-      "title": "Chelsea vs Crystal Palace pre-match comparison",
-      "path": "/scores/football/analysis/preview-chelsea-crystal-palace-401879222/",
+      "slug": "preview-afc-bournemouth-brighton-hove-albion-401879223",
+      "title": "AFC Bournemouth vs Brighton & Hove Albion pre-match comparison",
+      "path": "/scores/football/analysis/preview-afc-bournemouth-brighton-hove-albion-401879223/",
       "eventIds": [
-        "401879222"
+        "401879223"
       ],
       "clubSlugs": [
-        "chelsea",
-        "crystal-palace"
+        "afc-bournemouth",
+        "brighton-hove-albion"
       ]
     },
     {
-      "slug": "preview-hull-city-nottingham-forest-401879220",
-      "title": "Hull City vs Nottingham Forest pre-match comparison",
-      "path": "/scores/football/analysis/preview-hull-city-nottingham-forest-401879220/",
+      "slug": "preview-aston-villa-everton-401878751",
+      "title": "Aston Villa vs Everton pre-match comparison",
+      "path": "/scores/football/analysis/preview-aston-villa-everton-401878751/",
       "eventIds": [
-        "401879220"
+        "401878751"
       ],
       "clubSlugs": [
-        "hull-city",
-        "nottingham-forest"
+        "aston-villa",
+        "everton"
       ]
     },
     {
-      "slug": "preview-liverpool-sunderland-401879219",
-      "title": "Liverpool vs Sunderland pre-match comparison",
-      "path": "/scores/football/analysis/preview-liverpool-sunderland-401879219/",
+      "slug": "preview-brentford-arsenal-401878750",
+      "title": "Brentford vs Arsenal pre-match comparison",
+      "path": "/scores/football/analysis/preview-brentford-arsenal-401878750/",
       "eventIds": [
-        "401879219"
+        "401878750"
       ],
       "clubSlugs": [
-        "liverpool",
-        "sunderland"
+        "brentford",
+        "arsenal"
       ]
     }
   ],

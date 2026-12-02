@@ -25,10 +25,14 @@
       "awayPoints": 33,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls an away win for Real Madrid. Real Sociedad: 22 points from 14 matches. 25 goals for and 27 against. Recent form, most recent first: LLLWD. Strength 1.24. Real Madrid: 33 points from 14 matches. 34 goals for and 13 against. Recent form, most recent first: LWWWWWWL. Strength 2.54. Edge after a fixed +0.25 home adjustment is -1.05. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "4",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-02T20:01:00.436Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 0–4, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "epl:401879222",
