@@ -27,11 +27,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://site.api.espn.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://anlap26.github.io/scores/football/results-yesterday/#webpage","url":"https://anlap26.github.io/scores/football/results-yesterday/","name":"Football results yesterday · kick-off times and scores","description":"Yesterday’s football results, full-time scores and kick-off times in Europe/Nicosia.","isPartOf":{"@id":"https://anlap26.github.io/scores/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anlap26.github.io/"},{"@type":"ListItem","position":2,"name":"Scores","item":"https://anlap26.github.io/scores/"},{"@type":"ListItem","position":3,"name":"Football","item":"https://anlap26.github.io/scores/football/"},{"@type":"ListItem","position":4,"name":"Football results yesterday","item":"https://anlap26.github.io/scores/football/results-yesterday/"}]},"inLanguage":"en"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which date is “today”?","acceptedAnswer":{"@type":"Answer","text":"Today, yesterday and tomorrow on these pages are Europe/Nicosia dates. A match after midnight in Cyprus is tomorrow even if it is still evening in America."}}]},{"@type":"SportsEvent","name":"Coventry City vs Ipswich Town","startDate":"2026-12-01T20:00:00.000Z","description":"Score 2–0","homeTeam":{"@type":"SportsTeam","name":"Coventry City"},"awayTeam":{"@type":"SportsTeam","name":"Ipswich Town"},"url":"https://anlap26.github.io/scores/football/results-yesterday/","location":{"@type":"Place","name":"Coventry Building Society Arena"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anlap26.github.io/"},{"@type":"ListItem","position":2,"name":"Scores","item":"https://anlap26.github.io/scores/"},{"@type":"ListItem","position":3,"name":"Football","item":"https://anlap26.github.io/scores/football/"},{"@type":"ListItem","position":4,"name":"Football results yesterday","item":"https://anlap26.github.io/scores/football/results-yesterday/"}],"@id":"https://anlap26.github.io/scores/football/results-yesterday/#breadcrumb"},{"@type":"WebPage","@id":"https://anlap26.github.io/scores/football/results-yesterday/#webpage","url":"https://anlap26.github.io/scores/football/results-yesterday/","name":"Football results yesterday · kick-off times and scores","description":"Yesterday’s football results, full-time scores and kick-off times in Europe/Nicosia.","isPartOf":{"@id":"https://anlap26.github.io/scores/#website"},"breadcrumb":{"@id":"https://anlap26.github.io/scores/football/results-yesterday/#breadcrumb"},"inLanguage":"en"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which date is “today”?","acceptedAnswer":{"@type":"Answer","text":"Today, yesterday and tomorrow on these pages are Europe/Nicosia dates. A match after midnight in Cyprus is tomorrow even if it is still evening in America."}}]},{"@type":"SportsEvent","name":"Coventry City vs Ipswich Town","startDate":"2026-12-01T20:00:00.000Z","description":"Score 2–0","homeTeam":{"@type":"SportsTeam","name":"Coventry City"},"awayTeam":{"@type":"SportsTeam","name":"Ipswich Town"},"url":"https://anlap26.github.io/scores/football/matches/coventry-city-vs-ipswich-town-401879221/","location":{"@type":"Place","name":"Coventry Building Society Arena"}}]}</script>
 <link rel="stylesheet" href="/scores/styles.css">
 </head>
-<body data-keep-title="1" data-sport="football" data-league="" data-day="yesterday">
-<a class="skip" href="#static-fixtures">Skip to fixtures</a>
+<body data-keep-title="1" data-kind="scores" data-sport="football" data-league="" data-day="yesterday">
+<a class="skip" href="#fixtures">Skip to fixtures</a>
 <header class="top">
   <div class="shell top-inner">
     <a class="brand" href="/scores/">
@@ -41,19 +41,54 @@
         <p class="brand-tag">Fixtures and scores, in your time</p>
       </span>
     </a>
+    <nav class="portal-nav" aria-label="Sections">
+      <a href="/scores/">Scores</a>
+      <a href="/scores/football/matches-today/">Today</a>
+      <a href="/scores/football/predictions/">Predictions</a>
+      <a href="/scores/football/analysis/">Analysis</a>
+      <a href="/scores/football/clubs/">Clubs</a>
+    </nav>
     <nav class="sports" id="sports" aria-label="Sport"></nav>
   </div>
 </header>
-<div class="shell">
+<div class="shell layout">
+  <aside class="rail" aria-label="Search, favourites and leagues">
+    <form class="search-form" role="search" action="/scores/" method="get">
+      <label for="search">Search teams, competitions, players</label>
+      <input id="search" name="q" type="search" placeholder="Team, competition, or player" autocomplete="off">
+    </form>
+    <div id="search-results"></div>
+    <h2>Favourites</h2>
+    <div id="fav-panel"><p class="section-note">Star a league, team, or match. Pins stay in this browser.</p></div>
+    <!-- AD_SLOT -->
+<aside class="slot slot-ad" data-slot="ad" data-place="rail" hidden>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Advertisement</p>
+  <div class="slot-body"></div>
+</aside>
+    <!-- BOOKMAKER_PARTNER_SLOT -->
+<aside class="slot slot-book" data-slot="bookmaker" hidden>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Partner</p>
+  <p class="gamble-note">18+. Gambling can be addictive. Play responsibly. Offers, when this slot is switched on, are for operators licensed by the Cyprus National Betting Authority (Class B), with CPA or revenue-share links. Harbourline does not take bets and does not list odds.</p>
+  <ul class="partner-links"></ul>
+</aside>
+    <h2>Leagues</h2>
+    <nav class="league-nav" aria-label="Football leagues"><a href="/scores/football/champions-league/">Champions League</a><a href="/scores/football/europa-league/">Europa League</a><a href="/scores/football/conference-league/">Conference League</a><a href="/scores/football/premier-league/">Premier League</a><a href="/scores/football/championship/">Championship</a><a href="/scores/football/fa-cup/">FA Cup</a><a href="/scores/football/efl-cup/">EFL Cup</a><a href="/scores/football/la-liga/">La Liga</a><a href="/scores/football/serie-a/">Serie A</a><a href="/scores/football/serie-b/">Serie B</a><a href="/scores/football/bundesliga/">Bundesliga</a><a href="/scores/football/ligue-1/">Ligue 1</a><a href="/scores/football/eredivisie/">Eredivisie</a><a href="/scores/football/primeira-liga/">Primeira Liga</a><a href="/scores/football/super-lig/">Super Lig</a><a href="/scores/football/greek-super-league/">Greek Super League</a><a href="/scores/football/belgian-pro-league/">Belgian Pro League</a><a href="/scores/football/scottish-premiership/">Scottish Premiership</a><a href="/scores/football/cyprus-first-division/">Cyprus First Division</a><a href="/scores/football/mls/">MLS</a><a href="/scores/football/liga-mx/">Liga MX</a><a href="/scores/football/brasileirao/">Brasileirão</a><a href="/scores/football/liga-profesional/">Argentine Liga Profesional</a><a href="/scores/football/j-league/">J.League</a></nav>
+  </aside>
+  <div class="content" id="content">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/scores/">Scores</a> / <a href="/scores/football/">Football</a> / <span>Football results yesterday</span></nav>
   <h1 class="day-heading">Football results yesterday</h1>
   <div class="seo-intro"><p>Football results yesterday across the football competitions Harbourline follows. The date is the Europe/Nicosia day, not the US television date.</p><p>A match with a dash has not kicked off in the snapshot. A finished match shows the score from the feed. Nothing on this list is estimated.</p></div>
-  <section id="static-fixtures" class="snapshot">
+  <!-- AD_SLOT -->
+<aside class="slot slot-ad" data-slot="ad" data-place="content" hidden>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Advertisement</p>
+  <div class="slot-body"></div>
+</aside>
+  <section id="fixtures" class="snapshot">
     <h2>Latest snapshot · Europe/Nicosia</h2>
-    <p>Fetched Wed 02 Dec 17:55 Europe/Nicosia. The live board under this list uses your device time zone and refreshes while the tab is open.</p>
+    <p>Fetched Wed 02 Dec 18:39 Europe/Nicosia. The live board under this list uses your device time zone and refreshes while the tab is open.</p>
     <article>
     <time datetime="2026-12-01T20:00:00.000Z">Tue 01 Dec · 22:00</time>
-    <p><strong>Coventry City</strong> 2–0 <strong>Ipswich Town</strong></p>
+    <p><a href="/scores/football/matches/coventry-city-vs-ipswich-town-401879221/"><strong>Coventry City</strong> 2–0 <strong>Ipswich Town</strong></a></p>
     <p>FT · Coventry Building Society Arena</p>
   </article>
   </section>
@@ -62,6 +97,25 @@
   <div class="toolbar">
     <div class="days" id="days" role="group" aria-label="Day"></div>
     <div class="meta">
+      <label class="tz-switch">Time zone
+        <select id="tz-select">
+          <option value="">This device</option>
+          <option>Europe/Nicosia</option>
+          <option>Europe/London</option>
+          <option>Europe/Lisbon</option>
+          <option>Europe/Madrid</option>
+          <option>Europe/Paris</option>
+          <option>Europe/Berlin</option>
+          <option>Europe/Rome</option>
+          <option>Europe/Athens</option>
+          <option>Europe/Istanbul</option>
+          <option>UTC</option>
+          <option>America/New_York</option>
+        </select>
+      </label>
+      <label class="calendar-switch">Date
+        <input id="day-calendar" type="date" aria-label="Choose a date">
+      </label>
       <p class="tz" id="tz-label">Times in Europe/Nicosia</p>
       <p class="updated" id="updated">Loading fixtures…</p>
       <button class="refresh" id="refresh" type="button">Refresh</button>
@@ -70,11 +124,13 @@
   <div class="filters" id="filters" role="group" aria-label="Match status"></div>
   <div id="notice"></div>
   <div id="board"></div>
+  
   <section class="faq"><h2>Questions</h2><details>
     <summary>Which date is “today”?</summary>
     <p>Today, yesterday and tomorrow on these pages are Europe/Nicosia dates. A match after midnight in Cyprus is tomorrow even if it is still evening in America.</p>
   </details></section>
   <section><h2>Related</h2><nav class="related"><a href="/scores/football/england/">England today</a><a href="/scores/football/spain/">Spain today</a><a href="/scores/football/italy/">Italy today</a><a href="/scores/football/germany/">Germany today</a><a href="/scores/football/france/">France today</a><a href="/scores/football/cyprus/">Cyprus today</a></nav></section>
+  
   
 <footer class="site-footer">
   <nav class="related" aria-label="Scores sections">
@@ -85,6 +141,9 @@
     <a href="/scores/football/champions-league/">Champions League</a>
     <a href="/scores/football/premier-league/">Premier League</a>
     <a href="/scores/football/cyprus-first-division/">Cyprus</a>
+    <a href="/scores/football/predictions/">Predictions</a>
+    <a href="/scores/football/analysis/">Analysis</a>
+    <a href="/scores/football/clubs/">Clubs</a>
     <a href="/scores/basketball/">Basketball</a>
     <a href="/scores/tennis/">Tennis</a>
     <a href="/scores/hockey/nhl/">NHL</a>
@@ -106,6 +165,7 @@
   </div>
   <p class="footer-links"><a href="/">Home</a> <a href="/scores/">Scores</a> <a href="/Free-online-calculators/">Calculators</a></p>
 </footer>
+  </div>
 </div>
 <script type="module" src="/scores/app.js"></script>
 </body>

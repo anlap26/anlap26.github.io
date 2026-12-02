@@ -34,8 +34,26 @@ const BUCKETS = [
   { id: "mine", label: "My games" },
 ];
 
+function storedZone() {
+  try {
+    return localStorage.getItem("harbourline.tz") || "";
+  } catch {
+    return "";
+  }
+}
+
+function initialZone() {
+  const fromQuery = new URLSearchParams(location.search).get("tz");
+  if (fromQuery) return { zone: resolveTimeZone(fromQuery), explicit: true };
+  const stored = storedZone();
+  if (stored) return { zone: resolveTimeZone(stored), explicit: true };
+  return { zone: resolveTimeZone(readDetectedZone()), explicit: false };
+}
+
+const openingZone = initialZone();
 const state = {
-  timeZone: resolveTimeZone(readDetectedZone()),
+  timeZone: openingZone.zone,
+  tzExplicit: openingZone.explicit,
   sport: "football",
   dayOffset: 0,
   bucket: "all",
@@ -52,7 +70,12 @@ const state = {
   detail: null,
   detailError: "",
   detailLoading: false,
+  query: new URLSearchParams(location.search).get("q") || "",
+  customYmd: "",
 };
+
+let catalog = { clubs: [], players: [], matches: [], leagues: [], articles: [], predictions: [] };
+const COLLAPSE_KEY = "harbourline.collapsed.v1";
 
 let activeController = null;
 let timer = 0;
@@ -74,12 +97,62 @@ function readDetectedZone() {
   }
 }
 
+function loadCollapsed() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(COLLAPSE_KEY) || "[]");
+    return new Set(Array.isArray(raw) ? raw : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function saveCollapsed(ids) {
+  try {
+    localStorage.setItem(COLLAPSE_KEY, JSON.stringify([...ids]));
+  } catch {
+    /* A full store should not block the list. */
+  }
+}
+
+function offsetForYmd(ymd) {
+  const today = todayYmd(state.timeZone);
+  if (ymd === today) return 0;
+  const dir = ymd > today ? 1 : -1;
+  for (let step = 1; step <= 370; step += 1) {
+    if (addDaysYmd(today, dir * step) === ymd) return dir * step;
+  }
+  return 0;
+}
+
+function clubById(id) {
+  return (catalog.clubs || []).find((club) => club.id === String(id)) || null;
+}
+
+function playerById(id) {
+  return (catalog.players || []).find((player) => player.id === String(id)) || null;
+}
+
+function syncAddress({ push = false } = {}) {
+  const url = new URL(location.href);
+  if (state.query) url.searchParams.set("q", state.query);
+  else url.searchParams.delete("q");
+  if (state.tzExplicit) url.searchParams.set("tz", state.timeZone);
+  else url.searchParams.delete("tz");
+  const next = `${url.pathname}${url.search}${boardHash()}`;
+  const current = `${location.pathname}${location.search}${location.hash}`;
+  if (next === current) return;
+  const data = { tz: state.timeZone, tzExplicit: state.tzExplicit, q: state.query };
+  if (push) history.pushState(data, "", next);
+  else history.replaceState(data, "", next);
+}
+
 function selectedYmd() {
   return addDaysYmd(todayYmd(state.timeZone), state.dayOffset);
 }
 
 function readRoute() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+  state.customYmd = "";
   if (parts[0] === "match" && parts[1] && parts[2]) {
     state.view = "match";
     state.leagueId = parts[1];
@@ -107,12 +180,16 @@ function readRoute() {
   if (SPORTS.some((item) => item.id === parts[0])) state.sport = parts[0];
   const found = DAY_OFFSETS.find((item) => item.id === parts[1]);
   if (found) state.dayOffset = found.offset;
+  else if (parts[1] === "date" && /^\d{4}-\d{2}-\d{2}$/.test(parts[2] || "")) {
+    state.customYmd = parts[2];
+    state.dayOffset = offsetForYmd(parts[2]);
+  }
+  const bucketPart = [...parts].reverse().find((part) => BUCKETS.some((bucket) => bucket.id === part));
+  state.bucket = bucketPart || "all";
 }
 
 function writeRoute() {
-  const day = DAY_OFFSETS.find((item) => item.offset === state.dayOffset)?.id || "today";
-  const next = `#${state.sport}/${day}`;
-  if (location.hash !== next) history.replaceState(null, "", next);
+  syncAddress({ push: false });
 }
 
 function readCacheStore() {
@@ -226,6 +303,14 @@ function ensureChrome() {
 function renderChrome() {
   ensureChrome();
   tzEl.textContent = zoneLabel(state.timeZone);
+  const tzSelect = document.querySelector("#tz-select");
+  if (tzSelect && document.activeElement !== tzSelect) tzSelect.value = state.tzExplicit ? state.timeZone : "";
+  const calendar = document.querySelector("#day-calendar");
+  if (calendar && document.activeElement !== calendar) calendar.value = selectedYmd();
+  const search = document.querySelector("#search");
+  if (search && document.activeElement !== search && search.value !== state.query) search.value = state.query;
+  renderFavPanel();
+  renderSearchResults();
   const ymd = selectedYmd();
   for (const sport of SPORTS) {
     const button = sportsNav.querySelector(`button[data-sport="${sport.id}"]`);
@@ -361,9 +446,13 @@ function renderMatch(match) {
     const row = document.createElement("div");
     const role = match.bucket === "finished" ? (side.winner ? " winner" : " loser") : "";
     row.className = `side${role}`;
-    const name = document.createElement("span");
+    const club = clubById(side.id);
+    const name = document.createElement(club || side.id ? "a" : "span");
     name.className = "side-name";
     name.textContent = side.name;
+    if (club) name.href = club.path;
+    else if (side.id) name.href = `#team/${match.leagueId}/${encodeURIComponent(side.id)}`;
+    if (name.tagName === "A") name.addEventListener("click", (event) => event.stopPropagation());
     row.append(crestNode(side), name, scoreNode(side, match.tennis));
     sides.append(row);
   }
@@ -372,7 +461,16 @@ function renderMatch(match) {
   badge.className = `badge ${match.bucket === "finished" ? "finished" : match.bucket}`;
   badge.textContent = match.statusLabel;
 
+  const pageLink = (catalog.matches || []).find((item) => item.eventId === match.eventId && item.leagueId === match.leagueId);
   article.append(starButton("matches", match.id, `${match.home.name} vs ${match.away.name}`), when, sides, badge);
+  if (pageLink) {
+    const open = document.createElement("a");
+    open.className = "match-page-link";
+    open.href = pageLink.path;
+    open.textContent = "Match page";
+    open.addEventListener("click", (event) => event.stopPropagation());
+    article.append(open);
+  }
   article.tabIndex = 0;
   article.addEventListener("click", (event) => {
     if (event.target.closest("button")) return;
@@ -397,6 +495,115 @@ function starButton(kind, id, label) {
   return button;
 }
 
+function leagueBlock(name, id, matches, pinned, collapsed = new Set()) {
+  const section = document.createElement("section");
+  section.className = `league${pinned ? " is-pinned" : ""}${!pinned && collapsed.has(id) ? " is-collapsed" : ""}`;
+  const head = document.createElement("div");
+  head.className = "league-head";
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "league-toggle";
+  toggle.textContent = name;
+  toggle.setAttribute("aria-expanded", String(!section.classList.contains("is-collapsed")));
+  toggle.addEventListener("click", () => {
+    const next = loadCollapsed();
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+    saveCollapsed(next);
+    section.classList.toggle("is-collapsed");
+    toggle.setAttribute("aria-expanded", String(!section.classList.contains("is-collapsed")));
+  });
+  const tools = document.createElement("div");
+  tools.className = "league-tools";
+  const leaguePage = (catalog.leagues || []).find((league) => league.id === id);
+  if (leaguePage) {
+    const page = document.createElement("a");
+    page.className = "table-link";
+    page.href = leaguePage.path;
+    page.textContent = "League";
+    tools.append(page);
+  }
+  if (!pinned && id) {
+    const table = document.createElement("a");
+    table.className = "table-link";
+    table.href = `#table/${id}`;
+    table.textContent = "Table";
+    tools.append(starButton("leagues", id, name), table);
+  }
+  const count = document.createElement("span");
+  count.className = "league-count";
+  count.textContent = String(matches.length);
+  tools.append(count);
+  head.append(toggle, tools);
+  section.append(head);
+  for (const match of matches) section.append(renderMatch(match));
+  return section;
+}
+
+function renderFavPanel() {
+  const panel = document.querySelector("#fav-panel");
+  if (!panel) return;
+  const list = document.createElement("ul");
+  list.className = "fav-list";
+  for (const id of state.favs.leagues) {
+    const league = leagueById(id);
+    const page = (catalog.leagues || []).find((item) => item.id === id);
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = page?.path || `#table/${id}`;
+    a.textContent = league?.name || page?.name || id;
+    li.append(a);
+    list.append(li);
+  }
+  for (const key of state.favs.teams) {
+    const id = String(key).split(":").pop();
+    const club = clubById(id);
+    if (!club) continue;
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = club.path;
+    a.textContent = club.name;
+    li.append(a);
+    list.append(li);
+  }
+  for (const id of state.favs.matches) {
+    const match = state.matches.find((item) => item.id === id) || (catalog.matches || []).find((item) => `${item.leagueId}:${item.eventId}` === id);
+    if (!match) continue;
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = match.path || `#match/${match.leagueId}/${encodeURIComponent(match.eventId)}`;
+    a.textContent = match.label || `${match.home?.name || ""} vs ${match.away?.name || ""}`.trim();
+    li.append(a);
+    list.append(li);
+  }
+  panel.replaceChildren(list.childElementCount ? list : panelNote("Star a league, team, or match. Pins stay in this browser."));
+}
+
+function renderSearchResults() {
+  const box = document.querySelector("#search-results");
+  if (!box) return;
+  const q = state.query.trim().toLowerCase();
+  box.replaceChildren();
+  if (q.length < 2) return;
+  const hits = [];
+  for (const club of catalog.clubs || []) if (club.name.toLowerCase().includes(q)) hits.push(club);
+  for (const player of catalog.players || []) if (player.name.toLowerCase().includes(q)) hits.push(player);
+  for (const league of catalog.leagues || []) if (league.name.toLowerCase().includes(q)) hits.push(league);
+  for (const article of catalog.articles || []) if ((article.title || "").toLowerCase().includes(q)) hits.push({ name: article.title, path: article.path });
+  if (!hits.length) return;
+  const list = document.createElement("ul");
+  list.className = "search-hits";
+  for (const hit of hits.slice(0, 8)) {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = hit.path;
+    a.textContent = hit.name || hit.title;
+    li.append(a);
+    list.append(li);
+  }
+  box.append(list);
+}
+
 function renderBoard() {
   const ymd = selectedYmd();
   const headingDate = civilLabel(ymd);
@@ -407,11 +614,15 @@ function renderBoard() {
     if (onlyLeague && match.leagueId !== onlyLeague) return false;
     return true;
   });
-  const shown = state.bucket === "all"
+  const bucketed = state.bucket === "all"
     ? dayMatches
     : state.bucket === "mine"
       ? dayMatches.filter((match) => isMine(match, state.favs))
       : dayMatches.filter((match) => match.bucket === state.bucket);
+  const q = state.query.trim().toLowerCase();
+  const shown = q
+    ? bucketed.filter((match) => `${match.home.name} ${match.away.name} ${match.league} ${match.country}`.toLowerCase().includes(q))
+    : bucketed;
 
   const fragment = document.createDocumentFragment();
   const heading = document.createElement("h2");
@@ -444,6 +655,9 @@ function renderBoard() {
     } else if (state.notice?.kind === "error") {
       title.textContent = "Scores could not be loaded";
       copy.textContent = "The score feed did not respond, and there is no saved copy on this device. Check your connection and try again.";
+    } else if (q) {
+      title.textContent = "No matches for that search";
+      copy.textContent = "Nothing on this day matches the name. Player and club links are listed beside the search when the catalogue has them.";
     } else {
       title.textContent = "No matches on this day";
       copy.textContent = `None of the ${sportLabel.toLowerCase()} competitions Harbourline follows have a fixture on ${headingDate.longLabel}.`;
@@ -455,33 +669,15 @@ function renderBoard() {
     note.className = "day-note";
     note.textContent = `${shown.length} ${shown.length === 1 ? "match" : "matches"} · ${zoneLabel(state.timeZone)}`;
     fragment.append(note);
+    const pinned = shown.filter((match) => isMine(match, state.favs));
+    if (pinned.length && state.bucket !== "mine") fragment.append(leagueBlock("Pinned", "pinned", pinned, true));
+    const collapsed = loadCollapsed();
     for (const country of groupMatches(shown)) {
       const label = document.createElement("p");
       label.className = "country-label";
       label.textContent = country.country;
       fragment.append(label);
-      for (const league of country.leagues) {
-        const section = document.createElement("section");
-        section.className = "league";
-        const head = document.createElement("div");
-        head.className = "league-head";
-        const h3 = document.createElement("h3");
-        h3.textContent = league.name;
-        const tools = document.createElement("div");
-        tools.className = "league-tools";
-        const table = document.createElement("a");
-        table.className = "table-link";
-        table.href = `#table/${league.id}`;
-        table.textContent = "Table";
-        const count = document.createElement("span");
-        count.className = "league-count";
-        count.textContent = String(league.matches.length);
-        tools.append(starButton("leagues", league.id, league.name), table, count);
-        head.append(h3, tools);
-        section.append(head);
-        for (const match of league.matches) section.append(renderMatch(match));
-        fragment.append(section);
-      }
+      for (const league of country.leagues) fragment.append(leagueBlock(league.name, league.id, league.matches, false, collapsed));
     }
   }
 
@@ -606,6 +802,10 @@ function leaguesDueForRefresh() {
 }
 
 function refreshDelay() {
+  if (state.view === "match") {
+    const bucket = state.detail ? describeStatus(state.detail.status).bucket : "live";
+    return bucket === "live" || bucket === "scheduled" ? REFRESH_MS : 120000;
+  }
   const now = Date.now();
   const ymd = selectedYmd();
   let due = false;
@@ -625,8 +825,29 @@ function refreshDelay() {
   return 10 * 60 * 1000;
 }
 
+async function refreshOpenMatch() {
+  const league = leagueById(state.leagueId);
+  const eventId = state.eventId;
+  if (!league || league.kind === "tennis" || state.view !== "match") return;
+  try {
+    const detail = parseSummary(await fetchJson(summaryUrl(league, eventId)));
+    if (state.view !== "match" || state.eventId !== eventId) return;
+    state.detail = detail;
+    state.detailError = "";
+    state.detailLoading = false;
+    render();
+  } catch {
+    /* Keep the detail already on screen. */
+  }
+}
+
 async function refreshLive() {
   if (document.hidden) {
+    armTimer();
+    return;
+  }
+  if (state.view === "match") {
+    await refreshOpenMatch();
     armTimer();
     return;
   }
@@ -861,8 +1082,48 @@ function setLine(side) {
   return row;
 }
 
+function jumpNav(links) {
+  const nav = document.createElement("nav");
+  nav.className = "jumps";
+  nav.setAttribute("aria-label", "Related pages");
+  const seen = new Set();
+  for (const link of links) {
+    if (!link?.href || !link.label || seen.has(link.href)) continue;
+    seen.add(link.href);
+    const a = document.createElement("a");
+    a.href = link.href;
+    a.textContent = link.label;
+    nav.append(a);
+  }
+  return nav.childElementCount ? nav : document.createDocumentFragment();
+}
+
 function renderSummaryDetail(fragment, detail, league) {
   fragment.append(scoreHeader({ ...detail, league, tennis: false }));
+  const jumps = [];
+  for (const side of [detail.home, detail.away]) {
+    if (!side?.name) continue;
+    const club = clubById(side.id);
+    jumps.push(club ? { href: club.path, label: `All about ${side.name}` } : (side.id && league ? { href: `#team/${league.id}/${encodeURIComponent(side.id)}`, label: side.name } : null));
+  }
+  const page = (catalog.matches || []).find((item) => item.eventId === state.eventId && item.leagueId === league?.id);
+  if (page) jumps.push({ href: page.path, label: "Match page" });
+  const prediction = (catalog.predictions || []).find((item) => item.eventId === state.eventId && item.leagueId === league?.id);
+  if (prediction) jumps.push({ href: prediction.path, label: "Prediction for this fixture" });
+  for (const article of catalog.articles || []) {
+    if ((article.eventIds || []).includes(state.eventId)) jumps.push({ href: article.path, label: article.title });
+  }
+  for (const side of detail.lineups || []) {
+    for (const player of side.starters || []) {
+      const known = playerById(player.id);
+      if (known) jumps.push({ href: known.path, label: known.name });
+    }
+  }
+  for (const event of detail.h2h?.events || []) {
+    const known = (catalog.matches || []).find((item) => item.eventId === event.id);
+    if (known) jumps.push({ href: known.path, label: `Related meeting: ${known.label}` });
+  }
+  fragment.append(jumpNav(jumps));
   const homeName = detail.home?.name || "";
   const awayName = detail.away?.name || "";
   fragment.append(travelBlock(`${homeName} ${awayName} football jersey`.trim()));
@@ -1074,7 +1335,11 @@ function playerRow(player, starter) {
   const jersey = document.createElement("span");
   jersey.className = "jersey";
   jersey.textContent = player.jersey ? `${player.jersey} ` : "";
-  left.append(jersey, document.createTextNode(`${player.name}${player.position ? ` · ${player.position}` : ""}`));
+  const known = playerById(player.id);
+  const name = document.createElement(known ? "a" : "span");
+  name.textContent = `${player.name}${player.position ? ` · ${player.position}` : ""}`;
+  if (known) name.href = known.path;
+  left.append(jersey, name);
   const mark = document.createElement("span");
   mark.textContent = starter ? "XI" : "";
   row.append(left, mark);
@@ -1247,7 +1512,22 @@ function renderTeamPage() {
   tableLink.href = `#table/${league.id}`;
   tableLink.textContent = "Full table";
   tools.append(tableLink);
-  fragment.append(heading, tools);
+  const club = clubById(state.teamId);
+  if (club) {
+    const clubLink = document.createElement("a");
+    clubLink.href = club.path;
+    clubLink.textContent = "Club page";
+    tools.append(clubLink);
+  }
+  const jumps = [];
+  if (club) jumps.push({ href: club.path, label: `All about ${schedule.name}` });
+  for (const player of catalog.players || []) {
+    if (player.clubId === state.teamId) jumps.push({ href: player.path, label: player.name });
+  }
+  for (const article of catalog.articles || []) {
+    if ((article.clubSlugs || []).includes(club?.slug)) jumps.push({ href: article.path, label: article.title });
+  }
+  fragment.append(heading, tools, jumpNav(jumps));
   const blurb = standingBlurb(state.detail.tables || [], state.teamId);
   fragment.append(panelNote(blurb || "No standing is published for this team in this competition."));
   fragment.append(travelBlock(`${schedule.name} football jersey`));
@@ -1283,9 +1563,10 @@ function fixtureList(events, league, emptyText) {
     return card;
   }
   for (const event of events) {
+    const known = (catalog.matches || []).find((item) => item.eventId === event.id && item.leagueId === league.id);
     const link = document.createElement("a");
     link.className = "fixture";
-    link.href = `#match/${league.id}/${encodeURIComponent(event.id)}`;
+    link.href = known?.path || `#match/${league.id}/${encodeURIComponent(event.id)}`;
     const kick = formatKickoff(event.start, state.timeZone);
     const when = document.createElement("div");
     when.className = "when";
@@ -1337,9 +1618,11 @@ function applyEmbeddedPage() {
   if (SPORTS.some((item) => item.id === sport)) state.sport = sport;
 }
 
-function boardHash(sport = state.sport, offset = state.dayOffset) {
-  const day = DAY_OFFSETS.find((item) => item.offset === offset)?.id || "today";
-  return `#${sport}/${day}`;
+function boardHash(sport = state.sport, offset = state.dayOffset, bucket = state.bucket) {
+  let base = `#${sport}/${DAY_OFFSETS.find((item) => item.offset === offset)?.id || "today"}`;
+  if (state.customYmd && offset === state.dayOffset) base = `#${sport}/date/${state.customYmd}`;
+  if (bucket && bucket !== "all") base += `/${bucket}`;
+  return base;
 }
 
 sportsNav.addEventListener("click", (event) => {
@@ -1347,23 +1630,68 @@ sportsNav.addEventListener("click", (event) => {
   if (!button) return;
   if (button.dataset.sport === state.sport && state.view === "board") return;
   state.bucket = "all";
-  location.hash = boardHash(button.dataset.sport, state.dayOffset);
+  state.customYmd = "";
+  location.hash = boardHash(button.dataset.sport, state.dayOffset, "all");
 });
 
 daysNav.addEventListener("click", (event) => {
   const button = event.target.closest("button[data-offset]");
   if (!button) return;
   const offset = Number(button.dataset.offset);
-  if (offset === state.dayOffset && state.view === "board") return;
+  if (offset === state.dayOffset && state.view === "board" && !state.customYmd && state.bucket === "all") return;
   state.bucket = "all";
-  location.hash = boardHash(state.sport, offset);
+  state.customYmd = "";
+  location.hash = boardHash(state.sport, offset, "all");
 });
 
 filtersNav.addEventListener("click", (event) => {
   const button = event.target.closest("button[data-bucket]");
   if (!button) return;
   state.bucket = button.dataset.bucket;
-  render();
+  const next = boardHash();
+  if (location.hash !== next) location.hash = next;
+  else render();
+});
+
+document.querySelector("#tz-select")?.addEventListener("change", (event) => {
+  const value = event.target.value;
+  if (!value) {
+    state.tzExplicit = false;
+    state.timeZone = resolveTimeZone(readDetectedZone());
+    try { localStorage.removeItem("harbourline.tz"); } catch { /* ignore */ }
+  } else {
+    state.tzExplicit = true;
+    state.timeZone = resolveTimeZone(value);
+    try { localStorage.setItem("harbourline.tz", state.timeZone); } catch { /* ignore */ }
+  }
+  if (state.customYmd) state.dayOffset = offsetForYmd(state.customYmd);
+  syncAddress({ push: true });
+  if (state.view === "board") void load({ fresh: false });
+  else render();
+});
+
+document.querySelector("#day-calendar")?.addEventListener("change", (event) => {
+  const ymd = event.target.value;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd)) return;
+  state.customYmd = ymd;
+  state.dayOffset = offsetForYmd(ymd);
+  state.bucket = "all";
+  location.hash = boardHash();
+});
+
+document.querySelector(".search-form")?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const input = document.querySelector("#search");
+  state.query = input?.value || "";
+  syncAddress({ push: true });
+  if (state.view !== "board") location.hash = boardHash();
+  else render();
+});
+
+document.querySelector("#search")?.addEventListener("input", (event) => {
+  state.query = event.target.value;
+  syncAddress({ push: false });
+  if (state.view === "board") render();
 });
 
 document.body.addEventListener("click", (event) => {
@@ -1387,22 +1715,53 @@ document.addEventListener("visibilitychange", () => {
 });
 
 window.addEventListener("hashchange", () => {
-  const previous = `${state.view}:${state.sport}:${state.dayOffset}`;
+  const previous = `${state.view}:${state.sport}:${state.dayOffset}:${state.bucket}`;
+  if (!location.hash) applyEmbeddedPage();
   readRoute();
   if (state.view !== "board") {
     void openDeep();
     return;
   }
-  const next = `${state.view}:${state.sport}:${state.dayOffset}`;
+  const next = `${state.view}:${state.sport}:${state.dayOffset}:${state.bucket}`;
   if (next !== previous) void load({ fresh: false });
   else render();
 });
 
+window.addEventListener("popstate", () => {
+  const params = new URLSearchParams(location.search);
+  const data = history.state || {};
+  if (typeof data.tzExplicit === "boolean") {
+    state.tzExplicit = data.tzExplicit;
+    state.timeZone = data.tzExplicit ? resolveTimeZone(data.tz || params.get("tz") || "") : resolveTimeZone(readDetectedZone());
+  } else if (params.get("tz")) {
+    state.tzExplicit = true;
+    state.timeZone = resolveTimeZone(params.get("tz"));
+  }
+  state.query = params.get("q") || "";
+  if (!location.hash) applyEmbeddedPage();
+  readRoute();
+  if (state.view === "board") void load({ fresh: false });
+  else render();
+});
+
+async function loadCatalog() {
+  try {
+    const response = await fetch("/scores/catalog.json", { headers: { Accept: "application/json" } });
+    if (!response.ok) return;
+    catalog = await response.json();
+    render();
+  } catch {
+    /* Search still filters the matches on the board. */
+  }
+}
+
 readRoute();
 applyEmbeddedPage();
+history.replaceState({ tz: state.timeZone, tzExplicit: state.tzExplicit, q: state.query }, "", location.href);
 if (state.view === "board") {
   if (document.body?.dataset?.keepTitle !== "1") writeRoute();
   void load({ fresh: false });
 } else {
   void openDeep();
 }
+void loadCatalog();

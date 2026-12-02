@@ -1,6 +1,7 @@
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { clubs, countries, derbies, guides, leagueMeta, sportHubs } from "./seo-copy.mjs";
+import { addPortalPages } from "./portal-pages.mjs";
 import { esc, renderDocument, sitemapIndex, sitemapXml } from "./seo-render.mjs";
 import { parseSchedule, parseStandings, scheduleUrl, splitSchedule, standingsUrl } from "../scores/detail.js";
 import { LEAGUES, leagueById } from "../scores/leagues.js";
@@ -54,6 +55,10 @@ function viewMatch(match) {
     leagueId: match.leagueId,
     sport: match.sport,
     scoreText: scheduled ? `${kick.dateLabel} ${kick.timeLabel} Europe/Nicosia` : `Score ${match.home.score}–${match.away.score}`,
+    matchId: match.id,
+    eventId: match.eventId,
+    homeId: match.home.id,
+    awayId: match.away.id,
   };
 }
 
@@ -104,8 +109,11 @@ async function main() {
   const fetchedAt = formatKickoff(now.toISOString(), ZONE);
   const fetchedLabel = `${fetchedAt.dateLabel} ${fetchedAt.timeLabel} Europe/Nicosia`;
 
+  const verificationPath = path.join(ROOT, "scores/google62249645dc64d12b.html");
+  const verificationText = await readFile(verificationPath, "utf8");
   let okLeagues = 0;
   const byLeague = new Map();
+  const rawByLeague = new Map();
   await pool(LEAGUES, 6, async (league) => {
     const matches = [];
     let ok = false;
@@ -120,6 +128,7 @@ async function main() {
     }
     if (ok) okLeagues += 1;
     const deduped = [...new Map(matches.map((match) => [match.id, match])).values()];
+    rawByLeague.set(league.id, deduped);
     byLeague.set(league.id, deduped.map(viewMatch));
   });
   if (okLeagues < 5) {
@@ -128,6 +137,7 @@ async function main() {
   }
 
   const standings = new Map();
+  const clubSchedules = new Map();
   await pool(Object.keys(leagueMeta), 6, async (id) => {
     const league = leagueById(id);
     try {
@@ -149,7 +159,7 @@ async function main() {
     h1: "Live scores, fixtures and results",
     intro: [
       "Harbourline lists kick-off times, live scores and final results for the competitions it follows. The written snapshot uses Europe/Nicosia. The live board uses the time zone of your device.",
-      "Start with football, or open a league page for a table and a fixture list. Scores come from ESPN’s public scoreboards. This is not a betting site.",
+      "Start with football, or open a league page for a table and a fixture list. Scores come from ESPN’s public scoreboards. Predictions are written before kick-off and settled afterwards. Analysis pieces repeat figures from those feeds. This is not a betting site.",
     ],
     crumbs: crumbs(),
     fixtures: LEAGUES.filter((league) => league.sport === "football").flatMap((league) => onDay(league.id, today)).slice(0, 40),
@@ -158,7 +168,7 @@ async function main() {
     faqs: [
       { q: "What time zone are the written fixtures in?", a: "The snapshot on each page is Europe/Nicosia. The live board converts kick-offs to the time zone of the phone or computer you are using." },
       { q: "Where do the scores come from?", a: "Harbourline reads ESPN’s public scoreboard JSON in the browser and in a scheduled refresh of these pages. It is not affiliated with ESPN or the leagues." },
-      { q: "Do you show betting odds?", a: "No. Harbourline does not list odds, spreads or betting partners." },
+      { q: "Do you show betting odds?", a: "No. Harbourline does not list odds or take bets. A partner slot for licensed operators can be switched on in scores/monetisation.js. It is off until that file says so." },
     ],
     related: [
       { href: "/scores/football/", label: "Football" },
@@ -404,8 +414,11 @@ async function main() {
         state: event.state,
         sport: league.sport,
         scoreText: done ? `Score ${event.home.score}–${event.away.score}` : `${kick.dateLabel} ${kick.timeLabel}`,
+        matchId: event.id ? `${league.id}:${event.id}` : "",
+        eventId: event.id,
       };
     });
+    clubSchedules.set(club.slug, { club, row, league, schedule, meta });
     const next = split.upcoming[0];
     const nextLine = next
       ? `The next match on the fetched schedule is ${next.home.name} vs ${next.away.name} on ${formatKickoff(next.start, ZONE).dateLabel} at ${formatKickoff(next.start, ZONE).timeLabel} Europe/Nicosia.`
@@ -500,6 +513,20 @@ async function main() {
     });
   }
 
+  await addPortalPages({
+    pages,
+    rawByLeague,
+    standings,
+    clubSchedules,
+    now,
+    today,
+    yesterday,
+    tomorrow,
+    fetchedLabel,
+    getJson,
+    pool,
+  });
+
   const titles = new Set();
   for (const page of pages) {
     if (titles.has(page.title)) throw new Error(`Duplicate title: ${page.title}`);
@@ -523,9 +550,31 @@ async function main() {
   }
 
   const lastmod = today;
-  await writeFile(path.join(ROOT, "scores/sitemap.xml"), sitemapXml(pages.map((page) => page.path), lastmod));
+  await writeFile(path.join(ROOT, "scores/sitemap.xml"), sitemapXml(pages.map((page) => ({ path: page.path, lastmod: page.lastmod || lastmod })), lastmod));
   await writeFile(path.join(ROOT, "sitemap.xml"), sitemapIndex());
+  for (const dir of ["scores/football/matches", "scores/football/players", "scores/football/predictions", "scores/football/analysis"]) {
+    await pruneGenerated(dir, pages);
+  }
+  if (await readFile(verificationPath, "utf8") !== verificationText) {
+    throw new Error("Refusing to change scores/google62249645dc64d12b.html");
+  }
   console.log(`Wrote ${pages.length} pages, ${okLeagues} leagues ok`);
+}
+
+async function pruneGenerated(dir, pages) {
+  const prefix = `/${dir}/`;
+  const keep = new Set();
+  for (const page of pages) {
+    if (!page.path.startsWith(prefix)) continue;
+    const child = page.path.slice(prefix.length).replace(/\/$/, "").split("/")[0];
+    if (child) keep.add(child);
+  }
+  const fullDir = path.join(ROOT, dir);
+  await mkdir(fullDir, { recursive: true });
+  for (const entry of await readdir(fullDir, { withFileTypes: true })) {
+    if (!entry.isDirectory() || entry.name.startsWith("google")) continue;
+    if (!keep.has(entry.name)) await rm(path.join(fullDir, entry.name), { recursive: true, force: true });
+  }
 }
 
 function sportLabelsFor(sportPath) {

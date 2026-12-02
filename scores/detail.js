@@ -10,6 +10,14 @@ export function scheduleUrl(league, teamId) {
   return `https://site.api.espn.com/apis/site/v2/sports/${league.espnSport}/${league.slug}/teams/${encodeURIComponent(teamId)}/schedule`;
 }
 
+export function rosterUrl(league, teamId) {
+  return `https://site.api.espn.com/apis/site/v2/sports/${league.espnSport}/${league.slug}/teams/${encodeURIComponent(teamId)}/roster`;
+}
+
+export function athleteOverviewUrl(league, athleteId) {
+  return `https://site.web.api.espn.com/apis/common/v3/sports/${league.espnSport}/${league.slug}/athletes/${encodeURIComponent(athleteId)}/overview`;
+}
+
 function logoOf(team) {
   if (!team) return "";
   if (typeof team.logo === "string") return team.logo;
@@ -66,7 +74,10 @@ export function parseSummary(data) {
     const typeText = event?.type?.text || "";
     const kind = timelineKind(typeText, Boolean(event?.scoringPlay));
     if (!kind) continue;
-    const people = (event.participants || []).map((person) => person?.athlete?.displayName).filter(Boolean);
+    const people = (event.participants || []).map((person) => ({
+      id: person?.athlete?.id == null ? "" : String(person.athlete.id),
+      name: person?.athlete?.displayName || "",
+    })).filter((person) => person.name);
     timeline.push({
       id: String(event.id || timeline.length),
       kind,
@@ -74,7 +85,8 @@ export function parseSummary(data) {
       teamId: event?.team?.id == null ? "" : String(event.team.id),
       teamName: event?.team?.displayName || "",
       text: event.text || event.shortText || typeText,
-      players: people,
+      players: people.map((person) => person.name),
+      playerIds: people.map((person) => person.id),
       order: Number(event?.clock?.value ?? 0),
     });
   }
@@ -84,6 +96,7 @@ export function parseSummary(data) {
   for (const roster of data?.rosters || []) {
     const players = Array.isArray(roster.roster) ? roster.roster : [];
     const mapPlayer = (player) => ({
+      id: player?.athlete?.id == null ? "" : String(player.athlete.id),
       name: player?.athlete?.displayName || "Player",
       jersey: player?.jersey ? String(player.jersey) : "",
       position: player?.position?.abbreviation || player?.position?.displayName || "",
@@ -319,6 +332,67 @@ export function parseSchedule(data) {
     logo: logoOf(team),
     events,
   };
+}
+
+export function rosterCoach(data) {
+  const coach = Array.isArray(data?.coach) ? data.coach[0] : data?.coach;
+  return coach?.displayName || coach?.fullName || "";
+}
+
+export function parseRoster(data) {
+  const athletes = Array.isArray(data?.athletes) ? data.athletes : [];
+  return athletes.map((athlete) => ({
+    id: athlete?.id == null ? "" : String(athlete.id),
+    name: athlete.displayName || athlete.fullName || "",
+    position: athlete.position?.displayName || athlete.position?.abbreviation || "",
+    abbreviation: athlete.position?.abbreviation || "",
+    jersey: athlete.jersey == null ? "" : String(athlete.jersey),
+    age: Number.isFinite(Number(athlete.age)) ? Number(athlete.age) : null,
+    citizenship: athlete.citizenship || "",
+    height: athlete.displayHeight || "",
+    weight: athlete.displayWeight || "",
+  })).filter((athlete) => athlete.id && athlete.name);
+}
+
+export function parseAthleteOverview(data) {
+  const block = data?.statistics || {};
+  const names = block.names || [];
+  const labels = block.displayNames || block.labels || names;
+  const splits = (block.splits || []).map((split) => ({
+    name: split.displayName || "",
+    stats: names.map((name, index) => ({
+      name,
+      label: labels[index] || name,
+      value: split.stats?.[index] ?? "",
+    })).filter((stat) => stat.value !== ""),
+  })).filter((split) => split.name && split.stats.length);
+  const log = data?.gameLog || {};
+  const events = log.events || {};
+  const table = log.statistics?.[0] || {};
+  const recent = (table.events || []).map((row) => {
+    const meta = events[row.eventId] || {};
+    return {
+      eventId: String(row.eventId || ""),
+      date: meta.gameDate || "",
+      atVs: meta.atVs || "",
+      opponent: meta.opponent?.displayName || "",
+      score: meta.score || "",
+      result: meta.gameResult || "",
+      league: meta.leagueShortName || meta.leagueName || "",
+      stats: (table.names || []).map((name, index) => ({
+        name,
+        label: (table.displayNames || [])[index] || name,
+        value: row.stats?.[index] ?? "",
+      })).filter((stat) => stat.value !== ""),
+    };
+  });
+  const next = data?.nextGame?.league?.events?.[0];
+  const upcoming = next ? {
+    name: next.name || next.shortName || "",
+    date: next.date || "",
+    venue: next.location || "",
+  } : null;
+  return { splits, recent, upcoming };
 }
 
 export function splitSchedule(events, now = Date.now()) {

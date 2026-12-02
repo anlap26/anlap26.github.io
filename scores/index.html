@@ -27,11 +27,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://site.api.espn.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://anlap26.github.io/scores/#webpage","url":"https://anlap26.github.io/scores/","name":"Harbourline live scores, fixtures and results","description":"Live football, basketball, tennis, NHL and NFL scores, with kick-off times, results and tables.","isPartOf":{"@id":"https://anlap26.github.io/scores/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anlap26.github.io/"},{"@type":"ListItem","position":2,"name":"Scores","item":"https://anlap26.github.io/scores/"}]},"inLanguage":"en"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What time zone are the written fixtures in?","acceptedAnswer":{"@type":"Answer","text":"The snapshot on each page is Europe/Nicosia. The live board converts kick-offs to the time zone of the phone or computer you are using."}},{"@type":"Question","name":"Where do the scores come from?","acceptedAnswer":{"@type":"Answer","text":"Harbourline reads ESPN’s public scoreboard JSON in the browser and in a scheduled refresh of these pages. It is not affiliated with ESPN or the leagues."}},{"@type":"Question","name":"Do you show betting odds?","acceptedAnswer":{"@type":"Answer","text":"No. Harbourline does not list odds, spreads or betting partners."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://anlap26.github.io/"},{"@type":"ListItem","position":2,"name":"Scores","item":"https://anlap26.github.io/scores/"}],"@id":"https://anlap26.github.io/scores/#breadcrumb"},{"@type":"WebPage","@id":"https://anlap26.github.io/scores/#webpage","url":"https://anlap26.github.io/scores/","name":"Harbourline live scores, fixtures and results","description":"Live football, basketball, tennis, NHL and NFL scores, with kick-off times, results and tables.","isPartOf":{"@id":"https://anlap26.github.io/scores/#website"},"breadcrumb":{"@id":"https://anlap26.github.io/scores/#breadcrumb"},"inLanguage":"en"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What time zone are the written fixtures in?","acceptedAnswer":{"@type":"Answer","text":"The snapshot on each page is Europe/Nicosia. The live board converts kick-offs to the time zone of the phone or computer you are using."}},{"@type":"Question","name":"Where do the scores come from?","acceptedAnswer":{"@type":"Answer","text":"Harbourline reads ESPN’s public scoreboard JSON in the browser and in a scheduled refresh of these pages. It is not affiliated with ESPN or the leagues."}},{"@type":"Question","name":"Do you show betting odds?","acceptedAnswer":{"@type":"Answer","text":"No. Harbourline does not list odds or take bets. A partner slot for licensed operators can be switched on in scores/monetisation.js. It is off until that file says so."}}]}]}</script>
 <link rel="stylesheet" href="/scores/styles.css">
 </head>
-<body data-keep-title="1" data-sport="football" data-league="" data-day="today">
-<a class="skip" href="#static-fixtures">Skip to fixtures</a>
+<body data-keep-title="1" data-kind="scores" data-sport="football" data-league="" data-day="today">
+<a class="skip" href="#fixtures">Skip to fixtures</a>
 <header class="top">
   <div class="shell top-inner">
     <a class="brand" href="/scores/">
@@ -41,79 +41,114 @@
         <p class="brand-tag">Fixtures and scores, in your time</p>
       </span>
     </a>
+    <nav class="portal-nav" aria-label="Sections">
+      <a href="/scores/">Scores</a>
+      <a href="/scores/football/matches-today/">Today</a>
+      <a href="/scores/football/predictions/">Predictions</a>
+      <a href="/scores/football/analysis/">Analysis</a>
+      <a href="/scores/football/clubs/">Clubs</a>
+    </nav>
     <nav class="sports" id="sports" aria-label="Sport"></nav>
   </div>
 </header>
-<div class="shell">
+<div class="shell layout">
+  <aside class="rail" aria-label="Search, favourites and leagues">
+    <form class="search-form" role="search" action="/scores/" method="get">
+      <label for="search">Search teams, competitions, players</label>
+      <input id="search" name="q" type="search" placeholder="Team, competition, or player" autocomplete="off">
+    </form>
+    <div id="search-results"></div>
+    <h2>Favourites</h2>
+    <div id="fav-panel"><p class="section-note">Star a league, team, or match. Pins stay in this browser.</p></div>
+    <!-- AD_SLOT -->
+<aside class="slot slot-ad" data-slot="ad" data-place="rail" hidden>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Advertisement</p>
+  <div class="slot-body"></div>
+</aside>
+    <!-- BOOKMAKER_PARTNER_SLOT -->
+<aside class="slot slot-book" data-slot="bookmaker" hidden>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Partner</p>
+  <p class="gamble-note">18+. Gambling can be addictive. Play responsibly. Offers, when this slot is switched on, are for operators licensed by the Cyprus National Betting Authority (Class B), with CPA or revenue-share links. Harbourline does not take bets and does not list odds.</p>
+  <ul class="partner-links"></ul>
+</aside>
+    <h2>Leagues</h2>
+    <nav class="league-nav" aria-label="Football leagues"><a href="/scores/football/champions-league/">Champions League</a><a href="/scores/football/europa-league/">Europa League</a><a href="/scores/football/conference-league/">Conference League</a><a href="/scores/football/premier-league/">Premier League</a><a href="/scores/football/championship/">Championship</a><a href="/scores/football/fa-cup/">FA Cup</a><a href="/scores/football/efl-cup/">EFL Cup</a><a href="/scores/football/la-liga/">La Liga</a><a href="/scores/football/serie-a/">Serie A</a><a href="/scores/football/serie-b/">Serie B</a><a href="/scores/football/bundesliga/">Bundesliga</a><a href="/scores/football/ligue-1/">Ligue 1</a><a href="/scores/football/eredivisie/">Eredivisie</a><a href="/scores/football/primeira-liga/">Primeira Liga</a><a href="/scores/football/super-lig/">Super Lig</a><a href="/scores/football/greek-super-league/">Greek Super League</a><a href="/scores/football/belgian-pro-league/">Belgian Pro League</a><a href="/scores/football/scottish-premiership/">Scottish Premiership</a><a href="/scores/football/cyprus-first-division/">Cyprus First Division</a><a href="/scores/football/mls/">MLS</a><a href="/scores/football/liga-mx/">Liga MX</a><a href="/scores/football/brasileirao/">Brasileirão</a><a href="/scores/football/liga-profesional/">Argentine Liga Profesional</a><a href="/scores/football/j-league/">J.League</a></nav>
+  </aside>
+  <div class="content" id="content">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Scores</span></nav>
   <h1 class="day-heading">Live scores, fixtures and results</h1>
-  <div class="seo-intro"><p>Harbourline lists kick-off times, live scores and final results for the competitions it follows. The written snapshot uses Europe/Nicosia. The live board uses the time zone of your device.</p><p>Start with football, or open a league page for a table and a fixture list. Scores come from ESPN’s public scoreboards. This is not a betting site.</p></div>
-  <section id="static-fixtures" class="snapshot">
+  <div class="seo-intro"><p>Harbourline lists kick-off times, live scores and final results for the competitions it follows. The written snapshot uses Europe/Nicosia. The live board uses the time zone of your device.</p><p>Start with football, or open a league page for a table and a fixture list. Scores come from ESPN’s public scoreboards. Predictions are written before kick-off and settled afterwards. Analysis pieces repeat figures from those feeds. This is not a betting site.</p></div>
+  <!-- AD_SLOT -->
+<aside class="slot slot-ad" data-slot="ad" data-place="content" hidden>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Advertisement</p>
+  <div class="slot-body"></div>
+</aside>
+  <section id="fixtures" class="snapshot">
     <h2>Latest snapshot · Europe/Nicosia</h2>
-    <p>Fetched Wed 02 Dec 17:55 Europe/Nicosia. The live board under this list uses your device time zone and refreshes while the tab is open.</p>
+    <p>Fetched Wed 02 Dec 18:39 Europe/Nicosia. The live board under this list uses your device time zone and refreshes while the tab is open.</p>
     <article>
     <time datetime="2026-12-02T19:30:00.000Z">Wed 02 Dec · 21:30</time>
-    <p><strong>Chelsea</strong> – <strong>Crystal Palace</strong></p>
+    <p><a href="/scores/football/matches/chelsea-vs-crystal-palace-401879222/"><strong>Chelsea</strong> – <strong>Crystal Palace</strong></a></p>
     <p>Scheduled · Stamford Bridge</p>
   </article><article>
     <time datetime="2026-12-02T19:30:00.000Z">Wed 02 Dec · 21:30</time>
-    <p><strong>Hull City</strong> – <strong>Nottingham Forest</strong></p>
+    <p><a href="/scores/football/matches/hull-city-vs-nottingham-forest-401879220/"><strong>Hull City</strong> – <strong>Nottingham Forest</strong></a></p>
     <p>Scheduled · The MKM Stadium</p>
   </article><article>
     <time datetime="2026-12-02T19:30:00.000Z">Wed 02 Dec · 21:30</time>
-    <p><strong>Liverpool</strong> – <strong>Sunderland</strong></p>
+    <p><a href="/scores/football/matches/liverpool-vs-sunderland-401879219/"><strong>Liverpool</strong> – <strong>Sunderland</strong></a></p>
     <p>Scheduled · Anfield</p>
   </article><article>
     <time datetime="2026-12-02T19:30:00.000Z">Wed 02 Dec · 21:30</time>
-    <p><strong>Manchester City</strong> – <strong>Leeds United</strong></p>
+    <p><a href="/scores/football/matches/manchester-city-vs-leeds-united-401879218/"><strong>Manchester City</strong> – <strong>Leeds United</strong></a></p>
     <p>Scheduled · Etihad Stadium</p>
   </article><article>
     <time datetime="2026-12-02T20:15:00.000Z">Wed 02 Dec · 22:15</time>
-    <p><strong>AFC Bournemouth</strong> – <strong>Brighton &amp; Hove Albion</strong></p>
+    <p><a href="/scores/football/matches/afc-bournemouth-vs-brighton-hove-albion-401879223/"><strong>AFC Bournemouth</strong> – <strong>Brighton &amp; Hove Albion</strong></a></p>
     <p>Scheduled · Vitality Stadium</p>
   </article><article>
     <time datetime="2026-12-02T20:15:00.000Z">Wed 02 Dec · 22:15</time>
-    <p><strong>Aston Villa</strong> – <strong>Everton</strong></p>
+    <p><a href="/scores/football/matches/aston-villa-vs-everton-401878751/"><strong>Aston Villa</strong> – <strong>Everton</strong></a></p>
     <p>Scheduled · Villa Park</p>
   </article><article>
     <time datetime="2026-12-02T20:15:00.000Z">Wed 02 Dec · 22:15</time>
-    <p><strong>Brentford</strong> – <strong>Arsenal</strong></p>
+    <p><a href="/scores/football/matches/brentford-vs-arsenal-401878750/"><strong>Brentford</strong> – <strong>Arsenal</strong></a></p>
     <p>Scheduled · Gtech Community Stadium</p>
   </article><article>
     <time datetime="2026-12-02T20:15:00.000Z">Wed 02 Dec · 22:15</time>
-    <p><strong>Newcastle United</strong> – <strong>Manchester United</strong></p>
+    <p><a href="/scores/football/matches/newcastle-united-vs-manchester-united-401879217/"><strong>Newcastle United</strong> – <strong>Manchester United</strong></a></p>
     <p>Scheduled · St. James&#39; Park</p>
   </article><article>
     <time datetime="2026-12-02T18:00:00.000Z">Wed 02 Dec · 20:00</time>
-    <p><strong>Real Sociedad</strong> – <strong>Real Madrid</strong></p>
+    <p><a href="/scores/football/matches/real-sociedad-vs-real-madrid-401882698/"><strong>Real Sociedad</strong> – <strong>Real Madrid</strong></a></p>
     <p>Scheduled · Reale Arena</p>
   </article><article>
     <time datetime="2026-12-02T20:30:00.000Z">Wed 02 Dec · 22:30</time>
-    <p><strong>Barcelona</strong> – <strong>Atlético Madrid</strong></p>
+    <p><a href="/scores/football/matches/barcelona-vs-atletico-madrid-401882700/"><strong>Barcelona</strong> – <strong>Atlético Madrid</strong></a></p>
     <p>Scheduled · Spotify Camp Nou</p>
   </article><article>
     <time datetime="2026-12-02T19:45:00.000Z">Wed 02 Dec · 21:45</time>
-    <p><strong>Dundee</strong> – <strong>Celtic</strong></p>
+    <p><a href="/scores/football/matches/dundee-vs-celtic-401878326/"><strong>Dundee</strong> – <strong>Celtic</strong></a></p>
     <p>Scheduled · The Scot Foam Stadium at Dens Park</p>
   </article><article>
     <time datetime="2026-12-02T19:45:00.000Z">Wed 02 Dec · 21:45</time>
-    <p><strong>Falkirk</strong> – <strong>Motherwell</strong></p>
+    <p><a href="/scores/football/matches/falkirk-vs-motherwell-401878325/"><strong>Falkirk</strong> – <strong>Motherwell</strong></a></p>
     <p>Scheduled · Falkirk Stadium</p>
   </article><article>
     <time datetime="2026-12-02T19:45:00.000Z">Wed 02 Dec · 21:45</time>
-    <p><strong>Heart of Midlothian</strong> – <strong>Aberdeen</strong></p>
+    <p><a href="/scores/football/matches/heart-of-midlothian-vs-aberdeen-401878324/"><strong>Heart of Midlothian</strong> – <strong>Aberdeen</strong></a></p>
     <p>Scheduled · Tynecastle Park</p>
   </article><article>
     <time datetime="2026-12-02T19:45:00.000Z">Wed 02 Dec · 21:45</time>
-    <p><strong>Kilmarnock</strong> – <strong>Hibernian</strong></p>
+    <p><a href="/scores/football/matches/kilmarnock-vs-hibernian-401878323/"><strong>Kilmarnock</strong> – <strong>Hibernian</strong></a></p>
     <p>Scheduled · The BBSP Stadium</p>
   </article><article>
     <time datetime="2026-12-02T19:45:00.000Z">Wed 02 Dec · 21:45</time>
-    <p><strong>Rangers</strong> – <strong>Dundee United</strong></p>
+    <p><a href="/scores/football/matches/rangers-vs-dundee-united-401878322/"><strong>Rangers</strong> – <strong>Dundee United</strong></a></p>
     <p>Scheduled · Ibrox Stadium</p>
   </article><article>
     <time datetime="2026-12-02T19:45:00.000Z">Wed 02 Dec · 21:45</time>
-    <p><strong>St Johnstone</strong> – <strong>St Mirren</strong></p>
+    <p><a href="/scores/football/matches/st-johnstone-vs-st-mirren-401878321/"><strong>St Johnstone</strong> – <strong>St Mirren</strong></a></p>
     <p>Scheduled · McDiarmid Park</p>
   </article>
   </section>
@@ -122,6 +157,25 @@
   <div class="toolbar">
     <div class="days" id="days" role="group" aria-label="Day"></div>
     <div class="meta">
+      <label class="tz-switch">Time zone
+        <select id="tz-select">
+          <option value="">This device</option>
+          <option>Europe/Nicosia</option>
+          <option>Europe/London</option>
+          <option>Europe/Lisbon</option>
+          <option>Europe/Madrid</option>
+          <option>Europe/Paris</option>
+          <option>Europe/Berlin</option>
+          <option>Europe/Rome</option>
+          <option>Europe/Athens</option>
+          <option>Europe/Istanbul</option>
+          <option>UTC</option>
+          <option>America/New_York</option>
+        </select>
+      </label>
+      <label class="calendar-switch">Date
+        <input id="day-calendar" type="date" aria-label="Choose a date">
+      </label>
       <p class="tz" id="tz-label">Times in Europe/Nicosia</p>
       <p class="updated" id="updated">Loading fixtures…</p>
       <button class="refresh" id="refresh" type="button">Refresh</button>
@@ -130,6 +184,7 @@
   <div class="filters" id="filters" role="group" aria-label="Match status"></div>
   <div id="notice"></div>
   <div id="board"></div>
+  
   <section class="faq"><h2>Questions</h2><details>
     <summary>What time zone are the written fixtures in?</summary>
     <p>The snapshot on each page is Europe/Nicosia. The live board converts kick-offs to the time zone of the phone or computer you are using.</p>
@@ -138,9 +193,10 @@
     <p>Harbourline reads ESPN’s public scoreboard JSON in the browser and in a scheduled refresh of these pages. It is not affiliated with ESPN or the leagues.</p>
   </details><details>
     <summary>Do you show betting odds?</summary>
-    <p>No. Harbourline does not list odds, spreads or betting partners.</p>
+    <p>No. Harbourline does not list odds or take bets. A partner slot for licensed operators can be switched on in scores/monetisation.js. It is off until that file says so.</p>
   </details></section>
-  <section><h2>Related</h2><nav class="related"><a href="/scores/football/">Football</a><a href="/scores/football/matches-today/">Football today</a><a href="/scores/football/results-yesterday/">Football results yesterday</a><a href="/scores/football/fixtures-tomorrow/">Football fixtures tomorrow</a><a href="/scores/football/champions-league/">Champions League</a><a href="/scores/football/champions-league/guide/">Champions League format</a><a href="/scores/football/premier-league/">Premier League</a><a href="/scores/football/premier-league/guide/">Premier League format</a><a href="/scores/football/cyprus-first-division/">Cyprus First Division</a><a href="/scores/football/england/">England today</a><a href="/scores/football/derbies/el-clasico/">El Clasico</a><a href="/scores/football/teams/arsenal/">Arsenal</a><a href="/scores/basketball/nba/">NBA</a><a href="/scores/tennis/atp/">ATP</a></nav></section>
+  <section><h2>Related</h2><nav class="related"><a href="/scores/football/">Football</a><a href="/scores/football/matches-today/">Football today</a><a href="/scores/football/results-yesterday/">Football results yesterday</a><a href="/scores/football/fixtures-tomorrow/">Football fixtures tomorrow</a><a href="/scores/football/champions-league/">Champions League</a><a href="/scores/football/champions-league/guide/">Champions League format</a><a href="/scores/football/premier-league/">Premier League</a><a href="/scores/football/premier-league/guide/">Premier League format</a><a href="/scores/football/cyprus-first-division/">Cyprus First Division</a><a href="/scores/football/england/">England today</a><a href="/scores/football/derbies/el-clasico/">El Clasico</a><a href="/scores/football/teams/arsenal/">Arsenal</a><a href="/scores/basketball/nba/">NBA</a><a href="/scores/tennis/atp/">ATP</a><a href="/scores/football/predictions/">Predictions archive</a><a href="/scores/football/analysis/">Analysis</a><a href="/scores/football/clubs/">Clubs</a><a href="/scores/football/players/">Players</a></nav></section>
+  
   
 <footer class="site-footer">
   <nav class="related" aria-label="Scores sections">
@@ -151,6 +207,9 @@
     <a href="/scores/football/champions-league/">Champions League</a>
     <a href="/scores/football/premier-league/">Premier League</a>
     <a href="/scores/football/cyprus-first-division/">Cyprus</a>
+    <a href="/scores/football/predictions/">Predictions</a>
+    <a href="/scores/football/analysis/">Analysis</a>
+    <a href="/scores/football/clubs/">Clubs</a>
     <a href="/scores/basketball/">Basketball</a>
     <a href="/scores/tennis/">Tennis</a>
     <a href="/scores/hockey/nhl/">NHL</a>
@@ -172,6 +231,7 @@
   </div>
   <p class="footer-links"><a href="/">Home</a> <a href="/scores/">Scores</a> <a href="/Free-online-calculators/">Calculators</a></p>
 </footer>
+  </div>
 </div>
 <script type="module" src="/scores/app.js"></script>
 </body>
