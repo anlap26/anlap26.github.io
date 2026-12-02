@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Rebuild crawlable scores pages
+      - name: Settle finished predictions and rebuild crawlable scores pages
         run: node scripts/build-scores-seo.mjs
       - name: Commit fresh fixtures when they changed
         run: |

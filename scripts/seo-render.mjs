@@ -1,3 +1,6 @@
+import { leagueMeta } from "./seo-copy.mjs";
+import { MONETISATION } from "../scores/monetisation.js";
+
 const SITE = "https://anlap26.github.io";
 
 export function esc(value) {
@@ -36,7 +39,9 @@ function jsonLd(page) {
       item: abs(crumb.href),
     })),
   };
+  const breadcrumbId = `${abs(page.path)}#breadcrumb`;
   const graph = [
+    { ...crumbs, "@id": breadcrumbId },
     {
       "@type": "WebPage",
       "@id": `${abs(page.path)}#webpage`,
@@ -44,7 +49,7 @@ function jsonLd(page) {
       name: page.title,
       description: page.description,
       isPartOf: { "@id": "https://anlap26.github.io/scores/#website" },
-      breadcrumb: crumbs,
+      breadcrumb: { "@id": breadcrumbId },
       inLanguage: "en",
     },
   ];
@@ -73,6 +78,7 @@ function jsonLd(page) {
     if (event.state === "pre") node.eventStatus = "https://schema.org/EventScheduled";
     graph.push(node);
   }
+  for (const node of page.schemas || []) graph.push(node);
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
 }
 
@@ -81,11 +87,55 @@ function fixtureHtml(fixtures) {
   if (!fixtures.length) {
     return "<p>No fixtures were in the latest fetch for this page. The live board below still checks ESPN when you open it.</p>";
   }
-  return fixtures.map((fixture) => `<article>
+  return fixtures.map((fixture) => {
+    const line = `<strong>${esc(fixture.home)}</strong> ${esc(fixture.score)} <strong>${esc(fixture.away)}</strong>`;
+    const body = fixture.href ? `<a href="${esc(fixture.href)}">${line}</a>` : line;
+    return `<article>
     <time datetime="${esc(fixture.iso)}">${esc(fixture.dateLabel)} · ${esc(fixture.timeLabel)}</time>
-    <p><strong>${esc(fixture.home)}</strong> ${esc(fixture.score)} <strong>${esc(fixture.away)}</strong></p>
+    <p>${body}</p>
     <p>${esc(fixture.status)}${fixture.venue ? ` · ${esc(fixture.venue)}` : ""}</p>
-  </article>`).join("");
+  </article>`;
+  }).join("");
+}
+
+function slotHidden(enabled) {
+  return enabled ? "" : " hidden";
+}
+
+export function adSlot(place) {
+  const enabled = Boolean(MONETISATION.ads?.enabled);
+  return `<!-- AD_SLOT -->
+<aside class="slot slot-ad" data-slot="ad" data-place="${esc(place)}"${slotHidden(enabled)}>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Advertisement</p>
+  <div class="slot-body"></div>
+</aside>`;
+}
+
+export function bookmakerSlot() {
+  const config = MONETISATION.bookmaker || {};
+  const offers = Array.isArray(config.offers) ? config.offers.filter((offer) => offer?.href && offer?.name) : [];
+  const enabled = Boolean(config.enabled) && offers.length > 0;
+  const items = offers.map((offer) => `<li><a href="${esc(offer.href)}" rel="sponsored nofollow noopener" target="_blank">${esc(offer.name)}</a>${offer.licence ? `<span>${esc(offer.licence)}</span>` : ""}</li>`).join("");
+  return `<!-- BOOKMAKER_PARTNER_SLOT -->
+<aside class="slot slot-book" data-slot="bookmaker"${slotHidden(enabled)}>
+  <p class="slot-label"><span class="ad-tag">Ad</span> Partner</p>
+  <p class="gamble-note">18+. Gambling can be addictive. Play responsibly. Offers, when this slot is switched on, are for operators licensed by the Cyprus National Betting Authority (Class B), with CPA or revenue-share links. Harbourline does not take bets and does not list odds.</p>
+  <ul class="partner-links">${items}</ul>
+</aside>`;
+}
+
+function leagueRail() {
+  const links = Object.entries(leagueMeta)
+    .filter(([, meta]) => meta.sportPath === "football")
+    .map(([id, meta]) => `<a href="/scores/${meta.sportPath}/${meta.slug}/">${esc(meta.h1.replace(" live scores", "").replace(" scores", ""))}</a>`)
+    .join("");
+  return `<nav class="league-nav" aria-label="Football leagues">${links}</nav>`;
+}
+
+function railsHtml(rails) {
+  const blocks = (rails || []).filter((rail) => rail?.links?.length);
+  if (!blocks.length) return "";
+  return `<aside class="rails">${blocks.map((rail) => `<section><h2>${esc(rail.title)}</h2><nav class="related">${rail.links.map((link) => `<a href="${esc(link.href)}">${esc(link.label)}</a>`).join("")}</nav></section>`).join("")}</aside>`;
 }
 
 function footerHtml() {
@@ -99,6 +149,9 @@ function footerHtml() {
     <a href="/scores/football/champions-league/">Champions League</a>
     <a href="/scores/football/premier-league/">Premier League</a>
     <a href="/scores/football/cyprus-first-division/">Cyprus</a>
+    <a href="/scores/football/predictions/">Predictions</a>
+    <a href="/scores/football/analysis/">Analysis</a>
+    <a href="/scores/football/clubs/">Clubs</a>
     <a href="/scores/basketball/">Basketball</a>
     <a href="/scores/tennis/">Tennis</a>
     <a href="/scores/hockey/nhl/">NHL</a>
@@ -158,8 +211,8 @@ ${headIcons()}
 <script type="application/ld+json">${jsonLd(page)}</script>
 <link rel="stylesheet" href="/scores/styles.css">
 </head>
-<body data-keep-title="1" data-sport="${esc(page.sport || "")}" data-league="${esc(page.league || "")}" data-day="${esc(page.day || "today")}">
-<a class="skip" href="#static-fixtures">Skip to fixtures</a>
+<body data-keep-title="1" data-kind="${esc(page.kind || "scores")}" data-sport="${esc(page.sport || "")}" data-league="${esc(page.league || "")}" data-day="${esc(page.day || "today")}">
+<a class="skip" href="#fixtures">Skip to fixtures</a>
 <header class="top">
   <div class="shell top-inner">
     <a class="brand" href="/scores/">
@@ -169,14 +222,36 @@ ${headIcons()}
         <p class="brand-tag">Fixtures and scores, in your time</p>
       </span>
     </a>
+    <nav class="portal-nav" aria-label="Sections">
+      <a href="/scores/">Scores</a>
+      <a href="/scores/football/matches-today/">Today</a>
+      <a href="/scores/football/predictions/">Predictions</a>
+      <a href="/scores/football/analysis/">Analysis</a>
+      <a href="/scores/football/clubs/">Clubs</a>
+    </nav>
     <nav class="sports" id="sports" aria-label="Sport"></nav>
   </div>
 </header>
-<div class="shell">
+<div class="shell layout">
+  <aside class="rail" aria-label="Search, favourites and leagues">
+    <form class="search-form" role="search" action="/scores/" method="get">
+      <label for="search">Search teams, competitions, players</label>
+      <input id="search" name="q" type="search" placeholder="Team, competition, or player" autocomplete="off">
+    </form>
+    <div id="search-results"></div>
+    <h2>Favourites</h2>
+    <div id="fav-panel"><p class="section-note">Star a league, team, or match. Pins stay in this browser.</p></div>
+    ${adSlot("rail")}
+    ${bookmakerSlot()}
+    <h2>Leagues</h2>
+    ${leagueRail()}
+  </aside>
+  <div class="content" id="content">
   <nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>
   <h1 class="day-heading">${esc(page.h1)}</h1>
   <div class="seo-intro">${paragraphs}</div>
-  ${page.fixtures == null ? "" : `<section id="static-fixtures" class="snapshot">
+  ${adSlot("content")}
+  ${page.fixtures == null ? "" : `<section id="fixtures" class="snapshot">
     <h2>Latest snapshot · Europe/Nicosia</h2>
     <p>Fetched ${esc(page.fetchedAt || "")}. The live board under this list uses your device time zone and refreshes while the tab is open.</p>
     ${fixtureHtml(page.fixtures)}
@@ -186,6 +261,25 @@ ${headIcons()}
   <div class="toolbar">
     <div class="days" id="days" role="group" aria-label="Day"></div>
     <div class="meta">
+      <label class="tz-switch">Time zone
+        <select id="tz-select">
+          <option value="">This device</option>
+          <option>Europe/Nicosia</option>
+          <option>Europe/London</option>
+          <option>Europe/Lisbon</option>
+          <option>Europe/Madrid</option>
+          <option>Europe/Paris</option>
+          <option>Europe/Berlin</option>
+          <option>Europe/Rome</option>
+          <option>Europe/Athens</option>
+          <option>Europe/Istanbul</option>
+          <option>UTC</option>
+          <option>America/New_York</option>
+        </select>
+      </label>
+      <label class="calendar-switch">Date
+        <input id="day-calendar" type="date" aria-label="Choose a date">
+      </label>
       <p class="tz" id="tz-label">Times in Europe/Nicosia</p>
       <p class="updated" id="updated">Loading fixtures…</p>
       <button class="refresh" id="refresh" type="button">Refresh</button>
@@ -194,9 +288,12 @@ ${headIcons()}
   <div class="filters" id="filters" role="group" aria-label="Match status"></div>
   <div id="notice"></div>
   <div id="board"></div>
+  ${page.kind === "prediction" ? bookmakerSlot() : ""}
   ${faqs ? `<section class="faq"><h2>Questions</h2>${faqs}</section>` : ""}
   ${related ? `<section><h2>Related</h2><nav class="related">${related}</nav></section>` : ""}
+  ${railsHtml(page.rails)}
   ${footerHtml()}
+  </div>
 </div>
 <script type="module" src="/scores/app.js"></script>
 </body>
@@ -205,7 +302,11 @@ ${headIcons()}
 }
 
 export function sitemapXml(paths, lastmod) {
-  const body = paths.map((path) => `  <url><loc>${esc(abs(path))}</loc><lastmod>${esc(lastmod)}</lastmod></url>`).join("\n");
+  const body = paths.map((entry) => {
+    const path = typeof entry === "string" ? entry : entry.path;
+    const stamp = typeof entry === "string" ? lastmod : (entry.lastmod || lastmod);
+    return `  <url><loc>${esc(abs(path))}</loc><lastmod>${esc(stamp)}</lastmod></url>`;
+  }).join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
 

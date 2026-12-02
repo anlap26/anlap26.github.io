@@ -2,6 +2,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:games": "node scripts/build-games.mjs"
+    "build:games": "node scripts/build-games.mjs",
+    "build:scores": "node scripts/build-scores-seo.mjs",
+    "test": "node --test"
   }
 }
