@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-02",
+  "generatedOn": "2026-12-03",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "League",
@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "338"
+          "value": "348"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "121.0"
+          "value": "125.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.79"
+          "value": "2.78"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 338 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 121.0 matches and 2.79 goals per match.",
+        "Added together, those clubs have 348 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 125.0 matches and 2.78 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 26. Arsenal have the fewest goals against, 9.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.79"
+          "value": "2.78"
         },
         {
           "label": "Premier League goals",
-          "value": "338"
+          "value": "348"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.46 goals per match from 343 goals. Serie A 3.08 goals per match from 401 goals. Ligue 1 3.01 goals per match from 325 goals. La Liga 2.94 goals per match from 412 goals. Premier League 2.79 goals per match from 338 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.46 goals per match from 343 goals. Serie A 3.08 goals per match from 401 goals. Ligue 1 3.01 goals per match from 325 goals. La Liga 2.94 goals per match from 412 goals. Premier League 2.78 goals per match from 348 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "Championship first",
@@ -409,11 +409,11 @@
         },
         {
           "label": "Premiership first",
-          "value": "Rangers 36"
+          "value": "Rangers 39"
         },
         {
           "label": "Premiership second",
-          "value": "Celtic 34"
+          "value": "Celtic 37"
         },
         {
           "label": "Premiership gap",
@@ -435,7 +435,7 @@
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the Championship: Middlesbrough on 35, Wolverhampton Wanderers on 35.",
-        "Championship: Middlesbrough 35, Wolverhampton Wanderers 35, gap 0. Bundesliga: Borussia Dortmund 24, Bayern Munich 23, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 32, Trabzonspor 31, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 36, Celtic 34, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2.",
+        "Championship: Middlesbrough 35, Wolverhampton Wanderers 35, gap 0. Bundesliga: Borussia Dortmund 24, Bayern Munich 23, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 32, Trabzonspor 31, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -464,10 +464,6 @@
           "value": "4 wins"
         },
         {
-          "label": "Chelsea",
-          "value": "3 defeats"
-        },
-        {
           "label": "Arsenal",
           "value": "2 draws"
         },
@@ -477,10 +473,6 @@
         },
         {
           "label": "Bayern Munich",
-          "value": "2 draws"
-        },
-        {
-          "label": "Manchester City",
           "value": "2 draws"
         },
         {
@@ -500,6 +492,10 @@
           "value": "1 defeats"
         },
         {
+          "label": "Chelsea",
+          "value": "1 wins"
+        },
+        {
           "label": "Internazionale",
           "value": "1 wins"
         },
@@ -509,17 +505,21 @@
         },
         {
           "label": "Liverpool",
-          "value": "1 draws"
+          "value": "1 wins"
+        },
+        {
+          "label": "Manchester City",
+          "value": "1 wins"
         },
         {
           "label": "Real Madrid",
-          "value": "1 defeats"
+          "value": "1 wins"
         }
       ],
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 9 wins.",
-        "Paris Saint-Germain: 9 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Barcelona: 4 wins. Chelsea: 3 defeats. Arsenal: 2 draws. Atlético Madrid: 2 wins. Bayern Munich: 2 draws. Manchester City: 2 draws. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 wins. Borussia Dortmund: 1 defeats. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 draws. Real Madrid: 1 defeats.",
+        "Paris Saint-Germain: 9 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Barcelona: 4 wins. Arsenal: 2 draws. Atlético Madrid: 2 wins. Bayern Munich: 2 draws. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -540,10 +540,6 @@
           "name": "Barcelona"
         },
         {
-          "slug": "chelsea",
-          "name": "Chelsea"
-        },
-        {
           "slug": "arsenal",
           "name": "Arsenal"
         },
@@ -554,10 +550,6 @@
         {
           "slug": "bayern-munich",
           "name": "Bayern Munich"
-        },
-        {
-          "slug": "manchester-city",
-          "name": "Manchester City"
         },
         {
           "slug": "manchester-united",
@@ -576,6 +568,10 @@
           "name": "Borussia Dortmund"
         },
         {
+          "slug": "chelsea",
+          "name": "Chelsea"
+        },
+        {
           "slug": "inter",
           "name": "Internazionale"
         },
@@ -588,6 +584,10 @@
           "name": "Liverpool"
         },
         {
+          "slug": "manchester-city",
+          "name": "Manchester City"
+        },
+        {
           "slug": "real-madrid",
           "name": "Real Madrid"
         }
@@ -595,14 +595,14 @@
       "events": []
     },
     {
-      "slug": "preview-afc-bournemouth-brighton-hove-albion-401879223",
-      "title": "AFC Bournemouth vs Brighton & Hove Albion pre-match comparison",
-      "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
+      "slug": "preview-tottenham-fulham-401878749",
+      "title": "Tottenham Hotspur vs Fulham pre-match comparison",
+      "firstPublished": "2026-12-03",
+      "generatedOn": "2026-12-03",
       "facts": [
         {
           "label": "Match",
-          "value": "AFC Bournemouth vs Brighton & Hove Albion"
+          "value": "Tottenham Hotspur vs Fulham"
         },
         {
           "label": "Competition",
@@ -610,290 +610,290 @@
         },
         {
           "label": "Date",
-          "value": "Wed 02 Dec"
+          "value": "Thu 03 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "22:15 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "AFC Bournemouth position",
-          "value": "5"
-        },
-        {
-          "label": "AFC Bournemouth points",
-          "value": "21"
-        },
-        {
-          "label": "AFC Bournemouth played",
-          "value": "12"
-        },
-        {
-          "label": "AFC Bournemouth goals for",
-          "value": "20"
-        },
-        {
-          "label": "AFC Bournemouth goals against",
-          "value": "15"
-        },
-        {
-          "label": "Brighton & Hove Albion position",
-          "value": "3"
-        },
-        {
-          "label": "Brighton & Hove Albion points",
-          "value": "22"
-        },
-        {
-          "label": "Brighton & Hove Albion played",
-          "value": "12"
-        },
-        {
-          "label": "Brighton & Hove Albion goals for",
-          "value": "26"
-        },
-        {
-          "label": "Brighton & Hove Albion goals against",
+          "label": "Tottenham Hotspur position",
           "value": "10"
         },
         {
-          "label": "Stadium",
-          "value": "Vitality Stadium"
+          "label": "Tottenham Hotspur points",
+          "value": "18"
         },
         {
-          "label": "AFC Bournemouth form",
-          "value": "WWWWW"
-        },
-        {
-          "label": "Brighton & Hove Albion form",
-          "value": "LWLWW"
-        }
-      ],
-      "paragraphs": [
-        "AFC Bournemouth against Brighton & Hove Albion is on the Premier League scoreboard for Wed 02 Dec at 22:15 Europe/Nicosia, at Vitality Stadium.",
-        "AFC Bournemouth are 5th in the fetched table, with 21 points from 12 matches, 20 goals for and 15 against.",
-        "Brighton & Hove Albion are 3rd, with 22 points from 12 matches, 26 goals for and 10 against.",
-        "Fetched recent results for AFC Bournemouth, most recent first: WWWWW.",
-        "Fetched recent results for Brighton & Hove Albion, most recent first: LWLWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "afc-bournemouth",
-          "name": "AFC Bournemouth"
-        },
-        {
-          "slug": "brighton-hove-albion",
-          "name": "Brighton & Hove Albion"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879223",
-          "leagueId": "epl",
-          "label": "AFC Bournemouth vs Brighton & Hove Albion"
-        }
-      ]
-    },
-    {
-      "slug": "preview-aston-villa-everton-401878751",
-      "title": "Aston Villa vs Everton pre-match comparison",
-      "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Aston Villa vs Everton"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 02 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:15 Europe/Nicosia"
-        },
-        {
-          "label": "Aston Villa position",
-          "value": "13"
-        },
-        {
-          "label": "Aston Villa points",
-          "value": "15"
-        },
-        {
-          "label": "Aston Villa played",
+          "label": "Tottenham Hotspur played",
           "value": "12"
         },
         {
-          "label": "Aston Villa goals for",
-          "value": "16"
+          "label": "Tottenham Hotspur goals for",
+          "value": "14"
         },
         {
-          "label": "Aston Villa goals against",
-          "value": "19"
-        },
-        {
-          "label": "Everton position",
-          "value": "10"
-        },
-        {
-          "label": "Everton points",
-          "value": "17"
-        },
-        {
-          "label": "Everton played",
-          "value": "12"
-        },
-        {
-          "label": "Everton goals for",
-          "value": "13"
-        },
-        {
-          "label": "Everton goals against",
-          "value": "15"
-        },
-        {
-          "label": "Stadium",
-          "value": "Villa Park"
-        },
-        {
-          "label": "Aston Villa form",
-          "value": "DLDDL"
-        },
-        {
-          "label": "Everton form",
-          "value": "DLWWW"
-        }
-      ],
-      "paragraphs": [
-        "Aston Villa against Everton is on the Premier League scoreboard for Wed 02 Dec at 22:15 Europe/Nicosia, at Villa Park.",
-        "Aston Villa are 13th in the fetched table, with 15 points from 12 matches, 16 goals for and 19 against.",
-        "Everton are 10th, with 17 points from 12 matches, 13 goals for and 15 against.",
-        "Fetched recent results for Aston Villa, most recent first: DLDDL.",
-        "Fetched recent results for Everton, most recent first: DLWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "aston-villa",
-          "name": "Aston Villa"
-        },
-        {
-          "slug": "everton",
-          "name": "Everton"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878751",
-          "leagueId": "epl",
-          "label": "Aston Villa vs Everton"
-        }
-      ]
-    },
-    {
-      "slug": "preview-brentford-arsenal-401878750",
-      "title": "Brentford vs Arsenal pre-match comparison",
-      "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-02",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Brentford vs Arsenal"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 02 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:15 Europe/Nicosia"
-        },
-        {
-          "label": "Brentford position",
-          "value": "6"
-        },
-        {
-          "label": "Brentford points",
-          "value": "20"
-        },
-        {
-          "label": "Brentford played",
-          "value": "12"
-        },
-        {
-          "label": "Brentford goals for",
-          "value": "24"
-        },
-        {
-          "label": "Brentford goals against",
+          "label": "Tottenham Hotspur goals against",
           "value": "11"
         },
         {
-          "label": "Arsenal position",
-          "value": "1"
+          "label": "Fulham position",
+          "value": "17"
         },
         {
-          "label": "Arsenal points",
-          "value": "29"
+          "label": "Fulham points",
+          "value": "11"
         },
         {
-          "label": "Arsenal played",
+          "label": "Fulham played",
           "value": "12"
         },
         {
-          "label": "Arsenal goals for",
-          "value": "19"
+          "label": "Fulham goals for",
+          "value": "12"
         },
         {
-          "label": "Arsenal goals against",
-          "value": "9"
+          "label": "Fulham goals against",
+          "value": "15"
         },
         {
           "label": "Stadium",
-          "value": "Gtech Community Stadium"
+          "value": "Tottenham Hotspur Stadium"
         },
         {
-          "label": "Brentford form",
-          "value": "WWLWL"
+          "label": "Tottenham Hotspur form",
+          "value": "WWLWWWDL"
         },
         {
-          "label": "Arsenal form",
-          "value": "DDWWWWWL"
+          "label": "Fulham form",
+          "value": "LDDDL"
         }
       ],
       "paragraphs": [
-        "Brentford against Arsenal is on the Premier League scoreboard for Wed 02 Dec at 22:15 Europe/Nicosia, at Gtech Community Stadium.",
-        "Brentford are 6th in the fetched table, with 20 points from 12 matches, 24 goals for and 11 against.",
-        "Arsenal are 1st, with 29 points from 12 matches, 19 goals for and 9 against.",
-        "Fetched recent results for Brentford, most recent first: WWLWL.",
-        "Fetched recent results for Arsenal, most recent first: DDWWWWWL.",
+        "Tottenham Hotspur against Fulham is on the Premier League scoreboard for Thu 03 Dec at 22:00 Europe/Nicosia, at Tottenham Hotspur Stadium.",
+        "Tottenham Hotspur are 10th in the fetched table, with 18 points from 12 matches, 14 goals for and 11 against.",
+        "Fulham are 17th, with 11 points from 12 matches, 12 goals for and 15 against.",
+        "Fetched recent results for Tottenham Hotspur, most recent first: WWLWWWDL.",
+        "Fetched recent results for Fulham, most recent first: LDDDL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "brentford",
-          "name": "Brentford"
+          "slug": "tottenham",
+          "name": "Tottenham Hotspur"
         },
         {
-          "slug": "arsenal",
-          "name": "Arsenal"
+          "slug": "fulham",
+          "name": "Fulham"
         }
       ],
       "events": [
         {
-          "eventId": "401878750",
+          "eventId": "401878749",
           "leagueId": "epl",
-          "label": "Brentford vs Arsenal"
+          "label": "Tottenham Hotspur vs Fulham"
+        }
+      ]
+    },
+    {
+      "slug": "preview-alaves-espanyol-401882786",
+      "title": "Alavés vs Espanyol pre-match comparison",
+      "firstPublished": "2026-12-03",
+      "generatedOn": "2026-12-03",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Alavés vs Espanyol"
+        },
+        {
+          "label": "Competition",
+          "value": "La Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Fri 04 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Alavés position",
+          "value": "9"
+        },
+        {
+          "label": "Alavés points",
+          "value": "19"
+        },
+        {
+          "label": "Alavés played",
+          "value": "14"
+        },
+        {
+          "label": "Alavés goals for",
+          "value": "20"
+        },
+        {
+          "label": "Alavés goals against",
+          "value": "19"
+        },
+        {
+          "label": "Espanyol position",
+          "value": "11"
+        },
+        {
+          "label": "Espanyol points",
+          "value": "16"
+        },
+        {
+          "label": "Espanyol played",
+          "value": "14"
+        },
+        {
+          "label": "Espanyol goals for",
+          "value": "14"
+        },
+        {
+          "label": "Espanyol goals against",
+          "value": "14"
+        },
+        {
+          "label": "Stadium",
+          "value": "Mendizorrotza"
+        },
+        {
+          "label": "Alavés form",
+          "value": "WWWWD"
+        },
+        {
+          "label": "Espanyol form",
+          "value": "DWDWL"
+        }
+      ],
+      "paragraphs": [
+        "Alavés against Espanyol is on the La Liga scoreboard for Fri 04 Dec at 22:00 Europe/Nicosia, at Mendizorrotza.",
+        "Alavés are 9th in the fetched table, with 19 points from 14 matches, 20 goals for and 19 against.",
+        "Espanyol are 11th, with 16 points from 14 matches, 14 goals for and 14 against.",
+        "Fetched recent results for Alavés, most recent first: WWWWD.",
+        "Fetched recent results for Espanyol, most recent first: DWDWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "alaves",
+          "name": "Alavés"
+        },
+        {
+          "slug": "espanyol",
+          "name": "Espanyol"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401882786",
+          "leagueId": "laliga",
+          "label": "Alavés vs Espanyol"
+        }
+      ]
+    },
+    {
+      "slug": "preview-bologna-as-roma-401874984",
+      "title": "Bologna vs AS Roma pre-match comparison",
+      "firstPublished": "2026-12-03",
+      "generatedOn": "2026-12-03",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Bologna vs AS Roma"
+        },
+        {
+          "label": "Competition",
+          "value": "Serie A"
+        },
+        {
+          "label": "Date",
+          "value": "Fri 04 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:45 Europe/Nicosia"
+        },
+        {
+          "label": "Bologna position",
+          "value": "9"
+        },
+        {
+          "label": "Bologna points",
+          "value": "19"
+        },
+        {
+          "label": "Bologna played",
+          "value": "13"
+        },
+        {
+          "label": "Bologna goals for",
+          "value": "17"
+        },
+        {
+          "label": "Bologna goals against",
+          "value": "15"
+        },
+        {
+          "label": "AS Roma position",
+          "value": "2"
+        },
+        {
+          "label": "AS Roma points",
+          "value": "33"
+        },
+        {
+          "label": "AS Roma played",
+          "value": "13"
+        },
+        {
+          "label": "AS Roma goals for",
+          "value": "40"
+        },
+        {
+          "label": "AS Roma goals against",
+          "value": "11"
+        },
+        {
+          "label": "Stadium",
+          "value": "Renato Dall'Ara"
+        },
+        {
+          "label": "Bologna form",
+          "value": "DDWWW"
+        },
+        {
+          "label": "AS Roma form",
+          "value": "WDWWL"
+        }
+      ],
+      "paragraphs": [
+        "Bologna against AS Roma is on the Serie A scoreboard for Fri 04 Dec at 21:45 Europe/Nicosia, at Renato Dall'Ara.",
+        "Bologna are 9th in the fetched table, with 19 points from 13 matches, 17 goals for and 15 against.",
+        "AS Roma are 2nd, with 33 points from 13 matches, 40 goals for and 11 against.",
+        "Fetched recent results for Bologna, most recent first: DDWWW.",
+        "Fetched recent results for AS Roma, most recent first: WDWWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "bologna",
+          "name": "Bologna"
+        },
+        {
+          "slug": "as-roma",
+          "name": "AS Roma"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401874984",
+          "leagueId": "seriea",
+          "label": "Bologna vs AS Roma"
         }
       ]
     }
