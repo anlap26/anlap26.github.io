@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "348"
+          "value": "356"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "125.0"
+          "value": "129.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.78"
+          "value": "2.76"
         },
         {
           "label": "Most goals for",
@@ -33,13 +33,13 @@
         },
         {
           "label": "Fewest goals against",
-          "value": "Arsenal 9"
+          "value": "Arsenal 10"
         }
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 348 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 125.0 matches and 2.78 goals per match.",
-        "Brighton & Hove Albion have the most goals for on that table, 26. Arsenal have the fewest goals against, 9.",
+        "Added together, those clubs have 356 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 129.0 matches and 2.76 goals per match.",
+        "Brighton & Hove Albion have the most goals for on that table, 26. Arsenal have the fewest goals against, 10.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "412"
+          "value": "415"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "140.0"
+          "value": "141.0"
         },
         {
           "label": "Goals per match",
@@ -73,17 +73,17 @@
         },
         {
           "label": "Most goals for",
-          "value": "Barcelona 56"
+          "value": "Barcelona 58"
         },
         {
           "label": "Fewest goals against",
-          "value": "Atlético Madrid 12"
+          "value": "Real Madrid 13"
         }
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 412 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 140.0 matches and 2.94 goals per match.",
-        "Barcelona have the most goals for on that table, 56. Atlético Madrid have the fewest goals against, 12.",
+        "Added together, those clubs have 415 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 141.0 matches and 2.94 goals per match.",
+        "Barcelona have the most goals for on that table, 58. Real Madrid have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -309,21 +309,21 @@
         },
         {
           "label": "La Liga goals",
-          "value": "412"
+          "value": "415"
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.78"
+          "value": "2.76"
         },
         {
           "label": "Premier League goals",
-          "value": "348"
+          "value": "356"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.46 goals per match from 343 goals. Serie A 3.08 goals per match from 401 goals. Ligue 1 3.01 goals per match from 325 goals. La Liga 2.94 goals per match from 412 goals. Premier League 2.78 goals per match from 348 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.46 goals per match from 343 goals. Serie A 3.08 goals per match from 401 goals. Ligue 1 3.01 goals per match from 325 goals. La Liga 2.94 goals per match from 415 goals. Premier League 2.76 goals per match from 356 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -452,6 +452,10 @@
           "value": "9 wins"
         },
         {
+          "label": "Barcelona",
+          "value": "5 wins"
+        },
+        {
           "label": "AC Milan",
           "value": "4 wins"
         },
@@ -460,24 +464,16 @@
           "value": "4 defeats"
         },
         {
-          "label": "Barcelona",
-          "value": "4 wins"
-        },
-        {
           "label": "Arsenal",
-          "value": "2 draws"
+          "value": "3 draws"
         },
         {
-          "label": "Atlético Madrid",
-          "value": "2 wins"
+          "label": "Manchester United",
+          "value": "3 defeats"
         },
         {
           "label": "Bayern Munich",
           "value": "2 draws"
-        },
-        {
-          "label": "Manchester United",
-          "value": "2 defeats"
         },
         {
           "label": "Omonia Nicosia",
@@ -486,6 +482,10 @@
         {
           "label": "Tottenham Hotspur",
           "value": "2 wins"
+        },
+        {
+          "label": "Atlético Madrid",
+          "value": "1 defeats"
         },
         {
           "label": "Borussia Dortmund",
@@ -519,13 +519,17 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 9 wins.",
-        "Paris Saint-Germain: 9 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Barcelona: 4 wins. Arsenal: 2 draws. Atlético Madrid: 2 wins. Bayern Munich: 2 draws. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins.",
+        "Paris Saint-Germain: 9 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Manchester United: 3 defeats. Bayern Munich: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 wins. Atlético Madrid: 1 defeats. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
         {
           "slug": "paris-saint-germain",
           "name": "Paris Saint-Germain"
+        },
+        {
+          "slug": "barcelona",
+          "name": "Barcelona"
         },
         {
           "slug": "ac-milan",
@@ -536,24 +540,16 @@
           "name": "Apoel Nicosia"
         },
         {
-          "slug": "barcelona",
-          "name": "Barcelona"
-        },
-        {
           "slug": "arsenal",
           "name": "Arsenal"
         },
         {
-          "slug": "atletico-madrid",
-          "name": "Atlético Madrid"
+          "slug": "manchester-united",
+          "name": "Manchester United"
         },
         {
           "slug": "bayern-munich",
           "name": "Bayern Munich"
-        },
-        {
-          "slug": "manchester-united",
-          "name": "Manchester United"
         },
         {
           "slug": "omonoia",
@@ -562,6 +558,10 @@
         {
           "slug": "tottenham",
           "name": "Tottenham Hotspur"
+        },
+        {
+          "slug": "atletico-madrid",
+          "name": "Atlético Madrid"
         },
         {
           "slug": "borussia-dortmund",
@@ -618,7 +618,7 @@
         },
         {
           "label": "Tottenham Hotspur position",
-          "value": "10"
+          "value": "11"
         },
         {
           "label": "Tottenham Hotspur points",
@@ -671,7 +671,7 @@
       ],
       "paragraphs": [
         "Tottenham Hotspur against Fulham is on the Premier League scoreboard for Thu 03 Dec at 22:00 Europe/Nicosia, at Tottenham Hotspur Stadium.",
-        "Tottenham Hotspur are 10th in the fetched table, with 18 points from 12 matches, 14 goals for and 11 against.",
+        "Tottenham Hotspur are 11th in the fetched table, with 18 points from 12 matches, 14 goals for and 11 against.",
         "Fulham are 17th, with 11 points from 12 matches, 12 goals for and 15 against.",
         "Fetched recent results for Tottenham Hotspur, most recent first: WWLWWWDL.",
         "Fetched recent results for Fulham, most recent first: LDDDL.",
