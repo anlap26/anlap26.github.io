@@ -660,30 +660,6 @@
       "path": "/scores/football/matches/sheffield-united-vs-west-ham-united-401880116/"
     },
     {
-      "eventId": "401874984",
-      "leagueId": "seriea",
-      "label": "Bologna vs AS Roma",
-      "path": "/scores/football/matches/bologna-vs-as-roma-401874984/"
-    },
-    {
-      "eventId": "401884718",
-      "leagueId": "bundesliga",
-      "label": "Bayern Munich vs SC Paderborn 07",
-      "path": "/scores/football/matches/bayern-munich-vs-sc-paderborn-07-401884718/"
-    },
-    {
-      "eventId": "401933793",
-      "leagueId": "facup",
-      "label": "Wimborne Town vs Bradford City",
-      "path": "/scores/football/matches/wimborne-town-vs-bradford-city-401933793/"
-    },
-    {
-      "eventId": "401933818",
-      "leagueId": "facup",
-      "label": "Wycombe Wanderers vs Milton Keynes Dons",
-      "path": "/scores/football/matches/wycombe-wanderers-vs-milton-keynes-dons-401933818/"
-    },
-    {
       "eventId": "401882698",
       "leagueId": "laliga",
       "label": "Real Sociedad vs Real Madrid",
@@ -702,16 +678,28 @@
       "path": "/scores/football/matches/alaves-vs-espanyol-401882786/"
     },
     {
-      "eventId": "401885376",
-      "leagueId": "primeira",
-      "label": "Sporting CP vs Maritimo",
-      "path": "/scores/football/matches/sporting-cp-vs-maritimo-401885376/"
+      "eventId": "401933793",
+      "leagueId": "facup",
+      "label": "Wimborne Town vs Bradford City",
+      "path": "/scores/football/matches/wimborne-town-vs-bradford-city-401933793/"
     },
     {
-      "eventId": "401875522",
-      "leagueId": "eredivisie",
-      "label": "Telstar vs FC Groningen",
-      "path": "/scores/football/matches/telstar-vs-fc-groningen-401875522/"
+      "eventId": "401933818",
+      "leagueId": "facup",
+      "label": "Wycombe Wanderers vs Milton Keynes Dons",
+      "path": "/scores/football/matches/wycombe-wanderers-vs-milton-keynes-dons-401933818/"
+    },
+    {
+      "eventId": "401884718",
+      "leagueId": "bundesliga",
+      "label": "Bayern Munich vs SC Paderborn 07",
+      "path": "/scores/football/matches/bayern-munich-vs-sc-paderborn-07-401884718/"
+    },
+    {
+      "eventId": "401874984",
+      "leagueId": "seriea",
+      "label": "Bologna vs AS Roma",
+      "path": "/scores/football/matches/bologna-vs-as-roma-401874984/"
     },
     {
       "eventId": "401876378",
@@ -724,6 +712,24 @@
       "leagueId": "serieb",
       "label": "Pisa vs Sampdoria",
       "path": "/scores/football/matches/pisa-vs-sampdoria-401899511/"
+    },
+    {
+      "eventId": "401885376",
+      "leagueId": "primeira",
+      "label": "Sporting CP vs Maritimo",
+      "path": "/scores/football/matches/sporting-cp-vs-maritimo-401885376/"
+    },
+    {
+      "eventId": "401888231",
+      "leagueId": "superlig",
+      "label": "Galatasaray vs Caykur Rizespor",
+      "path": "/scores/football/matches/galatasaray-vs-caykur-rizespor-401888231/"
+    },
+    {
+      "eventId": "401875522",
+      "leagueId": "eredivisie",
+      "label": "Telstar vs FC Groningen",
+      "path": "/scores/football/matches/telstar-vs-fc-groningen-401875522/"
     },
     {
       "eventId": "401933719",
@@ -742,12 +748,6 @@
       "leagueId": "mls",
       "label": "San Jose Earthquakes vs Houston Dynamo FC",
       "path": "/scores/football/matches/san-jose-earthquakes-vs-houston-dynamo-fc-401933715/"
-    },
-    {
-      "eventId": "401888231",
-      "leagueId": "superlig",
-      "label": "Galatasaray vs Caykur Rizespor",
-      "path": "/scores/football/matches/galatasaray-vs-caykur-rizespor-401888231/"
     },
     {
       "eventId": "401878326",
@@ -784,18 +784,6 @@
       "leagueId": "scottish",
       "label": "St Johnstone vs St Mirren",
       "path": "/scores/football/matches/st-johnstone-vs-st-mirren-401878321/"
-    },
-    {
-      "eventId": "401931984",
-      "leagueId": "ligamx",
-      "label": "Toluca vs Cruz Azul",
-      "path": "/scores/football/matches/toluca-vs-cruz-azul-401931984/"
-    },
-    {
-      "eventId": "401931999",
-      "leagueId": "ligamx",
-      "label": "Monterrey vs Guadalajara",
-      "path": "/scores/football/matches/monterrey-vs-guadalajara-401931999/"
     },
     {
       "eventId": "401841338",
@@ -856,6 +844,18 @@
       "leagueId": "brazil",
       "label": "Vasco da Gama vs Vitória",
       "path": "/scores/football/matches/vasco-da-gama-vs-vitoria-401841342/"
+    },
+    {
+      "eventId": "401931984",
+      "leagueId": "ligamx",
+      "label": "Toluca vs Cruz Azul",
+      "path": "/scores/football/matches/toluca-vs-cruz-azul-401931984/"
+    },
+    {
+      "eventId": "401931999",
+      "leagueId": "ligamx",
+      "label": "Monterrey vs Guadalajara",
+      "path": "/scores/football/matches/monterrey-vs-guadalajara-401931999/"
     },
     {
       "eventId": "401877522",
