@@ -595,107 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-tottenham-fulham-401878749",
-      "title": "Tottenham Hotspur vs Fulham pre-match comparison",
-      "firstPublished": "2026-12-03",
-      "generatedOn": "2026-12-03",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Tottenham Hotspur vs Fulham"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Thu 03 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Tottenham Hotspur position",
-          "value": "11"
-        },
-        {
-          "label": "Tottenham Hotspur points",
-          "value": "18"
-        },
-        {
-          "label": "Tottenham Hotspur played",
-          "value": "12"
-        },
-        {
-          "label": "Tottenham Hotspur goals for",
-          "value": "14"
-        },
-        {
-          "label": "Tottenham Hotspur goals against",
-          "value": "11"
-        },
-        {
-          "label": "Fulham position",
-          "value": "17"
-        },
-        {
-          "label": "Fulham points",
-          "value": "11"
-        },
-        {
-          "label": "Fulham played",
-          "value": "12"
-        },
-        {
-          "label": "Fulham goals for",
-          "value": "12"
-        },
-        {
-          "label": "Fulham goals against",
-          "value": "15"
-        },
-        {
-          "label": "Stadium",
-          "value": "Tottenham Hotspur Stadium"
-        },
-        {
-          "label": "Tottenham Hotspur form",
-          "value": "WWLWWWDL"
-        },
-        {
-          "label": "Fulham form",
-          "value": "LDDDL"
-        }
-      ],
-      "paragraphs": [
-        "Tottenham Hotspur against Fulham is on the Premier League scoreboard for Thu 03 Dec at 22:00 Europe/Nicosia, at Tottenham Hotspur Stadium.",
-        "Tottenham Hotspur are 11th in the fetched table, with 18 points from 12 matches, 14 goals for and 11 against.",
-        "Fulham are 17th, with 11 points from 12 matches, 12 goals for and 15 against.",
-        "Fetched recent results for Tottenham Hotspur, most recent first: WWLWWWDL.",
-        "Fetched recent results for Fulham, most recent first: LDDDL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "tottenham",
-          "name": "Tottenham Hotspur"
-        },
-        {
-          "slug": "fulham",
-          "name": "Fulham"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878749",
-          "leagueId": "epl",
-          "label": "Tottenham Hotspur vs Fulham"
-        }
-      ]
-    },
-    {
       "slug": "preview-alaves-espanyol-401882786",
       "title": "Alavés vs Espanyol pre-match comparison",
       "firstPublished": "2026-12-03",
@@ -894,6 +793,107 @@
           "eventId": "401874984",
           "leagueId": "seriea",
           "label": "Bologna vs AS Roma"
+        }
+      ]
+    },
+    {
+      "slug": "preview-bayern-munich-sc-paderborn-07-401884718",
+      "title": "Bayern Munich vs SC Paderborn 07 pre-match comparison",
+      "firstPublished": "2026-12-03",
+      "generatedOn": "2026-12-03",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Bayern Munich vs SC Paderborn 07"
+        },
+        {
+          "label": "Competition",
+          "value": "Bundesliga"
+        },
+        {
+          "label": "Date",
+          "value": "Fri 04 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:30 Europe/Nicosia"
+        },
+        {
+          "label": "Bayern Munich position",
+          "value": "2"
+        },
+        {
+          "label": "Bayern Munich points",
+          "value": "23"
+        },
+        {
+          "label": "Bayern Munich played",
+          "value": "11"
+        },
+        {
+          "label": "Bayern Munich goals for",
+          "value": "30"
+        },
+        {
+          "label": "Bayern Munich goals against",
+          "value": "10"
+        },
+        {
+          "label": "SC Paderborn 07 position",
+          "value": "11"
+        },
+        {
+          "label": "SC Paderborn 07 points",
+          "value": "13"
+        },
+        {
+          "label": "SC Paderborn 07 played",
+          "value": "11"
+        },
+        {
+          "label": "SC Paderborn 07 goals for",
+          "value": "16"
+        },
+        {
+          "label": "SC Paderborn 07 goals against",
+          "value": "16"
+        },
+        {
+          "label": "Stadium",
+          "value": "Allianz Arena"
+        },
+        {
+          "label": "Bayern Munich form",
+          "value": "DDWDWWDW"
+        },
+        {
+          "label": "SC Paderborn 07 form",
+          "value": "WLWDD"
+        }
+      ],
+      "paragraphs": [
+        "Bayern Munich against SC Paderborn 07 is on the Bundesliga scoreboard for Fri 04 Dec at 21:30 Europe/Nicosia, at Allianz Arena.",
+        "Bayern Munich are 2nd in the fetched table, with 23 points from 11 matches, 30 goals for and 10 against.",
+        "SC Paderborn 07 are 11th, with 13 points from 11 matches, 16 goals for and 16 against.",
+        "Fetched recent results for Bayern Munich, most recent first: DDWDWWDW.",
+        "Fetched recent results for SC Paderborn 07, most recent first: WLWDD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "bayern-munich",
+          "name": "Bayern Munich"
+        },
+        {
+          "slug": "sc-paderborn-07",
+          "name": "SC Paderborn 07"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401884718",
+          "leagueId": "bundesliga",
+          "label": "Bayern Munich vs SC Paderborn 07"
         }
       ]
     }
