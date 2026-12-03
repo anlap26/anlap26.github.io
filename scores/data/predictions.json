@@ -569,10 +569,14 @@
       "awayPoints": 48,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a draw. Athletico Paranaense: 57 points from 37 matches. 56 goals for and 50 against. Recent form, most recent first: LWLLL. Strength 1.19. São Paulo: 48 points from 37 matches. 43 goals for and 42 against. Recent form, most recent first: WDLDL. Strength 1.18. Edge after a fixed +0.25 home adjustment is 0.26. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 1–1, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "brazil:401841339",
@@ -597,10 +601,14 @@
       "awayPoints": 52,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a home win for Bahia. Bahia: 57 points from 37 matches. 52 goals for and 47 against. Recent form, most recent first: WLDLW. Strength 1.5. Atlético-MG: 52 points from 37 matches. 45 goals for and 43 against. Recent form, most recent first: LDLDD. Strength 1.09. Edge after a fixed +0.25 home adjustment is 0.66. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "brazil:401841340",
@@ -625,10 +633,14 @@
       "awayPoints": 41,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a home win for Cruzeiro. Cruzeiro: 69 points from 37 matches. 60 goals for and 50 against. Recent form, most recent first: WWWWW. Strength 2.36. Internacional: 41 points from 37 matches. 42 goals for and 49 against. Recent form, most recent first: WLLWL. Strength 1.12. Edge after a fixed +0.25 home adjustment is 1.49. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "2",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–2, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "brazil:401841341",
@@ -685,10 +697,14 @@
       "awayPoints": 44,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a draw. Grêmio: 41 points from 37 matches. 41 goals for and 50 against. Recent form, most recent first: LWDDL. Strength 1.03. Mirassol: 44 points from 37 matches. 42 goals for and 49 against. Recent form, most recent first: WLDWL. Strength 1.25. Edge after a fixed +0.25 home adjustment is 0.03. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the scoreline is 1–0, which is a home win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "brazil:401841343",
@@ -713,10 +729,14 @@
       "awayPoints": 46,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a home win for Palmeiras. Palmeiras: 74 points from 37 matches. 64 goals for and 29 against. Recent form, most recent first: WLDLL. Strength 1.66. Coritiba: 46 points from 37 matches. 43 goals for and 54 against. Recent form, most recent first: DWLLW. Strength 1.26. Edge after a fixed +0.25 home adjustment is 0.65. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "brazil:401841344",
@@ -741,10 +761,14 @@
       "awayPoints": 63,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a draw. Red Bull Bragantino: 50 points from 37 matches. 46 goals for and 42 against. Recent form, most recent first: LWLWW. Strength 1.55. Fluminense: 63 points from 37 matches. 57 goals for and 43 against. Recent form, most recent first: LWWWW. Strength 2.04. Edge after a fixed +0.25 home adjustment is -0.24. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the scoreline is 2–1, which is a home win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "brazil:401841345",
@@ -769,10 +793,14 @@
       "awayPoints": 44,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls an away win for Corinthians. Remo: 32 points from 37 matches. 42 goals for and 64 against. Recent form, most recent first: LLWLW. Strength 0.91. Corinthians: 44 points from 37 matches. 44 goals for and 44 against. Recent form, most recent first: WDWDW. Strength 1.59. Edge after a fixed +0.25 home adjustment is -0.43. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "3",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 0–3, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "brazil:401841346",
@@ -829,10 +857,14 @@
       "awayPoints": 44,
       "awayPlayed": 37,
       "explanation": "Model form-table-v1 calls a home win for Vasco da Gama. Vasco da Gama: 50 points from 37 matches. 49 goals for and 52 against. Recent form, most recent first: WLWWW. Strength 1.76. Vitória: 44 points from 37 matches. 44 goals for and 57 against. Recent form, most recent first: LWWLL. Strength 1.14. Edge after a fixed +0.25 home adjustment is 0.87. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "mls:401933735",
@@ -857,10 +889,14 @@
       "awayPoints": 47,
       "awayPlayed": 34,
       "explanation": "Model form-table-v1 calls a home win for St. Louis CITY SC. St. Louis CITY SC: 54 points from 34 matches. 59 goals for and 48 against. Recent form, most recent first: LWWLL. Strength 1.48. LAFC: 47 points from 34 matches. 52 goals for and 40 against. Recent form, most recent first: WLLLD. Strength 1.2. Edge after a fixed +0.25 home adjustment is 0.53. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 1–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "ligamx:401931984",
@@ -885,10 +921,14 @@
       "awayPoints": 32,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a draw. Toluca: 27 points from 17 matches. 35 goals for and 23 against. Recent form, most recent first: DWLWD. Strength 1.7. Cruz Azul: 32 points from 17 matches. 37 goals for and 27 against. Recent form, most recent first: DWLWW. Strength 2.02. Edge after a fixed +0.25 home adjustment is -0.07. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-03T04:52:34.734Z",
+      "review": "What matched: the scoreline is 2–1, which is a home win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "mls:401933715",
