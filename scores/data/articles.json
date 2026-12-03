@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-03",
+  "generatedOn": "2026-12-04",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "League",
@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "356"
+          "value": "358"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "129.0"
+          "value": "130.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.76"
+          "value": "2.75"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 356 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 129.0 matches and 2.76 goals per match.",
+        "Added together, those clubs have 358 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 130.0 matches and 2.75 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 26. Arsenal have the fewest goals against, 10.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.76"
+          "value": "2.75"
         },
         {
           "label": "Premier League goals",
-          "value": "356"
+          "value": "358"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.46 goals per match from 343 goals. Serie A 3.08 goals per match from 401 goals. Ligue 1 3.01 goals per match from 325 goals. La Liga 2.94 goals per match from 415 goals. Premier League 2.76 goals per match from 356 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.46 goals per match from 343 goals. Serie A 3.08 goals per match from 401 goals. Ligue 1 3.01 goals per match from 325 goals. La Liga 2.94 goals per match from 415 goals. Premier League 2.75 goals per match from 358 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "Championship first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-03",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -480,10 +480,6 @@
           "value": "2 wins"
         },
         {
-          "label": "Tottenham Hotspur",
-          "value": "2 wins"
-        },
-        {
           "label": "Atlético Madrid",
           "value": "1 defeats"
         },
@@ -514,12 +510,16 @@
         {
           "label": "Real Madrid",
           "value": "1 wins"
+        },
+        {
+          "label": "Tottenham Hotspur",
+          "value": "1 draws"
         }
       ],
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 9 wins.",
-        "Paris Saint-Germain: 9 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Manchester United: 3 defeats. Bayern Munich: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 wins. Atlético Madrid: 1 defeats. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins.",
+        "Paris Saint-Germain: 9 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Manchester United: 3 defeats. Bayern Munich: 2 draws. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins. Tottenham Hotspur: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -556,10 +556,6 @@
           "name": "Omonia Nicosia"
         },
         {
-          "slug": "tottenham",
-          "name": "Tottenham Hotspur"
-        },
-        {
           "slug": "atletico-madrid",
           "name": "Atlético Madrid"
         },
@@ -590,310 +586,314 @@
         {
           "slug": "real-madrid",
           "name": "Real Madrid"
+        },
+        {
+          "slug": "tottenham",
+          "name": "Tottenham Hotspur"
         }
       ],
       "events": []
     },
     {
-      "slug": "preview-alaves-espanyol-401882786",
-      "title": "Alavés vs Espanyol pre-match comparison",
-      "firstPublished": "2026-12-03",
-      "generatedOn": "2026-12-03",
+      "slug": "preview-chelsea-liverpool-401879213",
+      "title": "Chelsea vs Liverpool pre-match comparison",
+      "firstPublished": "2026-12-04",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "Match",
-          "value": "Alavés vs Espanyol"
+          "value": "Chelsea vs Liverpool"
         },
         {
           "label": "Competition",
-          "value": "La Liga"
+          "value": "Premier League"
         },
         {
           "label": "Date",
-          "value": "Fri 04 Dec"
+          "value": "Sat 05 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
+          "value": "14:30 Europe/Nicosia"
         },
         {
-          "label": "Alavés position",
+          "label": "Chelsea position",
           "value": "9"
         },
         {
-          "label": "Alavés points",
+          "label": "Chelsea points",
           "value": "19"
         },
         {
-          "label": "Alavés played",
-          "value": "14"
+          "label": "Chelsea played",
+          "value": "13"
         },
         {
-          "label": "Alavés goals for",
+          "label": "Chelsea goals for",
+          "value": "24"
+        },
+        {
+          "label": "Chelsea goals against",
+          "value": "24"
+        },
+        {
+          "label": "Liverpool position",
+          "value": "3"
+        },
+        {
+          "label": "Liverpool points",
+          "value": "25"
+        },
+        {
+          "label": "Liverpool played",
+          "value": "13"
+        },
+        {
+          "label": "Liverpool goals for",
+          "value": "21"
+        },
+        {
+          "label": "Liverpool goals against",
+          "value": "12"
+        },
+        {
+          "label": "Stadium",
+          "value": "Stamford Bridge"
+        },
+        {
+          "label": "Chelsea form",
+          "value": "WLLLWLWW"
+        },
+        {
+          "label": "Liverpool form",
+          "value": "WDWWLWWL"
+        }
+      ],
+      "paragraphs": [
+        "Chelsea against Liverpool is on the Premier League scoreboard for Sat 05 Dec at 14:30 Europe/Nicosia, at Stamford Bridge.",
+        "Chelsea are 9th in the fetched table, with 19 points from 13 matches, 24 goals for and 24 against.",
+        "Liverpool are 3rd, with 25 points from 13 matches, 21 goals for and 12 against.",
+        "Fetched recent results for Chelsea, most recent first: WLLLWLWW.",
+        "Fetched recent results for Liverpool, most recent first: WDWWLWWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "chelsea",
+          "name": "Chelsea"
+        },
+        {
+          "slug": "liverpool",
+          "name": "Liverpool"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879213",
+          "leagueId": "epl",
+          "label": "Chelsea vs Liverpool"
+        }
+      ]
+    },
+    {
+      "slug": "preview-afc-bournemouth-hull-city-401879216",
+      "title": "AFC Bournemouth vs Hull City pre-match comparison",
+      "firstPublished": "2026-12-04",
+      "generatedOn": "2026-12-04",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "AFC Bournemouth vs Hull City"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 05 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "AFC Bournemouth position",
+          "value": "5"
+        },
+        {
+          "label": "AFC Bournemouth points",
+          "value": "22"
+        },
+        {
+          "label": "AFC Bournemouth played",
+          "value": "13"
+        },
+        {
+          "label": "AFC Bournemouth goals for",
           "value": "20"
         },
         {
-          "label": "Alavés goals against",
-          "value": "19"
-        },
-        {
-          "label": "Espanyol position",
-          "value": "11"
-        },
-        {
-          "label": "Espanyol points",
-          "value": "16"
-        },
-        {
-          "label": "Espanyol played",
-          "value": "14"
-        },
-        {
-          "label": "Espanyol goals for",
-          "value": "14"
-        },
-        {
-          "label": "Espanyol goals against",
-          "value": "14"
-        },
-        {
-          "label": "Stadium",
-          "value": "Mendizorrotza"
-        },
-        {
-          "label": "Alavés form",
-          "value": "WWWWD"
-        },
-        {
-          "label": "Espanyol form",
-          "value": "DWDWL"
-        }
-      ],
-      "paragraphs": [
-        "Alavés against Espanyol is on the La Liga scoreboard for Fri 04 Dec at 22:00 Europe/Nicosia, at Mendizorrotza.",
-        "Alavés are 9th in the fetched table, with 19 points from 14 matches, 20 goals for and 19 against.",
-        "Espanyol are 11th, with 16 points from 14 matches, 14 goals for and 14 against.",
-        "Fetched recent results for Alavés, most recent first: WWWWD.",
-        "Fetched recent results for Espanyol, most recent first: DWDWL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "alaves",
-          "name": "Alavés"
-        },
-        {
-          "slug": "espanyol",
-          "name": "Espanyol"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882786",
-          "leagueId": "laliga",
-          "label": "Alavés vs Espanyol"
-        }
-      ]
-    },
-    {
-      "slug": "preview-bologna-as-roma-401874984",
-      "title": "Bologna vs AS Roma pre-match comparison",
-      "firstPublished": "2026-12-03",
-      "generatedOn": "2026-12-03",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Bologna vs AS Roma"
-        },
-        {
-          "label": "Competition",
-          "value": "Serie A"
-        },
-        {
-          "label": "Date",
-          "value": "Fri 04 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "21:45 Europe/Nicosia"
-        },
-        {
-          "label": "Bologna position",
-          "value": "9"
-        },
-        {
-          "label": "Bologna points",
-          "value": "19"
-        },
-        {
-          "label": "Bologna played",
-          "value": "13"
-        },
-        {
-          "label": "Bologna goals for",
-          "value": "17"
-        },
-        {
-          "label": "Bologna goals against",
+          "label": "AFC Bournemouth goals against",
           "value": "15"
         },
         {
-          "label": "AS Roma position",
-          "value": "2"
-        },
-        {
-          "label": "AS Roma points",
-          "value": "33"
-        },
-        {
-          "label": "AS Roma played",
-          "value": "13"
-        },
-        {
-          "label": "AS Roma goals for",
-          "value": "40"
-        },
-        {
-          "label": "AS Roma goals against",
+          "label": "Hull City position",
           "value": "11"
         },
         {
+          "label": "Hull City points",
+          "value": "18"
+        },
+        {
+          "label": "Hull City played",
+          "value": "13"
+        },
+        {
+          "label": "Hull City goals for",
+          "value": "17"
+        },
+        {
+          "label": "Hull City goals against",
+          "value": "14"
+        },
+        {
           "label": "Stadium",
-          "value": "Renato Dall'Ara"
+          "value": "Vitality Stadium"
         },
         {
-          "label": "Bologna form",
-          "value": "DDWWW"
+          "label": "AFC Bournemouth form",
+          "value": "DWWWW"
         },
         {
-          "label": "AS Roma form",
-          "value": "WDWWL"
+          "label": "Hull City form",
+          "value": "DWWLD"
         }
       ],
       "paragraphs": [
-        "Bologna against AS Roma is on the Serie A scoreboard for Fri 04 Dec at 21:45 Europe/Nicosia, at Renato Dall'Ara.",
-        "Bologna are 9th in the fetched table, with 19 points from 13 matches, 17 goals for and 15 against.",
-        "AS Roma are 2nd, with 33 points from 13 matches, 40 goals for and 11 against.",
-        "Fetched recent results for Bologna, most recent first: DDWWW.",
-        "Fetched recent results for AS Roma, most recent first: WDWWL.",
+        "AFC Bournemouth against Hull City is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Vitality Stadium.",
+        "AFC Bournemouth are 5th in the fetched table, with 22 points from 13 matches, 20 goals for and 15 against.",
+        "Hull City are 11th, with 18 points from 13 matches, 17 goals for and 14 against.",
+        "Fetched recent results for AFC Bournemouth, most recent first: DWWWW.",
+        "Fetched recent results for Hull City, most recent first: DWWLD.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "bologna",
-          "name": "Bologna"
+          "slug": "afc-bournemouth",
+          "name": "AFC Bournemouth"
         },
         {
-          "slug": "as-roma",
-          "name": "AS Roma"
+          "slug": "hull-city",
+          "name": "Hull City"
         }
       ],
       "events": [
         {
-          "eventId": "401874984",
-          "leagueId": "seriea",
-          "label": "Bologna vs AS Roma"
+          "eventId": "401879216",
+          "leagueId": "epl",
+          "label": "AFC Bournemouth vs Hull City"
         }
       ]
     },
     {
-      "slug": "preview-bayern-munich-sc-paderborn-07-401884718",
-      "title": "Bayern Munich vs SC Paderborn 07 pre-match comparison",
-      "firstPublished": "2026-12-03",
-      "generatedOn": "2026-12-03",
+      "slug": "preview-aston-villa-crystal-palace-401879215",
+      "title": "Aston Villa vs Crystal Palace pre-match comparison",
+      "firstPublished": "2026-12-04",
+      "generatedOn": "2026-12-04",
       "facts": [
         {
           "label": "Match",
-          "value": "Bayern Munich vs SC Paderborn 07"
+          "value": "Aston Villa vs Crystal Palace"
         },
         {
           "label": "Competition",
-          "value": "Bundesliga"
+          "value": "Premier League"
         },
         {
           "label": "Date",
-          "value": "Fri 04 Dec"
+          "value": "Sat 05 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "21:30 Europe/Nicosia"
+          "value": "17:00 Europe/Nicosia"
         },
         {
-          "label": "Bayern Munich position",
-          "value": "2"
+          "label": "Aston Villa position",
+          "value": "12"
         },
         {
-          "label": "Bayern Munich points",
-          "value": "23"
+          "label": "Aston Villa points",
+          "value": "18"
         },
         {
-          "label": "Bayern Munich played",
-          "value": "11"
-        },
-        {
-          "label": "Bayern Munich goals for",
-          "value": "30"
-        },
-        {
-          "label": "Bayern Munich goals against",
-          "value": "10"
-        },
-        {
-          "label": "SC Paderborn 07 position",
-          "value": "11"
-        },
-        {
-          "label": "SC Paderborn 07 points",
+          "label": "Aston Villa played",
           "value": "13"
         },
         {
-          "label": "SC Paderborn 07 played",
-          "value": "11"
+          "label": "Aston Villa goals for",
+          "value": "18"
         },
         {
-          "label": "SC Paderborn 07 goals for",
-          "value": "16"
+          "label": "Aston Villa goals against",
+          "value": "20"
         },
         {
-          "label": "SC Paderborn 07 goals against",
-          "value": "16"
+          "label": "Crystal Palace position",
+          "value": "20"
+        },
+        {
+          "label": "Crystal Palace points",
+          "value": "7"
+        },
+        {
+          "label": "Crystal Palace played",
+          "value": "13"
+        },
+        {
+          "label": "Crystal Palace goals for",
+          "value": "15"
+        },
+        {
+          "label": "Crystal Palace goals against",
+          "value": "32"
         },
         {
           "label": "Stadium",
-          "value": "Allianz Arena"
+          "value": "Villa Park"
         },
         {
-          "label": "Bayern Munich form",
-          "value": "DDWDWWDW"
+          "label": "Aston Villa form",
+          "value": "WDLDD"
         },
         {
-          "label": "SC Paderborn 07 form",
-          "value": "WLWDD"
+          "label": "Crystal Palace form",
+          "value": "LLWLL"
         }
       ],
       "paragraphs": [
-        "Bayern Munich against SC Paderborn 07 is on the Bundesliga scoreboard for Fri 04 Dec at 21:30 Europe/Nicosia, at Allianz Arena.",
-        "Bayern Munich are 2nd in the fetched table, with 23 points from 11 matches, 30 goals for and 10 against.",
-        "SC Paderborn 07 are 11th, with 13 points from 11 matches, 16 goals for and 16 against.",
-        "Fetched recent results for Bayern Munich, most recent first: DDWDWWDW.",
-        "Fetched recent results for SC Paderborn 07, most recent first: WLWDD.",
+        "Aston Villa against Crystal Palace is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Villa Park.",
+        "Aston Villa are 12th in the fetched table, with 18 points from 13 matches, 18 goals for and 20 against.",
+        "Crystal Palace are 20th, with 7 points from 13 matches, 15 goals for and 32 against.",
+        "Fetched recent results for Aston Villa, most recent first: WDLDD.",
+        "Fetched recent results for Crystal Palace, most recent first: LLWLL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "bayern-munich",
-          "name": "Bayern Munich"
+          "slug": "aston-villa",
+          "name": "Aston Villa"
         },
         {
-          "slug": "sc-paderborn-07",
-          "name": "SC Paderborn 07"
+          "slug": "crystal-palace",
+          "name": "Crystal Palace"
         }
       ],
       "events": [
         {
-          "eventId": "401884718",
-          "leagueId": "bundesliga",
-          "label": "Bayern Munich vs SC Paderborn 07"
+          "eventId": "401879215",
+          "leagueId": "epl",
+          "label": "Aston Villa vs Crystal Palace"
         }
       ]
     }
