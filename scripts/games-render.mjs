@@ -39,6 +39,7 @@ export const FNATI_GUIDES = [
   { path: "/games/fnati/endings-secrets/", label: "Walkthrough, ending and secrets", blurb: "Nights 1–6, Pirate Caverns, vault code and a checklist." },
   { path: "/games/fnati/download-pc-android/", label: "Download on PC and Android", blurb: "Official Game Jolt links, requirements and launch errors." },
   { path: "/games/fnati/story-lore/", label: "Story and lore", blurb: "Discovery Island, Abandoned by Disney and Oblitus Casa." },
+  { path: "/games/fnaf-name-generator/", label: "FNaF name generator", blurb: "Animatronic, pizzeria and gamer-tag names for your OC." },
 ];
 
 
