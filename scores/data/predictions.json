@@ -1017,10 +1017,14 @@
       "awayPoints": 33,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a draw. Monterrey: 27 points from 17 matches. 29 goals for and 25 against. Recent form, most recent first: WDWWL. Strength 1.79. Guadalajara: 33 points from 17 matches. 27 goals for and 15 against. Recent form, most recent first: WLWDW. Strength 2.07. Edge after a fixed +0.25 home adjustment is -0.03. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "0",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-04T06:09:52.996Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 0–0, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "jleague:401877522",
