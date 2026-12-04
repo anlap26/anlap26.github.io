@@ -384,18 +384,6 @@
           "value": "1"
         },
         {
-          "label": "Super Lig first",
-          "value": "Galatasaray 32"
-        },
-        {
-          "label": "Super Lig second",
-          "value": "Trabzonspor 31"
-        },
-        {
-          "label": "Super Lig gap",
-          "value": "1"
-        },
-        {
           "label": "Eredivisie first",
           "value": "PSV Eindhoven 32"
         },
@@ -430,12 +418,24 @@
         {
           "label": "Serie A gap",
           "value": "2"
+        },
+        {
+          "label": "UEFA Champions League first",
+          "value": "Real Madrid 15"
+        },
+        {
+          "label": "UEFA Champions League second",
+          "value": "Paris Saint-Germain 13"
+        },
+        {
+          "label": "UEFA Champions League gap",
+          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the Championship: Middlesbrough on 35, Wolverhampton Wanderers on 35.",
-        "Championship: Middlesbrough 35, Wolverhampton Wanderers 35, gap 0. Bundesliga: Borussia Dortmund 24, Bayern Munich 23, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 32, Trabzonspor 31, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2.",
+        "Championship: Middlesbrough 35, Wolverhampton Wanderers 35, gap 0. Bundesliga: Borussia Dortmund 24, Bayern Munich 23, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2. UEFA Champions League: Real Madrid 15, Paris Saint-Germain 13, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],

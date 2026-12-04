@@ -1081,10 +1081,14 @@
       "awayPoints": 20,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a home win for Galatasaray. Galatasaray: 32 points from 13 matches. 30 goals for and 17 against. Recent form, most recent first: DWWWW. Strength 2.67. Caykur Rizespor: 20 points from 13 matches. 18 goals for and 18 against. Recent form, most recent first: WWWDL. Strength 1.72. Edge after a fixed +0.25 home adjustment is 1.19. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "2",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-04T19:49:00.260Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–2, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "eredivisie:401875522",
