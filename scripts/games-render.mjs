@@ -386,7 +386,7 @@ function countdownBlock(game, asOf) {
   return `<p class="count" data-date="${esc(game.lead.date)}"><span class="count-k">Releases in</span><span class="count-n" data-days>${days}</span><span class="count-u" data-unit>${unit}</span></p>`;
 }
 
-function shell({ title, description, path, jsonld, body, current }) {
+function shell({ title, description, path, jsonld, body, current, keywords }) {
   const nav = [
     ["Release Calendar", "/games/calendar/", "calendar"],
     ["This Week", "/games/this-week/", "week"],
@@ -408,6 +408,7 @@ function shell({ title, description, path, jsonld, body, current }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
+${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <link rel="canonical" href="${esc(abs(path))}">
 <meta name="theme-color" content="#07080f">
 <meta property="og:type" content="website">
@@ -570,8 +571,22 @@ function baseCrumbs() {
   ];
 }
 
+function deriveKeywords(spec) {
+  if (spec.keywords) return spec.keywords;
+  const base = spec.title.replace(/\s*\|\s*Streetdate$/, "").replace(/^Streetdate:\s*/, "");
+  const asked = base.match(/^When does (.+?) come out\?/i);
+  if (asked) {
+    const name = asked[1];
+    return [`${name} release date`, `when does ${name} come out`, `${name} release time`, `is ${name} out`, "Streetdate"].join(", ");
+  }
+  const lower = base.toLowerCase().replace(/\s*[:?].*$/, "");
+  const variant = /release/.test(lower) ? lower.replace(/release (schedule|date and platforms)/, "release dates") : `${lower} release dates`;
+  return [...new Set([lower, variant, "upcoming games", "video game release dates", "game release calendar", "Streetdate"])].join(", ");
+}
+
 function page(spec) {
   const description = trimMeta(spec.description);
+  const keywords = deriveKeywords(spec);
   const graph = [
     {
       "@type": "WebPage",
@@ -582,6 +597,7 @@ function page(spec) {
       isPartOf: { "@id": `${HOST}/games/#website` },
       breadcrumb: crumbLd(spec.crumbs),
       inLanguage: "en",
+      keywords,
     },
     ...(spec.extraLd || []),
   ];
@@ -604,6 +620,7 @@ function page(spec) {
       description,
       path: spec.path,
       current: spec.current,
+      keywords,
       jsonld: { "@context": "https://schema.org", "@graph": graph },
       body: `${crumbsHtml(spec.crumbs)}
 <h1 class="${esc(spec.h1Class || "")}">${esc(spec.h1)}</h1>
@@ -747,6 +764,14 @@ function monthLinks(keys) {
   }).join("");
 }
 
+const HOME_FAQ = [
+  { q: "What games are coming out in 2026?", a: "Streetdate lists the notable 2026 releases for PS5, Xbox Series X|S, Switch 2, PC and mobile by month. Open the 2026 calendar or a month page to see each game with its date and how sure that date is." },
+  { q: "Which games already have 2027 release dates?", a: "Several 2027 games already have a fixed day, and others are announced only for a year or a season. The 2027 calendar shows both, and labels windows and TBA dates so they are not mistaken for confirmed days." },
+  { q: "What new games come out this month?", a: "The This month page lists every notable release dated in the current month, and This week narrows it to the next seven days." },
+  { q: "When does FNATI (Five Nights at Treasure Island) come out?", a: "The FNATI remake has no release date. Streetdate's FNATI guide tracks what the developers have said, the delays, and where to download the official builds." },
+  { q: "How often is the release calendar updated?", a: "The dates are checked against publisher pages and public release lists. The pages were last updated on 25 November 2026." },
+];
+
 export function buildGamesSite(data) {
   validateReleaseData(data);
   const asOf = data.asOf;
@@ -774,8 +799,9 @@ export function buildGamesSite(data) {
   pages.push(page({
     path: "/games/",
     current: "home",
-    title: "Streetdate: 2026 video game release calendar",
-    description: "Notable PS5, Xbox Series X|S, Switch 2, PC and mobile release dates for 2026, plus late 2025 and dated 2027 games. Updated 25 November 2026.",
+    title: "Video Game Release Calendar 2026 and 2027: Dates by Platform | Streetdate",
+    description: "Video game release calendar for 2026 and 2027: upcoming PS5, Xbox Series X|S, Switch 2, PC and mobile release dates by month, with confirmed, scheduled and TBA labels. Updated 25 November 2026.",
+    keywords: "video game release calendar 2026, video game release calendar 2027, upcoming game release dates, new game releases this month, PS5 release dates 2026, Switch 2 release dates, Xbox release dates 2026, PC game release dates, game release schedule, FNATI release date",
     h1: "Video game release dates, with the unsure ones labelled",
     h1Class: "eyebrow",
     deferIntro: true,
@@ -787,7 +813,7 @@ export function buildGamesSite(data) {
     extraLd: [
       faqLd([
         { q: "What does Streetdate count as confirmed?", a: "Confirmed means a publisher page or a cited public release list names the date. Scheduled means public calendars agree but Streetdate has not opened a publisher page for that day. Window and TBA mean there is no locked day." },
-        { q: "When was this calendar updated?", a: "The pages were last updated on 25 November 2026." },
+        ...HOME_FAQ,
       ]),
       itemListLd("Most anticipated games on Streetdate", anticipated.slice(0, 8)),
     ],
@@ -834,6 +860,18 @@ export function buildGamesSite(data) {
       <div class="section-head"><h2>FNATI remake guides</h2><a href="/games/fnati/">All FNATI pages</a></div>
       <p class="lede">The Five Nights at Treasure Island remake has no release date and will not launch in 2026. These guides cover the status, characters, ending and official downloads.</p>
       <nav class="cards">${FNATI_GUIDES.map((guide) => `<a class="card" href="${esc(guide.path)}"><strong>${esc(guide.label)}</strong><span>${esc(guide.blurb)}</span></a>`).join("")}</nav>
+    </section>
+    <section>
+      <div class="section-head"><h2>Release calendar by month</h2><a href="/games/calendar/">Full calendar</a></div>
+      <nav class="related">${months.filter((key) => key >= asOf.slice(0, 7)).slice(0, 12).map((key) => `<a href="${esc(monthPath(key))}">${esc(MONTHS[Number(key.slice(5, 7)) - 1])} ${esc(key.slice(0, 4))} releases</a>`).join("")}</nav>
+    </section>
+    <section>
+      <div class="section-head"><h2>Release dates by platform</h2><a href="/games/platforms/">All platforms</a></div>
+      <nav class="related"><a href="/games/platforms/ps5/">PS5 release dates</a><a href="/games/platforms/xbox-series/">Xbox Series X|S release dates</a><a href="/games/platforms/switch-2/">Switch 2 release dates</a><a href="/games/platforms/switch/">Switch release dates</a><a href="/games/platforms/pc/">PC release dates</a><a href="/games/platforms/mobile/">Mobile release dates</a></nav>
+    </section>
+    <section class="faq">
+      <h2>Video game release calendar FAQ</h2>
+      ${HOME_FAQ.map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}
     </section>`;
     })(),
   }));
