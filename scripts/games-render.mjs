@@ -428,6 +428,7 @@ function shell({ title, description, path, jsonld, body, current }) {
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@420;560;700&family=Oxanium:wght@600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">${jsonScript(jsonld)}</script>
 <link rel="stylesheet" href="/games/styles.css">
+<script src="/games/ga.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
