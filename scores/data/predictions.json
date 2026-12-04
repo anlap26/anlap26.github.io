@@ -1049,10 +1049,14 @@
       "awayPoints": 28,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a home win for FC Tokyo. FC Tokyo: 38 points from 17 matches. 39 goals for and 11 against. Recent form, most recent first: DDWWW. Strength 2.47. Kawasaki Frontale: 28 points from 17 matches. 32 goals for and 27 against. Recent form, most recent first: LWWLL. Strength 1.51. Edge after a fixed +0.25 home adjustment is 1.21. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-04T11:40:33.351Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 1–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "superlig:401888231",
