@@ -1,0 +1,28 @@
+/* FNATI hub: small additions on top of /games/styles.css */
+.fn section { margin: 1.6rem 0; }
+.fn h2 { margin-bottom: 0.6rem; }
+.fn h3 { font-size: 1.05rem; margin: 1rem 0 0.35rem; letter-spacing: 0; }
+.fn ul, .fn ol { padding-left: 1.2rem; }
+.fn li { margin: 0.25rem 0; }
+.answer { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--cyan); border-radius: 0.8rem; padding: 0.9rem 1rem; max-width: 46rem; }
+.answer .kicker { margin-bottom: 0.3rem; }
+.updated { display: inline-flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; align-items: center; background: #151829; border: 1px solid var(--line); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 0.88rem; color: var(--muted); margin: 0.4rem 0 0.8rem; }
+.updated b { color: #b8ffd4; }
+.status { display: inline-block; padding: 0.1rem 0.5rem; border-radius: 999px; font-size: 0.82rem; border: 1px solid var(--line); }
+.status.no { color: #ffd0f3; } .status.yes { color: #b8ffd4; } .status.unk { color: #9aefff; }
+.toc { background: var(--panel); border: 1px solid var(--line); border-radius: 0.8rem; padding: 0.7rem 1rem; max-width: 46rem; }
+.toc ol { margin: 0.3rem 0; }
+.note { color: var(--muted); font-size: 0.92rem; }
+.check { list-style: none; padding: 0; }
+.check li { border-bottom: 1px solid var(--line); padding: 0.45rem 0; }
+.check label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer; }
+.check input { width: 1.15rem; height: 1.15rem; margin-top: 0.2rem; accent-color: #c15bff; }
+.progress { height: 0.5rem; background: #1c2033; border-radius: 999px; overflow: hidden; max-width: 24rem; }
+.progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--purple), var(--cyan)); transition: width .2s; }
+.tool-btn { background: #1c2033; color: white; border: 1px solid var(--line); padding: 0.4rem 0.9rem; cursor: pointer; }
+.tool-btn:hover { border-color: var(--cyan); }
+.quiz fieldset { border: 1px solid var(--line); border-radius: 0.8rem; margin: 0.7rem 0; padding: 0.6rem 0.9rem; }
+.quiz legend { font-weight: 650; padding: 0 0.3rem; }
+.quiz label { display: block; padding: 0.2rem 0; cursor: pointer; }
+.quiz .ok { color: #b8ffd4; } .quiz .bad { color: #ffb3c8; }
+.filter { width: 100%; max-width: 24rem; background: #12141f; color: white; border: 1px solid var(--line); border-radius: 999px; padding: 0.45rem 0.8rem; font: inherit; margin: 0.4rem 0 0.6rem; }

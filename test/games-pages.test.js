@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
-import { buildGamesSite, esc } from "../scripts/games-render.mjs";
+import { buildGamesSite, esc, FNATI_GUIDES } from "../scripts/games-render.mjs";
 
 const data = JSON.parse(await readFile(new URL("../games/data/releases.json", import.meta.url), "utf8"));
 const site = buildGamesSite(data);
@@ -9,7 +9,7 @@ const pages = new Map(site.pages.map((page) => [page.path, page]));
 
 test("streetdate pages are unique, linked, and labelled", () => {
   assert.ok(site.pages.length > 80);
-  const hrefs = new Set(site.pages.map((page) => page.path));
+  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path)]);
   for (const page of site.pages) {
     assert.match(page.html, /rel="canonical" href="https:\/\/anlap26\.github\.io\/games\//);
     assert.match(page.html, /Last updated 25 November 2026/);
@@ -59,4 +59,19 @@ test("week, month and platform routes exist", () => {
   assert.match(pages.get("/games/this-week/").html, /Am I Nima/);
   assert.match(pages.get("/games/calendar/2026/november/").html, /Grand Theft Auto VI/);
   assert.equal(esc(`A & B < "c"`), "A &amp; B &lt; &quot;c&quot;");
+});
+
+test("fnati guides are linked from home, nav, footer and horror", () => {
+  const home = pages.get("/games/").html;
+  const horror = pages.get("/games/genres/horror/").html;
+  assert.match(home, /href="\/games\/fnati\/"/);
+  assert.match(home, /FNATI remake guides/);
+  assert.match(horror, /href="\/games\/fnati\/"/);
+  assert.match(horror, /Five Nights at Treasure Island/);
+  assert.match(home, /<nav class="nav"[^>]*>[\s\S]*href="\/games\/fnati\/"/);
+  assert.match(home, /FNATI release date/);
+  for (const guide of FNATI_GUIDES) {
+    assert.match(home, new RegExp(guide.path.replaceAll("/", "\\/")));
+    assert.match(horror, new RegExp(guide.path.replaceAll("/", "\\/")));
+  }
 });

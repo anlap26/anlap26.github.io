@@ -1,6 +1,6 @@
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { buildGamesSite, gamesSitemap } from "./games-render.mjs";
+import { buildGamesSite, gamesSitemap, FNATI_GUIDES } from "./games-render.mjs";
 import { sitemapIndex } from "./seo-render.mjs";
 
 const root = process.cwd();
@@ -31,6 +31,8 @@ for (const page of pages) {
 }
 
 const lastmod = data.asOf;
-await writeFile(path.join(root, "games/sitemap.xml"), gamesSitemap(pages.map((page) => page.path), lastmod));
+const fnatiBlock = FNATI_GUIDES.map((guide) => `  <url><loc>https://anlap26.github.io${guide.path}</loc><lastmod>2026-12-04</lastmod></url>`).join("\n");
+const sitemap = gamesSitemap(pages.map((page) => page.path), lastmod).replace("</urlset>", `${fnatiBlock}\n</urlset>`);
+await writeFile(path.join(root, "games/sitemap.xml"), sitemap);
 await writeFile(path.join(root, "sitemap.xml"), sitemapIndex());
 console.log(`Wrote ${pages.length} Streetdate pages`);

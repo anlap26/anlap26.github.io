@@ -32,6 +32,16 @@ const CONFIDENCE = new Set(["confirmed", "scheduled", "window", "tba"]);
 const PRECISION = new Set(["day", "month", "year", "none"]);
 const KIND = new Set(["release", "port", "early-access", "expansion", "full-release"]);
 
+export const FNATI_GUIDES = [
+  { path: "/games/fnati/", label: "FNATI release date 2026", blurb: "Remake status, delays and what Radiance Team has confirmed." },
+  { path: "/games/fnati/remake/", label: "FNATI remake: what's new", blurb: "Remake versus the 2020 original, trailer and team." },
+  { path: "/games/fnati/characters/", label: "Characters and mechanics", blurb: "How to beat Photo-Negative Mickey, Oswald and The Face." },
+  { path: "/games/fnati/endings-secrets/", label: "Walkthrough, ending and secrets", blurb: "Nights 1–6, Pirate Caverns, vault code and a checklist." },
+  { path: "/games/fnati/download-pc-android/", label: "Download on PC and Android", blurb: "Official Game Jolt links, requirements and launch errors." },
+  { path: "/games/fnati/story-lore/", label: "Story and lore", blurb: "Discovery Island, Abandoned by Disney and Oblitus Casa." },
+];
+
+
 export function esc(value) {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -384,6 +394,7 @@ function shell({ title, description, path, jsonld, body, current }) {
     ["Switch 2", "/games/platforms/switch-2/", "switch-2"],
     ["PC", "/games/platforms/pc/", "pc"],
     ["Most Anticipated", "/games/most-anticipated/", "anticipated"],
+    ["FNATI", "/games/fnati/", "fnati"],
   ];
   const links = nav.map(([label, href, id]) => {
     const attrs = id === current ? ' aria-current="page"' : "";
@@ -446,6 +457,7 @@ ${body}
       <a href="/games/genres/">Genres</a>
       <a href="/games/platforms/switch/">Switch</a>
       <a href="/games/platforms/mobile/">Mobile</a>
+      <a href="/games/fnati/">FNATI release date</a>
       <a href="/games/faq/">Release date FAQ</a>
       <a href="/games/all/">All games</a>
       <a href="/scores/">Live sports scores</a>
@@ -815,6 +827,11 @@ export function buildGamesSite(data) {
     <section>
       <div class="section-head"><h2>Release-date questions</h2></div>
       <nav class="related">${anticipated.slice(0, 6).map((game) => `<a href="${esc(game.questionPath)}">${esc(queryLabel(game))} release date</a>`).join("")}</nav>
+    </section>
+    <section>
+      <div class="section-head"><h2>FNATI remake guides</h2><a href="/games/fnati/">All FNATI pages</a></div>
+      <p class="lede">The Five Nights at Treasure Island remake has no release date and will not launch in 2026. These guides cover the status, characters, ending and official downloads.</p>
+      <nav class="cards">${FNATI_GUIDES.map((guide) => `<a class="card" href="${esc(guide.path)}"><strong>${esc(guide.label)}</strong><span>${esc(guide.blurb)}</span></a>`).join("")}</nav>
     </section>`;
     })(),
   }));
@@ -958,7 +975,7 @@ export function buildGamesSite(data) {
       crumbs: [...baseCrumbs(), { href: "/games/genres/", label: "Genres" }, { href: `/games/genres/${id}/`, label: genre.name }],
       intro: [genre.blurb],
       extraLd: [itemListLd(`${genre.name} releases`, list)],
-      main: gameList(list, `No notable ${genre.name.toLowerCase()} game is in the catalogue yet.`, asOf),
+      main: gameList(list, `No notable ${genre.name.toLowerCase()} game is in the catalogue yet.`, asOf) + (id === "horror" ? `<section><h2>Five Nights at Treasure Island</h2><p>FNATI is a free fan game, so it is not listed among the dated commercial horror releases above. Streetdate keeps a separate guide on the remake status, characters and official downloads.</p><nav class="related">${FNATI_GUIDES.map((guide) => `<a href="${esc(guide.path)}">${esc(guide.label)}</a>`).join("")}</nav></section>` : ""),
     }));
   }
 
