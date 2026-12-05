@@ -1401,10 +1401,14 @@
       "awayPoints": 22,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls an away win for Kyoto Sanga. Tokyo Verdy 1969: 15 points from 17 matches. 13 goals for and 27 against. Recent form, most recent first: LLDWW. Strength 0.97. Kyoto Sanga: 22 points from 16 matches. 25 goals for and 25 against. Recent form, most recent first: LWWWW. Strength 1.79. Edge after a fixed +0.25 home adjustment is -0.57. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T07:55:49.628Z",
+      "review": "What matched: the scoreline is 1–0, which is a home win. Where it was wrong: the pre-match call was a away win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "jleague:401877515",
@@ -1429,10 +1433,14 @@
       "awayPoints": 21,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a draw. Urawa Red Diamonds: 23 points from 17 matches. 26 goals for and 34 against. Recent form, most recent first: LDLDL. Strength 0.9. Nagoya Grampus: 21 points from 17 matches. 18 goals for and 24 against. Recent form, most recent first: WWDWL. Strength 1.49. Edge after a fixed +0.25 home adjustment is -0.34. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "0",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-05T07:55:49.628Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 0–0, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "jleague:401877520",
