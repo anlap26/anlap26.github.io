@@ -49,3 +49,8 @@ The scores rebuild does not need a new secret. ESPN’s scoreboard is public. In
 | Player stats | ESPN roster and athlete overview | The same rebuild |
 | Predictions | Written by the model before kick-off, settled from the scoreboard after full time | The same rebuild |
 | Analysis | Totals from those standings and schedules | The same rebuild |
+
+
+## Games related pages (`/games/` only)
+
+Game date/question pages get a Related guides block from `scripts/games-render.mjs`. Refresh with `npm run build:games`. Do not run this as part of a scores change, and never edit `/scores/` for this.

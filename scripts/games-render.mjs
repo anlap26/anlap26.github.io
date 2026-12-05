@@ -563,7 +563,7 @@ function faqHtml(faqs) {
 function relatedHtml(games) {
   if (!games.length) return "";
   const links = games.map((game) => `<a href="${esc(game.path)}">${esc(game.name)}</a>`).join("");
-  return `<section><h2>Related on this calendar</h2><nav class="related">${links}</nav></section>`;
+  return `<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">Related guides</h2><nav class="related">${links}</nav></section><!-- related:end -->`;
 }
 
 function baseCrumbs() {
@@ -813,9 +813,8 @@ function relatedFor(game, games) {
       const sharedPlatform = other.platforms.some((platform) => game.platforms.includes(platform)) ? 1 : 0;
       return { other, score: sharedGenre + sharedPlatform + (other.anticipation || 0) / 100 };
     })
-    .filter((item) => item.score >= 1)
     .sort((a, b) => b.score - a.score || a.other.name.localeCompare(b.other.name));
-  return scored.slice(0, 4).map((item) => item.other);
+  return scored.slice(0, 6).map((item) => item.other);
 }
 
 function monthLinks(keys) {
