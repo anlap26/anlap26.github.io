@@ -420,22 +420,22 @@
           "value": "2"
         },
         {
-          "label": "Primeira Liga first",
-          "value": "FC Porto 36"
+          "label": "Serie A first",
+          "value": "Lazio 35"
         },
         {
-          "label": "Primeira Liga second",
-          "value": "Benfica 34"
+          "label": "Serie A second",
+          "value": "AS Roma 33"
         },
         {
-          "label": "Primeira Liga gap",
+          "label": "Serie A gap",
           "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the Championship: Wolverhampton Wanderers on 38, West Bromwich Albion on 38.",
-        "Championship: Wolverhampton Wanderers 38, West Bromwich Albion 38, gap 0. Serie B: Palermo 33, Modena 33, gap 0. Bundesliga: Bayern Munich 26, Bayer Leverkusen 25, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Premiership: Celtic 40, Rangers 39, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Primeira Liga: FC Porto 36, Benfica 34, gap 2.",
+        "Championship: Wolverhampton Wanderers 38, West Bromwich Albion 38, gap 0. Serie B: Palermo 33, Modena 33, gap 0. Bundesliga: Bayern Munich 26, Bayer Leverkusen 25, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Premiership: Celtic 40, Rangers 39, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -593,107 +593,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "slug": "preview-brentford-manchester-city-401879214",
-      "title": "Brentford vs Manchester City pre-match comparison",
-      "firstPublished": "2026-12-05",
-      "generatedOn": "2026-12-05",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Brentford vs Manchester City"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 05 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Brentford position",
-          "value": "8"
-        },
-        {
-          "label": "Brentford points",
-          "value": "21"
-        },
-        {
-          "label": "Brentford played",
-          "value": "13"
-        },
-        {
-          "label": "Brentford goals for",
-          "value": "25"
-        },
-        {
-          "label": "Brentford goals against",
-          "value": "12"
-        },
-        {
-          "label": "Manchester City position",
-          "value": "2"
-        },
-        {
-          "label": "Manchester City points",
-          "value": "26"
-        },
-        {
-          "label": "Manchester City played",
-          "value": "13"
-        },
-        {
-          "label": "Manchester City goals for",
-          "value": "26"
-        },
-        {
-          "label": "Manchester City goals against",
-          "value": "16"
-        },
-        {
-          "label": "Stadium",
-          "value": "Gtech Community Stadium"
-        },
-        {
-          "label": "Brentford form",
-          "value": "DWWLW"
-        },
-        {
-          "label": "Manchester City form",
-          "value": "WDDLLLWW"
-        }
-      ],
-      "paragraphs": [
-        "Brentford against Manchester City is on the Premier League scoreboard for Sat 05 Dec at 22:00 Europe/Nicosia, at Gtech Community Stadium.",
-        "Brentford are 8th in the fetched table, with 21 points from 13 matches, 25 goals for and 12 against.",
-        "Manchester City are 2nd, with 26 points from 13 matches, 26 goals for and 16 against.",
-        "Fetched recent results for Brentford, most recent first: DWWLW.",
-        "Fetched recent results for Manchester City, most recent first: WDDLLLWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "brentford",
-          "name": "Brentford"
-        },
-        {
-          "slug": "manchester-city",
-          "name": "Manchester City"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879214",
-          "leagueId": "epl",
-          "label": "Brentford vs Manchester City"
-        }
-      ]
     },
     {
       "slug": "preview-everton-fulham-401879212",
@@ -894,6 +793,107 @@
           "eventId": "401878748",
           "leagueId": "epl",
           "label": "Newcastle United vs Sunderland"
+        }
+      ]
+    },
+    {
+      "slug": "preview-tottenham-arsenal-401879209",
+      "title": "Tottenham Hotspur vs Arsenal pre-match comparison",
+      "firstPublished": "2026-12-05",
+      "generatedOn": "2026-12-05",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Tottenham Hotspur vs Arsenal"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 06 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "18:30 Europe/Nicosia"
+        },
+        {
+          "label": "Tottenham Hotspur position",
+          "value": "10"
+        },
+        {
+          "label": "Tottenham Hotspur points",
+          "value": "19"
+        },
+        {
+          "label": "Tottenham Hotspur played",
+          "value": "13"
+        },
+        {
+          "label": "Tottenham Hotspur goals for",
+          "value": "15"
+        },
+        {
+          "label": "Tottenham Hotspur goals against",
+          "value": "12"
+        },
+        {
+          "label": "Arsenal position",
+          "value": "1"
+        },
+        {
+          "label": "Arsenal points",
+          "value": "30"
+        },
+        {
+          "label": "Arsenal played",
+          "value": "13"
+        },
+        {
+          "label": "Arsenal goals for",
+          "value": "20"
+        },
+        {
+          "label": "Arsenal goals against",
+          "value": "10"
+        },
+        {
+          "label": "Stadium",
+          "value": "Tottenham Hotspur Stadium"
+        },
+        {
+          "label": "Tottenham Hotspur form",
+          "value": "DWWLWWWD"
+        },
+        {
+          "label": "Arsenal form",
+          "value": "DDDWWWWW"
+        }
+      ],
+      "paragraphs": [
+        "Tottenham Hotspur against Arsenal is on the Premier League scoreboard for Sun 06 Dec at 18:30 Europe/Nicosia, at Tottenham Hotspur Stadium.",
+        "Tottenham Hotspur are 10th in the fetched table, with 19 points from 13 matches, 15 goals for and 12 against.",
+        "Arsenal are 1st, with 30 points from 13 matches, 20 goals for and 10 against.",
+        "Fetched recent results for Tottenham Hotspur, most recent first: DWWLWWWD.",
+        "Fetched recent results for Arsenal, most recent first: DDDWWWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "tottenham",
+          "name": "Tottenham Hotspur"
+        },
+        {
+          "slug": "arsenal",
+          "name": "Arsenal"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879209",
+          "leagueId": "epl",
+          "label": "Tottenham Hotspur vs Arsenal"
         }
       ]
     }
