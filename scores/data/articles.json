@@ -595,107 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-chelsea-liverpool-401879213",
-      "title": "Chelsea vs Liverpool pre-match comparison",
-      "firstPublished": "2026-12-04",
-      "generatedOn": "2026-12-05",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Chelsea vs Liverpool"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 05 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "14:30 Europe/Nicosia"
-        },
-        {
-          "label": "Chelsea position",
-          "value": "9"
-        },
-        {
-          "label": "Chelsea points",
-          "value": "19"
-        },
-        {
-          "label": "Chelsea played",
-          "value": "13"
-        },
-        {
-          "label": "Chelsea goals for",
-          "value": "24"
-        },
-        {
-          "label": "Chelsea goals against",
-          "value": "24"
-        },
-        {
-          "label": "Liverpool position",
-          "value": "3"
-        },
-        {
-          "label": "Liverpool points",
-          "value": "25"
-        },
-        {
-          "label": "Liverpool played",
-          "value": "13"
-        },
-        {
-          "label": "Liverpool goals for",
-          "value": "21"
-        },
-        {
-          "label": "Liverpool goals against",
-          "value": "12"
-        },
-        {
-          "label": "Stadium",
-          "value": "Stamford Bridge"
-        },
-        {
-          "label": "Chelsea form",
-          "value": "WLLLWLWW"
-        },
-        {
-          "label": "Liverpool form",
-          "value": "WDWWLWWL"
-        }
-      ],
-      "paragraphs": [
-        "Chelsea against Liverpool is on the Premier League scoreboard for Sat 05 Dec at 14:30 Europe/Nicosia, at Stamford Bridge.",
-        "Chelsea are 9th in the fetched table, with 19 points from 13 matches, 24 goals for and 24 against.",
-        "Liverpool are 3rd, with 25 points from 13 matches, 21 goals for and 12 against.",
-        "Fetched recent results for Chelsea, most recent first: WLLLWLWW.",
-        "Fetched recent results for Liverpool, most recent first: WDWWLWWL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "chelsea",
-          "name": "Chelsea"
-        },
-        {
-          "slug": "liverpool",
-          "name": "Liverpool"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879213",
-          "leagueId": "epl",
-          "label": "Chelsea vs Liverpool"
-        }
-      ]
-    },
-    {
       "slug": "preview-afc-bournemouth-hull-city-401879216",
       "title": "AFC Bournemouth vs Hull City pre-match comparison",
       "firstPublished": "2026-12-04",
@@ -894,6 +793,107 @@
           "eventId": "401879215",
           "leagueId": "epl",
           "label": "Aston Villa vs Crystal Palace"
+        }
+      ]
+    },
+    {
+      "slug": "preview-leeds-united-ipswich-town-401879211",
+      "title": "Leeds United vs Ipswich Town pre-match comparison",
+      "firstPublished": "2026-12-05",
+      "generatedOn": "2026-12-05",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Leeds United vs Ipswich Town"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 05 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Leeds United position",
+          "value": "7"
+        },
+        {
+          "label": "Leeds United points",
+          "value": "20"
+        },
+        {
+          "label": "Leeds United played",
+          "value": "13"
+        },
+        {
+          "label": "Leeds United goals for",
+          "value": "17"
+        },
+        {
+          "label": "Leeds United goals against",
+          "value": "11"
+        },
+        {
+          "label": "Ipswich Town position",
+          "value": "17"
+        },
+        {
+          "label": "Ipswich Town points",
+          "value": "12"
+        },
+        {
+          "label": "Ipswich Town played",
+          "value": "13"
+        },
+        {
+          "label": "Ipswich Town goals for",
+          "value": "17"
+        },
+        {
+          "label": "Ipswich Town goals against",
+          "value": "26"
+        },
+        {
+          "label": "Stadium",
+          "value": "Elland Road"
+        },
+        {
+          "label": "Leeds United form",
+          "value": "LWWWL"
+        },
+        {
+          "label": "Ipswich Town form",
+          "value": "LDLLD"
+        }
+      ],
+      "paragraphs": [
+        "Leeds United against Ipswich Town is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Elland Road.",
+        "Leeds United are 7th in the fetched table, with 20 points from 13 matches, 17 goals for and 11 against.",
+        "Ipswich Town are 17th, with 12 points from 13 matches, 17 goals for and 26 against.",
+        "Fetched recent results for Leeds United, most recent first: LWWWL.",
+        "Fetched recent results for Ipswich Town, most recent first: LDLLD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "leeds-united",
+          "name": "Leeds United"
+        },
+        {
+          "slug": "ipswich-town",
+          "name": "Ipswich Town"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879211",
+          "leagueId": "epl",
+          "label": "Leeds United vs Ipswich Town"
         }
       ]
     }
