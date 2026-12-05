@@ -633,6 +633,67 @@ ${spec.deferIntro ? `<section class="about">${spec.intro.map((paragraph) => `<p 
   };
 }
 
+
+const PLATFORM_MONTH_MIN = 3;
+
+function platformMonthList(games, platformId, key) {
+  const out = [];
+  for (const game of games) {
+    const release = game.releases.find((item) => (item.precision === "day" || item.precision === "month")
+      && String(item.date).startsWith(key) && (item.platforms || game.platforms || []).includes(platformId));
+    if (!release) continue;
+    const date = release.precision === "month" ? `${release.date}-01` : release.date;
+    const lead = { ...release, date };
+    out.push({ ...game, lead, when: formatWhen(lead) });
+  }
+  return out.sort((a, b) => compareRelease(a.lead, b.lead) || a.name.localeCompare(b.name));
+}
+
+function platformMonthPath(platformId, key) {
+  return `/games/calendar/${platformId}/${key}/`;
+}
+
+function platformMonthPage({ platformId, key, list, months, asOf }) {
+  const platform = PLATFORMS[platformId];
+  const [year, monthNumber] = key.split("-");
+  const monthName = MONTHS[Number(monthNumber) - 1];
+  const label = `${monthName} ${year}`;
+  const names = list.map((game) => game.name);
+  const confirmed = list.filter((game) => game.lead.confidence === "confirmed");
+  const entries = list.map((game) => {
+    const note = game.lead.note ? ` ${esc(game.lead.note)}` : "";
+    const others = game.platforms.filter((id) => id !== platformId);
+    const elsewhere = others.length ? ` Also listed for ${esc(platformShort(others))}.` : ` In this catalogue it is listed for ${esc(platform.short)} only.`;
+    return `<article class="entry"><h3><a href="${esc(game.path)}">${esc(game.name)}</a></h3><p>${esc(game.blurb)}</p><p><strong>${esc(platform.short)} release:</strong> ${esc(game.when)}, ${esc(confidenceLabel(game.lead.confidence).toLowerCase())}.${note}${elsewhere}</p></article>`;
+  }).join("");
+  const faqs = [
+    { q: `What ${platform.short} games come out in ${label}?`, a: `Streetdate lists ${list.length} notable ${platform.short} releases for ${label}: ${names.join(", ")}. Each has its own page with the date, status and sources.` },
+    { q: `Which ${platform.short} releases in ${label} have a confirmed date?`, a: confirmed.length ? `${confirmed.map((game) => `${game.name} (${game.when})`).join(", ")} ${confirmed.length === 1 ? "has" : "have"} a date confirmed by a publisher page or a cited public list. The rest are scheduled or only dated to the month.` : `None is marked confirmed yet. The dates come from public release calendars that agree with each other, and a publisher can still move them.` },
+    { q: `Can a ${label} release date change?`, a: `Yes. Publishers move dates, often with a few weeks' notice. Streetdate last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
+  ];
+  const index = months.indexOf(key);
+  const monthLinks = months.filter((m) => m >= asOf.slice(0, 7)).slice(0, 10)
+    .map((m) => `<a href="${esc(platformMonthPath(platformId, m))}">${esc(MONTHS[Number(m.slice(5)) - 1])} ${esc(m.slice(0, 4))}</a>`).join("");
+  return {
+    path: platformMonthPath(platformId, key),
+    current: platformId,
+    title: `${platform.short} games releasing in ${label} | Streetdate`,
+    description: trimMeta(`${platform.name} games with a ${label} release date: ${names.slice(0, 4).join(", ")}. Dates, status and sources. Updated ${formatDay(asOf)}.`),
+    keywords: `${platform.short} games ${label}, ${platform.short} releases ${monthName} ${year}, ${platform.name} new games ${monthName.toLowerCase()} ${year}, upcoming ${platform.short} games, ${platform.short} release dates ${year}, ${names.slice(0, 3).join(", ")} release date`,
+    h1: `${platform.short} games releasing in ${label}`,
+    crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: `/games/platforms/${platformId}/`, label: platform.short }, { href: platformMonthPath(platformId, key), label }],
+    intro: [
+      `${list.length} notable ${platform.name} games in this catalogue have a ${label} date: ${names.join(", ")}.`,
+      `A date counts as confirmed only when a publisher page or a cited public release list names it. Scheduled means public calendars agree, and the day can still move. Entries below follow release order and link to the full page for each game.`,
+    ],
+    extraLd: [itemListLd(`${platform.short} games releasing in ${label}`, list), faqLd(faqs)],
+    main: `<section class="entries">${entries}</section>
+      <section><h2>${esc(platform.short)} release calendar by month</h2><nav class="related">${monthLinks}</nav></section>
+      <section><h2>More ways to browse ${esc(label)}</h2><nav class="related"><a href="${esc(monthPath(key))}">All platforms, ${esc(label)}</a><a href="/games/platforms/${platformId}/">${esc(platform.name)} release schedule</a><a href="/games/calendar/${year}/">${esc(year)} release calendar</a></nav></section>
+      ${faqHtml(faqs)}`,
+  };
+}
+
 function monthPath(key) {
   const [year, month] = key.split("-");
   return `/games/calendar/${year}/${MONTHS[Number(month) - 1].toLowerCase()}/`;
@@ -908,6 +969,14 @@ export function buildGamesSite(data) {
     }));
   }
 
+  const platformMonths = [];
+  for (const key of months.filter((m) => m > asOf.slice(0, 7))) {
+    for (const platformId of Object.keys(PLATFORMS)) {
+      const list = platformMonthList(games, platformId, key);
+      if (list.length >= PLATFORM_MONTH_MIN) platformMonths.push({ platformId, key, list });
+    }
+  }
+
   for (const key of months) {
     const [year, monthNumber] = key.split("-");
     const label = `${MONTHS[Number(monthNumber) - 1]} ${year}`;
@@ -927,9 +996,12 @@ export function buildGamesSite(data) {
       extraLd: [itemListLd(`${label} game releases`, list)],
       main: `${monthTabs(months, key)}
       <nav class="pager">${prev ? `<a href="${monthPath(prev)}">Previous month</a>` : "<span></span>"}<a href="/games/calendar/${year}/">${esc(year)} overview</a>${next ? `<a href="${monthPath(next)}">Next month</a>` : "<span></span>"}</nav>
-      ${gameList(list, `No notable day-dated release in ${label}.`, asOf)}`,
+      ${gameList(list, `No notable day-dated release in ${label}.`, asOf)}
+      ${platformMonths.some((item) => item.key === key) ? `<section><h2>${esc(label)} by platform</h2><nav class="related">${platformMonths.filter((item) => item.key === key).map((item) => `<a href="${esc(platformMonthPath(item.platformId, key))}">${esc(PLATFORMS[item.platformId].short)} games in ${esc(label)}</a>`).join("")}</nav></section>` : ""}`,
     }));
   }
+
+  for (const item of platformMonths) pages.push(page(platformMonthPage({ ...item, months, asOf })));
 
   pages.push(page({
     path: "/games/this-week/",
@@ -990,7 +1062,7 @@ export function buildGamesSite(data) {
       crumbs: [...baseCrumbs(), { href: "/games/platforms/", label: "Platforms" }, { href: `/games/platforms/${id}/`, label: platform.short }],
       intro: [`Notable games that list ${platform.name}. Dates that are only a year, or not announced, stay marked as a window or TBA.`],
       extraLd: [itemListLd(`${platform.name} releases`, list)],
-      main: `${amazon}${gameList(list, `No notable ${platform.name} game is in the catalogue.`, asOf)}`,
+      main: `${amazon}${gameList(list, `No notable ${platform.name} game is in the catalogue.`, asOf)}${platformMonths.some((item) => item.platformId === id) ? `<section><h2>${esc(platform.short)} releases month by month</h2><nav class="related">${platformMonths.filter((item) => item.platformId === id).map((item) => `<a href="${esc(platformMonthPath(id, item.key))}">${esc(platform.short)} games, ${esc(MONTHS[Number(item.key.slice(5)) - 1])} ${esc(item.key.slice(0, 4))}</a>`).join("")}</nav></section>` : ""}`,
     }));
   }
 

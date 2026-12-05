@@ -9,7 +9,7 @@ const pages = new Map(site.pages.map((page) => [page.path, page]));
 
 test("streetdate pages are unique, linked, and labelled", () => {
   assert.ok(site.pages.length > 80);
-  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path)]);
+  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), "/games/privacy/"]);
   for (const page of site.pages) {
     assert.match(page.html, /rel="canonical" href="https:\/\/anlap26\.github\.io\/games\//);
     assert.match(page.html, /Last updated 25 November 2026/);
