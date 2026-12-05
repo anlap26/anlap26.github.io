@@ -653,7 +653,7 @@ function platformMonthPath(platformId, key) {
   return `/games/calendar/${platformId}/${key}/`;
 }
 
-function platformMonthPage({ platformId, key, list, months, asOf }) {
+function platformMonthPage({ platformId, key, list, platformMonths, asOf }) {
   const platform = PLATFORMS[platformId];
   const [year, monthNumber] = key.split("-");
   const monthName = MONTHS[Number(monthNumber) - 1];
@@ -671,9 +671,8 @@ function platformMonthPage({ platformId, key, list, months, asOf }) {
     { q: `Which ${platform.short} releases in ${label} have a confirmed date?`, a: confirmed.length ? `${confirmed.map((game) => `${game.name} (${game.when})`).join(", ")} ${confirmed.length === 1 ? "has" : "have"} a date confirmed by a publisher page or a cited public list. The rest are scheduled or only dated to the month.` : `None is marked confirmed yet. The dates come from public release calendars that agree with each other, and a publisher can still move them.` },
     { q: `Can a ${label} release date change?`, a: `Yes. Publishers move dates, often with a few weeks' notice. Streetdate last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
   ];
-  const index = months.indexOf(key);
-  const monthLinks = months.filter((m) => m >= asOf.slice(0, 7)).slice(0, 10)
-    .map((m) => `<a href="${esc(platformMonthPath(platformId, m))}">${esc(MONTHS[Number(m.slice(5)) - 1])} ${esc(m.slice(0, 4))}</a>`).join("");
+  const monthLinks = platformMonths.filter((item) => item.platformId === platformId)
+    .map((item) => `<a href="${esc(platformMonthPath(platformId, item.key))}">${esc(MONTHS[Number(item.key.slice(5)) - 1])} ${esc(item.key.slice(0, 4))}</a>`).join("");
   return {
     path: platformMonthPath(platformId, key),
     current: platformId,
@@ -1001,7 +1000,7 @@ export function buildGamesSite(data) {
     }));
   }
 
-  for (const item of platformMonths) pages.push(page(platformMonthPage({ ...item, months, asOf })));
+  for (const item of platformMonths) pages.push(page(platformMonthPage({ ...item, platformMonths, asOf })));
 
   pages.push(page({
     path: "/games/this-week/",
