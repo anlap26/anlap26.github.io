@@ -105,15 +105,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "402"
+          "value": "404"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "131.0"
+          "value": "132.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.07"
+          "value": "3.06"
         },
         {
           "label": "Most goals for",
@@ -121,13 +121,13 @@
         },
         {
           "label": "Fewest goals against",
-          "value": "Como 10"
+          "value": "Lazio 10"
         }
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 402 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 131.0 matches and 3.07 goals per match.",
-        "AS Roma have the most goals for on that table, 40. Como have the fewest goals against, 10.",
+        "Added together, those clubs have 404 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 132.0 matches and 3.06 goals per match.",
+        "AS Roma have the most goals for on that table, 40. Lazio have the fewest goals against, 10.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -149,19 +149,19 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "344"
+          "value": "356"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "100.0"
+          "value": "104.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.44"
+          "value": "3.42"
         },
         {
           "label": "Most goals for",
-          "value": "RB Leipzig 34"
+          "value": "RB Leipzig 35"
         },
         {
           "label": "Fewest goals against",
@@ -170,8 +170,8 @@
       ],
       "paragraphs": [
         "This piece uses the Bundesliga table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 344 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 100.0 matches and 3.44 goals per match.",
-        "RB Leipzig have the most goals for on that table, 34. Borussia Dortmund have the fewest goals against, 9.",
+        "Added together, those clubs have 356 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 104.0 matches and 3.42 goals per match.",
+        "RB Leipzig have the most goals for on that table, 35. Borussia Dortmund have the fewest goals against, 9.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -281,19 +281,19 @@
         },
         {
           "label": "Bundesliga goals per match",
-          "value": "3.44"
+          "value": "3.42"
         },
         {
           "label": "Bundesliga goals",
-          "value": "344"
+          "value": "356"
         },
         {
           "label": "Serie A goals per match",
-          "value": "3.07"
+          "value": "3.06"
         },
         {
           "label": "Serie A goals",
-          "value": "402"
+          "value": "404"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.44 goals per match from 344 goals. Serie A 3.07 goals per match from 402 goals. Ligue 1 3.00 goals per match from 327 goals. La Liga 2.95 goals per match from 422 goals. Premier League 2.76 goals per match from 361 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 356 goals. Serie A 3.06 goals per match from 404 goals. Ligue 1 3.00 goals per match from 327 goals. La Liga 2.95 goals per match from 422 goals. Premier League 2.76 goals per match from 361 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -335,6 +335,30 @@
       "firstPublished": "2026-12-02",
       "generatedOn": "2026-12-05",
       "facts": [
+        {
+          "label": "Serie B first",
+          "value": "Palermo 33"
+        },
+        {
+          "label": "Serie B second",
+          "value": "Modena 33"
+        },
+        {
+          "label": "Serie B gap",
+          "value": "0"
+        },
+        {
+          "label": "Bundesliga first",
+          "value": "Bayern Munich 26"
+        },
+        {
+          "label": "Bundesliga second",
+          "value": "Bayer Leverkusen 25"
+        },
+        {
+          "label": "Bundesliga gap",
+          "value": "1"
+        },
         {
           "label": "Championship first",
           "value": "Middlesbrough 36"
@@ -372,18 +396,6 @@
           "value": "1"
         },
         {
-          "label": "Bundesliga first",
-          "value": "Bayern Munich 26"
-        },
-        {
-          "label": "Bundesliga second",
-          "value": "Borussia Dortmund 24"
-        },
-        {
-          "label": "Bundesliga gap",
-          "value": "2"
-        },
-        {
           "label": "Eredivisie first",
           "value": "PSV Eindhoven 32"
         },
@@ -418,24 +430,12 @@
         {
           "label": "Serie A gap",
           "value": "2"
-        },
-        {
-          "label": "UEFA Champions League first",
-          "value": "Real Madrid 15"
-        },
-        {
-          "label": "UEFA Champions League second",
-          "value": "Paris Saint-Germain 13"
-        },
-        {
-          "label": "UEFA Champions League gap",
-          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 1 point, in the Championship: Middlesbrough on 36, Wolverhampton Wanderers on 35.",
-        "Championship: Middlesbrough 36, Wolverhampton Wanderers 35, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Bundesliga: Bayern Munich 26, Borussia Dortmund 24, gap 2. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2. UEFA Champions League: Real Madrid 15, Paris Saint-Germain 13, gap 2.",
+        "The smallest gap in this fetch is 0 points, in the Serie B: Palermo on 33, Modena on 33.",
+        "Serie B: Palermo 33, Modena 33, gap 0. Bundesliga: Bayern Munich 26, Bayer Leverkusen 25, gap 1. Championship: Middlesbrough 36, Wolverhampton Wanderers 35, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -614,7 +614,7 @@
         },
         {
           "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
+          "value": "18:35 Europe/Nicosia"
         },
         {
           "label": "Manchester United position",
@@ -670,7 +670,7 @@
         }
       ],
       "paragraphs": [
-        "Manchester United against Coventry City is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Old Trafford.",
+        "Manchester United against Coventry City is on the Premier League scoreboard for Sat 05 Dec at 18:35 Europe/Nicosia, at Old Trafford.",
         "Manchester United are 19th in the fetched table, with 8 points from 13 matches, 15 goals for and 29 against.",
         "Coventry City are 14th, with 15 points from 13 matches, 15 goals for and 24 against.",
         "Fetched recent results for Manchester United, most recent first: LLLDLLDD.",
