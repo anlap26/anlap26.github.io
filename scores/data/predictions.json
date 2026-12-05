@@ -1465,10 +1465,14 @@
       "awayPoints": 18,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a draw. Cerezo Osaka: 18 points from 17 matches. 19 goals for and 34 against. Recent form, most recent first: LDLWL. Strength 0.82. Mito Hollyhock: 18 points from 17 matches. 16 goals for and 27 against. Recent form, most recent first: WWWLL. Strength 1.26. Edge after a fixed +0.25 home adjustment is -0.19. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-05T08:59:48.250Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 1–1, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "jleague:401877509",
@@ -1493,10 +1497,14 @@
       "awayPoints": 18,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a draw. V-Varen Nagasaki: 14 points from 17 matches. 18 goals for and 25 against. Recent form, most recent first: LLDDL. Strength 0.59. Shimizu S-Pulse: 18 points from 17 matches. 12 goals for and 26 against. Recent form, most recent first: WLDLL. Strength 0.83. Edge after a fixed +0.25 home adjustment is 0.01. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "2",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-05T08:59:48.250Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 2–2, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "superlig:401888232",
