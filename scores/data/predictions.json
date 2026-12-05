@@ -1561,10 +1561,14 @@
       "awayPoints": 25,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a draw. Chelsea: 19 points from 13 matches. 24 goals for and 24 against. Recent form, most recent first: WLLLWLWW. Strength 1.48. Liverpool: 25 points from 13 matches. 21 goals for and 12 against. Recent form, most recent first: WDWWLWWL. Strength 2.06. Edge after a fixed +0.25 home adjustment is -0.33. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the scoreline is 3–0, which is a home win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "elc:401880124",
@@ -1589,10 +1593,14 @@
       "awayPoints": 28,
       "awayPlayed": 18,
       "explanation": "Model form-table-v1 calls a draw. Bolton Wanderers: 21 points from 18 matches. 26 goals for and 35 against. Recent form, most recent first: WLDLW. Strength 1.19. Blackburn Rovers: 28 points from 18 matches. 26 goals for and 25 against. Recent form, most recent first: WWDWL. Strength 1.74. Edge after a fixed +0.25 home adjustment is -0.31. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the scoreline is 3–1, which is a home win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "elc:401880123",
@@ -1617,10 +1625,14 @@
       "awayPoints": 30,
       "awayPlayed": 18,
       "explanation": "Model form-table-v1 calls an away win for Swansea City. Bristol City: 19 points from 18 matches. 17 goals for and 28 against. Recent form, most recent first: LDLLL. Strength 0.62. Swansea City: 30 points from 18 matches. 28 goals for and 22 against. Recent form, most recent first: WLDLL. Strength 1.37. Edge after a fixed +0.25 home adjustment is -0.5. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "4",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 2–4, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "elc:401880119",
@@ -1645,10 +1657,14 @@
       "awayPoints": 11,
       "awayPlayed": 18,
       "explanation": "Model form-table-v1 calls a home win for Middlesbrough. Middlesbrough: 35 points from 18 matches. 34 goals for and 22 against. Recent form, most recent first: LWWDL. Strength 1.83. Derby County: 11 points from 18 matches. 14 goals for and 35 against. Recent form, most recent first: DLLWL. Strength 0.51. Edge after a fixed +0.25 home adjustment is 1.57. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "elc:401880114",
@@ -1673,10 +1689,14 @@
       "awayPoints": 18,
       "awayPlayed": 18,
       "explanation": "Model form-table-v1 calls a home win for Watford. Watford: 16 points from 18 matches. 13 goals for and 28 against. Recent form, most recent first: DLLDW. Strength 0.81. Millwall: 18 points from 18 matches. 24 goals for and 31 against. Recent form, most recent first: LLLLL. Strength 0.54. Edge after a fixed +0.25 home adjustment is 0.52. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "2",
+        "code": "A"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the scoreline is 1–2, which is a away win. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "laliga:401882780",
@@ -1701,10 +1721,14 @@
       "awayPoints": 15,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a home win for Racing Santander. Racing Santander: 20 points from 14 matches. 23 goals for and 33 against. Recent form, most recent first: LWWWL. Strength 1.47. Deportivo: 15 points from 14 matches. 17 goals for and 22 against. Recent form, most recent first: WLLDW. Strength 1.15. Edge after a fixed +0.25 home adjustment is 0.57. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "2",
+        "code": "A"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the scoreline is 1–2, which is a away win. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "superlig:401888365",
@@ -1729,10 +1753,14 @@
       "awayPoints": 12,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a home win for Amed SFK. Amed SFK: 26 points from 13 matches. 30 goals for and 18 against. Recent form, most recent first: WLLWW. Strength 2.06. Alanyaspor: 12 points from 13 matches. 11 goals for and 22 against. Recent form, most recent first: LLLLL. Strength 0.43. Edge after a fixed +0.25 home adjustment is 1.88. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T15:25:26.744Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "serieb:401899518",

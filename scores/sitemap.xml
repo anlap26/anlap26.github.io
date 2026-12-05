@@ -189,8 +189,6 @@
   <url><loc>https://anlap26.github.io/scores/football/derbies/der-klassiker/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/derbies/madrid-derby/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/derbies/apoel-omonoia/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-chelsea-vs-liverpool/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-racing-santander-vs-deportivo/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-monza-vs-como/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-1-fc-union-berlin-vs-hamburg-sv/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-bayer-leverkusen-vs-borussia-monchengladbach/</loc><lastmod>2026-12-05</lastmod></url>
@@ -213,6 +211,8 @@
   <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-paris-fc-vs-le-mans/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-strasbourg-vs-lorient/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-brentford-vs-manchester-city/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-barcelona-vs-celta-vigo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/what-time/what-time-is-genoa-vs-torino/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/predictions/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/analysis/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/clubs/</loc><lastmod>2026-12-05</lastmod></url>
@@ -239,6 +239,23 @@
   <url><loc>https://anlap26.github.io/scores/football/matches/stoke-city-vs-queens-park-rangers-401880115/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/wolverhampton-wanderers-vs-southampton-401880113/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/burnley-vs-preston-north-end-401880122/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/bologna-vs-as-roma-401874984/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/monza-vs-como-401874975/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/frosinone-vs-internazionale-401875023/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/napoli-vs-lecce-401874788/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/genoa-vs-torino-401875017/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/lazio-vs-atalanta-401875029/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/juventus-vs-udinese-401875006/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/ac-milan-vs-parma-401874995/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/alaves-vs-espanyol-401882786/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/racing-santander-vs-deportivo-401882780/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/rayo-vallecano-vs-levante-401882779/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/villarreal-vs-real-sociedad-401882777/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/barcelona-vs-celta-vigo-401882783/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/osasuna-vs-elche-401882781/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/athletic-club-vs-real-madrid-401882785/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/getafe-vs-valencia-401882782/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/atletico-madrid-vs-real-betis-401882784/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/wimborne-town-vs-bradford-city-401933793/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/wycombe-wanderers-vs-milton-keynes-dons-401933818/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/chesterfield-vs-cheltenham-town-401933817/</loc><lastmod>2026-12-05</lastmod></url>
@@ -258,23 +275,6 @@
   <url><loc>https://anlap26.github.io/scores/football/matches/afc-fylde-vs-luton-town-401933792/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/crewe-alexandra-vs-plymouth-argyle-401933794/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/plymouth-parkway-vs-barnet-401933815/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/bologna-vs-as-roma-401874984/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/monza-vs-como-401874975/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/frosinone-vs-internazionale-401875023/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/napoli-vs-lecce-401874788/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/genoa-vs-torino-401875017/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/lazio-vs-atalanta-401875029/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/juventus-vs-udinese-401875006/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/ac-milan-vs-parma-401874995/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/bayern-munich-vs-sc-paderborn-07-401884718/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/1-fc-union-berlin-vs-hamburg-sv-401884712/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/bayer-leverkusen-vs-borussia-monchengladbach-401884716/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/fc-augsburg-vs-fc-cologne-401884713/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/rb-leipzig-vs-mainz-401884717/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/sc-freiburg-vs-tsg-hoffenheim-401884715/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/eintracht-frankfurt-vs-werder-bremen-401884714/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/schalke-04-vs-borussia-dortmund-401884711/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/sv-elversberg-vs-vfb-stuttgart-401884710/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/telstar-vs-fc-groningen-401875522/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/willem-ii-vs-feyenoord-rotterdam-401875521/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/sparta-rotterdam-vs-nec-nijmegen-401875523/</loc><lastmod>2026-12-05</lastmod></url>
@@ -284,6 +284,15 @@
   <url><loc>https://anlap26.github.io/scores/football/matches/ajax-amsterdam-vs-fc-utrecht-401875528/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/go-ahead-eagles-vs-fc-twente-401875525/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/ado-den-haag-vs-excelsior-401875529/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/bayern-munich-vs-sc-paderborn-07-401884718/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/1-fc-union-berlin-vs-hamburg-sv-401884712/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/bayer-leverkusen-vs-borussia-monchengladbach-401884716/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/fc-augsburg-vs-fc-cologne-401884713/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/rb-leipzig-vs-mainz-401884717/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/sc-freiburg-vs-tsg-hoffenheim-401884715/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/eintracht-frankfurt-vs-werder-bremen-401884714/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/schalke-04-vs-borussia-dortmund-401884711/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/sv-elversberg-vs-vfb-stuttgart-401884710/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/toulouse-vs-paris-saint-germain-401876378/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/lille-vs-aj-auxerre-401876384/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/as-monaco-vs-angers-401876382/</loc><lastmod>2026-12-05</lastmod></url>
@@ -293,23 +302,6 @@
   <url><loc>https://anlap26.github.io/scores/football/matches/troyes-vs-lyon-401876377/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/stade-rennais-vs-brest-401876380/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/marseille-vs-nice-401876383/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/alaves-vs-espanyol-401882786/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/racing-santander-vs-deportivo-401882780/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/rayo-vallecano-vs-levante-401882779/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/villarreal-vs-real-sociedad-401882777/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/barcelona-vs-celta-vigo-401882783/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/osasuna-vs-elche-401882781/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/athletic-club-vs-real-madrid-401882785/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/getafe-vs-valencia-401882782/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/atletico-madrid-vs-real-betis-401882784/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/sporting-cp-vs-maritimo-401885376/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/c-d-nacional-vs-benfica-401885379/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/santa-clara-vs-fc-porto-401885377/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/braga-vs-arouca-401885382/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/estrela-vs-gil-vicente-401885383/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/rio-ave-vs-casa-pia-401885378/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/estoril-vs-vitoria-de-guimaraes-401885381/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/fc-famalicao-vs-academico-de-viseu-401885380/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/pisa-vs-sampdoria-401899511/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/cesena-vs-carrarese-401899518/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/mantova-vs-ascoli-401899514/</loc><lastmod>2026-12-05</lastmod></url>
@@ -328,21 +320,29 @@
   <url><loc>https://anlap26.github.io/scores/football/matches/besiktas-vs-samsunspor-401888230/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/genclerbirligi-vs-eyupspor-401888233/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/trabzonspor-vs-corum-fk-401888366/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/sporting-cp-vs-maritimo-401885376/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/c-d-nacional-vs-benfica-401885379/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/santa-clara-vs-fc-porto-401885377/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/braga-vs-arouca-401885382/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/estrela-vs-gil-vicente-401885383/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/rio-ave-vs-casa-pia-401885378/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/estoril-vs-vitoria-de-guimaraes-401885381/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/fc-famalicao-vs-academico-de-viseu-401885380/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/new-england-revolution-vs-columbus-crew-401937601/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/charlotte-fc-vs-fc-cincinnati-401937455/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/fc-dallas-vs-st-louis-city-sc-401937600/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/aberdeen-vs-dundee-united-401878320/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/celtic-vs-st-johnstone-401878319/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/dundee-vs-falkirk-401878318/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/motherwell-vs-kilmarnock-401878316/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/st-mirren-vs-heart-of-midlothian-401878315/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/monterrey-vs-guadalajara-401931999/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/matches/cruz-azul-vs-toluca-401931985/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/kalamata-vs-levadiakos-401896806/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/asteras-tripoli-vs-kifisia-401896718/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/panathinaikos-vs-aris-401896716/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/ofi-crete-vs-iraklis-401896805/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/paok-vs-volos-nfc-401896714/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/new-england-revolution-vs-columbus-crew-401937601/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/charlotte-fc-vs-fc-cincinnati-401937455/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/fc-dallas-vs-st-louis-city-sc-401937600/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/monterrey-vs-guadalajara-401931999/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/matches/cruz-azul-vs-toluca-401931985/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/fc-tokyo-vs-kawasaki-frontale-401877522/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/jef-united-ichihara-chiba-vs-kashima-antlers-401877514/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/matches/tokyo-verdy-1969-vs-kyoto-sanga-401877513/</loc><lastmod>2026-12-05</lastmod></url>
@@ -357,10 +357,10 @@
   <url><loc>https://anlap26.github.io/scores/football/players/viktor-gyokeres-258906/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/bukayo-saka-280555/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/noni-madueke-293236/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/players/ronald-araujo-270821/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/players/alexis-mac-allister-249299/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/players/bradley-barcola-328238/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/players/federico-chiesa-234306/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/alexander-isak-235662/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/players/cody-gakpo-249524/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/players/hugo-ekitike-304901/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/erling-haaland-253989/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/iliman-ndiaye-268641/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/antoine-semenyo-273292/</loc><lastmod>2026-12-05</lastmod></url>
@@ -369,10 +369,10 @@
   <url><loc>https://anlap26.github.io/scores/football/players/diogo-dalot-238902/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/luke-shaw-167127/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/andrey-santos-314858/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/players/danny-welbeck-115271/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/pedro-neto-256115/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/players/moises-caicedo-289877/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/players/joao-pedro-284960/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/emmanuel-emegha-304871/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/players/cole-palmer-296395/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/richarlison-156799/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/dominic-solanke-194115/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/players/omar-marmoush-303745/</loc><lastmod>2026-12-05</lastmod></url>
@@ -578,7 +578,7 @@
   <url><loc>https://anlap26.github.io/scores/football/analysis/where-the-goals-are/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/analysis/tightest-top-of-the-table/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://anlap26.github.io/scores/football/analysis/club-streaks/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/analysis/preview-afc-bournemouth-hull-city-401879216/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/analysis/preview-aston-villa-crystal-palace-401879215/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://anlap26.github.io/scores/football/analysis/preview-leeds-united-ipswich-town-401879211/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/analysis/preview-manchester-united-coventry-city-401879210/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/analysis/preview-nottingham-forest-brighton-hove-albion-401878747/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://anlap26.github.io/scores/football/analysis/preview-brentford-manchester-city-401879214/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>

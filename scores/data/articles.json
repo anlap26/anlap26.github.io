@@ -17,19 +17,19 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "358"
+          "value": "361"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "130.0"
+          "value": "131.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.75"
+          "value": "2.76"
         },
         {
           "label": "Most goals for",
-          "value": "Brighton & Hove Albion 26"
+          "value": "Chelsea 27"
         },
         {
           "label": "Fewest goals against",
@@ -38,8 +38,8 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 358 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 130.0 matches and 2.75 goals per match.",
-        "Brighton & Hove Albion have the most goals for on that table, 26. Arsenal have the fewest goals against, 10.",
+        "Added together, those clubs have 361 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 131.0 matches and 2.76 goals per match.",
+        "Chelsea have the most goals for on that table, 27. Arsenal have the fewest goals against, 10.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "419"
+          "value": "422"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "142.0"
+          "value": "143.0"
         },
         {
           "label": "Goals per match",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 419 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 142.0 matches and 2.95 goals per match.",
+        "Added together, those clubs have 422 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 143.0 matches and 2.95 goals per match.",
         "Barcelona have the most goals for on that table, 58. Real Madrid have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -309,21 +309,21 @@
         },
         {
           "label": "La Liga goals",
-          "value": "419"
+          "value": "422"
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.75"
+          "value": "2.76"
         },
         {
           "label": "Premier League goals",
-          "value": "358"
+          "value": "361"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.44 goals per match from 344 goals. Serie A 3.07 goals per match from 402 goals. Ligue 1 3.00 goals per match from 327 goals. La Liga 2.95 goals per match from 419 goals. Premier League 2.75 goals per match from 358 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.44 goals per match from 344 goals. Serie A 3.07 goals per match from 402 goals. Ligue 1 3.00 goals per match from 327 goals. La Liga 2.95 goals per match from 422 goals. Premier League 2.76 goals per match from 361 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -337,7 +337,7 @@
       "facts": [
         {
           "label": "Championship first",
-          "value": "Middlesbrough 35"
+          "value": "Middlesbrough 36"
         },
         {
           "label": "Championship second",
@@ -345,7 +345,7 @@
         },
         {
           "label": "Championship gap",
-          "value": "0"
+          "value": "1"
         },
         {
           "label": "Liga MX first",
@@ -434,8 +434,8 @@
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 0 points, in the Championship: Middlesbrough on 35, Wolverhampton Wanderers on 35.",
-        "Championship: Middlesbrough 35, Wolverhampton Wanderers 35, gap 0. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Bundesliga: Bayern Munich 26, Borussia Dortmund 24, gap 2. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2. UEFA Champions League: Real Madrid 15, Paris Saint-Germain 13, gap 2.",
+        "The smallest gap in this fetch is 1 point, in the Championship: Middlesbrough on 36, Wolverhampton Wanderers on 35.",
+        "Championship: Middlesbrough 36, Wolverhampton Wanderers 35, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Bundesliga: Bayern Munich 26, Borussia Dortmund 24, gap 2. Eredivisie: PSV Eindhoven 32, FC Twente 30, gap 2. Premiership: Rangers 39, Celtic 37, gap 2. Serie A: Lazio 35, AS Roma 33, gap 2. UEFA Champions League: Real Madrid 15, Paris Saint-Germain 13, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -472,6 +472,10 @@
           "value": "3 defeats"
         },
         {
+          "label": "Chelsea",
+          "value": "2 wins"
+        },
+        {
           "label": "Omonia Nicosia",
           "value": "2 wins"
         },
@@ -488,10 +492,6 @@
           "value": "1 defeats"
         },
         {
-          "label": "Chelsea",
-          "value": "1 wins"
-        },
-        {
           "label": "Internazionale",
           "value": "1 wins"
         },
@@ -501,7 +501,7 @@
         },
         {
           "label": "Liverpool",
-          "value": "1 wins"
+          "value": "1 defeats"
         },
         {
           "label": "Manchester City",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 10 wins.",
-        "Paris Saint-Germain: 10 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Manchester United: 3 defeats. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins. Tottenham Hotspur: 1 draws.",
+        "Paris Saint-Germain: 10 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Manchester United: 3 defeats. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 defeats. Manchester City: 1 wins. Real Madrid: 1 wins. Tottenham Hotspur: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -548,6 +548,10 @@
           "name": "Manchester United"
         },
         {
+          "slug": "chelsea",
+          "name": "Chelsea"
+        },
+        {
           "slug": "omonoia",
           "name": "Omonia Nicosia"
         },
@@ -562,10 +566,6 @@
         {
           "slug": "borussia-dortmund",
           "name": "Borussia Dortmund"
-        },
-        {
-          "slug": "chelsea",
-          "name": "Chelsea"
         },
         {
           "slug": "inter",
@@ -595,216 +595,14 @@
       "events": []
     },
     {
-      "slug": "preview-afc-bournemouth-hull-city-401879216",
-      "title": "AFC Bournemouth vs Hull City pre-match comparison",
-      "firstPublished": "2026-12-04",
-      "generatedOn": "2026-12-05",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "AFC Bournemouth vs Hull City"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 05 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
-        },
-        {
-          "label": "AFC Bournemouth position",
-          "value": "5"
-        },
-        {
-          "label": "AFC Bournemouth points",
-          "value": "22"
-        },
-        {
-          "label": "AFC Bournemouth played",
-          "value": "13"
-        },
-        {
-          "label": "AFC Bournemouth goals for",
-          "value": "20"
-        },
-        {
-          "label": "AFC Bournemouth goals against",
-          "value": "15"
-        },
-        {
-          "label": "Hull City position",
-          "value": "11"
-        },
-        {
-          "label": "Hull City points",
-          "value": "18"
-        },
-        {
-          "label": "Hull City played",
-          "value": "13"
-        },
-        {
-          "label": "Hull City goals for",
-          "value": "17"
-        },
-        {
-          "label": "Hull City goals against",
-          "value": "14"
-        },
-        {
-          "label": "Stadium",
-          "value": "Vitality Stadium"
-        },
-        {
-          "label": "AFC Bournemouth form",
-          "value": "DWWWW"
-        },
-        {
-          "label": "Hull City form",
-          "value": "DWWLD"
-        }
-      ],
-      "paragraphs": [
-        "AFC Bournemouth against Hull City is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Vitality Stadium.",
-        "AFC Bournemouth are 5th in the fetched table, with 22 points from 13 matches, 20 goals for and 15 against.",
-        "Hull City are 11th, with 18 points from 13 matches, 17 goals for and 14 against.",
-        "Fetched recent results for AFC Bournemouth, most recent first: DWWWW.",
-        "Fetched recent results for Hull City, most recent first: DWWLD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "afc-bournemouth",
-          "name": "AFC Bournemouth"
-        },
-        {
-          "slug": "hull-city",
-          "name": "Hull City"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879216",
-          "leagueId": "epl",
-          "label": "AFC Bournemouth vs Hull City"
-        }
-      ]
-    },
-    {
-      "slug": "preview-aston-villa-crystal-palace-401879215",
-      "title": "Aston Villa vs Crystal Palace pre-match comparison",
-      "firstPublished": "2026-12-04",
-      "generatedOn": "2026-12-05",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Aston Villa vs Crystal Palace"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 05 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
-        },
-        {
-          "label": "Aston Villa position",
-          "value": "12"
-        },
-        {
-          "label": "Aston Villa points",
-          "value": "18"
-        },
-        {
-          "label": "Aston Villa played",
-          "value": "13"
-        },
-        {
-          "label": "Aston Villa goals for",
-          "value": "18"
-        },
-        {
-          "label": "Aston Villa goals against",
-          "value": "20"
-        },
-        {
-          "label": "Crystal Palace position",
-          "value": "20"
-        },
-        {
-          "label": "Crystal Palace points",
-          "value": "7"
-        },
-        {
-          "label": "Crystal Palace played",
-          "value": "13"
-        },
-        {
-          "label": "Crystal Palace goals for",
-          "value": "15"
-        },
-        {
-          "label": "Crystal Palace goals against",
-          "value": "32"
-        },
-        {
-          "label": "Stadium",
-          "value": "Villa Park"
-        },
-        {
-          "label": "Aston Villa form",
-          "value": "WDLDD"
-        },
-        {
-          "label": "Crystal Palace form",
-          "value": "LLWLL"
-        }
-      ],
-      "paragraphs": [
-        "Aston Villa against Crystal Palace is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Villa Park.",
-        "Aston Villa are 12th in the fetched table, with 18 points from 13 matches, 18 goals for and 20 against.",
-        "Crystal Palace are 20th, with 7 points from 13 matches, 15 goals for and 32 against.",
-        "Fetched recent results for Aston Villa, most recent first: WDLDD.",
-        "Fetched recent results for Crystal Palace, most recent first: LLWLL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "aston-villa",
-          "name": "Aston Villa"
-        },
-        {
-          "slug": "crystal-palace",
-          "name": "Crystal Palace"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879215",
-          "leagueId": "epl",
-          "label": "Aston Villa vs Crystal Palace"
-        }
-      ]
-    },
-    {
-      "slug": "preview-leeds-united-ipswich-town-401879211",
-      "title": "Leeds United vs Ipswich Town pre-match comparison",
+      "slug": "preview-manchester-united-coventry-city-401879210",
+      "title": "Manchester United vs Coventry City pre-match comparison",
       "firstPublished": "2026-12-05",
       "generatedOn": "2026-12-05",
       "facts": [
         {
           "label": "Match",
-          "value": "Leeds United vs Ipswich Town"
+          "value": "Manchester United vs Coventry City"
         },
         {
           "label": "Competition",
@@ -819,81 +617,283 @@
           "value": "17:00 Europe/Nicosia"
         },
         {
-          "label": "Leeds United position",
-          "value": "7"
+          "label": "Manchester United position",
+          "value": "19"
         },
         {
-          "label": "Leeds United points",
-          "value": "20"
+          "label": "Manchester United points",
+          "value": "8"
         },
         {
-          "label": "Leeds United played",
+          "label": "Manchester United played",
           "value": "13"
         },
         {
-          "label": "Leeds United goals for",
-          "value": "17"
+          "label": "Manchester United goals for",
+          "value": "15"
         },
         {
-          "label": "Leeds United goals against",
-          "value": "11"
+          "label": "Manchester United goals against",
+          "value": "29"
         },
         {
-          "label": "Ipswich Town position",
-          "value": "17"
+          "label": "Coventry City position",
+          "value": "14"
         },
         {
-          "label": "Ipswich Town points",
-          "value": "12"
+          "label": "Coventry City points",
+          "value": "15"
         },
         {
-          "label": "Ipswich Town played",
+          "label": "Coventry City played",
           "value": "13"
         },
         {
-          "label": "Ipswich Town goals for",
-          "value": "17"
+          "label": "Coventry City goals for",
+          "value": "15"
         },
         {
-          "label": "Ipswich Town goals against",
-          "value": "26"
+          "label": "Coventry City goals against",
+          "value": "24"
         },
         {
           "label": "Stadium",
-          "value": "Elland Road"
+          "value": "Old Trafford"
         },
         {
-          "label": "Leeds United form",
-          "value": "LWWWL"
+          "label": "Manchester United form",
+          "value": "LLLDLLDD"
         },
         {
-          "label": "Ipswich Town form",
-          "value": "LDLLD"
+          "label": "Coventry City form",
+          "value": "WLWLW"
         }
       ],
       "paragraphs": [
-        "Leeds United against Ipswich Town is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Elland Road.",
-        "Leeds United are 7th in the fetched table, with 20 points from 13 matches, 17 goals for and 11 against.",
-        "Ipswich Town are 17th, with 12 points from 13 matches, 17 goals for and 26 against.",
-        "Fetched recent results for Leeds United, most recent first: LWWWL.",
-        "Fetched recent results for Ipswich Town, most recent first: LDLLD.",
+        "Manchester United against Coventry City is on the Premier League scoreboard for Sat 05 Dec at 17:00 Europe/Nicosia, at Old Trafford.",
+        "Manchester United are 19th in the fetched table, with 8 points from 13 matches, 15 goals for and 29 against.",
+        "Coventry City are 14th, with 15 points from 13 matches, 15 goals for and 24 against.",
+        "Fetched recent results for Manchester United, most recent first: LLLDLLDD.",
+        "Fetched recent results for Coventry City, most recent first: WLWLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "leeds-united",
-          "name": "Leeds United"
+          "slug": "manchester-united",
+          "name": "Manchester United"
         },
         {
-          "slug": "ipswich-town",
-          "name": "Ipswich Town"
+          "slug": "coventry-city",
+          "name": "Coventry City"
         }
       ],
       "events": [
         {
-          "eventId": "401879211",
+          "eventId": "401879210",
           "leagueId": "epl",
-          "label": "Leeds United vs Ipswich Town"
+          "label": "Manchester United vs Coventry City"
+        }
+      ]
+    },
+    {
+      "slug": "preview-nottingham-forest-brighton-hove-albion-401878747",
+      "title": "Nottingham Forest vs Brighton & Hove Albion pre-match comparison",
+      "firstPublished": "2026-12-05",
+      "generatedOn": "2026-12-05",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Nottingham Forest vs Brighton & Hove Albion"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 05 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:30 Europe/Nicosia"
+        },
+        {
+          "label": "Nottingham Forest position",
+          "value": "15"
+        },
+        {
+          "label": "Nottingham Forest points",
+          "value": "13"
+        },
+        {
+          "label": "Nottingham Forest played",
+          "value": "13"
+        },
+        {
+          "label": "Nottingham Forest goals for",
+          "value": "13"
+        },
+        {
+          "label": "Nottingham Forest goals against",
+          "value": "18"
+        },
+        {
+          "label": "Brighton & Hove Albion position",
+          "value": "4"
+        },
+        {
+          "label": "Brighton & Hove Albion points",
+          "value": "23"
+        },
+        {
+          "label": "Brighton & Hove Albion played",
+          "value": "13"
+        },
+        {
+          "label": "Brighton & Hove Albion goals for",
+          "value": "26"
+        },
+        {
+          "label": "Brighton & Hove Albion goals against",
+          "value": "10"
+        },
+        {
+          "label": "Stadium",
+          "value": "The City Ground"
+        },
+        {
+          "label": "Nottingham Forest form",
+          "value": "DWLWL"
+        },
+        {
+          "label": "Brighton & Hove Albion form",
+          "value": "DLWLW"
+        }
+      ],
+      "paragraphs": [
+        "Nottingham Forest against Brighton & Hove Albion is on the Premier League scoreboard for Sat 05 Dec at 19:30 Europe/Nicosia, at The City Ground.",
+        "Nottingham Forest are 15th in the fetched table, with 13 points from 13 matches, 13 goals for and 18 against.",
+        "Brighton & Hove Albion are 4th, with 23 points from 13 matches, 26 goals for and 10 against.",
+        "Fetched recent results for Nottingham Forest, most recent first: DWLWL.",
+        "Fetched recent results for Brighton & Hove Albion, most recent first: DLWLW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "nottingham-forest",
+          "name": "Nottingham Forest"
+        },
+        {
+          "slug": "brighton-hove-albion",
+          "name": "Brighton & Hove Albion"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878747",
+          "leagueId": "epl",
+          "label": "Nottingham Forest vs Brighton & Hove Albion"
+        }
+      ]
+    },
+    {
+      "slug": "preview-brentford-manchester-city-401879214",
+      "title": "Brentford vs Manchester City pre-match comparison",
+      "firstPublished": "2026-12-05",
+      "generatedOn": "2026-12-05",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Brentford vs Manchester City"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 05 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Brentford position",
+          "value": "7"
+        },
+        {
+          "label": "Brentford points",
+          "value": "21"
+        },
+        {
+          "label": "Brentford played",
+          "value": "13"
+        },
+        {
+          "label": "Brentford goals for",
+          "value": "25"
+        },
+        {
+          "label": "Brentford goals against",
+          "value": "12"
+        },
+        {
+          "label": "Manchester City position",
+          "value": "2"
+        },
+        {
+          "label": "Manchester City points",
+          "value": "26"
+        },
+        {
+          "label": "Manchester City played",
+          "value": "13"
+        },
+        {
+          "label": "Manchester City goals for",
+          "value": "26"
+        },
+        {
+          "label": "Manchester City goals against",
+          "value": "16"
+        },
+        {
+          "label": "Stadium",
+          "value": "Gtech Community Stadium"
+        },
+        {
+          "label": "Brentford form",
+          "value": "DWWLW"
+        },
+        {
+          "label": "Manchester City form",
+          "value": "WDDLLLWW"
+        }
+      ],
+      "paragraphs": [
+        "Brentford against Manchester City is on the Premier League scoreboard for Sat 05 Dec at 22:00 Europe/Nicosia, at Gtech Community Stadium.",
+        "Brentford are 7th in the fetched table, with 21 points from 13 matches, 25 goals for and 12 against.",
+        "Manchester City are 2nd, with 26 points from 13 matches, 26 goals for and 16 against.",
+        "Fetched recent results for Brentford, most recent first: DWWLW.",
+        "Fetched recent results for Manchester City, most recent first: WDDLLLWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "brentford",
+          "name": "Brentford"
+        },
+        {
+          "slug": "manchester-city",
+          "name": "Manchester City"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879214",
+          "leagueId": "epl",
+          "label": "Brentford vs Manchester City"
         }
       ]
     }
