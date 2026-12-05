@@ -2613,10 +2613,14 @@
       "awayPoints": 23,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a draw. Istanbul Basaksehir: 23 points from 13 matches. 28 goals for and 20 against. Recent form, most recent first: WWWWL. Strength 2.11. Fenerbahce: 23 points from 13 matches. 34 goals for and 12 against. Recent form, most recent first: WWDWW. Strength 2.36. Edge after a fixed +0.25 home adjustment is 0.01. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "2",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-05T18:26:59.424Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 2–2, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899512",
@@ -2641,10 +2645,14 @@
       "awayPoints": 11,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a home win for Padova. Padova: 16 points from 14 matches. 14 goals for and 19 against. Recent form, most recent first: LLDDD. Strength 0.87. Vicenza: 11 points from 14 matches. 17 goals for and 28 against. Recent form, most recent first: DLDLL. Strength 0.51. Edge after a fixed +0.25 home adjustment is 0.61. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T18:26:59.424Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "ligue1:401876384",
@@ -2669,10 +2677,14 @@
       "awayPoints": 11,
       "awayPlayed": 12,
       "explanation": "Model form-table-v1 calls a home win for Lille. Lille: 21 points from 12 matches. 15 goals for and 10 against. Recent form, most recent first: LWLWD. Strength 1.67. AJ Auxerre: 11 points from 12 matches. 14 goals for and 27 against. Recent form, most recent first: LDLLD. Strength 0.55. Edge after a fixed +0.25 home adjustment is 1.38. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-05T18:26:59.424Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "seriea:401875023",

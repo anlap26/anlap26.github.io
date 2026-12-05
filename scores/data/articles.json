@@ -193,15 +193,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "327"
+          "value": "329"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "109.0"
+          "value": "110.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.00"
+          "value": "2.99"
         },
         {
           "label": "Most goals for",
@@ -209,13 +209,13 @@
         },
         {
           "label": "Fewest goals against",
-          "value": "Lille 10"
+          "value": "Lille 11"
         }
       ],
       "paragraphs": [
         "This piece uses the Ligue 1 table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 327 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 109.0 matches and 3.00 goals per match.",
-        "Paris Saint-Germain have the most goals for on that table, 29. Lille have the fewest goals against, 10.",
+        "Added together, those clubs have 329 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 110.0 matches and 2.99 goals per match.",
+        "Paris Saint-Germain have the most goals for on that table, 29. Lille have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -297,11 +297,11 @@
         },
         {
           "label": "Ligue 1 goals per match",
-          "value": "3.00"
+          "value": "2.99"
         },
         {
           "label": "Ligue 1 goals",
-          "value": "327"
+          "value": "329"
         },
         {
           "label": "La Liga goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 359 goals. Serie A 3.06 goals per match from 404 goals. Ligue 1 3.00 goals per match from 327 goals. La Liga 2.95 goals per match from 425 goals. Premier League 2.78 goals per match from 372 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 359 goals. Serie A 3.06 goals per match from 404 goals. Ligue 1 2.99 goals per match from 329 goals. La Liga 2.95 goals per match from 425 goals. Premier League 2.78 goals per match from 372 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -595,107 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-nottingham-forest-brighton-hove-albion-401878747",
-      "title": "Nottingham Forest vs Brighton & Hove Albion pre-match comparison",
-      "firstPublished": "2026-12-05",
-      "generatedOn": "2026-12-05",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Nottingham Forest vs Brighton & Hove Albion"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 05 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:30 Europe/Nicosia"
-        },
-        {
-          "label": "Nottingham Forest position",
-          "value": "15"
-        },
-        {
-          "label": "Nottingham Forest points",
-          "value": "13"
-        },
-        {
-          "label": "Nottingham Forest played",
-          "value": "13"
-        },
-        {
-          "label": "Nottingham Forest goals for",
-          "value": "13"
-        },
-        {
-          "label": "Nottingham Forest goals against",
-          "value": "18"
-        },
-        {
-          "label": "Brighton & Hove Albion position",
-          "value": "4"
-        },
-        {
-          "label": "Brighton & Hove Albion points",
-          "value": "23"
-        },
-        {
-          "label": "Brighton & Hove Albion played",
-          "value": "13"
-        },
-        {
-          "label": "Brighton & Hove Albion goals for",
-          "value": "26"
-        },
-        {
-          "label": "Brighton & Hove Albion goals against",
-          "value": "10"
-        },
-        {
-          "label": "Stadium",
-          "value": "The City Ground"
-        },
-        {
-          "label": "Nottingham Forest form",
-          "value": "DWLWL"
-        },
-        {
-          "label": "Brighton & Hove Albion form",
-          "value": "DLWLW"
-        }
-      ],
-      "paragraphs": [
-        "Nottingham Forest against Brighton & Hove Albion is on the Premier League scoreboard for Sat 05 Dec at 19:30 Europe/Nicosia, at The City Ground.",
-        "Nottingham Forest are 15th in the fetched table, with 13 points from 13 matches, 13 goals for and 18 against.",
-        "Brighton & Hove Albion are 4th, with 23 points from 13 matches, 26 goals for and 10 against.",
-        "Fetched recent results for Nottingham Forest, most recent first: DWLWL.",
-        "Fetched recent results for Brighton & Hove Albion, most recent first: DLWLW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "nottingham-forest",
-          "name": "Nottingham Forest"
-        },
-        {
-          "slug": "brighton-hove-albion",
-          "name": "Brighton & Hove Albion"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878747",
-          "leagueId": "epl",
-          "label": "Nottingham Forest vs Brighton & Hove Albion"
-        }
-      ]
-    },
-    {
       "slug": "preview-brentford-manchester-city-401879214",
       "title": "Brentford vs Manchester City pre-match comparison",
       "firstPublished": "2026-12-05",
@@ -894,6 +793,107 @@
           "eventId": "401879212",
           "leagueId": "epl",
           "label": "Everton vs Fulham"
+        }
+      ]
+    },
+    {
+      "slug": "preview-newcastle-united-sunderland-401878748",
+      "title": "Newcastle United vs Sunderland pre-match comparison",
+      "firstPublished": "2026-12-05",
+      "generatedOn": "2026-12-05",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Newcastle United vs Sunderland"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 06 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "16:00 Europe/Nicosia"
+        },
+        {
+          "label": "Newcastle United position",
+          "value": "11"
+        },
+        {
+          "label": "Newcastle United points",
+          "value": "19"
+        },
+        {
+          "label": "Newcastle United played",
+          "value": "13"
+        },
+        {
+          "label": "Newcastle United goals for",
+          "value": "18"
+        },
+        {
+          "label": "Newcastle United goals against",
+          "value": "19"
+        },
+        {
+          "label": "Sunderland position",
+          "value": "18"
+        },
+        {
+          "label": "Sunderland points",
+          "value": "9"
+        },
+        {
+          "label": "Sunderland played",
+          "value": "13"
+        },
+        {
+          "label": "Sunderland goals for",
+          "value": "9"
+        },
+        {
+          "label": "Sunderland goals against",
+          "value": "21"
+        },
+        {
+          "label": "Stadium",
+          "value": "St. James' Park"
+        },
+        {
+          "label": "Newcastle United form",
+          "value": "WWDDL"
+        },
+        {
+          "label": "Sunderland form",
+          "value": "LLDDW"
+        }
+      ],
+      "paragraphs": [
+        "Newcastle United against Sunderland is on the Premier League scoreboard for Sun 06 Dec at 16:00 Europe/Nicosia, at St. James' Park.",
+        "Newcastle United are 11th in the fetched table, with 19 points from 13 matches, 18 goals for and 19 against.",
+        "Sunderland are 18th, with 9 points from 13 matches, 9 goals for and 21 against.",
+        "Fetched recent results for Newcastle United, most recent first: WWDDL.",
+        "Fetched recent results for Sunderland, most recent first: LLDDW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "newcastle-united",
+          "name": "Newcastle United"
+        },
+        {
+          "slug": "sunderland",
+          "name": "Sunderland"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878748",
+          "leagueId": "epl",
+          "label": "Newcastle United vs Sunderland"
         }
       ]
     }
