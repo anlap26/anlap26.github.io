@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "372"
+          "value": "376"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "134.0"
+          "value": "136.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.78"
+          "value": "2.76"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 372 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 134.0 matches and 2.78 goals per match.",
+        "Added together, those clubs have 376 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 136.0 matches and 2.76 goals per match.",
         "Chelsea have the most goals for on that table, 27. Arsenal have the fewest goals against, 10.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "425"
+          "value": "429"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "144.0"
+          "value": "145.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.95"
+          "value": "2.96"
         },
         {
           "label": "Most goals for",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 425 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 144.0 matches and 2.95 goals per match.",
+        "Added together, those clubs have 429 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 145.0 matches and 2.96 goals per match.",
         "Barcelona have the most goals for on that table, 58. Real Madrid have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -105,15 +105,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "404"
+          "value": "412"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "132.0"
+          "value": "133.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.06"
+          "value": "3.10"
         },
         {
           "label": "Most goals for",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 404 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 132.0 matches and 3.06 goals per match.",
+        "Added together, those clubs have 412 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 133.0 matches and 3.10 goals per match.",
         "AS Roma have the most goals for on that table, 40. Lazio have the fewest goals against, 10.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -149,11 +149,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "359"
+          "value": "362"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "105.0"
+          "value": "106.0"
         },
         {
           "label": "Goals per match",
@@ -170,7 +170,7 @@
       ],
       "paragraphs": [
         "This piece uses the Bundesliga table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 359 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 105.0 matches and 3.42 goals per match.",
+        "Added together, those clubs have 362 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 106.0 matches and 3.42 goals per match.",
         "RB Leipzig have the most goals for on that table, 35. Borussia Dortmund have the fewest goals against, 9.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -285,15 +285,15 @@
         },
         {
           "label": "Bundesliga goals",
-          "value": "359"
+          "value": "362"
         },
         {
           "label": "Serie A goals per match",
-          "value": "3.06"
+          "value": "3.10"
         },
         {
           "label": "Serie A goals",
-          "value": "404"
+          "value": "412"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -305,25 +305,25 @@
         },
         {
           "label": "La Liga goals per match",
-          "value": "2.95"
+          "value": "2.96"
         },
         {
           "label": "La Liga goals",
-          "value": "425"
+          "value": "429"
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.78"
+          "value": "2.76"
         },
         {
           "label": "Premier League goals",
-          "value": "372"
+          "value": "376"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 359 goals. Serie A 3.06 goals per match from 404 goals. Ligue 1 2.99 goals per match from 329 goals. La Liga 2.95 goals per match from 425 goals. Premier League 2.78 goals per match from 372 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 362 goals. Serie A 3.10 goals per match from 412 goals. Ligue 1 2.99 goals per match from 329 goals. La Liga 2.96 goals per match from 429 goals. Premier League 2.76 goals per match from 376 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -468,10 +468,6 @@
           "value": "3 draws"
         },
         {
-          "label": "Manchester United",
-          "value": "3 defeats"
-        },
-        {
           "label": "Chelsea",
           "value": "2 wins"
         },
@@ -493,7 +489,7 @@
         },
         {
           "label": "Internazionale",
-          "value": "1 wins"
+          "value": "1 draws"
         },
         {
           "label": "Juventus",
@@ -508,6 +504,10 @@
           "value": "1 wins"
         },
         {
+          "label": "Manchester United",
+          "value": "1 wins"
+        },
+        {
           "label": "Real Madrid",
           "value": "1 wins"
         },
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 10 wins.",
-        "Paris Saint-Germain: 10 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Manchester United: 3 defeats. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 defeats. Manchester City: 1 wins. Real Madrid: 1 wins. Tottenham Hotspur: 1 draws.",
+        "Paris Saint-Germain: 10 wins. Barcelona: 5 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Internazionale: 1 draws. Juventus: 1 defeats. Liverpool: 1 defeats. Manchester City: 1 wins. Manchester United: 1 wins. Real Madrid: 1 wins. Tottenham Hotspur: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -542,10 +542,6 @@
         {
           "slug": "arsenal",
           "name": "Arsenal"
-        },
-        {
-          "slug": "manchester-united",
-          "name": "Manchester United"
         },
         {
           "slug": "chelsea",
@@ -582,6 +578,10 @@
         {
           "slug": "manchester-city",
           "name": "Manchester City"
+        },
+        {
+          "slug": "manchester-united",
+          "name": "Manchester United"
         },
         {
           "slug": "real-madrid",
@@ -840,7 +840,7 @@
         },
         {
           "label": "Sunderland position",
-          "value": "18"
+          "value": "19"
         },
         {
           "label": "Sunderland points",
@@ -874,7 +874,7 @@
       "paragraphs": [
         "Newcastle United against Sunderland is on the Premier League scoreboard for Sun 06 Dec at 16:00 Europe/Nicosia, at St. James' Park.",
         "Newcastle United are 11th in the fetched table, with 19 points from 13 matches, 18 goals for and 19 against.",
-        "Sunderland are 18th, with 9 points from 13 matches, 9 goals for and 21 against.",
+        "Sunderland are 19th, with 9 points from 13 matches, 9 goals for and 21 against.",
         "Fetched recent results for Newcastle United, most recent first: WWDDL.",
         "Fetched recent results for Sunderland, most recent first: LLDDW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
