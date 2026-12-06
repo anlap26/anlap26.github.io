@@ -3321,10 +3321,14 @@
       "awayPoints": 27,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a home win for Cruz Azul. Cruz Azul: 32 points from 17 matches. 37 goals for and 27 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.97. Toluca: 27 points from 17 matches. 35 goals for and 23 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.69. Edge after a fixed +0.25 home adjustment is 0.53. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T05:12:23.758Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "jleague:401877510",
