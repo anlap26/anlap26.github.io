@@ -3417,10 +3417,14 @@
       "awayPoints": 8,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a home win for Kashiwa Reysol. Kashiwa Reysol: 34 points from 16 matches. 34 goals for and 22 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 2.24. Avispa Fukuoka: 8 points from 17 matches. 15 goals for and 29 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.35. Edge after a fixed +0.25 home adjustment is 2.14. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T09:33:32.773Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 1–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "jleague:401877512",
@@ -3445,10 +3449,14 @@
       "awayPoints": 24,
       "awayPlayed": 17,
       "explanation": "Model form-table-v1 calls a home win for Machida Zelvia. Machida Zelvia: 33 points from 16 matches. 34 goals for and 11 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 2.28. Fagiano Okayama: 24 points from 17 matches. 20 goals for and 23 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.39. Edge after a fixed +0.25 home adjustment is 1.14. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T09:33:32.773Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "superlig:401888229",
