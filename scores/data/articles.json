@@ -696,107 +696,6 @@
       ]
     },
     {
-      "slug": "preview-athletic-club-real-madrid-401882785",
-      "title": "Athletic Club vs Real Madrid pre-match comparison",
-      "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-06",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Athletic Club vs Real Madrid"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 06 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "17:15 Europe/Nicosia"
-        },
-        {
-          "label": "Athletic Club position",
-          "value": "10"
-        },
-        {
-          "label": "Athletic Club points",
-          "value": "19"
-        },
-        {
-          "label": "Athletic Club played",
-          "value": "13"
-        },
-        {
-          "label": "Athletic Club goals for",
-          "value": "19"
-        },
-        {
-          "label": "Athletic Club goals against",
-          "value": "15"
-        },
-        {
-          "label": "Real Madrid position",
-          "value": "2"
-        },
-        {
-          "label": "Real Madrid points",
-          "value": "36"
-        },
-        {
-          "label": "Real Madrid played",
-          "value": "15"
-        },
-        {
-          "label": "Real Madrid goals for",
-          "value": "38"
-        },
-        {
-          "label": "Real Madrid goals against",
-          "value": "13"
-        },
-        {
-          "label": "Stadium",
-          "value": "San Mamés"
-        },
-        {
-          "label": "Athletic Club form",
-          "value": "WWLDW"
-        },
-        {
-          "label": "Real Madrid form",
-          "value": "WLWWWWWW"
-        }
-      ],
-      "paragraphs": [
-        "Athletic Club against Real Madrid is on the La Liga scoreboard for Sun 06 Dec at 17:15 Europe/Nicosia, at San Mamés.",
-        "Athletic Club are 10th in the fetched table, with 19 points from 13 matches, 19 goals for and 15 against.",
-        "Real Madrid are 2nd, with 36 points from 15 matches, 38 goals for and 13 against.",
-        "Fetched recent results for Athletic Club, most recent first: WWLDW.",
-        "Fetched recent results for Real Madrid, most recent first: WLWWWWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "athletic-club",
-          "name": "Athletic Club"
-        },
-        {
-          "slug": "real-madrid",
-          "name": "Real Madrid"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882785",
-          "leagueId": "laliga",
-          "label": "Athletic Club vs Real Madrid"
-        }
-      ]
-    },
-    {
       "slug": "preview-getafe-valencia-401882782",
       "title": "Getafe vs Valencia pre-match comparison",
       "firstPublished": "2026-12-06",
@@ -894,6 +793,107 @@
           "eventId": "401882782",
           "leagueId": "laliga",
           "label": "Getafe vs Valencia"
+        }
+      ]
+    },
+    {
+      "slug": "preview-atletico-madrid-real-betis-401882784",
+      "title": "Atlético Madrid vs Real Betis pre-match comparison",
+      "firstPublished": "2026-12-06",
+      "generatedOn": "2026-12-06",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Atlético Madrid vs Real Betis"
+        },
+        {
+          "label": "Competition",
+          "value": "La Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 06 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Atlético Madrid position",
+          "value": "3"
+        },
+        {
+          "label": "Atlético Madrid points",
+          "value": "34"
+        },
+        {
+          "label": "Atlético Madrid played",
+          "value": "15"
+        },
+        {
+          "label": "Atlético Madrid goals for",
+          "value": "30"
+        },
+        {
+          "label": "Atlético Madrid goals against",
+          "value": "14"
+        },
+        {
+          "label": "Real Betis position",
+          "value": "4"
+        },
+        {
+          "label": "Real Betis points",
+          "value": "27"
+        },
+        {
+          "label": "Real Betis played",
+          "value": "14"
+        },
+        {
+          "label": "Real Betis goals for",
+          "value": "21"
+        },
+        {
+          "label": "Real Betis goals against",
+          "value": "17"
+        },
+        {
+          "label": "Stadium",
+          "value": "Riyadh Air Metropolitano"
+        },
+        {
+          "label": "Atlético Madrid form",
+          "value": "LWWLWWWW"
+        },
+        {
+          "label": "Real Betis form",
+          "value": "WLWDW"
+        }
+      ],
+      "paragraphs": [
+        "Atlético Madrid against Real Betis is on the La Liga scoreboard for Sun 06 Dec at 22:00 Europe/Nicosia, at Riyadh Air Metropolitano.",
+        "Atlético Madrid are 3rd in the fetched table, with 34 points from 15 matches, 30 goals for and 14 against.",
+        "Real Betis are 4th, with 27 points from 14 matches, 21 goals for and 17 against.",
+        "Fetched recent results for Atlético Madrid, most recent first: LWWLWWWW.",
+        "Fetched recent results for Real Betis, most recent first: WLWDW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "atletico-madrid",
+          "name": "Atlético Madrid"
+        },
+        {
+          "slug": "real-betis",
+          "name": "Real Betis"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401882784",
+          "leagueId": "laliga",
+          "label": "Atlético Madrid vs Real Betis"
         }
       ]
     }
