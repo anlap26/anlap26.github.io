@@ -3,7 +3,7 @@
   var KEY = "streetdate-consent";
   var COPY = {
     title: "Cookies",
-    text: "We use cookies so Google Analytics can count visits. Until you accept, those cookies stay off.",
+    text: "Cookies stay off until you accept. Before that, Google may count visits anonymously, without cookies.",
     policy: "Privacy and cookie policy",
     accept: "Accept",
     reject: "Reject",
@@ -29,7 +29,7 @@
     wait_for_update: 500
   });
   gtag("set", "ads_data_redaction", true);
-  gtag("set", "url_passthrough", true);
+  gtag("set", "url_passthrough", false);
 
   var saved = "";
   try { saved = localStorage.getItem(KEY) || ""; } catch (err) {}
@@ -59,15 +59,22 @@
     });
     try { localStorage.setItem(KEY, value); } catch (err) {}
     var banner = document.getElementById("cookie-banner");
-    if (banner) banner.hidden = true;
+    if (banner) { banner.hidden = true; pad(); }
   }
 
-  function show() {
+  function pad() {
+    var banner = document.getElementById("cookie-banner");
+    if (banner) document.body.style.paddingBottom = banner.hidden ? "" : banner.offsetHeight + "px";
+  }
+  window.addEventListener("resize", pad);
+
+  function show(focus) {
     var banner = document.getElementById("cookie-banner");
     if (!banner) return;
     banner.hidden = false;
+    pad();
     var first = banner.querySelector("[data-consent]");
-    if (first) first.focus();
+    if (focus && first) first.focus();
   }
 
   function mount() {
@@ -77,9 +84,9 @@
       box.id = "cookie-banner";
       box.className = "cookiebanner";
       box.hidden = true;
-      box.setAttribute("role", "dialog");
-      box.setAttribute("aria-labelledby", "cookie-title");
-      box.innerHTML = '<div class="cookie-inner"><p id="cookie-title"><strong>' + esc(t.title) + "</strong></p>" +
+      box.setAttribute("role", "region");
+      box.setAttribute("aria-label", t.title);
+      box.innerHTML = '<div class="cookie-inner">' +
         "<p>" + esc(t.text) + ' <a href="' + esc(t.href) + '">' + esc(t.policy) + "</a></p>" +
         '<div class="cookie-actions"><button type="button" data-consent="rejected">' + esc(t.reject) + "</button>" +
         '<button type="button" data-consent="accepted">' + esc(t.accept) + "</button></div></div>";
@@ -103,7 +110,7 @@
       el.setAttribute("data-cookie-bound", "1");
       el.addEventListener("click", function (ev) {
         ev.preventDefault();
-        show();
+        show(true);
       });
     });
     if (saved !== "accepted" && saved !== "rejected") show();
