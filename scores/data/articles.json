@@ -105,15 +105,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "425"
+          "value": "426"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "137.0"
+          "value": "138.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.10"
+          "value": "3.09"
         },
         {
           "label": "Most goals for",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 425 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 137.0 matches and 3.10 goals per match.",
+        "Added together, those clubs have 426 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 138.0 matches and 3.09 goals per match.",
         "AS Roma have the most goals for on that table, 40. AS Roma have the fewest goals against, 12.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -193,15 +193,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "345"
+          "value": "346"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "116.0"
+          "value": "117.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.97"
+          "value": "2.96"
         },
         {
           "label": "Most goals for",
@@ -214,7 +214,7 @@
       ],
       "paragraphs": [
         "This piece uses the Ligue 1 table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 345 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 116.0 matches and 2.97 goals per match.",
+        "Added together, those clubs have 346 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 117.0 matches and 2.96 goals per match.",
         "Paris Saint-Germain have the most goals for on that table, 29. Lille have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -289,19 +289,11 @@
         },
         {
           "label": "Serie A goals per match",
-          "value": "3.10"
+          "value": "3.09"
         },
         {
           "label": "Serie A goals",
-          "value": "425"
-        },
-        {
-          "label": "Ligue 1 goals per match",
-          "value": "2.97"
-        },
-        {
-          "label": "Ligue 1 goals",
-          "value": "345"
+          "value": "426"
         },
         {
           "label": "La Liga goals per match",
@@ -310,6 +302,14 @@
         {
           "label": "La Liga goals",
           "value": "441"
+        },
+        {
+          "label": "Ligue 1 goals per match",
+          "value": "2.96"
+        },
+        {
+          "label": "Ligue 1 goals",
+          "value": "346"
         },
         {
           "label": "Premier League goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.10 goals per match from 425 goals. Ligue 1 2.97 goals per match from 345 goals. La Liga 2.96 goals per match from 441 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 426 goals. La Liga 2.96 goals per match from 441 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -457,7 +457,7 @@
         },
         {
           "label": "AC Milan",
-          "value": "4 wins"
+          "value": "5 wins"
         },
         {
           "label": "Apoel Nicosia",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 10 wins.",
-        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 4 draws. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 wins. Internazionale: 1 draws. Juventus: 1 wins. Liverpool: 1 defeats. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws.",
+        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 5 wins. Apoel Nicosia: 4 defeats. Arsenal: 4 draws. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 wins. Internazionale: 1 draws. Juventus: 1 wins. Liverpool: 1 defeats. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
