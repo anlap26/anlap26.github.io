@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "436"
+          "value": "438"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "147.0"
+          "value": "148.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.97"
+          "value": "2.96"
         },
         {
           "label": "Most goals for",
@@ -77,13 +77,13 @@
         },
         {
           "label": "Fewest goals against",
-          "value": "Real Madrid 13"
+          "value": "Atlético Madrid 14"
         }
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 436 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 147.0 matches and 2.97 goals per match.",
-        "Barcelona have the most goals for on that table, 62. Real Madrid have the fewest goals against, 13.",
+        "Added together, those clubs have 438 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 148.0 matches and 2.96 goals per match.",
+        "Barcelona have the most goals for on that table, 62. Atlético Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -297,11 +297,11 @@
         },
         {
           "label": "La Liga goals per match",
-          "value": "2.97"
+          "value": "2.96"
         },
         {
           "label": "La Liga goals",
-          "value": "436"
+          "value": "438"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.39 goals per match from 363 goals. Serie A 3.10 goals per match from 421 goals. La Liga 2.97 goals per match from 436 goals. Ligue 1 2.94 goals per match from 338 goals. Premier League 2.76 goals per match from 383 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.39 goals per match from 363 goals. Serie A 3.10 goals per match from 421 goals. La Liga 2.96 goals per match from 438 goals. Ligue 1 2.94 goals per match from 338 goals. Premier League 2.76 goals per match from 383 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -509,7 +509,7 @@
         },
         {
           "label": "Real Madrid",
-          "value": "1 wins"
+          "value": "1 draws"
         },
         {
           "label": "Tottenham Hotspur",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 10 wins.",
-        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 wins. Internazionale: 1 draws. Juventus: 1 defeats. Liverpool: 1 defeats. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 wins. Tottenham Hotspur: 1 draws.",
+        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 4 wins. Apoel Nicosia: 4 defeats. Arsenal: 3 draws. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 wins. Internazionale: 1 draws. Juventus: 1 defeats. Liverpool: 1 defeats. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws. Tottenham Hotspur: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -593,107 +593,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "slug": "preview-getafe-valencia-401882782",
-      "title": "Getafe vs Valencia pre-match comparison",
-      "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-06",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Getafe vs Valencia"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 06 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:30 Europe/Nicosia"
-        },
-        {
-          "label": "Getafe position",
-          "value": "17"
-        },
-        {
-          "label": "Getafe points",
-          "value": "13"
-        },
-        {
-          "label": "Getafe played",
-          "value": "14"
-        },
-        {
-          "label": "Getafe goals for",
-          "value": "8"
-        },
-        {
-          "label": "Getafe goals against",
-          "value": "21"
-        },
-        {
-          "label": "Valencia position",
-          "value": "16"
-        },
-        {
-          "label": "Valencia points",
-          "value": "13"
-        },
-        {
-          "label": "Valencia played",
-          "value": "14"
-        },
-        {
-          "label": "Valencia goals for",
-          "value": "10"
-        },
-        {
-          "label": "Valencia goals against",
-          "value": "21"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estadio Coliseum"
-        },
-        {
-          "label": "Getafe form",
-          "value": "LDLLL"
-        },
-        {
-          "label": "Valencia form",
-          "value": "WDWWL"
-        }
-      ],
-      "paragraphs": [
-        "Getafe against Valencia is on the La Liga scoreboard for Sun 06 Dec at 19:30 Europe/Nicosia, at Estadio Coliseum.",
-        "Getafe are 17th in the fetched table, with 13 points from 14 matches, 8 goals for and 21 against.",
-        "Valencia are 16th, with 13 points from 14 matches, 10 goals for and 21 against.",
-        "Fetched recent results for Getafe, most recent first: LDLLL.",
-        "Fetched recent results for Valencia, most recent first: WDWWL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "getafe",
-          "name": "Getafe"
-        },
-        {
-          "slug": "valencia",
-          "name": "Valencia"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882782",
-          "leagueId": "laliga",
-          "label": "Getafe vs Valencia"
-        }
-      ]
     },
     {
       "slug": "preview-atletico-madrid-real-betis-401882784",
@@ -894,6 +793,107 @@
           "eventId": "401882778",
           "leagueId": "laliga",
           "label": "Sevilla vs Málaga"
+        }
+      ]
+    },
+    {
+      "slug": "preview-ac-milan-parma-401874995",
+      "title": "AC Milan vs Parma pre-match comparison",
+      "firstPublished": "2026-12-06",
+      "generatedOn": "2026-12-06",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "AC Milan vs Parma"
+        },
+        {
+          "label": "Competition",
+          "value": "Serie A"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 06 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:45 Europe/Nicosia"
+        },
+        {
+          "label": "AC Milan position",
+          "value": "4"
+        },
+        {
+          "label": "AC Milan points",
+          "value": "30"
+        },
+        {
+          "label": "AC Milan played",
+          "value": "13"
+        },
+        {
+          "label": "AC Milan goals for",
+          "value": "29"
+        },
+        {
+          "label": "AC Milan goals against",
+          "value": "14"
+        },
+        {
+          "label": "Parma position",
+          "value": "19"
+        },
+        {
+          "label": "Parma points",
+          "value": "8"
+        },
+        {
+          "label": "Parma played",
+          "value": "13"
+        },
+        {
+          "label": "Parma goals for",
+          "value": "10"
+        },
+        {
+          "label": "Parma goals against",
+          "value": "25"
+        },
+        {
+          "label": "Stadium",
+          "value": "San Siro"
+        },
+        {
+          "label": "AC Milan form",
+          "value": "WWWWLWWD"
+        },
+        {
+          "label": "Parma form",
+          "value": "LLLWD"
+        }
+      ],
+      "paragraphs": [
+        "AC Milan against Parma is on the Serie A scoreboard for Sun 06 Dec at 21:45 Europe/Nicosia, at San Siro.",
+        "AC Milan are 4th in the fetched table, with 30 points from 13 matches, 29 goals for and 14 against.",
+        "Parma are 19th, with 8 points from 13 matches, 10 goals for and 25 against.",
+        "Fetched recent results for AC Milan, most recent first: WWWWLWWD.",
+        "Fetched recent results for Parma, most recent first: LLLWD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "ac-milan",
+          "name": "AC Milan"
+        },
+        {
+          "slug": "parma",
+          "name": "Parma"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401874995",
+          "leagueId": "seriea",
+          "label": "AC Milan vs Parma"
         }
       ]
     }
