@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "434"
+          "value": "436"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "146.0"
+          "value": "147.0"
         },
         {
           "label": "Goals per match",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 434 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 146.0 matches and 2.97 goals per match.",
+        "Added together, those clubs have 436 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 147.0 matches and 2.97 goals per match.",
         "Barcelona have the most goals for on that table, 62. Real Madrid have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -301,7 +301,7 @@
         },
         {
           "label": "La Liga goals",
-          "value": "434"
+          "value": "436"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 362 goals. Serie A 3.09 goals per match from 417 goals. La Liga 2.97 goals per match from 434 goals. Ligue 1 2.94 goals per match from 335 goals. Premier League 2.76 goals per match from 378 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.42 goals per match from 362 goals. Serie A 3.09 goals per match from 417 goals. La Liga 2.97 goals per match from 436 goals. Ligue 1 2.94 goals per match from 335 goals. Premier League 2.76 goals per match from 378 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -595,208 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-everton-fulham-401879212",
-      "title": "Everton vs Fulham pre-match comparison",
-      "firstPublished": "2026-12-05",
-      "generatedOn": "2026-12-06",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Everton vs Fulham"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 06 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "16:00 Europe/Nicosia"
-        },
-        {
-          "label": "Everton position",
-          "value": "13"
-        },
-        {
-          "label": "Everton points",
-          "value": "17"
-        },
-        {
-          "label": "Everton played",
-          "value": "13"
-        },
-        {
-          "label": "Everton goals for",
-          "value": "14"
-        },
-        {
-          "label": "Everton goals against",
-          "value": "17"
-        },
-        {
-          "label": "Fulham position",
-          "value": "16"
-        },
-        {
-          "label": "Fulham points",
-          "value": "12"
-        },
-        {
-          "label": "Fulham played",
-          "value": "13"
-        },
-        {
-          "label": "Fulham goals for",
-          "value": "13"
-        },
-        {
-          "label": "Fulham goals against",
-          "value": "16"
-        },
-        {
-          "label": "Stadium",
-          "value": "Hill Dickinson Stadium"
-        },
-        {
-          "label": "Everton form",
-          "value": "LDLWW"
-        },
-        {
-          "label": "Fulham form",
-          "value": "DLDDD"
-        }
-      ],
-      "paragraphs": [
-        "Everton against Fulham is on the Premier League scoreboard for Sun 06 Dec at 16:00 Europe/Nicosia, at Hill Dickinson Stadium.",
-        "Everton are 13th in the fetched table, with 17 points from 13 matches, 14 goals for and 17 against.",
-        "Fulham are 16th, with 12 points from 13 matches, 13 goals for and 16 against.",
-        "Fetched recent results for Everton, most recent first: LDLWW.",
-        "Fetched recent results for Fulham, most recent first: DLDDD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "everton",
-          "name": "Everton"
-        },
-        {
-          "slug": "fulham",
-          "name": "Fulham"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879212",
-          "leagueId": "epl",
-          "label": "Everton vs Fulham"
-        }
-      ]
-    },
-    {
-      "slug": "preview-newcastle-united-sunderland-401878748",
-      "title": "Newcastle United vs Sunderland pre-match comparison",
-      "firstPublished": "2026-12-05",
-      "generatedOn": "2026-12-06",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Newcastle United vs Sunderland"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 06 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "16:00 Europe/Nicosia"
-        },
-        {
-          "label": "Newcastle United position",
-          "value": "11"
-        },
-        {
-          "label": "Newcastle United points",
-          "value": "19"
-        },
-        {
-          "label": "Newcastle United played",
-          "value": "13"
-        },
-        {
-          "label": "Newcastle United goals for",
-          "value": "18"
-        },
-        {
-          "label": "Newcastle United goals against",
-          "value": "19"
-        },
-        {
-          "label": "Sunderland position",
-          "value": "19"
-        },
-        {
-          "label": "Sunderland points",
-          "value": "9"
-        },
-        {
-          "label": "Sunderland played",
-          "value": "13"
-        },
-        {
-          "label": "Sunderland goals for",
-          "value": "9"
-        },
-        {
-          "label": "Sunderland goals against",
-          "value": "21"
-        },
-        {
-          "label": "Stadium",
-          "value": "St. James' Park"
-        },
-        {
-          "label": "Newcastle United form",
-          "value": "WWDDL"
-        },
-        {
-          "label": "Sunderland form",
-          "value": "LLDDW"
-        }
-      ],
-      "paragraphs": [
-        "Newcastle United against Sunderland is on the Premier League scoreboard for Sun 06 Dec at 16:00 Europe/Nicosia, at St. James' Park.",
-        "Newcastle United are 11th in the fetched table, with 19 points from 13 matches, 18 goals for and 19 against.",
-        "Sunderland are 19th, with 9 points from 13 matches, 9 goals for and 21 against.",
-        "Fetched recent results for Newcastle United, most recent first: WWDDL.",
-        "Fetched recent results for Sunderland, most recent first: LLDDW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "newcastle-united",
-          "name": "Newcastle United"
-        },
-        {
-          "slug": "sunderland",
-          "name": "Sunderland"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878748",
-          "leagueId": "epl",
-          "label": "Newcastle United vs Sunderland"
-        }
-      ]
-    },
-    {
       "slug": "preview-tottenham-arsenal-401879209",
       "title": "Tottenham Hotspur vs Arsenal pre-match comparison",
       "firstPublished": "2026-12-05",
@@ -894,6 +692,208 @@
           "eventId": "401879209",
           "leagueId": "epl",
           "label": "Tottenham Hotspur vs Arsenal"
+        }
+      ]
+    },
+    {
+      "slug": "preview-athletic-club-real-madrid-401882785",
+      "title": "Athletic Club vs Real Madrid pre-match comparison",
+      "firstPublished": "2026-12-06",
+      "generatedOn": "2026-12-06",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Athletic Club vs Real Madrid"
+        },
+        {
+          "label": "Competition",
+          "value": "La Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 06 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:15 Europe/Nicosia"
+        },
+        {
+          "label": "Athletic Club position",
+          "value": "10"
+        },
+        {
+          "label": "Athletic Club points",
+          "value": "19"
+        },
+        {
+          "label": "Athletic Club played",
+          "value": "13"
+        },
+        {
+          "label": "Athletic Club goals for",
+          "value": "19"
+        },
+        {
+          "label": "Athletic Club goals against",
+          "value": "15"
+        },
+        {
+          "label": "Real Madrid position",
+          "value": "2"
+        },
+        {
+          "label": "Real Madrid points",
+          "value": "36"
+        },
+        {
+          "label": "Real Madrid played",
+          "value": "15"
+        },
+        {
+          "label": "Real Madrid goals for",
+          "value": "38"
+        },
+        {
+          "label": "Real Madrid goals against",
+          "value": "13"
+        },
+        {
+          "label": "Stadium",
+          "value": "San Mamés"
+        },
+        {
+          "label": "Athletic Club form",
+          "value": "WWLDW"
+        },
+        {
+          "label": "Real Madrid form",
+          "value": "WLWWWWWW"
+        }
+      ],
+      "paragraphs": [
+        "Athletic Club against Real Madrid is on the La Liga scoreboard for Sun 06 Dec at 17:15 Europe/Nicosia, at San Mamés.",
+        "Athletic Club are 10th in the fetched table, with 19 points from 13 matches, 19 goals for and 15 against.",
+        "Real Madrid are 2nd, with 36 points from 15 matches, 38 goals for and 13 against.",
+        "Fetched recent results for Athletic Club, most recent first: WWLDW.",
+        "Fetched recent results for Real Madrid, most recent first: WLWWWWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "athletic-club",
+          "name": "Athletic Club"
+        },
+        {
+          "slug": "real-madrid",
+          "name": "Real Madrid"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401882785",
+          "leagueId": "laliga",
+          "label": "Athletic Club vs Real Madrid"
+        }
+      ]
+    },
+    {
+      "slug": "preview-getafe-valencia-401882782",
+      "title": "Getafe vs Valencia pre-match comparison",
+      "firstPublished": "2026-12-06",
+      "generatedOn": "2026-12-06",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Getafe vs Valencia"
+        },
+        {
+          "label": "Competition",
+          "value": "La Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 06 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:30 Europe/Nicosia"
+        },
+        {
+          "label": "Getafe position",
+          "value": "17"
+        },
+        {
+          "label": "Getafe points",
+          "value": "13"
+        },
+        {
+          "label": "Getafe played",
+          "value": "14"
+        },
+        {
+          "label": "Getafe goals for",
+          "value": "8"
+        },
+        {
+          "label": "Getafe goals against",
+          "value": "21"
+        },
+        {
+          "label": "Valencia position",
+          "value": "16"
+        },
+        {
+          "label": "Valencia points",
+          "value": "13"
+        },
+        {
+          "label": "Valencia played",
+          "value": "14"
+        },
+        {
+          "label": "Valencia goals for",
+          "value": "10"
+        },
+        {
+          "label": "Valencia goals against",
+          "value": "21"
+        },
+        {
+          "label": "Stadium",
+          "value": "Estadio Coliseum"
+        },
+        {
+          "label": "Getafe form",
+          "value": "LDLLL"
+        },
+        {
+          "label": "Valencia form",
+          "value": "WDWWL"
+        }
+      ],
+      "paragraphs": [
+        "Getafe against Valencia is on the La Liga scoreboard for Sun 06 Dec at 19:30 Europe/Nicosia, at Estadio Coliseum.",
+        "Getafe are 17th in the fetched table, with 13 points from 14 matches, 8 goals for and 21 against.",
+        "Valencia are 16th, with 13 points from 14 matches, 10 goals for and 21 against.",
+        "Fetched recent results for Getafe, most recent first: LDLLL.",
+        "Fetched recent results for Valencia, most recent first: WDWWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "getafe",
+          "name": "Getafe"
+        },
+        {
+          "slug": "valencia",
+          "name": "Valencia"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401882782",
+          "leagueId": "laliga",
+          "label": "Getafe vs Valencia"
         }
       ]
     }
