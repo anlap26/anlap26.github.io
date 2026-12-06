@@ -3353,10 +3353,14 @@
       "awayPoints": 30,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls a draw. Sanfrecce Hiroshima: 32 points from 17 matches. 37 goals for and 17 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 2.06. Vissel Kobe: 30 points from 16 matches. 27 goals for and 17 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.97. Edge after a fixed +0.25 home adjustment is 0.34. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "1",
+        "code": "A"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T07:20:06.000Z",
+      "review": "What matched: the scoreline is 0–1, which is a away win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "jleague:401877511",
