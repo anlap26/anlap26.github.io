@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "438"
+          "value": "441"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "148.0"
+          "value": "149.0"
         },
         {
           "label": "Goals per match",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 438 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 148.0 matches and 2.96 goals per match.",
+        "Added together, those clubs have 441 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 149.0 matches and 2.96 goals per match.",
         "Barcelona have the most goals for on that table, 62. Atlético Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -309,7 +309,7 @@
         },
         {
           "label": "La Liga goals",
-          "value": "438"
+          "value": "441"
         },
         {
           "label": "Premier League goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.10 goals per match from 425 goals. Ligue 1 2.97 goals per match from 345 goals. La Liga 2.96 goals per match from 438 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.10 goals per match from 425 goals. Ligue 1 2.97 goals per match from 345 goals. La Liga 2.96 goals per match from 441 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -797,14 +797,14 @@
       ]
     },
     {
-      "slug": "preview-ac-milan-parma-401874995",
-      "title": "AC Milan vs Parma pre-match comparison",
+      "slug": "preview-venezia-sassuolo-401875011",
+      "title": "Venezia vs Sassuolo pre-match comparison",
       "firstPublished": "2026-12-06",
       "generatedOn": "2026-12-06",
       "facts": [
         {
           "label": "Match",
-          "value": "AC Milan vs Parma"
+          "value": "Venezia vs Sassuolo"
         },
         {
           "label": "Competition",
@@ -812,88 +812,88 @@
         },
         {
           "label": "Date",
-          "value": "Sun 06 Dec"
+          "value": "Mon 07 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "21:45 Europe/Nicosia"
+          "value": "19:30 Europe/Nicosia"
         },
         {
-          "label": "AC Milan position",
-          "value": "4"
+          "label": "Venezia position",
+          "value": "20"
         },
         {
-          "label": "AC Milan points",
-          "value": "30"
+          "label": "Venezia points",
+          "value": "7"
         },
         {
-          "label": "AC Milan played",
+          "label": "Venezia played",
           "value": "13"
         },
         {
-          "label": "AC Milan goals for",
-          "value": "29"
-        },
-        {
-          "label": "AC Milan goals against",
-          "value": "14"
-        },
-        {
-          "label": "Parma position",
-          "value": "19"
-        },
-        {
-          "label": "Parma points",
+          "label": "Venezia goals for",
           "value": "8"
         },
         {
-          "label": "Parma played",
-          "value": "13"
-        },
-        {
-          "label": "Parma goals for",
-          "value": "10"
-        },
-        {
-          "label": "Parma goals against",
+          "label": "Venezia goals against",
           "value": "25"
         },
         {
+          "label": "Sassuolo position",
+          "value": "17"
+        },
+        {
+          "label": "Sassuolo points",
+          "value": "9"
+        },
+        {
+          "label": "Sassuolo played",
+          "value": "13"
+        },
+        {
+          "label": "Sassuolo goals for",
+          "value": "16"
+        },
+        {
+          "label": "Sassuolo goals against",
+          "value": "31"
+        },
+        {
           "label": "Stadium",
-          "value": "San Siro"
+          "value": "Stadio Pier Luigi Penzo"
         },
         {
-          "label": "AC Milan form",
-          "value": "WWWWLWWD"
+          "label": "Venezia form",
+          "value": "DLWLL"
         },
         {
-          "label": "Parma form",
-          "value": "LLLWD"
+          "label": "Sassuolo form",
+          "value": "LDLLL"
         }
       ],
       "paragraphs": [
-        "AC Milan against Parma is on the Serie A scoreboard for Sun 06 Dec at 21:45 Europe/Nicosia, at San Siro.",
-        "AC Milan are 4th in the fetched table, with 30 points from 13 matches, 29 goals for and 14 against.",
-        "Parma are 19th, with 8 points from 13 matches, 10 goals for and 25 against.",
-        "Fetched recent results for AC Milan, most recent first: WWWWLWWD.",
-        "Fetched recent results for Parma, most recent first: LLLWD.",
+        "Venezia against Sassuolo is on the Serie A scoreboard for Mon 07 Dec at 19:30 Europe/Nicosia, at Stadio Pier Luigi Penzo.",
+        "Venezia are 20th in the fetched table, with 7 points from 13 matches, 8 goals for and 25 against.",
+        "Sassuolo are 17th, with 9 points from 13 matches, 16 goals for and 31 against.",
+        "Fetched recent results for Venezia, most recent first: DLWLL.",
+        "Fetched recent results for Sassuolo, most recent first: LDLLL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "ac-milan",
-          "name": "AC Milan"
+          "slug": "venezia",
+          "name": "Venezia"
         },
         {
-          "slug": "parma",
-          "name": "Parma"
+          "slug": "sassuolo",
+          "name": "Sassuolo"
         }
       ],
       "events": [
         {
-          "eventId": "401874995",
+          "eventId": "401875011",
           "leagueId": "seriea",
-          "label": "AC Milan vs Parma"
+          "label": "Venezia vs Sassuolo"
         }
       ]
     }

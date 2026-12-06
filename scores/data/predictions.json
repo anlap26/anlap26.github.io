@@ -4437,10 +4437,14 @@
       "awayPoints": 46,
       "awayPlayed": 34,
       "explanation": "Model form-table-v1 calls a home win for Charlotte FC. Charlotte FC: 54 points from 34 matches. 66 goals for and 51 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.65. FC Cincinnati: 46 points from 34 matches. 67 goals for and 75 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.32. Edge after a fixed +0.25 home adjustment is 0.59. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T20:00:08.504Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "laliga:401882782",
@@ -4465,10 +4469,14 @@
       "awayPoints": 13,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a draw. Getafe: 13 points from 14 matches. 8 goals for and 21 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.79. Valencia: 13 points from 14 matches. 10 goals for and 21 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.81. Edge after a fixed +0.25 home adjustment is 0.23. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "3",
+        "code": "A"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T20:00:08.504Z",
+      "review": "What matched: the scoreline is 0–3, which is a away win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "greek:401896714",
@@ -4493,10 +4501,14 @@
       "awayPoints": 1,
       "awayPlayed": 12,
       "explanation": "Model form-table-v1 calls a home win for PAOK. PAOK: 22 points from 12 matches. 25 goals for and 16 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.95. Volos NFC: 1 points from 12 matches. 7 goals for and 20 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength -0.08. Edge after a fixed +0.25 home adjustment is 2.28. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T20:00:08.504Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "primeira:401885381",
@@ -4521,10 +4533,14 @@
       "awayPoints": 10,
       "awayPlayed": 12,
       "explanation": "Model form-table-v1 calls an away win for Vitória de Guimaraes. Estoril: 2 points from 11 matches. 6 goals for and 23 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength -0.05. Vitória de Guimaraes: 10 points from 12 matches. 12 goals for and 13 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.82. Edge after a fixed +0.25 home adjustment is -0.62. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "0",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T20:00:08.504Z",
+      "review": "What matched: the scoreline is 0–0, which is a draw. Where it was wrong: the pre-match call was a away win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "serieb:401899510",
