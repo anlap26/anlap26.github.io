@@ -3833,10 +3833,14 @@
       "awayPoints": 9,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a home win for Newcastle United. Newcastle United: 19 points from 13 matches. 18 goals for and 19 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.45. Sunderland: 9 points from 13 matches. 9 goals for and 21 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.55. Edge after a fixed +0.25 home adjustment is 1.15. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "1",
+        "code": "A"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T16:56:19.941Z",
+      "review": "What matched: the scoreline is 0–1, which is a away win. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "seriea:401875029",
@@ -3861,10 +3865,14 @@
       "awayPoints": 18,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a home win for Lazio. Lazio: 35 points from 13 matches. 30 goals for and 10 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 2.92. Atalanta: 18 points from 13 matches. 23 goals for and 25 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.36. Edge after a fixed +0.25 home adjustment is 1.81. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "2",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T16:56:19.941Z",
+      "review": "What matched: the scoreline is 2–2, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "serieb:401899517",
@@ -3921,10 +3929,14 @@
       "awayPoints": 18,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a home win for US Avellino. US Avellino: 22 points from 14 matches. 22 goals for and 14 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.66. Sudtirol: 18 points from 14 matches. 15 goals for and 18 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.25. Edge after a fixed +0.25 home adjustment is 0.65. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-06T16:56:19.941Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "ligue1:401876377",
@@ -3949,10 +3961,14 @@
       "awayPoints": 20,
       "awayPlayed": 12,
       "explanation": "Model form-table-v1 calls an away win for Lyon. Troyes: 11 points from 12 matches. 11 goals for and 22 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.78. Lyon: 20 points from 12 matches. 17 goals for and 12 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.73. Edge after a fixed +0.25 home adjustment is -0.7. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "2",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T16:56:19.941Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 1–2, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "greek:401896718",
@@ -3977,10 +3993,14 @@
       "awayPoints": 15,
       "awayPlayed": 12,
       "explanation": "Model form-table-v1 calls an away win for Kifisia. Asteras Tripoli: 8 points from 12 matches. 9 goals for and 19 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.54. Kifisia: 15 points from 12 matches. 17 goals for and 21 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.2. Edge after a fixed +0.25 home adjustment is -0.41. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "4",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T16:56:19.941Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 1–4, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "bundesliga:401884711",
@@ -4005,10 +4025,14 @@
       "awayPoints": 24,
       "awayPlayed": 11,
       "explanation": "Model form-table-v1 calls an away win for Borussia Dortmund. Schalke 04: 7 points from 11 matches. 6 goals for and 19 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 0.46. Borussia Dortmund: 24 points from 11 matches. 18 goals for and 9 against. Recent form, most recent first: LWWDWDDW. Strength 2.18. Edge after a fixed +0.25 home adjustment is -1.47. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "1",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T16:56:19.941Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 0–1, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "laliga:401882785",
