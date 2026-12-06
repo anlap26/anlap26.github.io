@@ -3289,10 +3289,14 @@
       "awayPoints": 47,
       "awayPlayed": 34,
       "explanation": "Model form-table-v1 calls a home win for New England Revolution. New England Revolution: 58 points from 34 matches. 55 goals for and 47 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.74. Columbus Crew: 47 points from 34 matches. 59 goals for and 52 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 1.41. Edge after a fixed +0.25 home adjustment is 0.58. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-06T02:58:07.853Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "ligamx:401931985",
