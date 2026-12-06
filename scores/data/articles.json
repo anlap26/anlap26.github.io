@@ -595,107 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-atletico-madrid-real-betis-401882784",
-      "title": "Atlético Madrid vs Real Betis pre-match comparison",
-      "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-06",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Atlético Madrid vs Real Betis"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 06 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Atlético Madrid position",
-          "value": "3"
-        },
-        {
-          "label": "Atlético Madrid points",
-          "value": "34"
-        },
-        {
-          "label": "Atlético Madrid played",
-          "value": "15"
-        },
-        {
-          "label": "Atlético Madrid goals for",
-          "value": "30"
-        },
-        {
-          "label": "Atlético Madrid goals against",
-          "value": "14"
-        },
-        {
-          "label": "Real Betis position",
-          "value": "4"
-        },
-        {
-          "label": "Real Betis points",
-          "value": "27"
-        },
-        {
-          "label": "Real Betis played",
-          "value": "14"
-        },
-        {
-          "label": "Real Betis goals for",
-          "value": "21"
-        },
-        {
-          "label": "Real Betis goals against",
-          "value": "17"
-        },
-        {
-          "label": "Stadium",
-          "value": "Riyadh Air Metropolitano"
-        },
-        {
-          "label": "Atlético Madrid form",
-          "value": "LWWLWWWW"
-        },
-        {
-          "label": "Real Betis form",
-          "value": "WLWDW"
-        }
-      ],
-      "paragraphs": [
-        "Atlético Madrid against Real Betis is on the La Liga scoreboard for Sun 06 Dec at 22:00 Europe/Nicosia, at Riyadh Air Metropolitano.",
-        "Atlético Madrid are 3rd in the fetched table, with 34 points from 15 matches, 30 goals for and 14 against.",
-        "Real Betis are 4th, with 27 points from 14 matches, 21 goals for and 17 against.",
-        "Fetched recent results for Atlético Madrid, most recent first: LWWLWWWW.",
-        "Fetched recent results for Real Betis, most recent first: WLWDW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "atletico-madrid",
-          "name": "Atlético Madrid"
-        },
-        {
-          "slug": "real-betis",
-          "name": "Real Betis"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882784",
-          "leagueId": "laliga",
-          "label": "Atlético Madrid vs Real Betis"
-        }
-      ]
-    },
-    {
       "slug": "preview-sevilla-malaga-401882778",
       "title": "Sevilla vs Málaga pre-match comparison",
       "firstPublished": "2026-12-06",
@@ -894,6 +793,107 @@
           "eventId": "401875011",
           "leagueId": "seriea",
           "label": "Venezia vs Sassuolo"
+        }
+      ]
+    },
+    {
+      "slug": "preview-fiorentina-cagliari-401875107",
+      "title": "Fiorentina vs Cagliari pre-match comparison",
+      "firstPublished": "2026-12-06",
+      "generatedOn": "2026-12-06",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Fiorentina vs Cagliari"
+        },
+        {
+          "label": "Competition",
+          "value": "Serie A"
+        },
+        {
+          "label": "Date",
+          "value": "Mon 07 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:45 Europe/Nicosia"
+        },
+        {
+          "label": "Fiorentina position",
+          "value": "16"
+        },
+        {
+          "label": "Fiorentina points",
+          "value": "9"
+        },
+        {
+          "label": "Fiorentina played",
+          "value": "13"
+        },
+        {
+          "label": "Fiorentina goals for",
+          "value": "17"
+        },
+        {
+          "label": "Fiorentina goals against",
+          "value": "29"
+        },
+        {
+          "label": "Cagliari position",
+          "value": "12"
+        },
+        {
+          "label": "Cagliari points",
+          "value": "16"
+        },
+        {
+          "label": "Cagliari played",
+          "value": "13"
+        },
+        {
+          "label": "Cagliari goals for",
+          "value": "10"
+        },
+        {
+          "label": "Cagliari goals against",
+          "value": "18"
+        },
+        {
+          "label": "Stadium",
+          "value": "Stadio Artemio Franchi"
+        },
+        {
+          "label": "Fiorentina form",
+          "value": "LLDWD"
+        },
+        {
+          "label": "Cagliari form",
+          "value": "LLWLL"
+        }
+      ],
+      "paragraphs": [
+        "Fiorentina against Cagliari is on the Serie A scoreboard for Mon 07 Dec at 21:45 Europe/Nicosia, at Stadio Artemio Franchi.",
+        "Fiorentina are 16th in the fetched table, with 9 points from 13 matches, 17 goals for and 29 against.",
+        "Cagliari are 12th, with 16 points from 13 matches, 10 goals for and 18 against.",
+        "Fetched recent results for Fiorentina, most recent first: LLDWD.",
+        "Fetched recent results for Cagliari, most recent first: LLWLL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "fiorentina",
+          "name": "Fiorentina"
+        },
+        {
+          "slug": "cagliari",
+          "name": "Cagliari"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401875107",
+          "leagueId": "seriea",
+          "label": "Fiorentina vs Cagliari"
         }
       ]
     }
