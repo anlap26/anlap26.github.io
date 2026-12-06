@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-06",
+  "generatedOn": "2026-12-07",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "League",
@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "441"
+          "value": "452"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "149.0"
+          "value": "150.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.96"
+          "value": "3.01"
         },
         {
           "label": "Most goals for",
@@ -77,13 +77,13 @@
         },
         {
           "label": "Fewest goals against",
-          "value": "Atlético Madrid 14"
+          "value": "Real Madrid 14"
         }
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 441 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 149.0 matches and 2.96 goals per match.",
-        "Barcelona have the most goals for on that table, 62. Atlético Madrid have the fewest goals against, 14.",
+        "Added together, those clubs have 452 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 150.0 matches and 3.01 goals per match.",
+        "Barcelona have the most goals for on that table, 62. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -297,11 +297,11 @@
         },
         {
           "label": "La Liga goals per match",
-          "value": "2.96"
+          "value": "3.01"
         },
         {
           "label": "La Liga goals",
-          "value": "441"
+          "value": "452"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.76 goals per match.",
-        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 426 goals. La Liga 2.96 goals per match from 441 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League 3.76 goals per match from 338 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 426 goals. La Liga 3.01 goals per match from 452 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "Championship first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -468,6 +468,10 @@
           "value": "4 draws"
         },
         {
+          "label": "Atlético Madrid",
+          "value": "2 defeats"
+        },
+        {
           "label": "Chelsea",
           "value": "2 wins"
         },
@@ -478,10 +482,6 @@
         {
           "label": "Tottenham Hotspur",
           "value": "2 draws"
-        },
-        {
-          "label": "Atlético Madrid",
-          "value": "1 defeats"
         },
         {
           "label": "Bayern Munich",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 10 wins.",
-        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 5 wins. Apoel Nicosia: 4 defeats. Arsenal: 4 draws. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. Atlético Madrid: 1 defeats. Bayern Munich: 1 wins. Borussia Dortmund: 1 wins. Internazionale: 1 draws. Juventus: 1 wins. Liverpool: 1 defeats. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws.",
+        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 5 wins. Apoel Nicosia: 4 defeats. Arsenal: 4 draws. Atlético Madrid: 2 defeats. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. Bayern Munich: 1 wins. Borussia Dortmund: 1 wins. Internazionale: 1 draws. Juventus: 1 wins. Liverpool: 1 defeats. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -544,6 +544,10 @@
           "name": "Arsenal"
         },
         {
+          "slug": "atletico-madrid",
+          "name": "Atlético Madrid"
+        },
+        {
           "slug": "chelsea",
           "name": "Chelsea"
         },
@@ -554,10 +558,6 @@
         {
           "slug": "tottenham",
           "name": "Tottenham Hotspur"
-        },
-        {
-          "slug": "atletico-madrid",
-          "name": "Atlético Madrid"
         },
         {
           "slug": "bayern-munich",
@@ -598,7 +598,7 @@
       "slug": "preview-sevilla-malaga-401882778",
       "title": "Sevilla vs Málaga pre-match comparison",
       "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "Match",
@@ -699,7 +699,7 @@
       "slug": "preview-venezia-sassuolo-401875011",
       "title": "Venezia vs Sassuolo pre-match comparison",
       "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "Match",
@@ -800,7 +800,7 @@
       "slug": "preview-fiorentina-cagliari-401875107",
       "title": "Fiorentina vs Cagliari pre-match comparison",
       "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-06",
+      "generatedOn": "2026-12-07",
       "facts": [
         {
           "label": "Match",
