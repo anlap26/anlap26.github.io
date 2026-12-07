@@ -4757,10 +4757,14 @@
       "awayPoints": 23,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls a home win for River Plate. River Plate: 26 points from 16 matches. 21 goals for and 14 against. Recent form, most recent first: WWDWL. Strength 1.84. Independiente: 23 points from 16 matches. 15 goals for and 16 against. Recent form, most recent first: WWWDL. Strength 1.65. Edge after a fixed +0.25 home adjustment is 0.44. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "6",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-07T01:23:36.646Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 6–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "mls:401937447",
