@@ -696,107 +696,6 @@
       ]
     },
     {
-      "slug": "preview-venezia-sassuolo-401875011",
-      "title": "Venezia vs Sassuolo pre-match comparison",
-      "firstPublished": "2026-12-06",
-      "generatedOn": "2026-12-07",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Venezia vs Sassuolo"
-        },
-        {
-          "label": "Competition",
-          "value": "Serie A"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 07 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:30 Europe/Nicosia"
-        },
-        {
-          "label": "Venezia position",
-          "value": "20"
-        },
-        {
-          "label": "Venezia points",
-          "value": "7"
-        },
-        {
-          "label": "Venezia played",
-          "value": "13"
-        },
-        {
-          "label": "Venezia goals for",
-          "value": "8"
-        },
-        {
-          "label": "Venezia goals against",
-          "value": "25"
-        },
-        {
-          "label": "Sassuolo position",
-          "value": "17"
-        },
-        {
-          "label": "Sassuolo points",
-          "value": "9"
-        },
-        {
-          "label": "Sassuolo played",
-          "value": "13"
-        },
-        {
-          "label": "Sassuolo goals for",
-          "value": "16"
-        },
-        {
-          "label": "Sassuolo goals against",
-          "value": "31"
-        },
-        {
-          "label": "Stadium",
-          "value": "Stadio Pier Luigi Penzo"
-        },
-        {
-          "label": "Venezia form",
-          "value": "DLWLL"
-        },
-        {
-          "label": "Sassuolo form",
-          "value": "LDLLL"
-        }
-      ],
-      "paragraphs": [
-        "Venezia against Sassuolo is on the Serie A scoreboard for Mon 07 Dec at 19:30 Europe/Nicosia, at Stadio Pier Luigi Penzo.",
-        "Venezia are 20th in the fetched table, with 7 points from 13 matches, 8 goals for and 25 against.",
-        "Sassuolo are 17th, with 9 points from 13 matches, 16 goals for and 31 against.",
-        "Fetched recent results for Venezia, most recent first: DLWLL.",
-        "Fetched recent results for Sassuolo, most recent first: LDLLL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "venezia",
-          "name": "Venezia"
-        },
-        {
-          "slug": "sassuolo",
-          "name": "Sassuolo"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401875011",
-          "leagueId": "seriea",
-          "label": "Venezia vs Sassuolo"
-        }
-      ]
-    },
-    {
       "slug": "preview-fiorentina-cagliari-401875107",
       "title": "Fiorentina vs Cagliari pre-match comparison",
       "firstPublished": "2026-12-06",
@@ -894,6 +793,107 @@
           "eventId": "401875107",
           "leagueId": "seriea",
           "label": "Fiorentina vs Cagliari"
+        }
+      ]
+    },
+    {
+      "slug": "preview-viking-fk-feyenoord-rotterdam-401915290",
+      "title": "Viking FK vs Feyenoord Rotterdam pre-match comparison",
+      "firstPublished": "2026-12-07",
+      "generatedOn": "2026-12-07",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Viking FK vs Feyenoord Rotterdam"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Champions League"
+        },
+        {
+          "label": "Date",
+          "value": "Tue 08 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:45 Europe/Nicosia"
+        },
+        {
+          "label": "Viking FK position",
+          "value": "27"
+        },
+        {
+          "label": "Viking FK points",
+          "value": "4"
+        },
+        {
+          "label": "Viking FK played",
+          "value": "5"
+        },
+        {
+          "label": "Viking FK goals for",
+          "value": "9"
+        },
+        {
+          "label": "Viking FK goals against",
+          "value": "12"
+        },
+        {
+          "label": "Feyenoord Rotterdam position",
+          "value": "32"
+        },
+        {
+          "label": "Feyenoord Rotterdam points",
+          "value": "3"
+        },
+        {
+          "label": "Feyenoord Rotterdam played",
+          "value": "5"
+        },
+        {
+          "label": "Feyenoord Rotterdam goals for",
+          "value": "4"
+        },
+        {
+          "label": "Feyenoord Rotterdam goals against",
+          "value": "12"
+        },
+        {
+          "label": "Stadium",
+          "value": "Viking Stadion"
+        },
+        {
+          "label": "Viking FK form",
+          "value": "WWLLW"
+        },
+        {
+          "label": "Feyenoord Rotterdam form",
+          "value": "LDLLL"
+        }
+      ],
+      "paragraphs": [
+        "Viking FK against Feyenoord Rotterdam is on the UEFA Champions League scoreboard for Tue 08 Dec at 19:45 Europe/Nicosia, at Viking Stadion.",
+        "Viking FK are 27th in the fetched table, with 4 points from 5 matches, 9 goals for and 12 against.",
+        "Feyenoord Rotterdam are 32nd, with 3 points from 5 matches, 4 goals for and 12 against.",
+        "Fetched recent results for Viking FK, most recent first: WWLLW.",
+        "Fetched recent results for Feyenoord Rotterdam, most recent first: LDLLL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "viking-fk",
+          "name": "Viking FK"
+        },
+        {
+          "slug": "feyenoord-rotterdam",
+          "name": "Feyenoord Rotterdam"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915290",
+          "leagueId": "ucl",
+          "label": "Viking FK vs Feyenoord Rotterdam"
         }
       ]
     }
