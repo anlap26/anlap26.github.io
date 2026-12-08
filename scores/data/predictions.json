@@ -5109,10 +5109,14 @@
       "awayPoints": 17,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls a home win for Benevento. Benevento: 19 points from 15 matches. 22 goals for and 19 against. Recent form, most recent first: LLWLD. Strength 1.11. Padova: 17 points from 15 matches. 15 goals for and 20 against. Recent form, most recent first: DLLDD. Strength 0.87. Edge after a fixed +0.25 home adjustment is 0.49. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-08T14:27:26.231Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899506",
