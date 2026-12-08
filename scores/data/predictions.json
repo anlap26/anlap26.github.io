@@ -5301,10 +5301,14 @@
       "awayPoints": 33,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls an away win for Modena. Sampdoria: 17 points from 15 matches. 17 goals for and 24 against. Recent form, most recent first: LLWWW. Strength 1.33. Modena: 33 points from 15 matches. 29 goals for and 11 against. Recent form, most recent first: WWDWW. Strength 2.54. Edge after a fixed +0.25 home adjustment is -0.96. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-08T21:00:00.305Z",
+      "review": "What matched: the scoreline is 1–0, which is a home win. Where it was wrong: the pre-match call was a away win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "elc:401880111",
