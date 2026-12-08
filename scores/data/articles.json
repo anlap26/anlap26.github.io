@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-08",
+  "generatedOn": "2026-12-09",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "League",
@@ -237,19 +237,19 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "349"
+          "value": "367"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "92.0"
+          "value": "98.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.79"
+          "value": "3.74"
         },
         {
           "label": "Most goals for",
-          "value": "Paris Saint-Germain 22"
+          "value": "Paris Saint-Germain 23"
         },
         {
           "label": "Fewest goals against",
@@ -258,8 +258,8 @@
       ],
       "paragraphs": [
         "This piece uses the UEFA Champions League table from the latest Harbourline fetch. 36 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 349 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 92.0 matches and 3.79 goals per match.",
-        "Paris Saint-Germain have the most goals for on that table, 22. Arsenal have the fewest goals against, 4.",
+        "Added together, those clubs have 367 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 98.0 matches and 3.74 goals per match.",
+        "Paris Saint-Germain have the most goals for on that table, 23. Arsenal have the fewest goals against, 4.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -269,15 +269,15 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
-          "value": "3.79"
+          "value": "3.74"
         },
         {
           "label": "UEFA Champions League goals",
-          "value": "349"
+          "value": "367"
         },
         {
           "label": "Bundesliga goals per match",
@@ -322,8 +322,8 @@
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
-        "UEFA Champions League is the highest of this set, at 3.79 goals per match.",
-        "UEFA Champions League 3.79 goals per match from 349 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 433 goals. La Liga 3.04 goals per match from 459 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League is the highest of this set, at 3.74 goals per match.",
+        "UEFA Champions League 3.74 goals per match from 367 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 433 goals. La Liga 3.04 goals per match from 459 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,18 +333,18 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
-          "label": "Championship first",
-          "value": "Wolverhampton Wanderers 38"
+          "label": "UEFA Champions League first",
+          "value": "Barcelona 15"
         },
         {
-          "label": "Championship second",
-          "value": "West Bromwich Albion 38"
+          "label": "UEFA Champions League second",
+          "value": "Real Madrid 15"
         },
         {
-          "label": "Championship gap",
+          "label": "UEFA Champions League gap",
           "value": "0"
         },
         {
@@ -408,6 +408,18 @@
           "value": "1"
         },
         {
+          "label": "Championship first",
+          "value": "Wolverhampton Wanderers 41"
+        },
+        {
+          "label": "Championship second",
+          "value": "Middlesbrough 39"
+        },
+        {
+          "label": "Championship gap",
+          "value": "2"
+        },
+        {
           "label": "Premiership first",
           "value": "Rangers 42"
         },
@@ -418,24 +430,12 @@
         {
           "label": "Premiership gap",
           "value": "2"
-        },
-        {
-          "label": "UEFA Champions League first",
-          "value": "Real Madrid 15"
-        },
-        {
-          "label": "UEFA Champions League second",
-          "value": "Paris Saint-Germain 13"
-        },
-        {
-          "label": "UEFA Champions League gap",
-          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 0 points, in the Championship: Wolverhampton Wanderers on 38, West Bromwich Albion on 38.",
-        "Championship: Wolverhampton Wanderers 38, West Bromwich Albion 38, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Serie B: Palermo 34, Modena 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Premiership: Rangers 42, Celtic 40, gap 2. UEFA Champions League: Real Madrid 15, Paris Saint-Germain 13, gap 2.",
+        "The smallest gap in this fetch is 0 points, in the UEFA Champions League: Barcelona on 15, Real Madrid on 15.",
+        "UEFA Champions League: Barcelona 15, Real Madrid 15, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Serie B: Palermo 34, Modena 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -598,7 +598,7 @@
       "slug": "preview-rayo-vallecano-athletic-club-401882849",
       "title": "Rayo Vallecano vs Athletic Club pre-match comparison",
       "firstPublished": "2026-12-08",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "Match",
@@ -699,7 +699,7 @@
       "slug": "preview-real-betis-como-401915283",
       "title": "Real Betis vs Como pre-match comparison",
       "firstPublished": "2026-12-08",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "Match",
@@ -739,7 +739,7 @@
         },
         {
           "label": "Como position",
-          "value": "3"
+          "value": "4"
         },
         {
           "label": "Como points",
@@ -773,7 +773,7 @@
       "paragraphs": [
         "Real Betis against Como is on the UEFA Champions League scoreboard for Wed 09 Dec at 19:45 Europe/Nicosia, at Estadio La Cartuja.",
         "Real Betis are 6th in the fetched table, with 12 points from 5 matches, 10 goals for and 6 against.",
-        "Como are 3rd, with 12 points from 5 matches, 20 goals for and 6 against.",
+        "Como are 4th, with 12 points from 5 matches, 20 goals for and 6 against.",
         "Fetched recent results for Real Betis, most recent first: WWLWD.",
         "Fetched recent results for Como, most recent first: LLWWW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
@@ -800,7 +800,7 @@
       "slug": "preview-slovan-bratislava-shakhtar-donetsk-401915282",
       "title": "Slovan Bratislava vs Shakhtar Donetsk pre-match comparison",
       "firstPublished": "2026-12-08",
-      "generatedOn": "2026-12-08",
+      "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "Match",
@@ -840,7 +840,7 @@
         },
         {
           "label": "Shakhtar Donetsk position",
-          "value": "27"
+          "value": "28"
         },
         {
           "label": "Shakhtar Donetsk points",
@@ -874,7 +874,7 @@
       "paragraphs": [
         "Slovan Bratislava against Shakhtar Donetsk is on the UEFA Champions League scoreboard for Wed 09 Dec at 19:45 Europe/Nicosia, at Národny Futbalovy Stadión.",
         "Slovan Bratislava are 36th in the fetched table, with 0 points from 5 matches, 1 goals for and 19 against.",
-        "Shakhtar Donetsk are 27th, with 4 points from 5 matches, 4 goals for and 5 against.",
+        "Shakhtar Donetsk are 28th, with 4 points from 5 matches, 4 goals for and 5 against.",
         "Fetched recent results for Slovan Bratislava, most recent first: LLLLL.",
         "Fetched recent results for Shakhtar Donetsk, most recent first: LLLWW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
