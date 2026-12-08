@@ -5237,10 +5237,14 @@
       "awayPoints": 3,
       "awayPlayed": 5,
       "explanation": "Model form-table-v1 calls a home win for Viking FK. Viking FK: 4 points from 5 matches. 9 goals for and 12 against. Recent form, most recent first: WWLLW. Strength 1.11. Feyenoord Rotterdam: 3 points from 5 matches. 4 goals for and 12 against. Recent form, most recent first: LDLLL. Strength 0.2. Edge after a fixed +0.25 home adjustment is 1.16. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "2",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-08T19:45:18.364Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–2, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "ucl:401915372",
@@ -5265,10 +5269,14 @@
       "awayPoints": 3,
       "awayPlayed": 5,
       "explanation": "Model form-table-v1 calls a home win for Villarreal. Villarreal: 6 points from 5 matches. 9 goals for and 14 against. Recent form, most recent first: WWWWL. Strength 1.53. Sabah FK: 3 points from 5 matches. 5 goals for and 14 against. Recent form, most recent first: LLLWL. Strength 0.33. Edge after a fixed +0.25 home adjustment is 1.45. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "4",
+        "away": "2",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-08T19:45:18.364Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 4–2, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899500",
