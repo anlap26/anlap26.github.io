@@ -780,12 +780,6 @@
       "path": "/scores/football/matches/vfb-stuttgart-vs-lille-401915365/"
     },
     {
-      "eventId": "401933801",
-      "leagueId": "facup",
-      "label": "Guiseley vs Notts County",
-      "path": "/scores/football/matches/guiseley-vs-notts-county-401933801/"
-    },
-    {
       "eventId": "401875011",
       "leagueId": "seriea",
       "label": "Venezia vs Sassuolo",
@@ -808,6 +802,12 @@
       "leagueId": "laliga",
       "label": "Rayo Vallecano vs Athletic Club",
       "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
+    },
+    {
+      "eventId": "401933801",
+      "leagueId": "facup",
+      "label": "Guiseley vs Notts County",
+      "path": "/scores/football/matches/guiseley-vs-notts-county-401933801/"
     },
     {
       "eventId": "401899507",
@@ -882,28 +882,22 @@
       "path": "/scores/football/matches/kasimpasa-vs-goztepe-401888235/"
     },
     {
+      "eventId": "401878317",
+      "leagueId": "scottish",
+      "label": "Hibernian vs Rangers",
+      "path": "/scores/football/matches/hibernian-vs-rangers-401878317/"
+    },
+    {
       "eventId": "401937447",
       "leagueId": "mls",
       "label": "Vancouver Whitecaps vs San Jose Earthquakes",
       "path": "/scores/football/matches/vancouver-whitecaps-vs-san-jose-earthquakes-401937447/"
     },
     {
-      "eventId": "401931987",
-      "leagueId": "ligamx",
-      "label": "Guadalajara vs Monterrey",
-      "path": "/scores/football/matches/guadalajara-vs-monterrey-401931987/"
-    },
-    {
       "eventId": "401896715",
       "leagueId": "greek",
       "label": "Panetolikos vs Atromitos",
       "path": "/scores/football/matches/panetolikos-vs-atromitos-401896715/"
-    },
-    {
-      "eventId": "401878317",
-      "leagueId": "scottish",
-      "label": "Hibernian vs Rangers",
-      "path": "/scores/football/matches/hibernian-vs-rangers-401878317/"
     },
     {
       "eventId": "401937453",
@@ -916,6 +910,12 @@
       "leagueId": "argentina",
       "label": "Rosario Central vs Boca Juniors",
       "path": "/scores/football/matches/rosario-central-vs-boca-juniors-401937487/"
+    },
+    {
+      "eventId": "401931987",
+      "leagueId": "ligamx",
+      "label": "Guadalajara vs Monterrey",
+      "path": "/scores/football/matches/guadalajara-vs-monterrey-401931987/"
     }
   ],
   "leagues": [
