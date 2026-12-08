@@ -5141,10 +5141,14 @@
       "awayPoints": 23,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls a home win for Carrarese. Carrarese: 22 points from 15 matches. 16 goals for and 15 against. Recent form, most recent first: WWWWL. Strength 1.85. Pisa: 23 points from 15 matches. 24 goals for and 19 against. Recent form, most recent first: WLDWD. Strength 1.61. Edge after a fixed +0.25 home adjustment is 0.49. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-08T16:43:33.966Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899502",
@@ -5169,10 +5173,14 @@
       "awayPoints": 26,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls an away win for Mantova. Vicenza: 12 points from 15 matches. 18 goals for and 29 against. Recent form, most recent first: DDLDL. Strength 0.61. Mantova: 26 points from 15 matches. 23 goals for and 17 against. Recent form, most recent first: DWWLD. Strength 1.74. Edge after a fixed +0.25 home adjustment is -0.88. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "4",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-08T16:43:33.966Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 1–4, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899508",
