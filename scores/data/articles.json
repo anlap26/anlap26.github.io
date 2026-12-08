@@ -696,14 +696,14 @@
       ]
     },
     {
-      "slug": "preview-viking-fk-feyenoord-rotterdam-401915290",
-      "title": "Viking FK vs Feyenoord Rotterdam pre-match comparison",
-      "firstPublished": "2026-12-07",
+      "slug": "preview-aek-athens-galatasaray-401915289",
+      "title": "AEK Athens vs Galatasaray pre-match comparison",
+      "firstPublished": "2026-12-08",
       "generatedOn": "2026-12-08",
       "facts": [
         {
           "label": "Match",
-          "value": "Viking FK vs Feyenoord Rotterdam"
+          "value": "AEK Athens vs Galatasaray"
         },
         {
           "label": "Competition",
@@ -715,96 +715,96 @@
         },
         {
           "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Viking FK position",
-          "value": "27"
+          "label": "AEK Athens position",
+          "value": "31"
         },
         {
-          "label": "Viking FK points",
-          "value": "4"
-        },
-        {
-          "label": "Viking FK played",
-          "value": "5"
-        },
-        {
-          "label": "Viking FK goals for",
-          "value": "9"
-        },
-        {
-          "label": "Viking FK goals against",
-          "value": "12"
-        },
-        {
-          "label": "Feyenoord Rotterdam position",
-          "value": "32"
-        },
-        {
-          "label": "Feyenoord Rotterdam points",
+          "label": "AEK Athens points",
           "value": "3"
         },
         {
-          "label": "Feyenoord Rotterdam played",
+          "label": "AEK Athens played",
           "value": "5"
         },
         {
-          "label": "Feyenoord Rotterdam goals for",
-          "value": "4"
+          "label": "AEK Athens goals for",
+          "value": "5"
         },
         {
-          "label": "Feyenoord Rotterdam goals against",
+          "label": "AEK Athens goals against",
           "value": "12"
         },
         {
+          "label": "Galatasaray position",
+          "value": "14"
+        },
+        {
+          "label": "Galatasaray points",
+          "value": "9"
+        },
+        {
+          "label": "Galatasaray played",
+          "value": "5"
+        },
+        {
+          "label": "Galatasaray goals for",
+          "value": "9"
+        },
+        {
+          "label": "Galatasaray goals against",
+          "value": "9"
+        },
+        {
           "label": "Stadium",
-          "value": "Viking Stadion"
+          "value": "OPAP Arena"
         },
         {
-          "label": "Viking FK form",
-          "value": "WWLLW"
+          "label": "AEK Athens form",
+          "value": "WLWWL"
         },
         {
-          "label": "Feyenoord Rotterdam form",
-          "value": "LDLLL"
+          "label": "Galatasaray form",
+          "value": "WDWWW"
         }
       ],
       "paragraphs": [
-        "Viking FK against Feyenoord Rotterdam is on the UEFA Champions League scoreboard for Tue 08 Dec at 19:45 Europe/Nicosia, at Viking Stadion.",
-        "Viking FK are 27th in the fetched table, with 4 points from 5 matches, 9 goals for and 12 against.",
-        "Feyenoord Rotterdam are 32nd, with 3 points from 5 matches, 4 goals for and 12 against.",
-        "Fetched recent results for Viking FK, most recent first: WWLLW.",
-        "Fetched recent results for Feyenoord Rotterdam, most recent first: LDLLL.",
+        "AEK Athens against Galatasaray is on the UEFA Champions League scoreboard for Tue 08 Dec at 22:00 Europe/Nicosia, at OPAP Arena.",
+        "AEK Athens are 31st in the fetched table, with 3 points from 5 matches, 5 goals for and 12 against.",
+        "Galatasaray are 14th, with 9 points from 5 matches, 9 goals for and 9 against.",
+        "Fetched recent results for AEK Athens, most recent first: WLWWL.",
+        "Fetched recent results for Galatasaray, most recent first: WDWWW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "viking-fk",
-          "name": "Viking FK"
+          "slug": "aek-athens",
+          "name": "AEK Athens"
         },
         {
-          "slug": "feyenoord-rotterdam",
-          "name": "Feyenoord Rotterdam"
+          "slug": "galatasaray",
+          "name": "Galatasaray"
         }
       ],
       "events": [
         {
-          "eventId": "401915290",
+          "eventId": "401915289",
           "leagueId": "ucl",
-          "label": "Viking FK vs Feyenoord Rotterdam"
+          "label": "AEK Athens vs Galatasaray"
         }
       ]
     },
     {
-      "slug": "preview-villarreal-sabah-fk-401915372",
-      "title": "Villarreal vs Sabah FK pre-match comparison",
-      "firstPublished": "2026-12-07",
+      "slug": "preview-as-roma-sporting-cp-401915288",
+      "title": "AS Roma vs Sporting CP pre-match comparison",
+      "firstPublished": "2026-12-08",
       "generatedOn": "2026-12-08",
       "facts": [
         {
           "label": "Match",
-          "value": "Villarreal vs Sabah FK"
+          "value": "AS Roma vs Sporting CP"
         },
         {
           "label": "Competition",
@@ -816,84 +816,84 @@
         },
         {
           "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Villarreal position",
-          "value": "24"
+          "label": "AS Roma position",
+          "value": "25"
         },
         {
-          "label": "Villarreal points",
-          "value": "6"
-        },
-        {
-          "label": "Villarreal played",
+          "label": "AS Roma points",
           "value": "5"
         },
         {
-          "label": "Villarreal goals for",
+          "label": "AS Roma played",
+          "value": "5"
+        },
+        {
+          "label": "AS Roma goals for",
+          "value": "12"
+        },
+        {
+          "label": "AS Roma goals against",
+          "value": "10"
+        },
+        {
+          "label": "Sporting CP position",
           "value": "9"
         },
         {
-          "label": "Villarreal goals against",
-          "value": "14"
+          "label": "Sporting CP points",
+          "value": "10"
         },
         {
-          "label": "Sabah FK position",
-          "value": "33"
-        },
-        {
-          "label": "Sabah FK points",
-          "value": "3"
-        },
-        {
-          "label": "Sabah FK played",
+          "label": "Sporting CP played",
           "value": "5"
         },
         {
-          "label": "Sabah FK goals for",
-          "value": "5"
+          "label": "Sporting CP goals for",
+          "value": "10"
         },
         {
-          "label": "Sabah FK goals against",
-          "value": "14"
+          "label": "Sporting CP goals against",
+          "value": "6"
         },
         {
           "label": "Stadium",
-          "value": "Estadio de la Cerámica"
+          "value": "Olimpico"
         },
         {
-          "label": "Villarreal form",
-          "value": "WWWWL"
+          "label": "AS Roma form",
+          "value": "LWDWW"
         },
         {
-          "label": "Sabah FK form",
-          "value": "LLLWL"
+          "label": "Sporting CP form",
+          "value": "WLDWW"
         }
       ],
       "paragraphs": [
-        "Villarreal against Sabah FK is on the UEFA Champions League scoreboard for Tue 08 Dec at 19:45 Europe/Nicosia, at Estadio de la Cerámica.",
-        "Villarreal are 24th in the fetched table, with 6 points from 5 matches, 9 goals for and 14 against.",
-        "Sabah FK are 33rd, with 3 points from 5 matches, 5 goals for and 14 against.",
-        "Fetched recent results for Villarreal, most recent first: WWWWL.",
-        "Fetched recent results for Sabah FK, most recent first: LLLWL.",
+        "AS Roma against Sporting CP is on the UEFA Champions League scoreboard for Tue 08 Dec at 22:00 Europe/Nicosia, at Olimpico.",
+        "AS Roma are 25th in the fetched table, with 5 points from 5 matches, 12 goals for and 10 against.",
+        "Sporting CP are 9th, with 10 points from 5 matches, 10 goals for and 6 against.",
+        "Fetched recent results for AS Roma, most recent first: LWDWW.",
+        "Fetched recent results for Sporting CP, most recent first: WLDWW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "villarreal",
-          "name": "Villarreal"
+          "slug": "as-roma",
+          "name": "AS Roma"
         },
         {
-          "slug": "sabah-fk",
-          "name": "Sabah FK"
+          "slug": "sporting-cp",
+          "name": "Sporting CP"
         }
       ],
       "events": [
         {
-          "eventId": "401915372",
+          "eventId": "401915288",
           "leagueId": "ucl",
-          "label": "Villarreal vs Sabah FK"
+          "label": "AS Roma vs Sporting CP"
         }
       ]
     }

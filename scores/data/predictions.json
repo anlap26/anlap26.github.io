@@ -5205,10 +5205,14 @@
       "awayPoints": 15,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls a home win for Ascoli. Ascoli: 25 points from 15 matches. 24 goals for and 16 against. Recent form, most recent first: DWLDD. Strength 1.56. Juve Stabia: 15 points from 15 matches. 16 goals for and 20 against. Recent form, most recent first: WLLLW. Strength 1.04. Edge after a fixed +0.25 home adjustment is 0.77. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "3",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-08T18:31:47.114Z",
+      "review": "What matched: the scoreline is 3–3, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "ucl:401915290",
