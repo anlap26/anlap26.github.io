@@ -870,22 +870,22 @@
       "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
     },
     {
-      "eventId": "401896715",
-      "leagueId": "greek",
-      "label": "Panetolikos vs Atromitos",
-      "path": "/scores/football/matches/panetolikos-vs-atromitos-401896715/"
-    },
-    {
       "eventId": "401885384",
       "leagueId": "primeira",
       "label": "Alverca vs Moreirense",
       "path": "/scores/football/matches/alverca-vs-moreirense-401885384/"
     },
     {
-      "eventId": "401937447",
-      "leagueId": "mls",
-      "label": "Vancouver Whitecaps vs San Jose Earthquakes",
-      "path": "/scores/football/matches/vancouver-whitecaps-vs-san-jose-earthquakes-401937447/"
+      "eventId": "401888235",
+      "leagueId": "superlig",
+      "label": "Kasimpasa vs Goztepe",
+      "path": "/scores/football/matches/kasimpasa-vs-goztepe-401888235/"
+    },
+    {
+      "eventId": "401896715",
+      "leagueId": "greek",
+      "label": "Panetolikos vs Atromitos",
+      "path": "/scores/football/matches/panetolikos-vs-atromitos-401896715/"
     },
     {
       "eventId": "401878317",
@@ -894,10 +894,10 @@
       "path": "/scores/football/matches/hibernian-vs-rangers-401878317/"
     },
     {
-      "eventId": "401888235",
-      "leagueId": "superlig",
-      "label": "Kasimpasa vs Goztepe",
-      "path": "/scores/football/matches/kasimpasa-vs-goztepe-401888235/"
+      "eventId": "401937447",
+      "leagueId": "mls",
+      "label": "Vancouver Whitecaps vs San Jose Earthquakes",
+      "path": "/scores/football/matches/vancouver-whitecaps-vs-san-jose-earthquakes-401937447/"
     },
     {
       "eventId": "401931987",
