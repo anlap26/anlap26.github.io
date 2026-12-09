@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "459"
+          "value": "464"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "151.0"
+          "value": "152.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.04"
+          "value": "3.05"
         },
         {
           "label": "Most goals for",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 459 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 151.0 matches and 3.04 goals per match.",
+        "Added together, those clubs have 464 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 152.0 matches and 3.05 goals per match.",
         "Barcelona have the most goals for on that table, 62. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -297,11 +297,11 @@
         },
         {
           "label": "La Liga goals per match",
-          "value": "3.04"
+          "value": "3.05"
         },
         {
           "label": "La Liga goals",
-          "value": "459"
+          "value": "464"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.72 goals per match.",
-        "UEFA Champions League 3.72 goals per match from 376 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 433 goals. La Liga 3.04 goals per match from 459 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League 3.72 goals per match from 376 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 433 goals. La Liga 3.05 goals per match from 464 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -384,18 +384,6 @@
           "value": "1"
         },
         {
-          "label": "Serie B first",
-          "value": "Palermo 34"
-        },
-        {
-          "label": "Serie B second",
-          "value": "Modena 33"
-        },
-        {
-          "label": "Serie B gap",
-          "value": "1"
-        },
-        {
           "label": "Super Lig first",
           "value": "Galatasaray 35"
         },
@@ -430,12 +418,24 @@
         {
           "label": "Premiership gap",
           "value": "2"
+        },
+        {
+          "label": "Serie B first",
+          "value": "Palermo 35"
+        },
+        {
+          "label": "Serie B second",
+          "value": "Modena 33"
+        },
+        {
+          "label": "Serie B gap",
+          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the UEFA Champions League: Barcelona on 15, Real Madrid on 15.",
-        "UEFA Champions League: Barcelona 15, Real Madrid 15, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Serie B: Palermo 34, Modena 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2.",
+        "UEFA Champions League: Barcelona 15, Real Madrid 15, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 35, Modena 33, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-arsenal-real-madrid-401915367",
-      "title": "Arsenal vs Real Madrid pre-match comparison",
+      "slug": "preview-anderlecht-tsg-hoffenheim-401915511",
+      "title": "Anderlecht vs TSG Hoffenheim pre-match comparison",
       "firstPublished": "2026-12-09",
       "generatedOn": "2026-12-09",
       "facts": [
         {
           "label": "Match",
-          "value": "Arsenal vs Real Madrid"
+          "value": "Anderlecht vs TSG Hoffenheim"
         },
         {
           "label": "Competition",
-          "value": "UEFA Champions League"
+          "value": "UEFA Europa League"
         },
         {
           "label": "Date",
-          "value": "Wed 09 Dec"
+          "value": "Thu 10 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
+          "value": "19:45 Europe/Nicosia"
         },
         {
-          "label": "Arsenal position",
-          "value": "7"
-        },
-        {
-          "label": "Arsenal points",
+          "label": "Anderlecht position",
           "value": "11"
         },
         {
-          "label": "Arsenal played",
-          "value": "5"
-        },
-        {
-          "label": "Arsenal goals for",
+          "label": "Anderlecht points",
           "value": "9"
         },
         {
-          "label": "Arsenal goals against",
+          "label": "Anderlecht played",
+          "value": "5"
+        },
+        {
+          "label": "Anderlecht goals for",
+          "value": "9"
+        },
+        {
+          "label": "Anderlecht goals against",
           "value": "4"
         },
         {
-          "label": "Real Madrid position",
-          "value": "2"
-        },
-        {
-          "label": "Real Madrid points",
+          "label": "TSG Hoffenheim position",
           "value": "15"
         },
         {
-          "label": "Real Madrid played",
-          "value": "5"
-        },
-        {
-          "label": "Real Madrid goals for",
-          "value": "18"
-        },
-        {
-          "label": "Real Madrid goals against",
-          "value": "8"
-        },
-        {
-          "label": "Stadium",
-          "value": "Emirates Stadium"
-        },
-        {
-          "label": "Arsenal form",
-          "value": "DDDDWWWW"
-        },
-        {
-          "label": "Real Madrid form",
-          "value": "DWLWWWWW"
-        }
-      ],
-      "paragraphs": [
-        "Arsenal against Real Madrid is on the UEFA Champions League scoreboard for Wed 09 Dec at 22:00 Europe/Nicosia, at Emirates Stadium.",
-        "Arsenal are 7th in the fetched table, with 11 points from 5 matches, 9 goals for and 4 against.",
-        "Real Madrid are 2nd, with 15 points from 5 matches, 18 goals for and 8 against.",
-        "Fetched recent results for Arsenal, most recent first: DDDDWWWW.",
-        "Fetched recent results for Real Madrid, most recent first: DWLWWWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "arsenal",
-          "name": "Arsenal"
-        },
-        {
-          "slug": "real-madrid",
-          "name": "Real Madrid"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915367",
-          "leagueId": "ucl",
-          "label": "Arsenal vs Real Madrid"
-        }
-      ]
-    },
-    {
-      "slug": "preview-borussia-dortmund-inter-401915368",
-      "title": "Borussia Dortmund vs Internazionale pre-match comparison",
-      "firstPublished": "2026-12-09",
-      "generatedOn": "2026-12-09",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Borussia Dortmund vs Internazionale"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Champions League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 09 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Borussia Dortmund position",
-          "value": "11"
-        },
-        {
-          "label": "Borussia Dortmund points",
-          "value": "10"
-        },
-        {
-          "label": "Borussia Dortmund played",
-          "value": "5"
-        },
-        {
-          "label": "Borussia Dortmund goals for",
-          "value": "8"
-        },
-        {
-          "label": "Borussia Dortmund goals against",
-          "value": "6"
-        },
-        {
-          "label": "Internazionale position",
-          "value": "13"
-        },
-        {
-          "label": "Internazionale points",
-          "value": "9"
-        },
-        {
-          "label": "Internazionale played",
-          "value": "5"
-        },
-        {
-          "label": "Internazionale goals for",
-          "value": "10"
-        },
-        {
-          "label": "Internazionale goals against",
-          "value": "6"
-        },
-        {
-          "label": "Stadium",
-          "value": "Signal Iduna Park"
-        },
-        {
-          "label": "Borussia Dortmund form",
-          "value": "WLWWDWDD"
-        },
-        {
-          "label": "Internazionale form",
-          "value": "DWDWLWWW"
-        }
-      ],
-      "paragraphs": [
-        "Borussia Dortmund against Internazionale is on the UEFA Champions League scoreboard for Wed 09 Dec at 22:00 Europe/Nicosia, at Signal Iduna Park.",
-        "Borussia Dortmund are 11th in the fetched table, with 10 points from 5 matches, 8 goals for and 6 against.",
-        "Internazionale are 13th, with 9 points from 5 matches, 10 goals for and 6 against.",
-        "Fetched recent results for Borussia Dortmund, most recent first: WLWWDWDD.",
-        "Fetched recent results for Internazionale, most recent first: DWDWLWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "borussia-dortmund",
-          "name": "Borussia Dortmund"
-        },
-        {
-          "slug": "inter",
-          "name": "Internazionale"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915368",
-          "leagueId": "ucl",
-          "label": "Borussia Dortmund vs Internazionale"
-        }
-      ]
-    },
-    {
-      "slug": "preview-lask-linz-fenerbahce-401915281",
-      "title": "LASK Linz vs Fenerbahce pre-match comparison",
-      "firstPublished": "2026-12-09",
-      "generatedOn": "2026-12-09",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "LASK Linz vs Fenerbahce"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Champions League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 09 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "LASK Linz position",
-          "value": "27"
-        },
-        {
-          "label": "LASK Linz points",
-          "value": "6"
-        },
-        {
-          "label": "LASK Linz played",
-          "value": "5"
-        },
-        {
-          "label": "LASK Linz goals for",
-          "value": "10"
-        },
-        {
-          "label": "LASK Linz goals against",
-          "value": "10"
-        },
-        {
-          "label": "Fenerbahce position",
-          "value": "18"
-        },
-        {
-          "label": "Fenerbahce points",
-          "value": "8"
-        },
-        {
-          "label": "Fenerbahce played",
-          "value": "5"
-        },
-        {
-          "label": "Fenerbahce goals for",
+          "label": "TSG Hoffenheim points",
           "value": "7"
         },
         {
-          "label": "Fenerbahce goals against",
-          "value": "11"
+          "label": "TSG Hoffenheim played",
+          "value": "5"
+        },
+        {
+          "label": "TSG Hoffenheim goals for",
+          "value": "9"
+        },
+        {
+          "label": "TSG Hoffenheim goals against",
+          "value": "7"
         },
         {
           "label": "Stadium",
-          "value": "Raiffeisen Arena (Linz)"
+          "value": "Lotto Park"
         },
         {
-          "label": "LASK Linz form",
-          "value": "WDLWW"
+          "label": "Anderlecht form",
+          "value": "WWWDW"
         },
         {
-          "label": "Fenerbahce form",
-          "value": "DWWDW"
+          "label": "TSG Hoffenheim form",
+          "value": "DLWLW"
         }
       ],
       "paragraphs": [
-        "LASK Linz against Fenerbahce is on the UEFA Champions League scoreboard for Wed 09 Dec at 22:00 Europe/Nicosia, at Raiffeisen Arena (Linz).",
-        "LASK Linz are 27th in the fetched table, with 6 points from 5 matches, 10 goals for and 10 against.",
-        "Fenerbahce are 18th, with 8 points from 5 matches, 7 goals for and 11 against.",
-        "Fetched recent results for LASK Linz, most recent first: WDLWW.",
-        "Fetched recent results for Fenerbahce, most recent first: DWWDW.",
+        "Anderlecht against TSG Hoffenheim is on the UEFA Europa League scoreboard for Thu 10 Dec at 19:45 Europe/Nicosia, at Lotto Park.",
+        "Anderlecht are 11th in the fetched table, with 9 points from 5 matches, 9 goals for and 4 against.",
+        "TSG Hoffenheim are 15th, with 7 points from 5 matches, 9 goals for and 7 against.",
+        "Fetched recent results for Anderlecht, most recent first: WWWDW.",
+        "Fetched recent results for TSG Hoffenheim, most recent first: DLWLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "lask-linz",
-          "name": "LASK Linz"
+          "slug": "anderlecht",
+          "name": "Anderlecht"
         },
         {
-          "slug": "fenerbahce",
-          "name": "Fenerbahce"
+          "slug": "tsg-hoffenheim",
+          "name": "TSG Hoffenheim"
         }
       ],
       "events": [
         {
-          "eventId": "401915281",
-          "leagueId": "ucl",
-          "label": "LASK Linz vs Fenerbahce"
+          "eventId": "401915511",
+          "leagueId": "uel",
+          "label": "Anderlecht vs TSG Hoffenheim"
+        }
+      ]
+    },
+    {
+      "slug": "preview-ararat-armenia-nec-nijmegen-401915500",
+      "title": "Ararat-Armenia vs NEC Nijmegen pre-match comparison",
+      "firstPublished": "2026-12-09",
+      "generatedOn": "2026-12-09",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Ararat-Armenia vs NEC Nijmegen"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Europa League"
+        },
+        {
+          "label": "Date",
+          "value": "Thu 10 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:45 Europe/Nicosia"
+        },
+        {
+          "label": "Ararat-Armenia position",
+          "value": "36"
+        },
+        {
+          "label": "Ararat-Armenia points",
+          "value": "0"
+        },
+        {
+          "label": "Ararat-Armenia played",
+          "value": "5"
+        },
+        {
+          "label": "Ararat-Armenia goals for",
+          "value": "4"
+        },
+        {
+          "label": "Ararat-Armenia goals against",
+          "value": "16"
+        },
+        {
+          "label": "NEC Nijmegen position",
+          "value": "8"
+        },
+        {
+          "label": "NEC Nijmegen points",
+          "value": "10"
+        },
+        {
+          "label": "NEC Nijmegen played",
+          "value": "5"
+        },
+        {
+          "label": "NEC Nijmegen goals for",
+          "value": "11"
+        },
+        {
+          "label": "NEC Nijmegen goals against",
+          "value": "10"
+        },
+        {
+          "label": "Stadium",
+          "value": "Vazgen Sargsyan Republican Stadium"
+        },
+        {
+          "label": "Ararat-Armenia form",
+          "value": "LLLLW"
+        },
+        {
+          "label": "NEC Nijmegen form",
+          "value": "WLWLW"
+        }
+      ],
+      "paragraphs": [
+        "Ararat-Armenia against NEC Nijmegen is on the UEFA Europa League scoreboard for Thu 10 Dec at 19:45 Europe/Nicosia, at Vazgen Sargsyan Republican Stadium.",
+        "Ararat-Armenia are 36th in the fetched table, with 0 points from 5 matches, 4 goals for and 16 against.",
+        "NEC Nijmegen are 8th, with 10 points from 5 matches, 11 goals for and 10 against.",
+        "Fetched recent results for Ararat-Armenia, most recent first: LLLLW.",
+        "Fetched recent results for NEC Nijmegen, most recent first: WLWLW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "ararat-armenia",
+          "name": "Ararat-Armenia"
+        },
+        {
+          "slug": "nec-nijmegen",
+          "name": "NEC Nijmegen"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915500",
+          "leagueId": "uel",
+          "label": "Ararat-Armenia vs NEC Nijmegen"
+        }
+      ]
+    },
+    {
+      "slug": "preview-az-alkmaar-sk-sturm-graz-401915494",
+      "title": "AZ Alkmaar vs SK Sturm Graz pre-match comparison",
+      "firstPublished": "2026-12-09",
+      "generatedOn": "2026-12-09",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "AZ Alkmaar vs SK Sturm Graz"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Europa League"
+        },
+        {
+          "label": "Date",
+          "value": "Thu 10 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:45 Europe/Nicosia"
+        },
+        {
+          "label": "AZ Alkmaar position",
+          "value": "10"
+        },
+        {
+          "label": "AZ Alkmaar points",
+          "value": "9"
+        },
+        {
+          "label": "AZ Alkmaar played",
+          "value": "5"
+        },
+        {
+          "label": "AZ Alkmaar goals for",
+          "value": "11"
+        },
+        {
+          "label": "AZ Alkmaar goals against",
+          "value": "6"
+        },
+        {
+          "label": "SK Sturm Graz position",
+          "value": "31"
+        },
+        {
+          "label": "SK Sturm Graz points",
+          "value": "4"
+        },
+        {
+          "label": "SK Sturm Graz played",
+          "value": "5"
+        },
+        {
+          "label": "SK Sturm Graz goals for",
+          "value": "4"
+        },
+        {
+          "label": "SK Sturm Graz goals against",
+          "value": "9"
+        },
+        {
+          "label": "Stadium",
+          "value": "AFAS Stadion"
+        },
+        {
+          "label": "AZ Alkmaar form",
+          "value": "LDWWW"
+        },
+        {
+          "label": "SK Sturm Graz form",
+          "value": "WLLLL"
+        }
+      ],
+      "paragraphs": [
+        "AZ Alkmaar against SK Sturm Graz is on the UEFA Europa League scoreboard for Thu 10 Dec at 19:45 Europe/Nicosia, at AFAS Stadion.",
+        "AZ Alkmaar are 10th in the fetched table, with 9 points from 5 matches, 11 goals for and 6 against.",
+        "SK Sturm Graz are 31st, with 4 points from 5 matches, 4 goals for and 9 against.",
+        "Fetched recent results for AZ Alkmaar, most recent first: LDWWW.",
+        "Fetched recent results for SK Sturm Graz, most recent first: WLLLL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "az-alkmaar",
+          "name": "AZ Alkmaar"
+        },
+        {
+          "slug": "sk-sturm-graz",
+          "name": "SK Sturm Graz"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915494",
+          "leagueId": "uel",
+          "label": "AZ Alkmaar vs SK Sturm Graz"
         }
       ]
     }
