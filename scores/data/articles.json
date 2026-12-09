@@ -595,107 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-rayo-vallecano-athletic-club-401882849",
-      "title": "Rayo Vallecano vs Athletic Club pre-match comparison",
-      "firstPublished": "2026-12-08",
-      "generatedOn": "2026-12-09",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Rayo Vallecano vs Athletic Club"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 09 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "21:00 Europe/Nicosia"
-        },
-        {
-          "label": "Rayo Vallecano position",
-          "value": "13"
-        },
-        {
-          "label": "Rayo Vallecano points",
-          "value": "18"
-        },
-        {
-          "label": "Rayo Vallecano played",
-          "value": "14"
-        },
-        {
-          "label": "Rayo Vallecano goals for",
-          "value": "18"
-        },
-        {
-          "label": "Rayo Vallecano goals against",
-          "value": "23"
-        },
-        {
-          "label": "Athletic Club position",
-          "value": "8"
-        },
-        {
-          "label": "Athletic Club points",
-          "value": "20"
-        },
-        {
-          "label": "Athletic Club played",
-          "value": "14"
-        },
-        {
-          "label": "Athletic Club goals for",
-          "value": "20"
-        },
-        {
-          "label": "Athletic Club goals against",
-          "value": "16"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estadio de Vallecas"
-        },
-        {
-          "label": "Rayo Vallecano form",
-          "value": "WLWLL"
-        },
-        {
-          "label": "Athletic Club form",
-          "value": "DWWLD"
-        }
-      ],
-      "paragraphs": [
-        "Rayo Vallecano against Athletic Club is on the La Liga scoreboard for Wed 09 Dec at 21:00 Europe/Nicosia, at Estadio de Vallecas.",
-        "Rayo Vallecano are 13th in the fetched table, with 18 points from 14 matches, 18 goals for and 23 against.",
-        "Athletic Club are 8th, with 20 points from 14 matches, 20 goals for and 16 against.",
-        "Fetched recent results for Rayo Vallecano, most recent first: WLWLL.",
-        "Fetched recent results for Athletic Club, most recent first: DWWLD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "rayo-vallecano",
-          "name": "Rayo Vallecano"
-        },
-        {
-          "slug": "athletic-club",
-          "name": "Athletic Club"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882849",
-          "leagueId": "laliga",
-          "label": "Rayo Vallecano vs Athletic Club"
-        }
-      ]
-    },
-    {
       "slug": "preview-real-betis-como-401915283",
       "title": "Real Betis vs Como pre-match comparison",
       "firstPublished": "2026-12-08",
@@ -894,6 +793,107 @@
           "eventId": "401915282",
           "leagueId": "ucl",
           "label": "Slovan Bratislava vs Shakhtar Donetsk"
+        }
+      ]
+    },
+    {
+      "slug": "preview-arsenal-real-madrid-401915367",
+      "title": "Arsenal vs Real Madrid pre-match comparison",
+      "firstPublished": "2026-12-09",
+      "generatedOn": "2026-12-09",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Arsenal vs Real Madrid"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Champions League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 09 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Arsenal position",
+          "value": "7"
+        },
+        {
+          "label": "Arsenal points",
+          "value": "11"
+        },
+        {
+          "label": "Arsenal played",
+          "value": "5"
+        },
+        {
+          "label": "Arsenal goals for",
+          "value": "9"
+        },
+        {
+          "label": "Arsenal goals against",
+          "value": "4"
+        },
+        {
+          "label": "Real Madrid position",
+          "value": "2"
+        },
+        {
+          "label": "Real Madrid points",
+          "value": "15"
+        },
+        {
+          "label": "Real Madrid played",
+          "value": "5"
+        },
+        {
+          "label": "Real Madrid goals for",
+          "value": "18"
+        },
+        {
+          "label": "Real Madrid goals against",
+          "value": "8"
+        },
+        {
+          "label": "Stadium",
+          "value": "Emirates Stadium"
+        },
+        {
+          "label": "Arsenal form",
+          "value": "DDDDWWWW"
+        },
+        {
+          "label": "Real Madrid form",
+          "value": "DWLWWWWW"
+        }
+      ],
+      "paragraphs": [
+        "Arsenal against Real Madrid is on the UEFA Champions League scoreboard for Wed 09 Dec at 22:00 Europe/Nicosia, at Emirates Stadium.",
+        "Arsenal are 7th in the fetched table, with 11 points from 5 matches, 9 goals for and 4 against.",
+        "Real Madrid are 2nd, with 15 points from 5 matches, 18 goals for and 8 against.",
+        "Fetched recent results for Arsenal, most recent first: DDDDWWWW.",
+        "Fetched recent results for Real Madrid, most recent first: DWLWWWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "arsenal",
+          "name": "Arsenal"
+        },
+        {
+          "slug": "real-madrid",
+          "name": "Real Madrid"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915367",
+          "leagueId": "ucl",
+          "label": "Arsenal vs Real Madrid"
         }
       ]
     }

@@ -816,6 +816,84 @@
       "path": "/scores/football/matches/sint-truidense-vs-ajax-amsterdam-401915630/"
     },
     {
+      "eventId": "401880111",
+      "leagueId": "elc",
+      "label": "Blackburn Rovers vs Norwich City",
+      "path": "/scores/football/matches/blackburn-rovers-vs-norwich-city-401880111/"
+    },
+    {
+      "eventId": "401880110",
+      "leagueId": "elc",
+      "label": "Millwall vs Sheffield United",
+      "path": "/scores/football/matches/millwall-vs-sheffield-united-401880110/"
+    },
+    {
+      "eventId": "401880109",
+      "leagueId": "elc",
+      "label": "Queens Park Rangers vs Wolverhampton Wanderers",
+      "path": "/scores/football/matches/queens-park-rangers-vs-wolverhampton-wanderers-401880109/"
+    },
+    {
+      "eventId": "401880108",
+      "leagueId": "elc",
+      "label": "Swansea City vs Bolton Wanderers",
+      "path": "/scores/football/matches/swansea-city-vs-bolton-wanderers-401880108/"
+    },
+    {
+      "eventId": "401880107",
+      "leagueId": "elc",
+      "label": "West Bromwich Albion vs Cardiff City",
+      "path": "/scores/football/matches/west-bromwich-albion-vs-cardiff-city-401880107/"
+    },
+    {
+      "eventId": "401880105",
+      "leagueId": "elc",
+      "label": "Wrexham vs Charlton Athletic",
+      "path": "/scores/football/matches/wrexham-vs-charlton-athletic-401880105/"
+    },
+    {
+      "eventId": "401880112",
+      "leagueId": "elc",
+      "label": "Birmingham City vs Watford",
+      "path": "/scores/football/matches/birmingham-city-vs-watford-401880112/"
+    },
+    {
+      "eventId": "401880106",
+      "leagueId": "elc",
+      "label": "West Ham United vs Middlesbrough",
+      "path": "/scores/football/matches/west-ham-united-vs-middlesbrough-401880106/"
+    },
+    {
+      "eventId": "401880104",
+      "leagueId": "elc",
+      "label": "Derby County vs Bristol City",
+      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
+    },
+    {
+      "eventId": "401880103",
+      "leagueId": "elc",
+      "label": "Lincoln City vs Stoke City",
+      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
+    },
+    {
+      "eventId": "401880102",
+      "leagueId": "elc",
+      "label": "Preston North End vs Portsmouth",
+      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
+    },
+    {
+      "eventId": "401880101",
+      "leagueId": "elc",
+      "label": "Southampton vs Burnley",
+      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
+    },
+    {
+      "eventId": "401882849",
+      "leagueId": "laliga",
+      "label": "Rayo Vallecano vs Athletic Club",
+      "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
+    },
+    {
       "eventId": "401915290",
       "leagueId": "ucl",
       "label": "Viking FK vs Feyenoord Rotterdam",
@@ -924,78 +1002,6 @@
       "path": "/scores/football/matches/vfb-stuttgart-vs-lille-401915365/"
     },
     {
-      "eventId": "401880111",
-      "leagueId": "elc",
-      "label": "Blackburn Rovers vs Norwich City",
-      "path": "/scores/football/matches/blackburn-rovers-vs-norwich-city-401880111/"
-    },
-    {
-      "eventId": "401880110",
-      "leagueId": "elc",
-      "label": "Millwall vs Sheffield United",
-      "path": "/scores/football/matches/millwall-vs-sheffield-united-401880110/"
-    },
-    {
-      "eventId": "401880109",
-      "leagueId": "elc",
-      "label": "Queens Park Rangers vs Wolverhampton Wanderers",
-      "path": "/scores/football/matches/queens-park-rangers-vs-wolverhampton-wanderers-401880109/"
-    },
-    {
-      "eventId": "401880108",
-      "leagueId": "elc",
-      "label": "Swansea City vs Bolton Wanderers",
-      "path": "/scores/football/matches/swansea-city-vs-bolton-wanderers-401880108/"
-    },
-    {
-      "eventId": "401880107",
-      "leagueId": "elc",
-      "label": "West Bromwich Albion vs Cardiff City",
-      "path": "/scores/football/matches/west-bromwich-albion-vs-cardiff-city-401880107/"
-    },
-    {
-      "eventId": "401880105",
-      "leagueId": "elc",
-      "label": "Wrexham vs Charlton Athletic",
-      "path": "/scores/football/matches/wrexham-vs-charlton-athletic-401880105/"
-    },
-    {
-      "eventId": "401880112",
-      "leagueId": "elc",
-      "label": "Birmingham City vs Watford",
-      "path": "/scores/football/matches/birmingham-city-vs-watford-401880112/"
-    },
-    {
-      "eventId": "401880106",
-      "leagueId": "elc",
-      "label": "West Ham United vs Middlesbrough",
-      "path": "/scores/football/matches/west-ham-united-vs-middlesbrough-401880106/"
-    },
-    {
-      "eventId": "401880104",
-      "leagueId": "elc",
-      "label": "Derby County vs Bristol City",
-      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
-    },
-    {
-      "eventId": "401880103",
-      "leagueId": "elc",
-      "label": "Lincoln City vs Stoke City",
-      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
-    },
-    {
-      "eventId": "401880102",
-      "leagueId": "elc",
-      "label": "Preston North End vs Portsmouth",
-      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
-    },
-    {
-      "eventId": "401880101",
-      "leagueId": "elc",
-      "label": "Southampton vs Burnley",
-      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
-    },
-    {
       "eventId": "401899507",
       "leagueId": "serieb",
       "label": "Benevento vs Padova",
@@ -1054,12 +1060,6 @@
       "leagueId": "serieb",
       "label": "Palermo vs Cremonese",
       "path": "/scores/football/matches/palermo-vs-cremonese-401899501/"
-    },
-    {
-      "eventId": "401882849",
-      "leagueId": "laliga",
-      "label": "Rayo Vallecano vs Athletic Club",
-      "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
     }
   ],
   "leagues": [
@@ -1267,18 +1267,6 @@
       ]
     },
     {
-      "slug": "preview-rayo-vallecano-athletic-club-401882849",
-      "title": "Rayo Vallecano vs Athletic Club pre-match comparison",
-      "path": "/scores/football/analysis/preview-rayo-vallecano-athletic-club-401882849/",
-      "eventIds": [
-        "401882849"
-      ],
-      "clubSlugs": [
-        "rayo-vallecano",
-        "athletic-club"
-      ]
-    },
-    {
       "slug": "preview-real-betis-como-401915283",
       "title": "Real Betis vs Como pre-match comparison",
       "path": "/scores/football/analysis/preview-real-betis-como-401915283/",
@@ -1300,6 +1288,18 @@
       "clubSlugs": [
         "slovan-bratislava",
         "shakhtar-donetsk"
+      ]
+    },
+    {
+      "slug": "preview-arsenal-real-madrid-401915367",
+      "title": "Arsenal vs Real Madrid pre-match comparison",
+      "path": "/scores/football/analysis/preview-arsenal-real-madrid-401915367/",
+      "eventIds": [
+        "401915367"
+      ],
+      "clubSlugs": [
+        "arsenal",
+        "real-madrid"
       ]
     }
   ],
