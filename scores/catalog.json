@@ -122,18 +122,18 @@
   ],
   "players": [
     {
-      "id": "352758",
-      "name": "Myles Lewis-Skelly",
-      "club": "Arsenal",
-      "clubId": "359",
-      "path": "/scores/football/players/myles-lewis-skelly-352758/"
-    },
-    {
       "id": "203669",
       "name": "Martin Ødegaard",
       "club": "Arsenal",
       "clubId": "359",
       "path": "/scores/football/players/martin-degaard-203669/"
+    },
+    {
+      "id": "352758",
+      "name": "Myles Lewis-Skelly",
+      "club": "Arsenal",
+      "clubId": "359",
+      "path": "/scores/football/players/myles-lewis-skelly-352758/"
     },
     {
       "id": "258906",
@@ -150,32 +150,32 @@
       "path": "/scores/football/players/declan-rice-238262/"
     },
     {
+      "id": "328238",
+      "name": "Bradley Barcola",
+      "club": "Liverpool",
+      "clubId": "364",
+      "path": "/scores/football/players/bradley-barcola-328238/"
+    },
+    {
+      "id": "303748",
+      "name": "Florian Wirtz",
+      "club": "Liverpool",
+      "clubId": "364",
+      "path": "/scores/football/players/florian-wirtz-303748/"
+    },
+    {
+      "id": "379588",
+      "name": "Rio Ngumoha",
+      "club": "Liverpool",
+      "clubId": "364",
+      "path": "/scores/football/players/rio-ngumoha-379588/"
+    },
+    {
       "id": "355980",
       "name": "Jérémy Jacquet",
       "club": "Liverpool",
       "clubId": "364",
       "path": "/scores/football/players/jeremy-jacquet-355980/"
-    },
-    {
-      "id": "196876",
-      "name": "Alisson Becker",
-      "club": "Liverpool",
-      "clubId": "364",
-      "path": "/scores/football/players/alisson-becker-196876/"
-    },
-    {
-      "id": "102053",
-      "name": "Joe Gomez",
-      "club": "Liverpool",
-      "clubId": "364",
-      "path": "/scores/football/players/joe-gomez-102053/"
-    },
-    {
-      "id": "226177",
-      "name": "Kostas Tsimikas",
-      "club": "Liverpool",
-      "clubId": "364",
-      "path": "/scores/football/players/kostas-tsimikas-226177/"
     },
     {
       "id": "253989",
@@ -185,32 +185,46 @@
       "path": "/scores/football/players/erling-haaland-253989/"
     },
     {
-      "id": "238472",
-      "name": "Elliot Anderson",
+      "id": "268641",
+      "name": "Iliman Ndiaye",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/elliot-anderson-238472/"
+      "path": "/scores/football/players/iliman-ndiaye-268641/"
     },
     {
-      "id": "285450",
-      "name": "Enzo Fernández",
+      "id": "273292",
+      "name": "Antoine Semenyo",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/enzo-fernandez-285450/"
+      "path": "/scores/football/players/antoine-semenyo-273292/"
     },
     {
-      "id": "303785",
-      "name": "Matheus Nunes",
+      "id": "283672",
+      "name": "Jérémy Doku",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/matheus-nunes-303785/"
+      "path": "/scores/football/players/jeremy-doku-283672/"
     },
     {
-      "id": "231167",
-      "name": "Mason Mount",
+      "id": "230945",
+      "name": "Marcus Rashford",
       "club": "Manchester United",
       "clubId": "360",
-      "path": "/scores/football/players/mason-mount-231167/"
+      "path": "/scores/football/players/marcus-rashford-230945/"
+    },
+    {
+      "id": "259902",
+      "name": "Matheus Cunha",
+      "club": "Manchester United",
+      "clubId": "360",
+      "path": "/scores/football/players/matheus-cunha-259902/"
+    },
+    {
+      "id": "271170",
+      "name": "Bryan Mbeumo",
+      "club": "Manchester United",
+      "clubId": "360",
+      "path": "/scores/football/players/bryan-mbeumo-271170/"
     },
     {
       "id": "276327",
@@ -218,20 +232,6 @@
       "club": "Manchester United",
       "clubId": "360",
       "path": "/scores/football/players/joshua-zirkzee-276327/"
-    },
-    {
-      "id": "167127",
-      "name": "Luke Shaw",
-      "club": "Manchester United",
-      "clubId": "360",
-      "path": "/scores/football/players/luke-shaw-167127/"
-    },
-    {
-      "id": "239350",
-      "name": "Noussair Mazraoui",
-      "club": "Manchester United",
-      "clubId": "360",
-      "path": "/scores/football/players/noussair-mazraoui-239350/"
     },
     {
       "id": "115271",
@@ -304,13 +304,6 @@
       "path": "/scores/football/players/yan-diomande-402479/"
     },
     {
-      "id": "285150",
-      "name": "Eduardo Camavinga",
-      "club": "Real Madrid",
-      "clubId": "86",
-      "path": "/scores/football/players/eduardo-camavinga-285150/"
-    },
-    {
       "id": "235818",
       "name": "Federico Valverde",
       "club": "Real Madrid",
@@ -318,18 +311,18 @@
       "path": "/scores/football/players/federico-valverde-235818/"
     },
     {
-      "id": "354334",
-      "name": "Fermín López",
-      "club": "Barcelona",
-      "clubId": "83",
-      "path": "/scores/football/players/fermin-lopez-354334/"
+      "id": "285150",
+      "name": "Eduardo Camavinga",
+      "club": "Real Madrid",
+      "clubId": "86",
+      "path": "/scores/football/players/eduardo-camavinga-285150/"
     },
     {
-      "id": "227765",
-      "name": "Dani Olmo",
+      "id": "217289",
+      "name": "Gabriel Jesus",
       "club": "Barcelona",
       "clubId": "83",
-      "path": "/scores/football/players/dani-olmo-227765/"
+      "path": "/scores/football/players/gabriel-jesus-217289/"
     },
     {
       "id": "231050",
@@ -346,11 +339,25 @@
       "path": "/scores/football/players/anthony-gordon-268782/"
     },
     {
+      "id": "274913",
+      "name": "Karim Adeyemi",
+      "club": "Barcelona",
+      "clubId": "83",
+      "path": "/scores/football/players/karim-adeyemi-274913/"
+    },
+    {
       "id": "166396",
       "name": "Alejandro Grimaldo",
       "club": "Atlético Madrid",
       "clubId": "1068",
       "path": "/scores/football/players/alejandro-grimaldo-166396/"
+    },
+    {
+      "id": "323838",
+      "name": "Giuliano Simeone",
+      "club": "Atlético Madrid",
+      "clubId": "1068",
+      "path": "/scores/football/players/giuliano-simeone-323838/"
     },
     {
       "id": "297373",
@@ -360,46 +367,60 @@
       "path": "/scores/football/players/alex-baena-297373/"
     },
     {
-      "id": "149622",
-      "name": "Jan Oblak",
+      "id": "336634",
+      "name": "Pablo Barrios",
       "club": "Atlético Madrid",
       "clubId": "1068",
-      "path": "/scores/football/players/jan-oblak-149622/"
+      "path": "/scores/football/players/pablo-barrios-336634/"
     },
     {
-      "id": "206474",
-      "name": "Marcos Llorente",
-      "club": "Atlético Madrid",
-      "clubId": "1068",
-      "path": "/scores/football/players/marcos-llorente-206474/"
-    },
-    {
-      "id": "359370",
-      "name": "Aleksandar Pavlovic",
+      "id": "142200",
+      "name": "Harry Kane",
       "club": "Bayern Munich",
       "clubId": "132",
-      "path": "/scores/football/players/aleksandar-pavlovic-359370/"
+      "path": "/scores/football/players/harry-kane-142200/"
     },
     {
-      "id": "97111",
-      "name": "Hiroki Ito",
+      "id": "178980",
+      "name": "Serge Gnabry",
       "club": "Bayern Munich",
       "clubId": "132",
-      "path": "/scores/football/players/hiroki-ito-97111/"
+      "path": "/scores/football/players/serge-gnabry-178980/"
     },
     {
-      "id": "402841",
-      "name": "Lennart Karl",
+      "id": "257390",
+      "name": "Luis Díaz",
       "club": "Bayern Munich",
       "clubId": "132",
-      "path": "/scores/football/players/lennart-karl-402841/"
+      "path": "/scores/football/players/luis-diaz-257390/"
     },
     {
-      "id": "286831",
-      "name": "Michael Olise",
+      "id": "422013",
+      "name": "Bastian Assomo",
       "club": "Bayern Munich",
       "clubId": "132",
-      "path": "/scores/football/players/michael-olise-286831/"
+      "path": "/scores/football/players/bastian-assomo-422013/"
+    },
+    {
+      "id": "186381",
+      "name": "Serhou Guirassy",
+      "club": "Borussia Dortmund",
+      "clubId": "124",
+      "path": "/scores/football/players/serhou-guirassy-186381/"
+    },
+    {
+      "id": "290639",
+      "name": "Maximilian Beier",
+      "club": "Borussia Dortmund",
+      "clubId": "124",
+      "path": "/scores/football/players/maximilian-beier-290639/"
+    },
+    {
+      "id": "291629",
+      "name": "Fábio Silva",
+      "club": "Borussia Dortmund",
+      "clubId": "124",
+      "path": "/scores/football/players/fabio-silva-291629/"
     },
     {
       "id": "240912",
@@ -407,27 +428,6 @@
       "club": "Borussia Dortmund",
       "clubId": "124",
       "path": "/scores/football/players/joey-veerman-240912/"
-    },
-    {
-      "id": "238544",
-      "name": "Gregor Kobel",
-      "club": "Borussia Dortmund",
-      "clubId": "124",
-      "path": "/scores/football/players/gregor-kobel-238544/"
-    },
-    {
-      "id": "222991",
-      "name": "Julian Ryerson",
-      "club": "Borussia Dortmund",
-      "clubId": "124",
-      "path": "/scores/football/players/julian-ryerson-222991/"
-    },
-    {
-      "id": "220703",
-      "name": "Ramy Bensebaini",
-      "club": "Borussia Dortmund",
-      "clubId": "124",
-      "path": "/scores/football/players/ramy-bensebaini-220703/"
     },
     {
       "id": "194748",
@@ -444,18 +444,18 @@
       "path": "/scores/football/players/lautaro-martinez-219713/"
     },
     {
+      "id": "204441",
+      "name": "Nicolò Barella",
+      "club": "Internazionale",
+      "clubId": "110",
+      "path": "/scores/football/players/nicolo-barella-204441/"
+    },
+    {
       "id": "177782",
       "name": "Piotr Zielinski",
       "club": "Internazionale",
       "clubId": "110",
       "path": "/scores/football/players/piotr-zielinski-177782/"
-    },
-    {
-      "id": "214562",
-      "name": "Manuel Akanji",
-      "club": "Internazionale",
-      "clubId": "110",
-      "path": "/scores/football/players/manuel-akanji-214562/"
     },
     {
       "id": "228298",
@@ -514,32 +514,32 @@
       "path": "/scores/football/players/randal-kolo-muani-252971/"
     },
     {
-      "id": "287005",
-      "name": "Willian Pacho",
+      "id": "229744",
+      "name": "Ousmane Dembélé",
       "club": "Paris Saint-Germain",
       "clubId": "160",
-      "path": "/scores/football/players/willian-pacho-287005/"
+      "path": "/scores/football/players/ousmane-dembele-229744/"
     },
     {
-      "id": "288897",
-      "name": "Vitinha",
+      "id": "265869",
+      "name": "Ferran Torres",
       "club": "Paris Saint-Germain",
       "clubId": "160",
-      "path": "/scores/football/players/vitinha-288897/"
+      "path": "/scores/football/players/ferran-torres-265869/"
     },
     {
-      "id": "329690",
-      "name": "Maghnes Akliouche",
+      "id": "274745",
+      "name": "Khvicha Kvaratskhelia",
       "club": "Paris Saint-Germain",
       "clubId": "160",
-      "path": "/scores/football/players/maghnes-akliouche-329690/"
+      "path": "/scores/football/players/khvicha-kvaratskhelia-274745/"
     },
     {
-      "id": "379088",
-      "name": "Senny Mayulu",
+      "id": "336388",
+      "name": "Désiré Doué",
       "club": "Paris Saint-Germain",
       "clubId": "160",
-      "path": "/scores/football/players/senny-mayulu-379088/"
+      "path": "/scores/football/players/desire-doue-336388/"
     },
     {
       "id": "179397",
@@ -599,186 +599,6 @@
     }
   ],
   "matches": [
-    {
-      "eventId": "401915290",
-      "leagueId": "ucl",
-      "label": "Viking FK vs Feyenoord Rotterdam",
-      "path": "/scores/football/matches/viking-fk-vs-feyenoord-rotterdam-401915290/"
-    },
-    {
-      "eventId": "401915372",
-      "leagueId": "ucl",
-      "label": "Villarreal vs Sabah FK",
-      "path": "/scores/football/matches/villarreal-vs-sabah-fk-401915372/"
-    },
-    {
-      "eventId": "401915289",
-      "leagueId": "ucl",
-      "label": "AEK Athens vs Galatasaray",
-      "path": "/scores/football/matches/aek-athens-vs-galatasaray-401915289/"
-    },
-    {
-      "eventId": "401915288",
-      "leagueId": "ucl",
-      "label": "AS Roma vs Sporting CP",
-      "path": "/scores/football/matches/as-roma-vs-sporting-cp-401915288/"
-    },
-    {
-      "eventId": "401915286",
-      "leagueId": "ucl",
-      "label": "Aston Villa vs Paris Saint-Germain",
-      "path": "/scores/football/matches/aston-villa-vs-paris-saint-germain-401915286/"
-    },
-    {
-      "eventId": "401915285",
-      "leagueId": "ucl",
-      "label": "Barcelona vs Manchester City",
-      "path": "/scores/football/matches/barcelona-vs-manchester-city-401915285/"
-    },
-    {
-      "eventId": "401915284",
-      "leagueId": "ucl",
-      "label": "Bayern Munich vs Slavia Prague",
-      "path": "/scores/football/matches/bayern-munich-vs-slavia-prague-401915284/"
-    },
-    {
-      "eventId": "401915371",
-      "leagueId": "ucl",
-      "label": "Manchester United vs RB Leipzig",
-      "path": "/scores/football/matches/manchester-united-vs-rb-leipzig-401915371/"
-    },
-    {
-      "eventId": "401915287",
-      "leagueId": "ucl",
-      "label": "Napoli vs Club Brugge",
-      "path": "/scores/football/matches/napoli-vs-club-brugge-401915287/"
-    },
-    {
-      "eventId": "401915283",
-      "leagueId": "ucl",
-      "label": "Real Betis vs Como",
-      "path": "/scores/football/matches/real-betis-vs-como-401915283/"
-    },
-    {
-      "eventId": "401915282",
-      "leagueId": "ucl",
-      "label": "Slovan Bratislava vs Shakhtar Donetsk",
-      "path": "/scores/football/matches/slovan-bratislava-vs-shakhtar-donetsk-401915282/"
-    },
-    {
-      "eventId": "401915367",
-      "leagueId": "ucl",
-      "label": "Arsenal vs Real Madrid",
-      "path": "/scores/football/matches/arsenal-vs-real-madrid-401915367/"
-    },
-    {
-      "eventId": "401915368",
-      "leagueId": "ucl",
-      "label": "Borussia Dortmund vs Internazionale",
-      "path": "/scores/football/matches/borussia-dortmund-vs-internazionale-401915368/"
-    },
-    {
-      "eventId": "401915281",
-      "leagueId": "ucl",
-      "label": "LASK Linz vs Fenerbahce",
-      "path": "/scores/football/matches/lask-linz-vs-fenerbahce-401915281/"
-    },
-    {
-      "eventId": "401915370",
-      "leagueId": "ucl",
-      "label": "Lens vs Bodo/Glimt",
-      "path": "/scores/football/matches/lens-vs-bodo-glimt-401915370/"
-    },
-    {
-      "eventId": "401915369",
-      "leagueId": "ucl",
-      "label": "Liverpool vs FC Porto",
-      "path": "/scores/football/matches/liverpool-vs-fc-porto-401915369/"
-    },
-    {
-      "eventId": "401915366",
-      "leagueId": "ucl",
-      "label": "PSV Eindhoven vs Atlético Madrid",
-      "path": "/scores/football/matches/psv-eindhoven-vs-atletico-madrid-401915366/"
-    },
-    {
-      "eventId": "401915365",
-      "leagueId": "ucl",
-      "label": "VfB Stuttgart vs Lille",
-      "path": "/scores/football/matches/vfb-stuttgart-vs-lille-401915365/"
-    },
-    {
-      "eventId": "401880111",
-      "leagueId": "elc",
-      "label": "Blackburn Rovers vs Norwich City",
-      "path": "/scores/football/matches/blackburn-rovers-vs-norwich-city-401880111/"
-    },
-    {
-      "eventId": "401880110",
-      "leagueId": "elc",
-      "label": "Millwall vs Sheffield United",
-      "path": "/scores/football/matches/millwall-vs-sheffield-united-401880110/"
-    },
-    {
-      "eventId": "401880109",
-      "leagueId": "elc",
-      "label": "Queens Park Rangers vs Wolverhampton Wanderers",
-      "path": "/scores/football/matches/queens-park-rangers-vs-wolverhampton-wanderers-401880109/"
-    },
-    {
-      "eventId": "401880108",
-      "leagueId": "elc",
-      "label": "Swansea City vs Bolton Wanderers",
-      "path": "/scores/football/matches/swansea-city-vs-bolton-wanderers-401880108/"
-    },
-    {
-      "eventId": "401880107",
-      "leagueId": "elc",
-      "label": "West Bromwich Albion vs Cardiff City",
-      "path": "/scores/football/matches/west-bromwich-albion-vs-cardiff-city-401880107/"
-    },
-    {
-      "eventId": "401880105",
-      "leagueId": "elc",
-      "label": "Wrexham vs Charlton Athletic",
-      "path": "/scores/football/matches/wrexham-vs-charlton-athletic-401880105/"
-    },
-    {
-      "eventId": "401880112",
-      "leagueId": "elc",
-      "label": "Birmingham City vs Watford",
-      "path": "/scores/football/matches/birmingham-city-vs-watford-401880112/"
-    },
-    {
-      "eventId": "401880106",
-      "leagueId": "elc",
-      "label": "West Ham United vs Middlesbrough",
-      "path": "/scores/football/matches/west-ham-united-vs-middlesbrough-401880106/"
-    },
-    {
-      "eventId": "401880104",
-      "leagueId": "elc",
-      "label": "Derby County vs Bristol City",
-      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
-    },
-    {
-      "eventId": "401880103",
-      "leagueId": "elc",
-      "label": "Lincoln City vs Stoke City",
-      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
-    },
-    {
-      "eventId": "401880102",
-      "leagueId": "elc",
-      "label": "Preston North End vs Portsmouth",
-      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
-    },
-    {
-      "eventId": "401880101",
-      "leagueId": "elc",
-      "label": "Southampton vs Burnley",
-      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
-    },
     {
       "eventId": "401915737",
       "leagueId": "uecl",
@@ -886,6 +706,90 @@
       "leagueId": "uecl",
       "label": "Sint-Truidense vs Ajax Amsterdam",
       "path": "/scores/football/matches/sint-truidense-vs-ajax-amsterdam-401915630/"
+    },
+    {
+      "eventId": "401915283",
+      "leagueId": "ucl",
+      "label": "Real Betis vs Como",
+      "path": "/scores/football/matches/real-betis-vs-como-401915283/"
+    },
+    {
+      "eventId": "401915282",
+      "leagueId": "ucl",
+      "label": "Slovan Bratislava vs Shakhtar Donetsk",
+      "path": "/scores/football/matches/slovan-bratislava-vs-shakhtar-donetsk-401915282/"
+    },
+    {
+      "eventId": "401915367",
+      "leagueId": "ucl",
+      "label": "Arsenal vs Real Madrid",
+      "path": "/scores/football/matches/arsenal-vs-real-madrid-401915367/"
+    },
+    {
+      "eventId": "401915368",
+      "leagueId": "ucl",
+      "label": "Borussia Dortmund vs Internazionale",
+      "path": "/scores/football/matches/borussia-dortmund-vs-internazionale-401915368/"
+    },
+    {
+      "eventId": "401915281",
+      "leagueId": "ucl",
+      "label": "LASK Linz vs Fenerbahce",
+      "path": "/scores/football/matches/lask-linz-vs-fenerbahce-401915281/"
+    },
+    {
+      "eventId": "401915370",
+      "leagueId": "ucl",
+      "label": "Lens vs Bodo/Glimt",
+      "path": "/scores/football/matches/lens-vs-bodo-glimt-401915370/"
+    },
+    {
+      "eventId": "401915369",
+      "leagueId": "ucl",
+      "label": "Liverpool vs FC Porto",
+      "path": "/scores/football/matches/liverpool-vs-fc-porto-401915369/"
+    },
+    {
+      "eventId": "401915366",
+      "leagueId": "ucl",
+      "label": "PSV Eindhoven vs Atlético Madrid",
+      "path": "/scores/football/matches/psv-eindhoven-vs-atletico-madrid-401915366/"
+    },
+    {
+      "eventId": "401915365",
+      "leagueId": "ucl",
+      "label": "VfB Stuttgart vs Lille",
+      "path": "/scores/football/matches/vfb-stuttgart-vs-lille-401915365/"
+    },
+    {
+      "eventId": "401880104",
+      "leagueId": "elc",
+      "label": "Derby County vs Bristol City",
+      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
+    },
+    {
+      "eventId": "401880103",
+      "leagueId": "elc",
+      "label": "Lincoln City vs Stoke City",
+      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
+    },
+    {
+      "eventId": "401880102",
+      "leagueId": "elc",
+      "label": "Preston North End vs Portsmouth",
+      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
+    },
+    {
+      "eventId": "401880101",
+      "leagueId": "elc",
+      "label": "Southampton vs Burnley",
+      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
+    },
+    {
+      "eventId": "401880099",
+      "leagueId": "elc",
+      "label": "Bolton Wanderers vs Wrexham",
+      "path": "/scores/football/matches/bolton-wanderers-vs-wrexham-401880099/"
     },
     {
       "eventId": "401915511",
@@ -1002,34 +906,10 @@
       "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
     },
     {
-      "eventId": "401899507",
-      "leagueId": "serieb",
-      "label": "Benevento vs Padova",
-      "path": "/scores/football/matches/benevento-vs-padova-401899507/"
-    },
-    {
-      "eventId": "401899506",
-      "leagueId": "serieb",
-      "label": "Carrarese vs Pisa",
-      "path": "/scores/football/matches/carrarese-vs-pisa-401899506/"
-    },
-    {
-      "eventId": "401899502",
-      "leagueId": "serieb",
-      "label": "Vicenza vs Mantova",
-      "path": "/scores/football/matches/vicenza-vs-mantova-401899502/"
-    },
-    {
-      "eventId": "401899508",
-      "leagueId": "serieb",
-      "label": "Ascoli vs Juve Stabia",
-      "path": "/scores/football/matches/ascoli-vs-juve-stabia-401899508/"
-    },
-    {
-      "eventId": "401899500",
-      "leagueId": "serieb",
-      "label": "Sampdoria vs Modena",
-      "path": "/scores/football/matches/sampdoria-vs-modena-401899500/"
+      "eventId": "401882773",
+      "leagueId": "laliga",
+      "label": "Elche vs Sevilla",
+      "path": "/scores/football/matches/elche-vs-sevilla-401882773/"
     },
     {
       "eventId": "401899503",
@@ -1060,6 +940,48 @@
       "leagueId": "serieb",
       "label": "Palermo vs Cremonese",
       "path": "/scores/football/matches/palermo-vs-cremonese-401899501/"
+    },
+    {
+      "eventId": "401874775",
+      "leagueId": "seriea",
+      "label": "Udinese vs Frosinone",
+      "path": "/scores/football/matches/udinese-vs-frosinone-401874775/"
+    },
+    {
+      "eventId": "401888364",
+      "leagueId": "superlig",
+      "label": "Çorum FK vs Amed SFK",
+      "path": "/scores/football/matches/corum-fk-vs-amed-sfk-401888364/"
+    },
+    {
+      "eventId": "401876375",
+      "leagueId": "ligue1",
+      "label": "AJ Auxerre vs Toulouse",
+      "path": "/scores/football/matches/aj-auxerre-vs-toulouse-401876375/"
+    },
+    {
+      "eventId": "401885375",
+      "leagueId": "primeira",
+      "label": "Académico de Viseu vs Arouca",
+      "path": "/scores/football/matches/academico-de-viseu-vs-arouca-401885375/"
+    },
+    {
+      "eventId": "401878924",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs OH Leuven",
+      "path": "/scores/football/matches/racing-genk-vs-oh-leuven-401878924/"
+    },
+    {
+      "eventId": "401884704",
+      "leagueId": "bundesliga",
+      "label": "Hamburg SV vs Schalke 04",
+      "path": "/scores/football/matches/hamburg-sv-vs-schalke-04-401884704/"
+    },
+    {
+      "eventId": "401938871",
+      "leagueId": "ligamx",
+      "label": "Cruz Azul vs Guadalajara",
+      "path": "/scores/football/matches/cruz-azul-vs-guadalajara-401938871/"
     }
   ],
   "leagues": [
@@ -1267,39 +1189,39 @@
       ]
     },
     {
-      "slug": "preview-anderlecht-tsg-hoffenheim-401915511",
-      "title": "Anderlecht vs TSG Hoffenheim pre-match comparison",
-      "path": "/scores/football/analysis/preview-anderlecht-tsg-hoffenheim-401915511/",
+      "slug": "preview-elche-sevilla-401882773",
+      "title": "Elche vs Sevilla pre-match comparison",
+      "path": "/scores/football/analysis/preview-elche-sevilla-401882773/",
       "eventIds": [
-        "401915511"
+        "401882773"
       ],
       "clubSlugs": [
-        "anderlecht",
-        "tsg-hoffenheim"
+        "elche",
+        "sevilla"
       ]
     },
     {
-      "slug": "preview-ararat-armenia-nec-nijmegen-401915500",
-      "title": "Ararat-Armenia vs NEC Nijmegen pre-match comparison",
-      "path": "/scores/football/analysis/preview-ararat-armenia-nec-nijmegen-401915500/",
+      "slug": "preview-udinese-frosinone-401874775",
+      "title": "Udinese vs Frosinone pre-match comparison",
+      "path": "/scores/football/analysis/preview-udinese-frosinone-401874775/",
       "eventIds": [
-        "401915500"
+        "401874775"
       ],
       "clubSlugs": [
-        "ararat-armenia",
-        "nec-nijmegen"
+        "udinese",
+        "frosinone"
       ]
     },
     {
-      "slug": "preview-az-alkmaar-sk-sturm-graz-401915494",
-      "title": "AZ Alkmaar vs SK Sturm Graz pre-match comparison",
-      "path": "/scores/football/analysis/preview-az-alkmaar-sk-sturm-graz-401915494/",
+      "slug": "preview-hamburg-sv-schalke-04-401884704",
+      "title": "Hamburg SV vs Schalke 04 pre-match comparison",
+      "path": "/scores/football/analysis/preview-hamburg-sv-schalke-04-401884704/",
       "eventIds": [
-        "401915494"
+        "401884704"
       ],
       "clubSlugs": [
-        "az-alkmaar",
-        "sk-sturm-graz"
+        "hamburg-sv",
+        "schalke-04"
       ]
     }
   ],
@@ -2719,6 +2641,60 @@
       "leagueId": "uel",
       "label": "Real Sociedad vs Torreense",
       "path": "/scores/football/predictions/real-sociedad-vs-torreense-401915490/"
+    },
+    {
+      "eventId": "401938871",
+      "leagueId": "ligamx",
+      "label": "Cruz Azul vs Guadalajara",
+      "path": "/scores/football/predictions/cruz-azul-vs-guadalajara-401938871/"
+    },
+    {
+      "eventId": "401888364",
+      "leagueId": "superlig",
+      "label": "Çorum FK vs Amed SFK",
+      "path": "/scores/football/predictions/corum-fk-vs-amed-sfk-401888364/"
+    },
+    {
+      "eventId": "401884704",
+      "leagueId": "bundesliga",
+      "label": "Hamburg SV vs Schalke 04",
+      "path": "/scores/football/predictions/hamburg-sv-vs-schalke-04-401884704/"
+    },
+    {
+      "eventId": "401874775",
+      "leagueId": "seriea",
+      "label": "Udinese vs Frosinone",
+      "path": "/scores/football/predictions/udinese-vs-frosinone-401874775/"
+    },
+    {
+      "eventId": "401876375",
+      "leagueId": "ligue1",
+      "label": "AJ Auxerre vs Toulouse",
+      "path": "/scores/football/predictions/aj-auxerre-vs-toulouse-401876375/"
+    },
+    {
+      "eventId": "401878924",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs Oud-Heverlee Leuven",
+      "path": "/scores/football/predictions/racing-genk-vs-oud-heverlee-leuven-401878924/"
+    },
+    {
+      "eventId": "401880099",
+      "leagueId": "elc",
+      "label": "Bolton Wanderers vs Wrexham",
+      "path": "/scores/football/predictions/bolton-wanderers-vs-wrexham-401880099/"
+    },
+    {
+      "eventId": "401882773",
+      "leagueId": "laliga",
+      "label": "Elche vs Sevilla",
+      "path": "/scores/football/predictions/elche-vs-sevilla-401882773/"
+    },
+    {
+      "eventId": "401885375",
+      "leagueId": "primeira",
+      "label": "Académico de Viseu vs Arouca",
+      "path": "/scores/football/predictions/academico-de-viseu-vs-arouca-401885375/"
     }
   ]
 }

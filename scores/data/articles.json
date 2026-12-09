@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-09",
+  "generatedOn": "2026-12-10",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "League",
@@ -237,15 +237,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "376"
+          "value": "399"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "101.0"
+          "value": "108.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.72"
+          "value": "3.69"
         },
         {
           "label": "Most goals for",
@@ -253,13 +253,13 @@
         },
         {
           "label": "Fewest goals against",
-          "value": "Arsenal 4"
+          "value": "Shakhtar Donetsk 5"
         }
       ],
       "paragraphs": [
         "This piece uses the UEFA Champions League table from the latest Harbourline fetch. 36 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 376 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 101.0 matches and 3.72 goals per match.",
-        "Paris Saint-Germain have the most goals for on that table, 23. Arsenal have the fewest goals against, 4.",
+        "Added together, those clubs have 399 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 108.0 matches and 3.69 goals per match.",
+        "Paris Saint-Germain have the most goals for on that table, 23. Shakhtar Donetsk have the fewest goals against, 5.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -269,15 +269,15 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
-          "value": "3.72"
+          "value": "3.69"
         },
         {
           "label": "UEFA Champions League goals",
-          "value": "376"
+          "value": "399"
         },
         {
           "label": "Bundesliga goals per match",
@@ -322,8 +322,8 @@
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
-        "UEFA Champions League is the highest of this set, at 3.72 goals per match.",
-        "UEFA Champions League 3.72 goals per match from 376 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 433 goals. La Liga 3.05 goals per match from 464 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.43 goals per match from 370 goals. Serie A 3.09 goals per match from 433 goals. La Liga 3.05 goals per match from 464 goals. Ligue 1 2.96 goals per match from 346 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,20 +333,8 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
-        {
-          "label": "UEFA Champions League first",
-          "value": "Barcelona 15"
-        },
-        {
-          "label": "UEFA Champions League second",
-          "value": "Real Madrid 15"
-        },
-        {
-          "label": "UEFA Champions League gap",
-          "value": "0"
-        },
         {
           "label": "Bundesliga first",
           "value": "Borussia Dortmund 27"
@@ -430,12 +418,24 @@
         {
           "label": "Serie B gap",
           "value": "2"
+        },
+        {
+          "label": "UEFA Conference League first",
+          "value": "AS Monaco 12"
+        },
+        {
+          "label": "UEFA Conference League second",
+          "value": "Brighton & Hove Albion 10"
+        },
+        {
+          "label": "UEFA Conference League gap",
+          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 0 points, in the UEFA Champions League: Barcelona on 15, Real Madrid on 15.",
-        "UEFA Champions League: Barcelona 15, Real Madrid 15, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 35, Modena 33, gap 2.",
+        "The smallest gap in this fetch is 1 point, in the Bundesliga: Borussia Dortmund on 27, Bayern Munich on 26.",
+        "Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 35, Modena 33, gap 2. UEFA Conference League: AS Monaco 12, Brighton & Hove Albion 10, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-09",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-anderlecht-tsg-hoffenheim-401915511",
-      "title": "Anderlecht vs TSG Hoffenheim pre-match comparison",
-      "firstPublished": "2026-12-09",
-      "generatedOn": "2026-12-09",
+      "slug": "preview-elche-sevilla-401882773",
+      "title": "Elche vs Sevilla pre-match comparison",
+      "firstPublished": "2026-12-10",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "Match",
-          "value": "Anderlecht vs TSG Hoffenheim"
+          "value": "Elche vs Sevilla"
         },
         {
           "label": "Competition",
-          "value": "UEFA Europa League"
+          "value": "La Liga"
         },
         {
           "label": "Date",
-          "value": "Thu 10 Dec"
+          "value": "Fri 11 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Anderlecht position",
+          "label": "Elche position",
+          "value": "19"
+        },
+        {
+          "label": "Elche points",
           "value": "11"
         },
         {
-          "label": "Anderlecht points",
-          "value": "9"
-        },
-        {
-          "label": "Anderlecht played",
-          "value": "5"
-        },
-        {
-          "label": "Anderlecht goals for",
-          "value": "9"
-        },
-        {
-          "label": "Anderlecht goals against",
-          "value": "4"
-        },
-        {
-          "label": "TSG Hoffenheim position",
+          "label": "Elche played",
           "value": "15"
         },
         {
-          "label": "TSG Hoffenheim points",
-          "value": "7"
+          "label": "Elche goals for",
+          "value": "17"
         },
         {
-          "label": "TSG Hoffenheim played",
+          "label": "Elche goals against",
+          "value": "26"
+        },
+        {
+          "label": "Sevilla position",
           "value": "5"
         },
         {
-          "label": "TSG Hoffenheim goals for",
-          "value": "9"
+          "label": "Sevilla points",
+          "value": "25"
         },
         {
-          "label": "TSG Hoffenheim goals against",
-          "value": "7"
+          "label": "Sevilla played",
+          "value": "15"
+        },
+        {
+          "label": "Sevilla goals for",
+          "value": "28"
+        },
+        {
+          "label": "Sevilla goals against",
+          "value": "23"
         },
         {
           "label": "Stadium",
-          "value": "Lotto Park"
+          "value": "Estadio Martínez Valero"
         },
         {
-          "label": "Anderlecht form",
-          "value": "WWWDW"
+          "label": "Elche form",
+          "value": "LLLDL"
         },
         {
-          "label": "TSG Hoffenheim form",
-          "value": "DLWLW"
+          "label": "Sevilla form",
+          "value": "WWWDD"
         }
       ],
       "paragraphs": [
-        "Anderlecht against TSG Hoffenheim is on the UEFA Europa League scoreboard for Thu 10 Dec at 19:45 Europe/Nicosia, at Lotto Park.",
-        "Anderlecht are 11th in the fetched table, with 9 points from 5 matches, 9 goals for and 4 against.",
-        "TSG Hoffenheim are 15th, with 7 points from 5 matches, 9 goals for and 7 against.",
-        "Fetched recent results for Anderlecht, most recent first: WWWDW.",
-        "Fetched recent results for TSG Hoffenheim, most recent first: DLWLW.",
+        "Elche against Sevilla is on the La Liga scoreboard for Fri 11 Dec at 22:00 Europe/Nicosia, at Estadio Martínez Valero.",
+        "Elche are 19th in the fetched table, with 11 points from 15 matches, 17 goals for and 26 against.",
+        "Sevilla are 5th, with 25 points from 15 matches, 28 goals for and 23 against.",
+        "Fetched recent results for Elche, most recent first: LLLDL.",
+        "Fetched recent results for Sevilla, most recent first: WWWDD.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "anderlecht",
-          "name": "Anderlecht"
+          "slug": "elche",
+          "name": "Elche"
         },
         {
-          "slug": "tsg-hoffenheim",
-          "name": "TSG Hoffenheim"
+          "slug": "sevilla",
+          "name": "Sevilla"
         }
       ],
       "events": [
         {
-          "eventId": "401915511",
-          "leagueId": "uel",
-          "label": "Anderlecht vs TSG Hoffenheim"
+          "eventId": "401882773",
+          "leagueId": "laliga",
+          "label": "Elche vs Sevilla"
         }
       ]
     },
     {
-      "slug": "preview-ararat-armenia-nec-nijmegen-401915500",
-      "title": "Ararat-Armenia vs NEC Nijmegen pre-match comparison",
-      "firstPublished": "2026-12-09",
-      "generatedOn": "2026-12-09",
+      "slug": "preview-udinese-frosinone-401874775",
+      "title": "Udinese vs Frosinone pre-match comparison",
+      "firstPublished": "2026-12-10",
+      "generatedOn": "2026-12-10",
       "facts": [
         {
           "label": "Match",
-          "value": "Ararat-Armenia vs NEC Nijmegen"
+          "value": "Udinese vs Frosinone"
         },
         {
           "label": "Competition",
-          "value": "UEFA Europa League"
+          "value": "Serie A"
         },
         {
           "label": "Date",
-          "value": "Thu 10 Dec"
+          "value": "Fri 11 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
+          "value": "21:45 Europe/Nicosia"
         },
         {
-          "label": "Ararat-Armenia position",
-          "value": "36"
+          "label": "Udinese position",
+          "value": "19"
         },
         {
-          "label": "Ararat-Armenia points",
-          "value": "0"
-        },
-        {
-          "label": "Ararat-Armenia played",
-          "value": "5"
-        },
-        {
-          "label": "Ararat-Armenia goals for",
-          "value": "4"
-        },
-        {
-          "label": "Ararat-Armenia goals against",
-          "value": "16"
-        },
-        {
-          "label": "NEC Nijmegen position",
-          "value": "8"
-        },
-        {
-          "label": "NEC Nijmegen points",
-          "value": "10"
-        },
-        {
-          "label": "NEC Nijmegen played",
-          "value": "5"
-        },
-        {
-          "label": "NEC Nijmegen goals for",
-          "value": "11"
-        },
-        {
-          "label": "NEC Nijmegen goals against",
-          "value": "10"
-        },
-        {
-          "label": "Stadium",
-          "value": "Vazgen Sargsyan Republican Stadium"
-        },
-        {
-          "label": "Ararat-Armenia form",
-          "value": "LLLLW"
-        },
-        {
-          "label": "NEC Nijmegen form",
-          "value": "WLWLW"
-        }
-      ],
-      "paragraphs": [
-        "Ararat-Armenia against NEC Nijmegen is on the UEFA Europa League scoreboard for Thu 10 Dec at 19:45 Europe/Nicosia, at Vazgen Sargsyan Republican Stadium.",
-        "Ararat-Armenia are 36th in the fetched table, with 0 points from 5 matches, 4 goals for and 16 against.",
-        "NEC Nijmegen are 8th, with 10 points from 5 matches, 11 goals for and 10 against.",
-        "Fetched recent results for Ararat-Armenia, most recent first: LLLLW.",
-        "Fetched recent results for NEC Nijmegen, most recent first: WLWLW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "ararat-armenia",
-          "name": "Ararat-Armenia"
-        },
-        {
-          "slug": "nec-nijmegen",
-          "name": "NEC Nijmegen"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915500",
-          "leagueId": "uel",
-          "label": "Ararat-Armenia vs NEC Nijmegen"
-        }
-      ]
-    },
-    {
-      "slug": "preview-az-alkmaar-sk-sturm-graz-401915494",
-      "title": "AZ Alkmaar vs SK Sturm Graz pre-match comparison",
-      "firstPublished": "2026-12-09",
-      "generatedOn": "2026-12-09",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "AZ Alkmaar vs SK Sturm Graz"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Europa League"
-        },
-        {
-          "label": "Date",
-          "value": "Thu 10 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
-        },
-        {
-          "label": "AZ Alkmaar position",
-          "value": "10"
-        },
-        {
-          "label": "AZ Alkmaar points",
+          "label": "Udinese points",
           "value": "9"
         },
         {
-          "label": "AZ Alkmaar played",
-          "value": "5"
+          "label": "Udinese played",
+          "value": "14"
         },
         {
-          "label": "AZ Alkmaar goals for",
-          "value": "11"
+          "label": "Udinese goals for",
+          "value": "14"
         },
         {
-          "label": "AZ Alkmaar goals against",
+          "label": "Udinese goals against",
+          "value": "30"
+        },
+        {
+          "label": "Frosinone position",
           "value": "6"
         },
         {
-          "label": "SK Sturm Graz position",
-          "value": "31"
+          "label": "Frosinone points",
+          "value": "24"
         },
         {
-          "label": "SK Sturm Graz points",
-          "value": "4"
+          "label": "Frosinone played",
+          "value": "14"
         },
         {
-          "label": "SK Sturm Graz played",
-          "value": "5"
+          "label": "Frosinone goals for",
+          "value": "32"
         },
         {
-          "label": "SK Sturm Graz goals for",
-          "value": "4"
-        },
-        {
-          "label": "SK Sturm Graz goals against",
-          "value": "9"
+          "label": "Frosinone goals against",
+          "value": "24"
         },
         {
           "label": "Stadium",
-          "value": "AFAS Stadion"
+          "value": "Stadio Friuli"
         },
         {
-          "label": "AZ Alkmaar form",
-          "value": "LDWWW"
+          "label": "Udinese form",
+          "value": "LWDLL"
         },
         {
-          "label": "SK Sturm Graz form",
-          "value": "WLLLL"
+          "label": "Frosinone form",
+          "value": "DWLLW"
         }
       ],
       "paragraphs": [
-        "AZ Alkmaar against SK Sturm Graz is on the UEFA Europa League scoreboard for Thu 10 Dec at 19:45 Europe/Nicosia, at AFAS Stadion.",
-        "AZ Alkmaar are 10th in the fetched table, with 9 points from 5 matches, 11 goals for and 6 against.",
-        "SK Sturm Graz are 31st, with 4 points from 5 matches, 4 goals for and 9 against.",
-        "Fetched recent results for AZ Alkmaar, most recent first: LDWWW.",
-        "Fetched recent results for SK Sturm Graz, most recent first: WLLLL.",
+        "Udinese against Frosinone is on the Serie A scoreboard for Fri 11 Dec at 21:45 Europe/Nicosia, at Stadio Friuli.",
+        "Udinese are 19th in the fetched table, with 9 points from 14 matches, 14 goals for and 30 against.",
+        "Frosinone are 6th, with 24 points from 14 matches, 32 goals for and 24 against.",
+        "Fetched recent results for Udinese, most recent first: LWDLL.",
+        "Fetched recent results for Frosinone, most recent first: DWLLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "az-alkmaar",
-          "name": "AZ Alkmaar"
+          "slug": "udinese",
+          "name": "Udinese"
         },
         {
-          "slug": "sk-sturm-graz",
-          "name": "SK Sturm Graz"
+          "slug": "frosinone",
+          "name": "Frosinone"
         }
       ],
       "events": [
         {
-          "eventId": "401915494",
-          "leagueId": "uel",
-          "label": "AZ Alkmaar vs SK Sturm Graz"
+          "eventId": "401874775",
+          "leagueId": "seriea",
+          "label": "Udinese vs Frosinone"
+        }
+      ]
+    },
+    {
+      "slug": "preview-hamburg-sv-schalke-04-401884704",
+      "title": "Hamburg SV vs Schalke 04 pre-match comparison",
+      "firstPublished": "2026-12-10",
+      "generatedOn": "2026-12-10",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Hamburg SV vs Schalke 04"
+        },
+        {
+          "label": "Competition",
+          "value": "Bundesliga"
+        },
+        {
+          "label": "Date",
+          "value": "Fri 11 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:30 Europe/Nicosia"
+        },
+        {
+          "label": "Hamburg SV position",
+          "value": "11"
+        },
+        {
+          "label": "Hamburg SV points",
+          "value": "16"
+        },
+        {
+          "label": "Hamburg SV played",
+          "value": "12"
+        },
+        {
+          "label": "Hamburg SV goals for",
+          "value": "12"
+        },
+        {
+          "label": "Hamburg SV goals against",
+          "value": "25"
+        },
+        {
+          "label": "Schalke 04 position",
+          "value": "16"
+        },
+        {
+          "label": "Schalke 04 points",
+          "value": "7"
+        },
+        {
+          "label": "Schalke 04 played",
+          "value": "12"
+        },
+        {
+          "label": "Schalke 04 goals for",
+          "value": "6"
+        },
+        {
+          "label": "Schalke 04 goals against",
+          "value": "20"
+        },
+        {
+          "label": "Stadium",
+          "value": "Volksparkstadion"
+        },
+        {
+          "label": "Hamburg SV form",
+          "value": "WDLDW"
+        },
+        {
+          "label": "Schalke 04 form",
+          "value": "LLDLL"
+        }
+      ],
+      "paragraphs": [
+        "Hamburg SV against Schalke 04 is on the Bundesliga scoreboard for Fri 11 Dec at 21:30 Europe/Nicosia, at Volksparkstadion.",
+        "Hamburg SV are 11th in the fetched table, with 16 points from 12 matches, 12 goals for and 25 against.",
+        "Schalke 04 are 16th, with 7 points from 12 matches, 6 goals for and 20 against.",
+        "Fetched recent results for Hamburg SV, most recent first: WDLDW.",
+        "Fetched recent results for Schalke 04, most recent first: LLDLL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "hamburg-sv",
+          "name": "Hamburg SV"
+        },
+        {
+          "slug": "schalke-04",
+          "name": "Schalke 04"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401884704",
+          "leagueId": "bundesliga",
+          "label": "Hamburg SV vs Schalke 04"
         }
       ]
     }
