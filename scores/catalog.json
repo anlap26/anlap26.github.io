@@ -600,114 +600,6 @@
   ],
   "matches": [
     {
-      "eventId": "401915511",
-      "leagueId": "uel",
-      "label": "Anderlecht vs TSG Hoffenheim",
-      "path": "/scores/football/matches/anderlecht-vs-tsg-hoffenheim-401915511/"
-    },
-    {
-      "eventId": "401915500",
-      "leagueId": "uel",
-      "label": "Ararat-Armenia vs NEC Nijmegen",
-      "path": "/scores/football/matches/ararat-armenia-vs-nec-nijmegen-401915500/"
-    },
-    {
-      "eventId": "401915494",
-      "leagueId": "uel",
-      "label": "AZ Alkmaar vs SK Sturm Graz",
-      "path": "/scores/football/matches/az-alkmaar-vs-sk-sturm-graz-401915494/"
-    },
-    {
-      "eventId": "401915499",
-      "leagueId": "uel",
-      "label": "Hapoel Be'er vs Juventus",
-      "path": "/scores/football/matches/hapoel-be-er-vs-juventus-401915499/"
-    },
-    {
-      "eventId": "401915496",
-      "leagueId": "uel",
-      "label": "Jagiellonia Bialystok vs Crystal Palace",
-      "path": "/scores/football/matches/jagiellonia-bialystok-vs-crystal-palace-401915496/"
-    },
-    {
-      "eventId": "401915495",
-      "leagueId": "uel",
-      "label": "Marseille vs Celta Vigo",
-      "path": "/scores/football/matches/marseille-vs-celta-vigo-401915495/"
-    },
-    {
-      "eventId": "401915487",
-      "leagueId": "uel",
-      "label": "NK Celje vs Olympiacos",
-      "path": "/scores/football/matches/nk-celje-vs-olympiacos-401915487/"
-    },
-    {
-      "eventId": "401915498",
-      "leagueId": "uel",
-      "label": "Omonia Nicosia vs Celtic",
-      "path": "/scores/football/matches/omonia-nicosia-vs-celtic-401915498/"
-    },
-    {
-      "eventId": "401915497",
-      "leagueId": "uel",
-      "label": "Stade Rennais vs Dinamo Zagreb",
-      "path": "/scores/football/matches/stade-rennais-vs-dinamo-zagreb-401915497/"
-    },
-    {
-      "eventId": "401915493",
-      "leagueId": "uel",
-      "label": "AC Milan vs Sunderland",
-      "path": "/scores/football/matches/ac-milan-vs-sunderland-401915493/"
-    },
-    {
-      "eventId": "401915488",
-      "leagueId": "uel",
-      "label": "AFC Bournemouth vs Viktoria Plzen",
-      "path": "/scores/football/matches/afc-bournemouth-vs-viktoria-plzen-401915488/"
-    },
-    {
-      "eventId": "401915492",
-      "leagueId": "uel",
-      "label": "Bayer Leverkusen vs Besiktas",
-      "path": "/scores/football/matches/bayer-leverkusen-vs-besiktas-401915492/"
-    },
-    {
-      "eventId": "401915491",
-      "leagueId": "uel",
-      "label": "Benfica vs OFI Crete",
-      "path": "/scores/football/matches/benfica-vs-ofi-crete-401915491/"
-    },
-    {
-      "eventId": "401915486",
-      "leagueId": "uel",
-      "label": "Lech Poznan vs Ferencvaros",
-      "path": "/scores/football/matches/lech-poznan-vs-ferencvaros-401915486/"
-    },
-    {
-      "eventId": "401915510",
-      "leagueId": "uel",
-      "label": "Levski Sofia vs Lillestrom",
-      "path": "/scores/football/matches/levski-sofia-vs-lillestrom-401915510/"
-    },
-    {
-      "eventId": "401915485",
-      "leagueId": "uel",
-      "label": "Lyon vs Union St.-Gilloise",
-      "path": "/scores/football/matches/lyon-vs-union-st-gilloise-401915485/"
-    },
-    {
-      "eventId": "401915489",
-      "leagueId": "uel",
-      "label": "RB Salzburg vs Sparta Prague",
-      "path": "/scores/football/matches/rb-salzburg-vs-sparta-prague-401915489/"
-    },
-    {
-      "eventId": "401915490",
-      "leagueId": "uel",
-      "label": "Real Sociedad vs Torreense",
-      "path": "/scores/football/matches/real-sociedad-vs-torreense-401915490/"
-    },
-    {
       "eventId": "401880111",
       "leagueId": "elc",
       "label": "Blackburn Rovers vs Norwich City",
@@ -994,6 +886,114 @@
       "leagueId": "ucl",
       "label": "VfB Stuttgart vs Lille",
       "path": "/scores/football/matches/vfb-stuttgart-vs-lille-401915365/"
+    },
+    {
+      "eventId": "401915511",
+      "leagueId": "uel",
+      "label": "Anderlecht vs TSG Hoffenheim",
+      "path": "/scores/football/matches/anderlecht-vs-tsg-hoffenheim-401915511/"
+    },
+    {
+      "eventId": "401915500",
+      "leagueId": "uel",
+      "label": "Ararat-Armenia vs NEC Nijmegen",
+      "path": "/scores/football/matches/ararat-armenia-vs-nec-nijmegen-401915500/"
+    },
+    {
+      "eventId": "401915494",
+      "leagueId": "uel",
+      "label": "AZ Alkmaar vs SK Sturm Graz",
+      "path": "/scores/football/matches/az-alkmaar-vs-sk-sturm-graz-401915494/"
+    },
+    {
+      "eventId": "401915499",
+      "leagueId": "uel",
+      "label": "Hapoel Be'er vs Juventus",
+      "path": "/scores/football/matches/hapoel-be-er-vs-juventus-401915499/"
+    },
+    {
+      "eventId": "401915496",
+      "leagueId": "uel",
+      "label": "Jagiellonia Bialystok vs Crystal Palace",
+      "path": "/scores/football/matches/jagiellonia-bialystok-vs-crystal-palace-401915496/"
+    },
+    {
+      "eventId": "401915495",
+      "leagueId": "uel",
+      "label": "Marseille vs Celta Vigo",
+      "path": "/scores/football/matches/marseille-vs-celta-vigo-401915495/"
+    },
+    {
+      "eventId": "401915487",
+      "leagueId": "uel",
+      "label": "NK Celje vs Olympiacos",
+      "path": "/scores/football/matches/nk-celje-vs-olympiacos-401915487/"
+    },
+    {
+      "eventId": "401915498",
+      "leagueId": "uel",
+      "label": "Omonia Nicosia vs Celtic",
+      "path": "/scores/football/matches/omonia-nicosia-vs-celtic-401915498/"
+    },
+    {
+      "eventId": "401915497",
+      "leagueId": "uel",
+      "label": "Stade Rennais vs Dinamo Zagreb",
+      "path": "/scores/football/matches/stade-rennais-vs-dinamo-zagreb-401915497/"
+    },
+    {
+      "eventId": "401915493",
+      "leagueId": "uel",
+      "label": "AC Milan vs Sunderland",
+      "path": "/scores/football/matches/ac-milan-vs-sunderland-401915493/"
+    },
+    {
+      "eventId": "401915488",
+      "leagueId": "uel",
+      "label": "AFC Bournemouth vs Viktoria Plzen",
+      "path": "/scores/football/matches/afc-bournemouth-vs-viktoria-plzen-401915488/"
+    },
+    {
+      "eventId": "401915492",
+      "leagueId": "uel",
+      "label": "Bayer Leverkusen vs Besiktas",
+      "path": "/scores/football/matches/bayer-leverkusen-vs-besiktas-401915492/"
+    },
+    {
+      "eventId": "401915491",
+      "leagueId": "uel",
+      "label": "Benfica vs OFI Crete",
+      "path": "/scores/football/matches/benfica-vs-ofi-crete-401915491/"
+    },
+    {
+      "eventId": "401915486",
+      "leagueId": "uel",
+      "label": "Lech Poznan vs Ferencvaros",
+      "path": "/scores/football/matches/lech-poznan-vs-ferencvaros-401915486/"
+    },
+    {
+      "eventId": "401915510",
+      "leagueId": "uel",
+      "label": "Levski Sofia vs Lillestrom",
+      "path": "/scores/football/matches/levski-sofia-vs-lillestrom-401915510/"
+    },
+    {
+      "eventId": "401915485",
+      "leagueId": "uel",
+      "label": "Lyon vs Union St.-Gilloise",
+      "path": "/scores/football/matches/lyon-vs-union-st-gilloise-401915485/"
+    },
+    {
+      "eventId": "401915489",
+      "leagueId": "uel",
+      "label": "RB Salzburg vs Sparta Prague",
+      "path": "/scores/football/matches/rb-salzburg-vs-sparta-prague-401915489/"
+    },
+    {
+      "eventId": "401915490",
+      "leagueId": "uel",
+      "label": "Real Sociedad vs Torreense",
+      "path": "/scores/football/matches/real-sociedad-vs-torreense-401915490/"
     },
     {
       "eventId": "401882849",
