@@ -595,208 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-real-betis-como-401915283",
-      "title": "Real Betis vs Como pre-match comparison",
-      "firstPublished": "2026-12-08",
-      "generatedOn": "2026-12-09",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Real Betis vs Como"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Champions League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 09 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
-        },
-        {
-          "label": "Real Betis position",
-          "value": "6"
-        },
-        {
-          "label": "Real Betis points",
-          "value": "12"
-        },
-        {
-          "label": "Real Betis played",
-          "value": "5"
-        },
-        {
-          "label": "Real Betis goals for",
-          "value": "10"
-        },
-        {
-          "label": "Real Betis goals against",
-          "value": "6"
-        },
-        {
-          "label": "Como position",
-          "value": "4"
-        },
-        {
-          "label": "Como points",
-          "value": "12"
-        },
-        {
-          "label": "Como played",
-          "value": "5"
-        },
-        {
-          "label": "Como goals for",
-          "value": "20"
-        },
-        {
-          "label": "Como goals against",
-          "value": "6"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estadio La Cartuja"
-        },
-        {
-          "label": "Real Betis form",
-          "value": "WWLWD"
-        },
-        {
-          "label": "Como form",
-          "value": "LLWWW"
-        }
-      ],
-      "paragraphs": [
-        "Real Betis against Como is on the UEFA Champions League scoreboard for Wed 09 Dec at 19:45 Europe/Nicosia, at Estadio La Cartuja.",
-        "Real Betis are 6th in the fetched table, with 12 points from 5 matches, 10 goals for and 6 against.",
-        "Como are 4th, with 12 points from 5 matches, 20 goals for and 6 against.",
-        "Fetched recent results for Real Betis, most recent first: WWLWD.",
-        "Fetched recent results for Como, most recent first: LLWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "real-betis",
-          "name": "Real Betis"
-        },
-        {
-          "slug": "como",
-          "name": "Como"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915283",
-          "leagueId": "ucl",
-          "label": "Real Betis vs Como"
-        }
-      ]
-    },
-    {
-      "slug": "preview-slovan-bratislava-shakhtar-donetsk-401915282",
-      "title": "Slovan Bratislava vs Shakhtar Donetsk pre-match comparison",
-      "firstPublished": "2026-12-08",
-      "generatedOn": "2026-12-09",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Slovan Bratislava vs Shakhtar Donetsk"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Champions League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 09 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:45 Europe/Nicosia"
-        },
-        {
-          "label": "Slovan Bratislava position",
-          "value": "36"
-        },
-        {
-          "label": "Slovan Bratislava points",
-          "value": "0"
-        },
-        {
-          "label": "Slovan Bratislava played",
-          "value": "5"
-        },
-        {
-          "label": "Slovan Bratislava goals for",
-          "value": "1"
-        },
-        {
-          "label": "Slovan Bratislava goals against",
-          "value": "19"
-        },
-        {
-          "label": "Shakhtar Donetsk position",
-          "value": "28"
-        },
-        {
-          "label": "Shakhtar Donetsk points",
-          "value": "4"
-        },
-        {
-          "label": "Shakhtar Donetsk played",
-          "value": "5"
-        },
-        {
-          "label": "Shakhtar Donetsk goals for",
-          "value": "4"
-        },
-        {
-          "label": "Shakhtar Donetsk goals against",
-          "value": "5"
-        },
-        {
-          "label": "Stadium",
-          "value": "Národny Futbalovy Stadión"
-        },
-        {
-          "label": "Slovan Bratislava form",
-          "value": "LLLLL"
-        },
-        {
-          "label": "Shakhtar Donetsk form",
-          "value": "LLLWW"
-        }
-      ],
-      "paragraphs": [
-        "Slovan Bratislava against Shakhtar Donetsk is on the UEFA Champions League scoreboard for Wed 09 Dec at 19:45 Europe/Nicosia, at Národny Futbalovy Stadión.",
-        "Slovan Bratislava are 36th in the fetched table, with 0 points from 5 matches, 1 goals for and 19 against.",
-        "Shakhtar Donetsk are 28th, with 4 points from 5 matches, 4 goals for and 5 against.",
-        "Fetched recent results for Slovan Bratislava, most recent first: LLLLL.",
-        "Fetched recent results for Shakhtar Donetsk, most recent first: LLLWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "slovan-bratislava",
-          "name": "Slovan Bratislava"
-        },
-        {
-          "slug": "shakhtar-donetsk",
-          "name": "Shakhtar Donetsk"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915282",
-          "leagueId": "ucl",
-          "label": "Slovan Bratislava vs Shakhtar Donetsk"
-        }
-      ]
-    },
-    {
       "slug": "preview-arsenal-real-madrid-401915367",
       "title": "Arsenal vs Real Madrid pre-match comparison",
       "firstPublished": "2026-12-09",
@@ -894,6 +692,208 @@
           "eventId": "401915367",
           "leagueId": "ucl",
           "label": "Arsenal vs Real Madrid"
+        }
+      ]
+    },
+    {
+      "slug": "preview-borussia-dortmund-inter-401915368",
+      "title": "Borussia Dortmund vs Internazionale pre-match comparison",
+      "firstPublished": "2026-12-09",
+      "generatedOn": "2026-12-09",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Borussia Dortmund vs Internazionale"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Champions League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 09 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Borussia Dortmund position",
+          "value": "11"
+        },
+        {
+          "label": "Borussia Dortmund points",
+          "value": "10"
+        },
+        {
+          "label": "Borussia Dortmund played",
+          "value": "5"
+        },
+        {
+          "label": "Borussia Dortmund goals for",
+          "value": "8"
+        },
+        {
+          "label": "Borussia Dortmund goals against",
+          "value": "6"
+        },
+        {
+          "label": "Internazionale position",
+          "value": "13"
+        },
+        {
+          "label": "Internazionale points",
+          "value": "9"
+        },
+        {
+          "label": "Internazionale played",
+          "value": "5"
+        },
+        {
+          "label": "Internazionale goals for",
+          "value": "10"
+        },
+        {
+          "label": "Internazionale goals against",
+          "value": "6"
+        },
+        {
+          "label": "Stadium",
+          "value": "Signal Iduna Park"
+        },
+        {
+          "label": "Borussia Dortmund form",
+          "value": "WLWWDWDD"
+        },
+        {
+          "label": "Internazionale form",
+          "value": "DWDWLWWW"
+        }
+      ],
+      "paragraphs": [
+        "Borussia Dortmund against Internazionale is on the UEFA Champions League scoreboard for Wed 09 Dec at 22:00 Europe/Nicosia, at Signal Iduna Park.",
+        "Borussia Dortmund are 11th in the fetched table, with 10 points from 5 matches, 8 goals for and 6 against.",
+        "Internazionale are 13th, with 9 points from 5 matches, 10 goals for and 6 against.",
+        "Fetched recent results for Borussia Dortmund, most recent first: WLWWDWDD.",
+        "Fetched recent results for Internazionale, most recent first: DWDWLWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "borussia-dortmund",
+          "name": "Borussia Dortmund"
+        },
+        {
+          "slug": "inter",
+          "name": "Internazionale"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915368",
+          "leagueId": "ucl",
+          "label": "Borussia Dortmund vs Internazionale"
+        }
+      ]
+    },
+    {
+      "slug": "preview-lask-linz-fenerbahce-401915281",
+      "title": "LASK Linz vs Fenerbahce pre-match comparison",
+      "firstPublished": "2026-12-09",
+      "generatedOn": "2026-12-09",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "LASK Linz vs Fenerbahce"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Champions League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 09 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "LASK Linz position",
+          "value": "26"
+        },
+        {
+          "label": "LASK Linz points",
+          "value": "6"
+        },
+        {
+          "label": "LASK Linz played",
+          "value": "5"
+        },
+        {
+          "label": "LASK Linz goals for",
+          "value": "10"
+        },
+        {
+          "label": "LASK Linz goals against",
+          "value": "10"
+        },
+        {
+          "label": "Fenerbahce position",
+          "value": "18"
+        },
+        {
+          "label": "Fenerbahce points",
+          "value": "8"
+        },
+        {
+          "label": "Fenerbahce played",
+          "value": "5"
+        },
+        {
+          "label": "Fenerbahce goals for",
+          "value": "7"
+        },
+        {
+          "label": "Fenerbahce goals against",
+          "value": "11"
+        },
+        {
+          "label": "Stadium",
+          "value": "Raiffeisen Arena (Linz)"
+        },
+        {
+          "label": "LASK Linz form",
+          "value": "WDLWW"
+        },
+        {
+          "label": "Fenerbahce form",
+          "value": "DWWDW"
+        }
+      ],
+      "paragraphs": [
+        "LASK Linz against Fenerbahce is on the UEFA Champions League scoreboard for Wed 09 Dec at 22:00 Europe/Nicosia, at Raiffeisen Arena (Linz).",
+        "LASK Linz are 26th in the fetched table, with 6 points from 5 matches, 10 goals for and 10 against.",
+        "Fenerbahce are 18th, with 8 points from 5 matches, 7 goals for and 11 against.",
+        "Fetched recent results for LASK Linz, most recent first: WDLWW.",
+        "Fetched recent results for Fenerbahce, most recent first: DWWDW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "lask-linz",
+          "name": "LASK Linz"
+        },
+        {
+          "slug": "fenerbahce",
+          "name": "Fenerbahce"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915281",
+          "leagueId": "ucl",
+          "label": "LASK Linz vs Fenerbahce"
         }
       ]
     }
