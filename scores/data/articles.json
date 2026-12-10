@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-10",
+  "generatedOn": "2026-12-11",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,15 +333,15 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "UEFA Conference League first",
-          "value": "AS Monaco 12"
+          "value": "AS Monaco 13"
         },
         {
           "label": "UEFA Conference League second",
-          "value": "Trabzonspor 12"
+          "value": "Sint-Truidense 13"
         },
         {
           "label": "UEFA Conference League gap",
@@ -401,7 +401,7 @@
         },
         {
           "label": "UEFA Europa League second",
-          "value": "AFC Bournemouth 15"
+          "value": "Bayer Leverkusen 15"
         },
         {
           "label": "UEFA Europa League gap",
@@ -434,8 +434,8 @@
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 0 points, in the UEFA Conference League: AS Monaco on 12, Trabzonspor on 12.",
-        "UEFA Conference League: AS Monaco 12, Trabzonspor 12, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. UEFA Europa League: Juventus 16, AFC Bournemouth 15, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2.",
+        "The smallest gap in this fetch is 0 points, in the UEFA Conference League: AS Monaco on 13, Sint-Truidense on 13.",
+        "UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-10",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-elche-sevilla-401882773",
-      "title": "Elche vs Sevilla pre-match comparison",
-      "firstPublished": "2026-12-10",
-      "generatedOn": "2026-12-10",
+      "slug": "preview-fulham-brentford-401879206",
+      "title": "Fulham vs Brentford pre-match comparison",
+      "firstPublished": "2026-12-11",
+      "generatedOn": "2026-12-11",
       "facts": [
         {
           "label": "Match",
-          "value": "Elche vs Sevilla"
+          "value": "Fulham vs Brentford"
         },
         {
           "label": "Competition",
-          "value": "La Liga"
+          "value": "Premier League"
         },
         {
           "label": "Date",
-          "value": "Fri 11 Dec"
+          "value": "Sat 12 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
+          "value": "17:00 Europe/Nicosia"
         },
         {
-          "label": "Elche position",
-          "value": "19"
+          "label": "Fulham position",
+          "value": "16"
         },
         {
-          "label": "Elche points",
-          "value": "11"
+          "label": "Fulham points",
+          "value": "13"
         },
         {
-          "label": "Elche played",
+          "label": "Fulham played",
+          "value": "14"
+        },
+        {
+          "label": "Fulham goals for",
           "value": "15"
         },
         {
-          "label": "Elche goals for",
-          "value": "17"
+          "label": "Fulham goals against",
+          "value": "18"
         },
         {
-          "label": "Elche goals against",
+          "label": "Brentford position",
+          "value": "6"
+        },
+        {
+          "label": "Brentford points",
+          "value": "22"
+        },
+        {
+          "label": "Brentford played",
+          "value": "14"
+        },
+        {
+          "label": "Brentford goals for",
           "value": "26"
         },
         {
-          "label": "Sevilla position",
-          "value": "5"
+          "label": "Brentford goals against",
+          "value": "13"
         },
         {
-          "label": "Sevilla points",
-          "value": "25"
+          "label": "Stadium",
+          "value": "Craven Cottage"
         },
         {
-          "label": "Sevilla played",
-          "value": "15"
+          "label": "Fulham form",
+          "value": "DDLDD"
         },
         {
-          "label": "Sevilla goals for",
+          "label": "Brentford form",
+          "value": "DDWWL"
+        }
+      ],
+      "paragraphs": [
+        "Fulham against Brentford is on the Premier League scoreboard for Sat 12 Dec at 17:00 Europe/Nicosia, at Craven Cottage.",
+        "Fulham are 16th in the fetched table, with 13 points from 14 matches, 15 goals for and 18 against.",
+        "Brentford are 6th, with 22 points from 14 matches, 26 goals for and 13 against.",
+        "Fetched recent results for Fulham, most recent first: DDLDD.",
+        "Fetched recent results for Brentford, most recent first: DDWWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "fulham",
+          "name": "Fulham"
+        },
+        {
+          "slug": "brentford",
+          "name": "Brentford"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879206",
+          "leagueId": "epl",
+          "label": "Fulham vs Brentford"
+        }
+      ]
+    },
+    {
+      "slug": "preview-ipswich-town-newcastle-united-401878744",
+      "title": "Ipswich Town vs Newcastle United pre-match comparison",
+      "firstPublished": "2026-12-11",
+      "generatedOn": "2026-12-11",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Ipswich Town vs Newcastle United"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 12 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Ipswich Town position",
+          "value": "17"
+        },
+        {
+          "label": "Ipswich Town points",
+          "value": "12"
+        },
+        {
+          "label": "Ipswich Town played",
+          "value": "14"
+        },
+        {
+          "label": "Ipswich Town goals for",
+          "value": "18"
+        },
+        {
+          "label": "Ipswich Town goals against",
           "value": "28"
         },
         {
-          "label": "Sevilla goals against",
-          "value": "23"
+          "label": "Newcastle United position",
+          "value": "12"
         },
         {
-          "label": "Stadium",
-          "value": "Estadio Martínez Valero"
-        },
-        {
-          "label": "Elche form",
-          "value": "LLLDL"
-        },
-        {
-          "label": "Sevilla form",
-          "value": "WWWDD"
-        }
-      ],
-      "paragraphs": [
-        "Elche against Sevilla is on the La Liga scoreboard for Fri 11 Dec at 22:00 Europe/Nicosia, at Estadio Martínez Valero.",
-        "Elche are 19th in the fetched table, with 11 points from 15 matches, 17 goals for and 26 against.",
-        "Sevilla are 5th, with 25 points from 15 matches, 28 goals for and 23 against.",
-        "Fetched recent results for Elche, most recent first: LLLDL.",
-        "Fetched recent results for Sevilla, most recent first: WWWDD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "elche",
-          "name": "Elche"
-        },
-        {
-          "slug": "sevilla",
-          "name": "Sevilla"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882773",
-          "leagueId": "laliga",
-          "label": "Elche vs Sevilla"
-        }
-      ]
-    },
-    {
-      "slug": "preview-udinese-frosinone-401874775",
-      "title": "Udinese vs Frosinone pre-match comparison",
-      "firstPublished": "2026-12-10",
-      "generatedOn": "2026-12-10",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Udinese vs Frosinone"
-        },
-        {
-          "label": "Competition",
-          "value": "Serie A"
-        },
-        {
-          "label": "Date",
-          "value": "Fri 11 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "21:45 Europe/Nicosia"
-        },
-        {
-          "label": "Udinese position",
+          "label": "Newcastle United points",
           "value": "19"
         },
         {
-          "label": "Udinese points",
-          "value": "9"
-        },
-        {
-          "label": "Udinese played",
+          "label": "Newcastle United played",
           "value": "14"
         },
         {
-          "label": "Udinese goals for",
-          "value": "14"
+          "label": "Newcastle United goals for",
+          "value": "18"
         },
         {
-          "label": "Udinese goals against",
-          "value": "30"
-        },
-        {
-          "label": "Frosinone position",
-          "value": "6"
-        },
-        {
-          "label": "Frosinone points",
-          "value": "24"
-        },
-        {
-          "label": "Frosinone played",
-          "value": "14"
-        },
-        {
-          "label": "Frosinone goals for",
-          "value": "32"
-        },
-        {
-          "label": "Frosinone goals against",
-          "value": "24"
-        },
-        {
-          "label": "Stadium",
-          "value": "Stadio Friuli"
-        },
-        {
-          "label": "Udinese form",
-          "value": "LWDLL"
-        },
-        {
-          "label": "Frosinone form",
-          "value": "DWLLW"
-        }
-      ],
-      "paragraphs": [
-        "Udinese against Frosinone is on the Serie A scoreboard for Fri 11 Dec at 21:45 Europe/Nicosia, at Stadio Friuli.",
-        "Udinese are 19th in the fetched table, with 9 points from 14 matches, 14 goals for and 30 against.",
-        "Frosinone are 6th, with 24 points from 14 matches, 32 goals for and 24 against.",
-        "Fetched recent results for Udinese, most recent first: LWDLL.",
-        "Fetched recent results for Frosinone, most recent first: DWLLW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "udinese",
-          "name": "Udinese"
-        },
-        {
-          "slug": "frosinone",
-          "name": "Frosinone"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401874775",
-          "leagueId": "seriea",
-          "label": "Udinese vs Frosinone"
-        }
-      ]
-    },
-    {
-      "slug": "preview-hamburg-sv-schalke-04-401884704",
-      "title": "Hamburg SV vs Schalke 04 pre-match comparison",
-      "firstPublished": "2026-12-10",
-      "generatedOn": "2026-12-10",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Hamburg SV vs Schalke 04"
-        },
-        {
-          "label": "Competition",
-          "value": "Bundesliga"
-        },
-        {
-          "label": "Date",
-          "value": "Fri 11 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "21:30 Europe/Nicosia"
-        },
-        {
-          "label": "Hamburg SV position",
-          "value": "11"
-        },
-        {
-          "label": "Hamburg SV points",
-          "value": "16"
-        },
-        {
-          "label": "Hamburg SV played",
-          "value": "12"
-        },
-        {
-          "label": "Hamburg SV goals for",
-          "value": "12"
-        },
-        {
-          "label": "Hamburg SV goals against",
-          "value": "25"
-        },
-        {
-          "label": "Schalke 04 position",
-          "value": "16"
-        },
-        {
-          "label": "Schalke 04 points",
-          "value": "7"
-        },
-        {
-          "label": "Schalke 04 played",
-          "value": "12"
-        },
-        {
-          "label": "Schalke 04 goals for",
-          "value": "6"
-        },
-        {
-          "label": "Schalke 04 goals against",
+          "label": "Newcastle United goals against",
           "value": "20"
         },
         {
           "label": "Stadium",
-          "value": "Volksparkstadion"
+          "value": "Portman Road"
         },
         {
-          "label": "Hamburg SV form",
-          "value": "WDLDW"
-        },
-        {
-          "label": "Schalke 04 form",
+          "label": "Ipswich Town form",
           "value": "LLDLL"
+        },
+        {
+          "label": "Newcastle United form",
+          "value": "LWWDD"
         }
       ],
       "paragraphs": [
-        "Hamburg SV against Schalke 04 is on the Bundesliga scoreboard for Fri 11 Dec at 21:30 Europe/Nicosia, at Volksparkstadion.",
-        "Hamburg SV are 11th in the fetched table, with 16 points from 12 matches, 12 goals for and 25 against.",
-        "Schalke 04 are 16th, with 7 points from 12 matches, 6 goals for and 20 against.",
-        "Fetched recent results for Hamburg SV, most recent first: WDLDW.",
-        "Fetched recent results for Schalke 04, most recent first: LLDLL.",
+        "Ipswich Town against Newcastle United is on the Premier League scoreboard for Sat 12 Dec at 17:00 Europe/Nicosia, at Portman Road.",
+        "Ipswich Town are 17th in the fetched table, with 12 points from 14 matches, 18 goals for and 28 against.",
+        "Newcastle United are 12th, with 19 points from 14 matches, 18 goals for and 20 against.",
+        "Fetched recent results for Ipswich Town, most recent first: LLDLL.",
+        "Fetched recent results for Newcastle United, most recent first: LWWDD.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "hamburg-sv",
-          "name": "Hamburg SV"
+          "slug": "ipswich-town",
+          "name": "Ipswich Town"
         },
         {
-          "slug": "schalke-04",
-          "name": "Schalke 04"
+          "slug": "newcastle-united",
+          "name": "Newcastle United"
         }
       ],
       "events": [
         {
-          "eventId": "401884704",
-          "leagueId": "bundesliga",
-          "label": "Hamburg SV vs Schalke 04"
+          "eventId": "401878744",
+          "leagueId": "epl",
+          "label": "Ipswich Town vs Newcastle United"
+        }
+      ]
+    },
+    {
+      "slug": "preview-liverpool-leeds-united-401878743",
+      "title": "Liverpool vs Leeds United pre-match comparison",
+      "firstPublished": "2026-12-11",
+      "generatedOn": "2026-12-11",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Liverpool vs Leeds United"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 12 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Liverpool position",
+          "value": "3"
+        },
+        {
+          "label": "Liverpool points",
+          "value": "25"
+        },
+        {
+          "label": "Liverpool played",
+          "value": "14"
+        },
+        {
+          "label": "Liverpool goals for",
+          "value": "21"
+        },
+        {
+          "label": "Liverpool goals against",
+          "value": "15"
+        },
+        {
+          "label": "Leeds United position",
+          "value": "5"
+        },
+        {
+          "label": "Leeds United points",
+          "value": "23"
+        },
+        {
+          "label": "Leeds United played",
+          "value": "14"
+        },
+        {
+          "label": "Leeds United goals for",
+          "value": "19"
+        },
+        {
+          "label": "Leeds United goals against",
+          "value": "12"
+        },
+        {
+          "label": "Stadium",
+          "value": "Anfield"
+        },
+        {
+          "label": "Liverpool form",
+          "value": "LWDWWLWW"
+        },
+        {
+          "label": "Leeds United form",
+          "value": "WLWWW"
+        }
+      ],
+      "paragraphs": [
+        "Liverpool against Leeds United is on the Premier League scoreboard for Sat 12 Dec at 17:00 Europe/Nicosia, at Anfield.",
+        "Liverpool are 3rd in the fetched table, with 25 points from 14 matches, 21 goals for and 15 against.",
+        "Leeds United are 5th, with 23 points from 14 matches, 19 goals for and 12 against.",
+        "Fetched recent results for Liverpool, most recent first: LWDWWLWW.",
+        "Fetched recent results for Leeds United, most recent first: WLWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "liverpool",
+          "name": "Liverpool"
+        },
+        {
+          "slug": "leeds-united",
+          "name": "Leeds United"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878743",
+          "leagueId": "epl",
+          "label": "Liverpool vs Leeds United"
         }
       ]
     }
