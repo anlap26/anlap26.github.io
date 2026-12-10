@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
-import { buildGamesSite, esc, FNATI_GUIDES } from "../scripts/games-render.mjs";
+import { buildGamesSite, esc, FNATI_GUIDES, MANUAL_PAGES } from "../scripts/games-render.mjs";
 
 const data = JSON.parse(await readFile(new URL("../games/data/releases.json", import.meta.url), "utf8"));
 const site = buildGamesSite(data);
@@ -9,7 +9,7 @@ const pages = new Map(site.pages.map((page) => [page.path, page]));
 
 test("streetdate pages are unique, linked, and labelled", () => {
   assert.ok(site.pages.length > 80);
-  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), "/games/privacy/"]);
+  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), ...MANUAL_PAGES.map((entry) => entry.path), "/games/privacy/"]);
   for (const page of site.pages) {
     assert.match(page.html, /rel="canonical" href="https:\/\/anlap26\.github\.io\/games\//);
     assert.match(page.html, /Last updated 25 November 2026/);

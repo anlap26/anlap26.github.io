@@ -32,6 +32,12 @@ const CONFIDENCE = new Set(["confirmed", "scheduled", "window", "tba"]);
 const PRECISION = new Set(["day", "month", "year", "none"]);
 const KIND = new Set(["release", "port", "early-access", "expansion", "full-release"]);
 
+// Hand-written Streetdate pages outside the generated folders (survive rebuilds).
+export const MANUAL_PAGES = [
+  { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
+  { path: "/games/game-awards-2026/", lastmod: "2026-12-10" },
+];
+
 export const FNATI_GUIDES = [
   { path: "/games/fnati/", label: "FNATI release date 2026", blurb: "Remake status, delays and what Radiance Team has confirmed." },
   { path: "/games/fnati/remake/", label: "FNATI remake: what's new", blurb: "Remake versus the 2020 original, trailer and team." },
@@ -907,6 +913,7 @@ export function buildGamesSite(data) {
         ${monthTabs(months, month)}
         ${thisWeek.length ? `<ol class="covers">${thisWeek.map((game) => coverCard(game, asOf)).join("")}</ol>` : `<p class="empty">No notable release falls in this week.</p>`}
         <p class="more"><a href="/games/this-week/">View full week</a></p>
+        <!-- launch-guides:start --><nav class="related" aria-label="Launch guides"><a href="/games/path-of-exile-2-release-time/">Path of Exile 2 1.0 release time: unlock in your time zone</a><a href="/games/game-awards-2026/">The Game Awards 2026 nominees and how to watch</a></nav><!-- launch-guides:end -->
       </section>
     </div>
     <section>
