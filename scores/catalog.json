@@ -816,36 +816,6 @@
       "path": "/scores/football/matches/sint-truidense-vs-ajax-amsterdam-401915630/"
     },
     {
-      "eventId": "401880104",
-      "leagueId": "elc",
-      "label": "Derby County vs Bristol City",
-      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
-    },
-    {
-      "eventId": "401880103",
-      "leagueId": "elc",
-      "label": "Lincoln City vs Stoke City",
-      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
-    },
-    {
-      "eventId": "401880102",
-      "leagueId": "elc",
-      "label": "Preston North End vs Portsmouth",
-      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
-    },
-    {
-      "eventId": "401880101",
-      "leagueId": "elc",
-      "label": "Southampton vs Burnley",
-      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
-    },
-    {
-      "eventId": "401880099",
-      "leagueId": "elc",
-      "label": "Bolton Wanderers vs Wrexham",
-      "path": "/scores/football/matches/bolton-wanderers-vs-wrexham-401880099/"
-    },
-    {
       "eventId": "401915283",
       "leagueId": "ucl",
       "label": "Real Betis vs Como",
@@ -906,18 +876,6 @@
       "path": "/scores/football/matches/udinese-vs-frosinone-401874775/"
     },
     {
-      "eventId": "401882849",
-      "leagueId": "laliga",
-      "label": "Rayo Vallecano vs Athletic Club",
-      "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
-    },
-    {
-      "eventId": "401882773",
-      "leagueId": "laliga",
-      "label": "Elche vs Sevilla",
-      "path": "/scores/football/matches/elche-vs-sevilla-401882773/"
-    },
-    {
       "eventId": "401899503",
       "leagueId": "serieb",
       "label": "Hellas Verona vs US Avellino",
@@ -948,16 +906,52 @@
       "path": "/scores/football/matches/palermo-vs-cremonese-401899501/"
     },
     {
+      "eventId": "401880104",
+      "leagueId": "elc",
+      "label": "Derby County vs Bristol City",
+      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
+    },
+    {
+      "eventId": "401880103",
+      "leagueId": "elc",
+      "label": "Lincoln City vs Stoke City",
+      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
+    },
+    {
+      "eventId": "401880102",
+      "leagueId": "elc",
+      "label": "Preston North End vs Portsmouth",
+      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
+    },
+    {
+      "eventId": "401880101",
+      "leagueId": "elc",
+      "label": "Southampton vs Burnley",
+      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
+    },
+    {
+      "eventId": "401880099",
+      "leagueId": "elc",
+      "label": "Bolton Wanderers vs Wrexham",
+      "path": "/scores/football/matches/bolton-wanderers-vs-wrexham-401880099/"
+    },
+    {
+      "eventId": "401882849",
+      "leagueId": "laliga",
+      "label": "Rayo Vallecano vs Athletic Club",
+      "path": "/scores/football/matches/rayo-vallecano-vs-athletic-club-401882849/"
+    },
+    {
+      "eventId": "401882773",
+      "leagueId": "laliga",
+      "label": "Elche vs Sevilla",
+      "path": "/scores/football/matches/elche-vs-sevilla-401882773/"
+    },
+    {
       "eventId": "401876375",
       "leagueId": "ligue1",
       "label": "AJ Auxerre vs Toulouse",
       "path": "/scores/football/matches/aj-auxerre-vs-toulouse-401876375/"
-    },
-    {
-      "eventId": "401884704",
-      "leagueId": "bundesliga",
-      "label": "Hamburg SV vs Schalke 04",
-      "path": "/scores/football/matches/hamburg-sv-vs-schalke-04-401884704/"
     },
     {
       "eventId": "401885375",
@@ -966,10 +960,10 @@
       "path": "/scores/football/matches/academico-de-viseu-vs-arouca-401885375/"
     },
     {
-      "eventId": "401878924",
-      "leagueId": "belgian",
-      "label": "Racing Genk vs OH Leuven",
-      "path": "/scores/football/matches/racing-genk-vs-oh-leuven-401878924/"
+      "eventId": "401888364",
+      "leagueId": "superlig",
+      "label": "Çorum FK vs Amed SFK",
+      "path": "/scores/football/matches/corum-fk-vs-amed-sfk-401888364/"
     },
     {
       "eventId": "401938871",
@@ -978,10 +972,16 @@
       "path": "/scores/football/matches/cruz-azul-vs-guadalajara-401938871/"
     },
     {
-      "eventId": "401888364",
-      "leagueId": "superlig",
-      "label": "Çorum FK vs Amed SFK",
-      "path": "/scores/football/matches/corum-fk-vs-amed-sfk-401888364/"
+      "eventId": "401878924",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs OH Leuven",
+      "path": "/scores/football/matches/racing-genk-vs-oh-leuven-401878924/"
+    },
+    {
+      "eventId": "401884704",
+      "leagueId": "bundesliga",
+      "label": "Hamburg SV vs Schalke 04",
+      "path": "/scores/football/matches/hamburg-sv-vs-schalke-04-401884704/"
     }
   ],
   "leagues": [
