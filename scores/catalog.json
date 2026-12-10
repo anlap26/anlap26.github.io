@@ -486,25 +486,11 @@
       "path": "/scores/football/players/omari-hutchinson-322771/"
     },
     {
-      "id": "76017",
-      "name": "Nico González",
+      "id": "388606",
+      "name": "Jeff Ekhator",
       "club": "Juventus",
       "clubId": "111",
-      "path": "/scores/football/players/nico-gonzalez-76017/"
-    },
-    {
-      "id": "179359",
-      "name": "Arkadiusz Milik",
-      "club": "Juventus",
-      "clubId": "111",
-      "path": "/scores/football/players/arkadiusz-milik-179359/"
-    },
-    {
-      "id": "206153",
-      "name": "Jérémie Boga",
-      "club": "Juventus",
-      "clubId": "111",
-      "path": "/scores/football/players/jeremie-boga-206153/"
+      "path": "/scores/football/players/jeff-ekhator-388606/"
     },
     {
       "id": "252971",
@@ -512,6 +498,20 @@
       "club": "Juventus",
       "clubId": "111",
       "path": "/scores/football/players/randal-kolo-muani-252971/"
+    },
+    {
+      "id": "76017",
+      "name": "Nico González",
+      "club": "Juventus",
+      "clubId": "111",
+      "path": "/scores/football/players/nico-gonzalez-76017/"
+    },
+    {
+      "id": "138398",
+      "name": "Neto",
+      "club": "Juventus",
+      "clubId": "111",
+      "path": "/scores/football/players/neto-138398/"
     },
     {
       "id": "229744",
@@ -570,13 +570,6 @@
       "path": "/scores/football/players/stefan-drazic-260388/"
     },
     {
-      "id": "119612",
-      "name": "Stevan Jovetic",
-      "club": "Omonia Nicosia",
-      "clubId": "617",
-      "path": "/scores/football/players/stevan-jovetic-119612/"
-    },
-    {
       "id": "162424",
       "name": "Muamer Tankovic",
       "club": "Omonia Nicosia",
@@ -584,18 +577,25 @@
       "path": "/scores/football/players/muamer-tankovic-162424/"
     },
     {
-      "id": "173114",
-      "name": "Konstantinos Panagi",
+      "id": "188962",
+      "name": "Jure Balkovec",
       "club": "Omonia Nicosia",
       "clubId": "617",
-      "path": "/scores/football/players/konstantinos-panagi-173114/"
+      "path": "/scores/football/players/jure-balkovec-188962/"
     },
     {
-      "id": "219646",
-      "name": "Ryan Mmaee",
+      "id": "165085",
+      "name": "Fabiano",
       "club": "Omonia Nicosia",
       "clubId": "617",
-      "path": "/scores/football/players/ryan-mmaee-219646/"
+      "path": "/scores/football/players/fabiano-165085/"
+    },
+    {
+      "id": "275269",
+      "name": "Mateo Maric",
+      "club": "Omonia Nicosia",
+      "clubId": "617",
+      "path": "/scores/football/players/mateo-maric-275269/"
     }
   ],
   "matches": [
@@ -706,6 +706,36 @@
       "leagueId": "uel",
       "label": "Real Sociedad vs Torreense",
       "path": "/scores/football/matches/real-sociedad-vs-torreense-401915490/"
+    },
+    {
+      "eventId": "401880104",
+      "leagueId": "elc",
+      "label": "Derby County vs Bristol City",
+      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
+    },
+    {
+      "eventId": "401880103",
+      "leagueId": "elc",
+      "label": "Lincoln City vs Stoke City",
+      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
+    },
+    {
+      "eventId": "401880102",
+      "leagueId": "elc",
+      "label": "Preston North End vs Portsmouth",
+      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
+    },
+    {
+      "eventId": "401880101",
+      "leagueId": "elc",
+      "label": "Southampton vs Burnley",
+      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
+    },
+    {
+      "eventId": "401880099",
+      "leagueId": "elc",
+      "label": "Bolton Wanderers vs Wrexham",
+      "path": "/scores/football/matches/bolton-wanderers-vs-wrexham-401880099/"
     },
     {
       "eventId": "401915737",
@@ -870,12 +900,6 @@
       "path": "/scores/football/matches/vfb-stuttgart-vs-lille-401915365/"
     },
     {
-      "eventId": "401874775",
-      "leagueId": "seriea",
-      "label": "Udinese vs Frosinone",
-      "path": "/scores/football/matches/udinese-vs-frosinone-401874775/"
-    },
-    {
       "eventId": "401899503",
       "leagueId": "serieb",
       "label": "Hellas Verona vs US Avellino",
@@ -906,34 +930,16 @@
       "path": "/scores/football/matches/palermo-vs-cremonese-401899501/"
     },
     {
-      "eventId": "401880104",
-      "leagueId": "elc",
-      "label": "Derby County vs Bristol City",
-      "path": "/scores/football/matches/derby-county-vs-bristol-city-401880104/"
+      "eventId": "401874775",
+      "leagueId": "seriea",
+      "label": "Udinese vs Frosinone",
+      "path": "/scores/football/matches/udinese-vs-frosinone-401874775/"
     },
     {
-      "eventId": "401880103",
-      "leagueId": "elc",
-      "label": "Lincoln City vs Stoke City",
-      "path": "/scores/football/matches/lincoln-city-vs-stoke-city-401880103/"
-    },
-    {
-      "eventId": "401880102",
-      "leagueId": "elc",
-      "label": "Preston North End vs Portsmouth",
-      "path": "/scores/football/matches/preston-north-end-vs-portsmouth-401880102/"
-    },
-    {
-      "eventId": "401880101",
-      "leagueId": "elc",
-      "label": "Southampton vs Burnley",
-      "path": "/scores/football/matches/southampton-vs-burnley-401880101/"
-    },
-    {
-      "eventId": "401880099",
-      "leagueId": "elc",
-      "label": "Bolton Wanderers vs Wrexham",
-      "path": "/scores/football/matches/bolton-wanderers-vs-wrexham-401880099/"
+      "eventId": "401876375",
+      "leagueId": "ligue1",
+      "label": "AJ Auxerre vs Toulouse",
+      "path": "/scores/football/matches/aj-auxerre-vs-toulouse-401876375/"
     },
     {
       "eventId": "401882849",
@@ -948,16 +954,22 @@
       "path": "/scores/football/matches/elche-vs-sevilla-401882773/"
     },
     {
-      "eventId": "401876375",
-      "leagueId": "ligue1",
-      "label": "AJ Auxerre vs Toulouse",
-      "path": "/scores/football/matches/aj-auxerre-vs-toulouse-401876375/"
+      "eventId": "401884704",
+      "leagueId": "bundesliga",
+      "label": "Hamburg SV vs Schalke 04",
+      "path": "/scores/football/matches/hamburg-sv-vs-schalke-04-401884704/"
     },
     {
       "eventId": "401885375",
       "leagueId": "primeira",
       "label": "Académico de Viseu vs Arouca",
       "path": "/scores/football/matches/academico-de-viseu-vs-arouca-401885375/"
+    },
+    {
+      "eventId": "401878924",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs OH Leuven",
+      "path": "/scores/football/matches/racing-genk-vs-oh-leuven-401878924/"
     },
     {
       "eventId": "401888364",
@@ -970,18 +982,6 @@
       "leagueId": "ligamx",
       "label": "Cruz Azul vs Guadalajara",
       "path": "/scores/football/matches/cruz-azul-vs-guadalajara-401938871/"
-    },
-    {
-      "eventId": "401878924",
-      "leagueId": "belgian",
-      "label": "Racing Genk vs OH Leuven",
-      "path": "/scores/football/matches/racing-genk-vs-oh-leuven-401878924/"
-    },
-    {
-      "eventId": "401884704",
-      "leagueId": "bundesliga",
-      "label": "Hamburg SV vs Schalke 04",
-      "path": "/scores/football/matches/hamburg-sv-vs-schalke-04-401884704/"
     }
   ],
   "leagues": [

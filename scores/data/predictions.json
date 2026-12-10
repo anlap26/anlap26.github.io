@@ -6421,10 +6421,14 @@
       "awayPoints": 7,
       "awayPlayed": 4,
       "explanation": "Model form-table-v1 calls an away win for Universitatea Craiova. Kairat Almaty: 5 points from 4 matches. 4 goals for and 7 against. Recent form, most recent first: WDLDL. Strength 1.04. Universitatea Craiova: 7 points from 4 matches. 6 goals for and 6 against. Recent form, most recent first: LWWDW. Strength 1.85. Edge after a fixed +0.25 home adjustment is -0.56. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "3",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-10T18:10:13.005Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 0–3, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "uecl:401915800",
