@@ -336,6 +336,18 @@
       "generatedOn": "2026-12-10",
       "facts": [
         {
+          "label": "UEFA Conference League first",
+          "value": "AS Monaco 12"
+        },
+        {
+          "label": "UEFA Conference League second",
+          "value": "Trabzonspor 12"
+        },
+        {
+          "label": "UEFA Conference League gap",
+          "value": "0"
+        },
+        {
           "label": "Bundesliga first",
           "value": "Borussia Dortmund 27"
         },
@@ -384,6 +396,18 @@
           "value": "1"
         },
         {
+          "label": "UEFA Europa League first",
+          "value": "Juventus 16"
+        },
+        {
+          "label": "UEFA Europa League second",
+          "value": "AFC Bournemouth 15"
+        },
+        {
+          "label": "UEFA Europa League gap",
+          "value": "1"
+        },
+        {
           "label": "Championship first",
           "value": "Wolverhampton Wanderers 41"
         },
@@ -406,36 +430,12 @@
         {
           "label": "Premiership gap",
           "value": "2"
-        },
-        {
-          "label": "Serie B first",
-          "value": "Palermo 35"
-        },
-        {
-          "label": "Serie B second",
-          "value": "Modena 33"
-        },
-        {
-          "label": "Serie B gap",
-          "value": "2"
-        },
-        {
-          "label": "UEFA Conference League first",
-          "value": "AS Monaco 12"
-        },
-        {
-          "label": "UEFA Conference League second",
-          "value": "Brighton & Hove Albion 10"
-        },
-        {
-          "label": "UEFA Conference League gap",
-          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 1 point, in the Bundesliga: Borussia Dortmund on 27, Bayern Munich on 26.",
-        "Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 35, Modena 33, gap 2. UEFA Conference League: AS Monaco 12, Brighton & Hove Albion 10, gap 2.",
+        "The smallest gap in this fetch is 0 points, in the UEFA Conference League: AS Monaco on 12, Trabzonspor on 12.",
+        "UEFA Conference League: AS Monaco 12, Trabzonspor 12, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. UEFA Europa League: Juventus 16, AFC Bournemouth 15, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
