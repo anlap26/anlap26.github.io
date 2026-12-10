@@ -1,0 +1,200 @@
+// Free-games and codes pages for Streetdate. Data lives in games/data/free-games.json
+// and games/data/codes.json; nothing here invents an offer or a code.
+const HOST = "https://anlap26.github.io";
+const TZ = "Asia/Nicosia";
+
+export const EXTRA_NAV = [
+  { label: "Free Games", path: "/games/free-games-this-week/", id: "free" },
+  { label: "Codes", path: "/games/codes/", id: "codes" },
+];
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+function cyprusTime(iso) {
+  const date = new Date(iso);
+  const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: TZ, day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(date).map((p) => [p.type, p.value]));
+  return `${parts.day} ${parts.month} ${parts.hour}:${parts.minute} Cyprus time`;
+}
+
+function dayLabel(ymd) {
+  const [y, m, d] = ymd.slice(0, 10).split("-").map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+function when(value, formatDay) {
+  if (!value) return "";
+  return /T/.test(value) ? cyprusTime(value) : formatDay(value.slice(0, 10));
+}
+
+function monthYear(ymd) {
+  const [y, m] = ymd.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+}
+
+function relatedBlock(links, esc) {
+  return `<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">Related</h2><nav class="related">${links.map(([href, label]) => `<a href="${esc(href)}">${esc(label)}</a>`).join("")}</nav></section><!-- related:end -->`;
+}
+
+function sourceLinks(sources, esc) {
+  return sources.map((s) => `<a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.name)}</a>`).join(" · ");
+}
+
+function articleLd({ path, headline, description, checked }) {
+  return {
+    "@type": "Article",
+    "@id": `${HOST}${path}#article`,
+    headline,
+    description,
+    datePublished: checked,
+    dateModified: checked,
+    inLanguage: "en",
+    mainEntityOfPage: { "@id": `${HOST}${path}#webpage` },
+    author: { "@type": "Organization", name: "Streetdate" },
+    publisher: { "@type": "Organization", name: "Streetdate", logo: { "@type": "ImageObject", url: `${HOST}/games/icon-512.png` } },
+    image: `${HOST}/games/icon-512.png`,
+  };
+}
+
+function faqHtml(faqs, esc) {
+  return `<section class="faq"><h2>Questions</h2>${faqs.map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}</section>`;
+}
+
+export function codesPath(game) {
+  return `/games/codes/${game.id}-codes/`;
+}
+
+export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqLd }) {
+  const pages = [];
+  const free = extras.freeGames;
+  const codes = extras.codes;
+  const codeLinks = codes ? codes.games.map((game) => [codesPath(game), `${game.name} codes`]) : [];
+  const staticLinks = [
+    ["/games/this-week/", "Games releasing this week"],
+    ["/games/most-anticipated/", "Most anticipated games"],
+    ["/games/calendar/", "Video game release calendar"],
+  ];
+
+  if (free) {
+    const checked = free.checked;
+    const label = monthYear(checked);
+    const shortMonth = MONTHS[Number(checked.slice(5, 7)) - 1].slice(0, 3);
+    const path = "/games/free-games-this-week/";
+    const all = free.services.flatMap((service) => service.offers.map((offer) => ({ ...offer, service: service.name })));
+    const current = all.filter((offer) => !offer.upcoming);
+    const epicNow = free.services.find((s) => s.id === "epic")?.offers.filter((o) => !o.upcoming).map((o) => o.title) || [];
+    const sections = free.services.map((service) => `<section class="offer-group" id="${esc(service.id)}">
+      <div class="section-head"><h2>${esc(service.name)}</h2><span>${esc(service.kind)}</span></div>
+      <p class="lede">${esc(service.how)} <a href="${esc(service.link)}" rel="nofollow noopener" target="_blank">Official page</a>.</p>
+      <ul class="offers">${service.offers.map((offer) => `<li class="offer"${offer.ends ? ` data-ends="${esc(offer.ends.length === 10 ? `${offer.ends}T23:59:59+02:00` : offer.ends)}"` : ""}${offer.starts ? ` data-starts="${esc(offer.starts.length === 10 ? `${offer.starts}T00:00:00+02:00` : offer.starts)}"` : ""}>
+        <p class="offer-title"><strong>${esc(offer.title)}</strong>${offer.upcoming ? ` <span class="badge scheduled" data-soon>Coming soon</span>` : ` <span class="badge upcoming">Available</span>`}</p>
+        <p class="offer-meta">${esc(offer.platforms)}${offer.starts ? ` · from ${esc(when(offer.starts, formatDay))}` : ""}${offer.ends ? ` · until ${esc(when(offer.ends, formatDay))}` : ""}</p>
+        <p class="offer-meta">${esc(offer.detail)}</p>
+        <p class="offer-src">Source: ${sourceLinks(offer.sources, esc)} · checked ${esc(dayLabel(checked))}</p>
+      </li>`).join("")}</ul>
+      ${service.leaving ? `<p class="hint">${esc(service.leaving)}</p>` : ""}
+    </section>`).join("");
+    const faqs = [
+      { q: "What is free on the Epic Games Store this week?", a: `${epicNow.join(", ") || "See the Epic section"}. Epic's own feed gives the start and end times; Streetdate shows them in Cyprus time (UTC+2). Claimed games stay in your Epic library.` },
+      { q: "Are PS Plus and Game Pass games really free?", a: "No. They are included with a paid subscription and stay playable only while you subscribe. Epic giveaways and Prime Gaming PC claims are yours to keep once claimed (Prime claims need an Amazon Prime membership)." },
+      { q: "When do the PS Plus December 2026 games end?", a: "PlayStation's blog says Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker can be added from Tuesday 1 December 2026 until Monday 4 January 2027." },
+      { q: "How often is this page checked?", a: `Every offer here was checked on ${dayLabel(checked)} against the service's own page or announcement. Offers whose end time has passed are hidden automatically.` },
+    ];
+    const title = `Free Games This Week – Epic, PS Plus, Game Pass (${shortMonth} ${checked.slice(0, 4)}) | Streetdate`;
+    const description = `Free games this week (${shortMonth} ${checked.slice(0, 4)}): Epic Games Store giveaway, Prime Gaming PC claims, PS Plus and Game Pass additions, each with source and check date.`;
+    pages.push(page({
+      path,
+      current: "free",
+      title,
+      description,
+      keywords: `free games this week, free epic games this week, epic games free game, ps plus december 2026, ps plus monthly games, game pass december 2026, prime gaming december 2026, free pc games ${label.toLowerCase()}, Streetdate`,
+      h1: `Free games this week (${label})`,
+      crumbs: [...baseCrumbs(), { href: path, label: "Free games this week" }],
+      intro: [
+        `Real offers only, checked on ${dayLabel(checked)}: the Epic Games Store giveaway, Prime Gaming PC claims, PlayStation Plus and Xbox Game Pass. Each line links to where it was confirmed.`,
+        "Epic and Prime Gaming games are free to keep once claimed. PS Plus and Game Pass games are included with a subscription. Times are in Cyprus time (UTC+2).",
+      ],
+      extraLd: [
+        articleLd({ path, headline: title.replace(/ \| Streetdate$/, ""), description, checked }),
+        {
+          "@type": "ItemList",
+          name: `Free and included games, ${label}`,
+          numberOfItems: current.length,
+          itemListElement: current.map((offer, index) => ({ "@type": "ListItem", position: index + 1, name: `${offer.title} (${offer.service})`, url: offer.sources[0].url })),
+        },
+        faqLd(faqs),
+      ],
+      main: `<nav class="chips" aria-label="Services">${free.services.map((s) => `<a href="#${esc(s.id)}">${esc(s.name)}</a>`).join("")}</nav>
+      ${sections}
+      ${faqHtml(faqs, esc)}
+      ${relatedBlock([["/games/codes/", "Game codes hub"], ...codeLinks, ...staticLinks], esc)}`,
+    }));
+  }
+
+  if (codes) {
+    const checked = codes.checked;
+    const label = monthYear(checked);
+    const hubPath = "/games/codes/";
+    const hubTitle = `Game Codes ${label}: Genshin, Star Rail, ZZZ, Blox Fruits | Streetdate`;
+    const hubDescription = `Active game codes for ${label}: ${codes.games.map((g) => g.name).join(", ")}, checked ${dayLabel(checked)} with sources.`;
+    const hubFaqs = [
+      { q: "How does Streetdate check codes?", a: codes.rule },
+      { q: "Why did a code not work?", a: "Codes expire without warning, work once per account, can be server-specific and are often case-sensitive. Copy the code exactly and redeem it on the official page or in game." },
+    ];
+    pages.push(page({
+      path: hubPath,
+      current: "codes",
+      title: hubTitle,
+      description: hubDescription,
+      keywords: `game codes ${label.toLowerCase()}, redeem codes, ${codes.games.map((g) => `${g.name.toLowerCase()} codes`).join(", ")}, active codes, Streetdate`,
+      h1: `Game codes (${label})`,
+      crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }],
+      intro: [`Active redeem codes for popular games, checked on ${dayLabel(checked)}. ${codes.rule}`],
+      extraLd: [
+        { "@type": "CollectionPage", "@id": `${HOST}${hubPath}#collection`, name: hubTitle.replace(/ \| Streetdate$/, ""), url: `${HOST}${hubPath}`, dateModified: checked },
+        { "@type": "ItemList", name: `Game code pages, ${label}`, numberOfItems: codes.games.length, itemListElement: codes.games.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: `${g.name} codes`, url: `${HOST}${codesPath(g)}` })) },
+        faqLd(hubFaqs),
+      ],
+      main: `<nav class="cards">${codes.games.map((g) => `<a class="card" href="${esc(codesPath(g))}"><strong>${esc(g.name)} codes</strong><span>${g.codes.length} active · ${esc(g.currency)} · checked ${esc(dayLabel(checked))}</span></a>`).join("")}</nav>
+      ${faqHtml(hubFaqs, esc)}
+      ${relatedBlock([...codeLinks, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}`,
+    }));
+
+    for (const game of codes.games) {
+      const path = codesPath(game);
+      const title = `${game.name} Codes ${label}: Active Redeem Codes | Streetdate`;
+      const shortTitle = title.length > 75 ? `${game.short} Codes ${label}: Active Redeem Codes | Streetdate` : title;
+      const description = `${game.name} codes ${label}: ${game.codes.length} active redeem codes for ${game.currency}, checked ${dayLabel(checked)} on two trackers. Rewards and how to redeem.`;
+      const faqs = [
+        { q: `What are the active ${game.name} codes right now?`, a: `As of ${dayLabel(checked)}: ${game.codes.map((c) => c.code).join(", ")}.` },
+        { q: `How do I redeem ${game.name} codes?`, a: game.redeemHow },
+        { q: `Which ${game.name} codes have expired?`, a: game.expired?.length ? `Recently expired: ${game.expired.join(", ")}. Expired codes are not listed above.` : "Expired codes are removed from the list above." },
+      ];
+      const others = codes.games.filter((g) => g.id !== game.id).map((g) => [codesPath(g), `${g.name} codes`]);
+      pages.push(page({
+        path,
+        current: "codes",
+        title: shortTitle,
+        description,
+        keywords: `${game.name.toLowerCase()} codes, ${game.name.toLowerCase()} codes ${label.toLowerCase()}, ${game.name.toLowerCase()} redeem codes, ${game.name.toLowerCase()} active codes, free ${game.currency.toLowerCase()}, Streetdate`,
+        h1: `${game.name} codes (${label})`,
+        crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }, { href: path, label: game.name }],
+        intro: [
+          `${game.codes.length} ${game.name} codes listed as active on ${dayLabel(checked)}. ${codes.rule}`,
+        ],
+        extraLd: [
+          articleLd({ path, headline: shortTitle.replace(/ \| Streetdate$/, ""), description, checked }),
+          { "@type": "ItemList", name: `${game.name} codes, ${label}`, numberOfItems: game.codes.length, itemListElement: game.codes.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.code, description: c.reward })) },
+          faqLd(faqs),
+        ],
+        main: `<section><div class="section-head"><h2>Active codes</h2><span>checked ${esc(dayLabel(checked))}</span></div>
+        <ul class="codes">${game.codes.map((c) => `<li><code>${esc(c.code)}</code><span>${esc(c.reward)}${c.note ? ` <em>${esc(c.note)}</em>` : ""}</span></li>`).join("")}</ul>
+        <p class="offer-src">Sources: ${sourceLinks(game.sources, esc)}. ${game.extraNote ? esc(game.extraNote) : ""}</p>
+        </section>
+        <section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
+        ${faqHtml(faqs, esc)}
+        ${relatedBlock([[hubPath, "All game codes"], ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}`,
+      }));
+    }
+  }
+  return pages;
+}

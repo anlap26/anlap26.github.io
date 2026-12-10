@@ -33,7 +33,7 @@
 <header class="top">
   <div class="shell bar">
     <a class="brand" href="/games/"><span class="logo">STREET<b>DATE</b></span></a>
-    <nav class="nav" aria-label="Games"><a href="/games/calendar/" aria-current="page">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/fnati/">FNATI</a></nav>
+    <nav class="nav" aria-label="Games"><a href="/games/calendar/" aria-current="page">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/free-games-this-week/">Free Games</a><a href="/games/codes/">Codes</a><a href="/games/fnati/">FNATI</a></nav>
     <form class="find" action="/games/all/" method="get" role="search">
       <label class="sr" for="site-q">Search games</label>
       <input id="site-q" name="q" type="search" placeholder="Search" autocomplete="off">
@@ -47,14 +47,14 @@
 <p class="lede">Notable games with a August 2026 date. Confirmed, scheduled and early-access launches are labelled on each row.</p>
 <nav class="months" aria-label="Months"><a class="step" href="/games/calendar/2026/july/" aria-label="Previous month">‹</a><div class="month-scroller"><span class="year-mark">2025</span><a href="/games/calendar/2025/february/">FEB</a><a href="/games/calendar/2025/april/">APR</a><a href="/games/calendar/2025/may/">MAY</a><a href="/games/calendar/2025/june/">JUN</a><a href="/games/calendar/2025/july/">JUL</a><a href="/games/calendar/2025/september/">SEP</a><a href="/games/calendar/2025/october/">OCT</a><span class="year-mark">2026</span><a href="/games/calendar/2026/january/">JAN</a><a href="/games/calendar/2026/february/">FEB</a><a href="/games/calendar/2026/march/">MAR</a><a href="/games/calendar/2026/april/">APR</a><a href="/games/calendar/2026/may/">MAY</a><a href="/games/calendar/2026/june/">JUN</a><a href="/games/calendar/2026/july/">JUL</a><a href="/games/calendar/2026/august/" aria-current="true">AUG</a><a href="/games/calendar/2026/september/">SEP</a><a href="/games/calendar/2026/october/">OCT</a><a href="/games/calendar/2026/november/">NOV</a><a href="/games/calendar/2026/december/">DEC</a><span class="year-mark">2027</span><a href="/games/calendar/2027/january/">JAN</a><a href="/games/calendar/2027/february/">FEB</a><a href="/games/calendar/2027/march/">MAR</a><a href="/games/calendar/2027/april/">APR</a><a href="/games/calendar/2027/may/">MAY</a></div><a class="step" href="/games/calendar/2026/september/" aria-label="Next month">›</a></nav>
       <nav class="pager"><a href="/games/calendar/2026/july/">Previous month</a><a href="/games/calendar/2026/">2026 overview</a><a href="/games/calendar/2026/september/">Next month</a></nav>
-      <ol class="covers wrap"><li class="cover" data-game="big walk tuesday 4 august 2026 pc switch-2 ps5 simulation">
+      <ol class="covers wrap"><li class="cover" data-game="big walk tuesday 4 august 2026 pc switch-2 ps5 simulation" data-release="2026-08-04">
     <a class="cover-link" href="/games/games/big-walk/">
       <span class="chip">4 Aug 2026</span>
       <img class="art" src="/games/art/big-walk.webp" alt="Big Walk official key art" width="1280" height="720">
       <span class="cover-name">Big Walk</span>
     </a>
     <div class="cover-meta"><a class="pill" href="/games/platforms/pc/">PC</a><a class="pill" href="/games/platforms/switch-2/">Switch 2</a><a class="pill" href="/games/platforms/ps5/">PS5</a><a class="cta slim" rel="sponsored nofollow noopener" href="https://www.amazon.de/s?k=Big+Walk+PC&amp;tag=cynews24-21">Buy on Amazon</a></div>
-  </li><li class="cover" data-game="marvel tōkon: fighting souls marvel tokon tokon fighting souls thursday 6 august 2026 pc ps5 fighting">
+  </li><li class="cover" data-game="marvel tōkon: fighting souls marvel tokon tokon fighting souls thursday 6 august 2026 pc ps5 fighting" data-release="2026-08-06">
     <a class="cover-link" href="/games/games/marvel-tokon/">
       <span class="chip">6 Aug 2026</span>
       <img class="art" src="/games/art/marvel-tokon.webp" alt="Marvel Tōkon: Fighting Souls official key art" width="1280" height="720">
@@ -69,12 +69,14 @@
   <div class="shell foot-grid">
     <div>
       <p class="brand-name">STREETDATE</p>
-      <p>Notable video game release dates, checked against public announcements. Last updated 25 November 2026.</p>
+      <p>Notable video game release dates, checked against public announcements. Last updated 10 December 2026.</p>
     </div>
     <nav aria-label="Footer">
       <a href="/games/calendar/">Release calendar</a>
       <a href="/games/this-week/">This week</a>
       <a href="/games/most-anticipated/">Most anticipated</a>
+      <a href="/games/free-games-this-week/">Free games this week</a>
+      <a href="/games/codes/">Game codes</a>
       <a href="/games/genres/">Genres</a>
       <a href="/games/platforms/switch/">Switch</a>
       <a href="/games/platforms/mobile/">Mobile</a>
@@ -105,6 +107,50 @@ document.querySelectorAll("[data-date]").forEach((node) => {
   else if (days === 0) node.textContent = "Releases today";
   else node.textContent = "Out now";
 });
+(function () {
+  // Safety filter: hide anything outside the current week / already past, in Cyprus time.
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var parts = {};
+  try {
+    new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Nicosia", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+  } catch (e) { return; }
+  var today = parts.year + "-" + parts.month + "-" + parts.day;
+  function shift(ymd, n) { var a = ymd.split("-").map(Number); return new Date(Date.UTC(a[0], a[1] - 1, a[2] + n)).toISOString().slice(0, 10); }
+  function label(ymd) { var a = ymd.split("-").map(Number); return a[2] + " " + MONTHS[a[1] - 1] + " " + a[0]; }
+  var a = today.split("-").map(Number);
+  var wd = new Date(Date.UTC(a[0], a[1] - 1, a[2])).getUTCDay();
+  var start = shift(today, wd === 0 ? -6 : 1 - wd), end = shift(start, 6);
+  document.querySelectorAll("[data-week-list]").forEach(function (list) {
+    var shown = 0;
+    list.querySelectorAll("[data-release]").forEach(function (item) {
+      var d = item.getAttribute("data-release"), ok = d >= start && d <= end;
+      item.hidden = !ok; if (ok) shown++;
+    });
+    if (!shown) { list.hidden = true; var box = list.parentNode.querySelector("[data-week-empty]"); if (box) box.hidden = false; }
+  });
+  var sa = start.split("-").map(Number), ea = end.split("-").map(Number);
+  var span = sa[0] === ea[0] && sa[1] === ea[1] ? sa[2] + "–" + ea[2] + " " + MONTHS[ea[1] - 1] + " " + ea[0] : label(start) + " – " + label(end);
+  document.querySelectorAll("[data-week-span]").forEach(function (node) { node.textContent = span; });
+  document.querySelectorAll("[data-upcoming-list]").forEach(function (list) {
+    var n = 0;
+    Array.prototype.forEach.call(list.children, function (item) {
+      var d = item.getAttribute("data-release");
+      var past = !!d && d < today;
+      item.hidden = past;
+      if (!past) { n++; var num = item.querySelector(".n"); if (num) num.textContent = String(n); }
+    });
+  });
+  var now = Date.now();
+  document.querySelectorAll("[data-ends]").forEach(function (item) {
+    var t = Date.parse(item.getAttribute("data-ends"));
+    if (!isNaN(t) && t < now) item.hidden = true;
+  });
+  document.querySelectorAll("[data-starts]").forEach(function (item) {
+    var t = Date.parse(item.getAttribute("data-starts"));
+    var tag = item.querySelector("[data-soon]");
+    if (tag && !isNaN(t) && t <= now) tag.hidden = true;
+  });
+})();
 document.querySelectorAll(".month-scroller").forEach((scroller) => {
   const current = scroller.querySelector('[aria-current="true"]');
   if (!current) return;

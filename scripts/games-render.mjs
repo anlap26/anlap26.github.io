@@ -1,4 +1,14 @@
+import { buildExtraPages, EXTRA_NAV } from "./games-extras.mjs";
+
 const HOST = "https://anlap26.github.io";
+let UPDATED = "25 November 2026";
+export const TIME_ZONE = "Asia/Nicosia";
+
+// Today in Cyprus time as YYYY-MM-DD.
+export function todayIn(timeZone = TIME_ZONE, now = new Date()) {
+  const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now).map((part) => [part.type, part.value]));
+  return `${parts.year}-${parts.month}-${parts.day}`;
+}
 const AMAZON_TAG = "cynews24-21";
 
 export const PLATFORMS = {
@@ -367,7 +377,7 @@ function platformPills(ids) {
 
 function shopLabel(game, asOf) {
   if (!game.platforms.length || game.lead.precision === "none" || game.lead.precision === "year") return "";
-  if (game.lead.precision === "day" && game.lead.date >= asOf) return "Pre-order on Amazon";
+  if (game.lead.precision === "day" && game.lead.date > asOf) return "Pre-order on Amazon";
   return "Buy on Amazon";
 }
 
@@ -401,6 +411,7 @@ function shell({ title, description, path, jsonld, body, current, keywords }) {
     ["Switch 2", "/games/platforms/switch-2/", "switch-2"],
     ["PC", "/games/platforms/pc/", "pc"],
     ["Most Anticipated", "/games/most-anticipated/", "anticipated"],
+    ...EXTRA_NAV.map((item) => [item.label, item.path, item.id]),
     ["FNATI", "/games/fnati/", "fnati"],
   ];
   const links = nav.map(([label, href, id]) => {
@@ -457,12 +468,14 @@ ${body}
   <div class="shell foot-grid">
     <div>
       <p class="brand-name">STREETDATE</p>
-      <p>Notable video game release dates, checked against public announcements. Last updated 25 November 2026.</p>
+      <p>Notable video game release dates, checked against public announcements. Last updated ${UPDATED}.</p>
     </div>
     <nav aria-label="Footer">
       <a href="/games/calendar/">Release calendar</a>
       <a href="/games/this-week/">This week</a>
       <a href="/games/most-anticipated/">Most anticipated</a>
+      <a href="/games/free-games-this-week/">Free games this week</a>
+      <a href="/games/codes/">Game codes</a>
       <a href="/games/genres/">Genres</a>
       <a href="/games/platforms/switch/">Switch</a>
       <a href="/games/platforms/mobile/">Mobile</a>
@@ -493,6 +506,50 @@ document.querySelectorAll("[data-date]").forEach((node) => {
   else if (days === 0) node.textContent = "Releases today";
   else node.textContent = "Out now";
 });
+(function () {
+  // Safety filter: hide anything outside the current week / already past, in Cyprus time.
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var parts = {};
+  try {
+    new Intl.DateTimeFormat("en-GB", { timeZone: "${TIME_ZONE}", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+  } catch (e) { return; }
+  var today = parts.year + "-" + parts.month + "-" + parts.day;
+  function shift(ymd, n) { var a = ymd.split("-").map(Number); return new Date(Date.UTC(a[0], a[1] - 1, a[2] + n)).toISOString().slice(0, 10); }
+  function label(ymd) { var a = ymd.split("-").map(Number); return a[2] + " " + MONTHS[a[1] - 1] + " " + a[0]; }
+  var a = today.split("-").map(Number);
+  var wd = new Date(Date.UTC(a[0], a[1] - 1, a[2])).getUTCDay();
+  var start = shift(today, wd === 0 ? -6 : 1 - wd), end = shift(start, 6);
+  document.querySelectorAll("[data-week-list]").forEach(function (list) {
+    var shown = 0;
+    list.querySelectorAll("[data-release]").forEach(function (item) {
+      var d = item.getAttribute("data-release"), ok = d >= start && d <= end;
+      item.hidden = !ok; if (ok) shown++;
+    });
+    if (!shown) { list.hidden = true; var box = list.parentNode.querySelector("[data-week-empty]"); if (box) box.hidden = false; }
+  });
+  var sa = start.split("-").map(Number), ea = end.split("-").map(Number);
+  var span = sa[0] === ea[0] && sa[1] === ea[1] ? sa[2] + "–" + ea[2] + " " + MONTHS[ea[1] - 1] + " " + ea[0] : label(start) + " – " + label(end);
+  document.querySelectorAll("[data-week-span]").forEach(function (node) { node.textContent = span; });
+  document.querySelectorAll("[data-upcoming-list]").forEach(function (list) {
+    var n = 0;
+    Array.prototype.forEach.call(list.children, function (item) {
+      var d = item.getAttribute("data-release");
+      var past = !!d && d < today;
+      item.hidden = past;
+      if (!past) { n++; var num = item.querySelector(".n"); if (num) num.textContent = String(n); }
+    });
+  });
+  var now = Date.now();
+  document.querySelectorAll("[data-ends]").forEach(function (item) {
+    var t = Date.parse(item.getAttribute("data-ends"));
+    if (!isNaN(t) && t < now) item.hidden = true;
+  });
+  document.querySelectorAll("[data-starts]").forEach(function (item) {
+    var t = Date.parse(item.getAttribute("data-starts"));
+    var tag = item.querySelector("[data-soon]");
+    if (tag && !isNaN(t) && t <= now) tag.hidden = true;
+  });
+})();
 document.querySelectorAll(".month-scroller").forEach((scroller) => {
   const current = scroller.querySelector('[aria-current="true"]');
   if (!current) return;
@@ -527,7 +584,8 @@ function gameRow(game) {
 
 function coverCard(game, asOf) {
   const hay = [game.name, ...(game.aka || []), game.when, ...game.platforms, ...game.genres].join(" ").toLowerCase();
-  return `<li class="cover" data-game="${esc(hay)}">
+  const release = game.lead.precision === "day" ? ` data-release="${esc(game.lead.date)}"` : "";
+  return `<li class="cover" data-game="${esc(hay)}"${release}>
     <a class="cover-link" href="${esc(game.path)}">
       <span class="chip">${esc(rowDate(game))}</span>
       ${artMarkup(game, "card")}
@@ -542,8 +600,8 @@ function gameList(games, empty, asOf) {
   return `<ol class="covers wrap">${games.map((game) => coverCard(game, asOf)).join("")}</ol>`;
 }
 
-function rankList(games) {
-  return `<ol class="ranks">${games.map((game, index) => `<li><a href="${esc(game.path)}"><span class="n">${index + 1}</span><span><strong>${esc(game.name)}</strong><em>${esc(rowDate(game))} · ${esc(game.platforms[0] ? (PILL[game.platforms[0]] || PLATFORMS[game.platforms[0]].short) : "TBA")}</em></span>${artMarkup(game, `rank${index}`)}</a></li>`).join("")}</ol>`;
+function rankList(games, { out = false } = {}) {
+  return `<ol class="ranks"${out ? "" : " data-upcoming-list"}>${games.map((game, index) => `<li${!out && game.lead.precision === "day" ? ` data-release="${esc(game.lead.date)}"` : ""}><a href="${esc(game.path)}"><span class="n">${index + 1}</span><span><strong>${esc(game.name)}</strong><em>${out ? "Out since " : ""}${esc(rowDate(game))} · ${esc(game.platforms[0] ? (PILL[game.platforms[0]] || PLATFORMS[game.platforms[0]].short) : "TBA")}</em></span>${artMarkup(game, `rank${index}`)}</a></li>`).join("")}</ol>`;
 }
 
 function monthTabs(months, activeKey) {
@@ -836,12 +894,17 @@ const HOME_FAQ = [
   { q: "Which games already have 2027 release dates?", a: "Several 2027 games already have a fixed day, and others are announced only for a year or a season. The 2027 calendar shows both, and labels windows and TBA dates so they are not mistaken for confirmed days." },
   { q: "What new games come out this month?", a: "The This month page lists every notable release dated in the current month, and This week narrows it to the next seven days." },
   { q: "When does FNATI (Five Nights at Treasure Island) come out?", a: "The FNATI remake has no release date. Streetdate's FNATI guide tracks what the developers have said, the delays, and where to download the official builds." },
-  { q: "How often is the release calendar updated?", a: "The dates are checked against publisher pages and public release lists. The pages were last updated on 25 November 2026." },
+  { q: "How often is the release calendar updated?", a: "The dates are checked against publisher pages and public release lists. The pages were last updated on DATE." },
 ];
+function homeFaq() {
+  return HOME_FAQ.map((faq) => ({ ...faq, a: faq.a.replace("DATE", UPDATED) }));
+}
 
-export function buildGamesSite(data) {
+export function buildGamesSite(data, { today, extras } = {}) {
   validateReleaseData(data);
-  const asOf = data.asOf;
+  // Never build an older week than today in Cyprus time.
+  const asOf = today && today > data.asOf ? today : data.asOf;
+  UPDATED = formatDay(data.updated || data.asOf);
   const games = data.games.map((game) => viewGame(game, asOf));
   const week = weekRange(asOf);
   const month = asOf.slice(0, 7);
@@ -849,7 +912,11 @@ export function buildGamesSite(data) {
   const thisMonth = appearancesInMonth(games, month);
   const justOut = gamesOnDates(games, (date) => date >= addDays(asOf, -21) && date <= asOf);
   const coming = gamesOnDates(games, (date) => date > asOf && date <= addDays(asOf, 45));
-  const anticipated = [...games].filter((game) => (game.anticipation || 0) >= 50).sort((a, b) => b.anticipation - a.anticipation || a.name.localeCompare(b.name));
+  const anticipatedAll = [...games].filter((game) => (game.anticipation || 0) >= 50).sort((a, b) => b.anticipation - a.anticipation || a.name.localeCompare(b.name));
+  // A game already out (its headline day is in the past) is no longer "anticipated".
+  const isOut = (game) => game.lead.precision === "day" && game.lead.date < asOf;
+  const anticipated = anticipatedAll.filter((game) => !isOut(game));
+  const anticipatedOut = anticipatedAll.filter(isOut);
 
   const monthKeys = [];
   for (const game of games) {
@@ -867,7 +934,7 @@ export function buildGamesSite(data) {
     path: "/games/",
     current: "home",
     title: "Video Game Release Calendar 2026 and 2027: Dates by Platform | Streetdate",
-    description: "Video game release calendar for 2026 and 2027: upcoming PS5, Xbox Series X|S, Switch 2, PC and mobile release dates by month, with confirmed, scheduled and TBA labels. Updated 25 November 2026.",
+    description: `Video game release calendar for 2026 and 2027: upcoming PS5, Xbox Series X|S, Switch 2, PC and mobile release dates by month, with confirmed, scheduled and TBA labels. Updated ${UPDATED}.`,
     keywords: "video game release calendar 2026, video game release calendar 2027, upcoming game release dates, new game releases this month, PS5 release dates 2026, Switch 2 release dates, Xbox release dates 2026, PC game release dates, game release schedule, FNATI release date",
     h1: "Video game release dates, with the unsure ones labelled",
     h1Class: "eyebrow",
@@ -880,9 +947,9 @@ export function buildGamesSite(data) {
     extraLd: [
       faqLd([
         { q: "What does Streetdate count as confirmed?", a: "Confirmed means a publisher page or a cited public release list names the date. Scheduled means public calendars agree but Streetdate has not opened a publisher page for that day. Window and TBA mean there is no locked day." },
-        ...HOME_FAQ,
+        ...homeFaq(),
       ]),
-      itemListLd("Most anticipated games on Streetdate", anticipated.slice(0, 8)),
+      itemListLd("Most anticipated upcoming games on Streetdate", anticipated.slice(0, 8)),
     ],
     main: (() => {
       const featured = [...games]
@@ -909,11 +976,11 @@ export function buildGamesSite(data) {
         <a class="full" href="/games/most-anticipated/">See full ranking</a>
       </aside>
       <section class="week">
-        <header class="section-head"><h2>Coming this week</h2><span>${esc(formatSpan(week.start, week.end))}</span></header>
+        <header class="section-head"><h2>Coming this week</h2><span data-week-span>${esc(formatSpan(week.start, week.end))}</span></header>
         ${monthTabs(months, month)}
-        ${thisWeek.length ? `<ol class="covers">${thisWeek.map((game) => coverCard(game, asOf)).join("")}</ol>` : `<p class="empty">No notable release falls in this week.</p>`}
+        ${thisWeek.length ? `<ol class="covers" data-week-list>${thisWeek.map((game) => coverCard(game, asOf)).join("")}</ol><p class="empty" data-week-empty hidden>No notable release falls in this week. <a href="/games/calendar/">Open the calendar</a>.</p>` : `<p class="empty">No notable release falls in this week.</p>`}
         <p class="more"><a href="/games/this-week/">View full week</a></p>
-        <!-- launch-guides:start --><nav class="related" aria-label="Launch guides"><a href="/games/path-of-exile-2-release-time/">Path of Exile 2 1.0 release time: unlock in your time zone</a><a href="/games/game-awards-2026/">The Game Awards 2026 nominees and how to watch</a></nav><!-- launch-guides:end -->
+        <!-- launch-guides:start --><nav class="related" aria-label="Launch guides"><a href="/games/free-games-this-week/">Free games this week: Epic, PS Plus, Game Pass, Prime</a><a href="/games/codes/">Game codes: Genshin, Star Rail, ZZZ, Blox Fruits</a><a href="/games/path-of-exile-2-release-time/">Path of Exile 2 1.0 release time: unlock in your time zone</a><a href="/games/game-awards-2026/">The Game Awards 2026 nominees and how to watch</a></nav><!-- launch-guides:end -->
       </section>
     </div>
     <section>
@@ -939,7 +1006,7 @@ export function buildGamesSite(data) {
     </section>
     <section class="faq">
       <h2>Video game release calendar FAQ</h2>
-      ${HOME_FAQ.map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}
+      ${homeFaq().map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}
     </section>`;
     })(),
   }));
@@ -948,7 +1015,7 @@ export function buildGamesSite(data) {
     path: "/games/calendar/",
     current: "calendar",
     title: "Video game release calendar 2025–2028 | Streetdate",
-    description: "Browse notable game releases by year and month, from late 2025 through announced 2027 and 2028 windows. Updated 25 November 2026.",
+    description: `Browse notable game releases by year and month, from late 2025 through announced 2027 and 2028 windows. Updated ${UPDATED}.`,
     h1: "Release calendar",
     crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }],
     intro: ["Pick a year, then a month. Games without a day sit on the year page instead of a made-up date."],
@@ -975,7 +1042,7 @@ export function buildGamesSite(data) {
   }
 
   const platformMonths = [];
-  for (const key of months.filter((m) => m > asOf.slice(0, 7))) {
+  for (const key of months.filter((m) => m >= asOf.slice(0, 7))) {
     for (const platformId of Object.keys(PLATFORMS)) {
       const list = platformMonthList(games, platformId, key);
       if (list.length >= PLATFORM_MONTH_MIN) platformMonths.push({ platformId, key, list });
@@ -1022,7 +1089,7 @@ export function buildGamesSite(data) {
         : "No notable day-dated game in this catalogue falls in the week. The next dated releases are below.",
     ],
     extraLd: [itemListLd("Games releasing this week", thisWeek)],
-    main: gameList(thisWeek, "No notable game in this catalogue is dated for this week.", asOf) + `<section><div class="section-head"><h2>Just after this week</h2></div>${gameList(coming.slice(0, 8), "", asOf)}</section>`,
+    main: (thisWeek.length ? `<ol class="covers wrap" data-week-list>${thisWeek.map((game) => coverCard(game, asOf)).join("")}</ol><p class="empty" data-week-empty hidden>This list was built for an earlier week. <a href="/games/calendar/">Open the calendar</a> for current dates.</p>` : gameList(thisWeek, "No notable game in this catalogue is dated for this week.", asOf)) + `<section><div class="section-head"><h2>Just after this week</h2></div>${coming.length ? `<ol class="covers wrap" data-upcoming-list>${coming.slice(0, 8).map((game) => coverCard(game, asOf)).join("")}</ol>` : ""}</section>`,
   }));
 
   const monthLabel = `${MONTHS[Number(month.slice(5)) - 1]} ${month.slice(0, 4)}`;
@@ -1030,7 +1097,7 @@ export function buildGamesSite(data) {
     path: "/games/this-month/",
     current: "month",
     title: `Games releasing in ${monthLabel} | Streetdate`,
-    description: trimMeta(`What is releasing in ${monthLabel}: ${thisMonth.slice(0, 4).map((game) => game.name).join(", ")}. Updated 25 November 2026.`),
+    description: trimMeta(`What is releasing in ${monthLabel}: ${thisMonth.slice(0, 4).map((game) => game.name).join(", ")}. Updated ${UPDATED}.`),
     h1: `Releasing in ${monthLabel}`,
     crumbs: [...baseCrumbs(), { href: "/games/this-month/", label: "This month" }],
     intro: [`Every notable ${monthLabel} date in the catalogue, including games that have already shipped this month.`],
@@ -1042,7 +1109,7 @@ export function buildGamesSite(data) {
     path: "/games/platforms/",
     current: "platforms",
     title: "Game releases by platform | Streetdate",
-    description: "PS5, Xbox Series X|S, Switch 2, Switch, PC and mobile release lists, with dates and TBA windows. Updated 25 November 2026.",
+    description: `PS5, Xbox Series X|S, Switch 2, Switch, PC and mobile release lists, with dates and TBA windows. Updated ${UPDATED}.`,
     h1: "Releases by platform",
     crumbs: [...baseCrumbs(), { href: "/games/platforms/", label: "Platforms" }],
     intro: ["Open a platform for every notable game that names it. A later port is included even when the original launch was earlier."],
@@ -1075,7 +1142,7 @@ export function buildGamesSite(data) {
     path: "/games/genres/",
     current: "genres",
     title: "Game releases by genre | Streetdate",
-    description: "Horror, RPG, racing, sports, shooter and other notable releases sorted by genre. Updated 25 November 2026.",
+    description: `Horror, RPG, racing, sports, shooter and other notable releases sorted by genre. Updated ${UPDATED}.`,
     h1: "Releases by genre",
     crumbs: [...baseCrumbs(), { href: "/games/genres/", label: "Genres" }],
     intro: ["A game can sit in more than one genre. The lists are a reading aid, not a store category."],
@@ -1101,16 +1168,16 @@ export function buildGamesSite(data) {
   pages.push(page({
     path: "/games/most-anticipated/",
     current: "anticipated",
-    title: "Most anticipated games of 2026 and 2027 | Streetdate",
-    description: "Streetdate's editorial list of the most watched game releases, led by GTA 6, Fable, The Witcher 4 and The Duskbloods. Not a player vote.",
+    title: "Most Anticipated Games 2027: Upcoming Release Dates | Streetdate",
+    description: trimMeta(`Most anticipated games of 2027 and beyond, with release dates checked against publishers: ${anticipated.slice(0, 4).map((game) => queryLabel(game)).join(", ")} and more.`),
     h1: "Most anticipated games",
     crumbs: [...baseCrumbs(), { href: "/games/most-anticipated/", label: "Most anticipated" }],
     intro: [
       "This order reflects which announced games draw the most public attention in release-date coverage. It is not a poll, a review score, or a sales forecast.",
-      "Released games stay on the list when people are still searching the date. Windows without a day stay marked TBA.",
+      "Games that have launched move to the Already out list below. Windows without a day stay marked TBA or with the year only.",
     ],
-    extraLd: [itemListLd("Most anticipated games", anticipated)],
-    main: rankList(anticipated),
+    extraLd: [itemListLd("Most anticipated upcoming games", anticipated)],
+    main: `${rankList(anticipated)}${anticipatedOut.length ? `<section><div class="section-head"><h2>Already out</h2></div><p class="lede">These were on the anticipated list and have now launched.</p>${rankList(anticipatedOut, { out: true })}</section>` : ""}`,
   }));
 
   const siteFaqs = [
@@ -1120,7 +1187,7 @@ export function buildGamesSite(data) {
     { q: "Is Streetdate an official publisher site?", a: "No. Streetdate is independent of Sony, Microsoft, Nintendo and the studios named here." },
     { q: "Do you list wagers?", a: "No. There are no sportsbook links or wagering offers on these pages." },
     { q: "Why are there Amazon links?", a: "Some pages link to an Amazon.de search for a game or console using affiliate tag cynews24-21. A purchase can earn Streetdate a commission. Amazon sets the price." },
-    { q: "When was the calendar last updated?", a: "25 November 2026. Change the dates in games/data/releases.json and rebuild the pages when a publisher moves a game." },
+    { q: "When was the calendar last updated?", a: `${UPDATED}. Change the dates in games/data/releases.json and rebuild the pages when a publisher moves a game.` },
     { q: "Is GTA 6 on PC?", a: "Grand Theft Auto VI launched on 19 November 2026 for PlayStation 5 and Xbox Series X|S. Rockstar has not announced a PC date, so the PC version stays TBA." },
   ];
   pages.push(page({
@@ -1132,7 +1199,7 @@ export function buildGamesSite(data) {
     crumbs: [...baseCrumbs(), { href: "/games/faq/", label: "FAQ" }],
     intro: ["Short answers to the questions that sit under a release calendar. Each game also has its own date page."],
     extraLd: [faqLd(siteFaqs)],
-    main: `${faqHtml(siteFaqs)}<section><h2>Date pages</h2><nav class="related">${anticipated.map((game) => `<a href="${esc(game.questionPath)}">${esc(game.name)}</a>`).join("")}</nav></section>`,
+    main: `${faqHtml(siteFaqs)}<section><h2>Date pages</h2><nav class="related">${anticipatedAll.map((game) => `<a href="${esc(game.questionPath)}">${esc(game.name)}</a>`).join("")}</nav></section>`,
   }));
 
   const letters = [...games].sort((a, b) => a.name.localeCompare(b.name));
@@ -1164,7 +1231,7 @@ export function buildGamesSite(data) {
       path: game.path,
       current: "calendar",
       title: trimMeta(`${game.name} release date and platforms | Streetdate`, 72),
-      description: trimMeta(`${game.name} is ${game.when} (${confidenceLabel(game.lead.confidence).toLowerCase()}) on ${game.platforms.length ? platformShort(game.platforms) : "unannounced platforms"}.${aka} Updated 25 November 2026.`),
+      description: trimMeta(`${game.name} is ${game.when} (${confidenceLabel(game.lead.confidence).toLowerCase()}) on ${game.platforms.length ? platformShort(game.platforms) : "unannounced platforms"}.${aka} Updated ${UPDATED}.`),
       h1: `${game.name} release date`,
       crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: game.path, label: game.name }],
       intro: [game.blurb],
@@ -1203,7 +1270,7 @@ export function buildGamesSite(data) {
       path: game.questionPath,
       current: "faq",
       title: trimMeta(`When does ${queryName} come out? ${compactWhen} | Streetdate`, 72),
-      description: trimMeta(`When does ${game.name} come out? ${faqs[0].a} Updated 25 November 2026.`),
+      description: trimMeta(`When does ${game.name} come out? ${faqs[0].a} Updated ${UPDATED}.`),
       h1: `When does ${game.name} come out?`,
       crumbs: [...baseCrumbs(), { href: "/games/faq/", label: "FAQ" }, { href: game.questionPath, label: `${game.name} release date` }],
       intro: [faqs[0].a],
@@ -1224,6 +1291,8 @@ export function buildGamesSite(data) {
       ${relatedHtml(relatedFor(game, games))}`,
     }));
   }
+
+  if (extras) pages.push(...buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqLd, asOf }));
 
   const titles = new Set();
   const descriptions = new Set();

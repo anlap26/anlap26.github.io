@@ -4,7 +4,9 @@ import { readFile } from "node:fs/promises";
 import { buildGamesSite, esc, FNATI_GUIDES, MANUAL_PAGES } from "../scripts/games-render.mjs";
 
 const data = JSON.parse(await readFile(new URL("../games/data/releases.json", import.meta.url), "utf8"));
-const site = buildGamesSite(data);
+const readData = async (name) => JSON.parse(await readFile(new URL(`../games/data/${name}`, import.meta.url), "utf8"));
+const extras = { freeGames: await readData("free-games.json"), codes: await readData("codes.json") };
+const site = buildGamesSite(data, { extras });
 const pages = new Map(site.pages.map((page) => [page.path, page]));
 
 test("streetdate pages are unique, linked, and labelled", () => {
@@ -12,7 +14,7 @@ test("streetdate pages are unique, linked, and labelled", () => {
   const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), ...MANUAL_PAGES.map((entry) => entry.path), "/games/privacy/"]);
   for (const page of site.pages) {
     assert.match(page.html, /rel="canonical" href="https:\/\/anlap26\.github\.io\/games\//);
-    assert.match(page.html, /Last updated 25 November 2026/);
+    assert.match(page.html, /Last updated \d{1,2} [A-Z][a-z]+ \d{4}/);
     assert.doesNotMatch(page.html, /gamespot|gabe gurwin|betting|casino|odds/i);
     assert.equal(page.html.includes("undefined"), false, page.path);
     for (const match of page.html.matchAll(/href="(\/games\/[^"]+)"/g)) {
@@ -56,7 +58,7 @@ test("week, month and platform routes exist", () => {
   assert.ok(pages.has("/games/platforms/switch-2/"));
   assert.ok(pages.has("/games/genres/horror/"));
   assert.ok(pages.has("/games/most-anticipated/"));
-  assert.match(pages.get("/games/this-week/").html, /Am I Nima/);
+  assert.match(pages.get("/games/this-week/").html, /Path of Exile 2/);
   assert.match(pages.get("/games/calendar/2026/november/").html, /Grand Theft Auto VI/);
   assert.equal(esc(`A & B < "c"`), "A &amp; B &lt; &quot;c&quot;");
 });
@@ -73,5 +75,39 @@ test("fnati guides are linked from home, nav, footer and horror", () => {
   for (const guide of FNATI_GUIDES) {
     assert.match(home, new RegExp(guide.path.replaceAll("/", "\\/")));
     assert.match(horror, new RegExp(guide.path.replaceAll("/", "\\/")));
+  }
+});
+
+test("week block follows the build date and anticipated list drops released games", () => {
+  const later = buildGamesSite(data, { today: "2027-01-27", extras });
+  const home = later.pages.find((page) => page.path === "/games/").html;
+  assert.match(home, /25–31 January 2027/);
+  assert.match(home, /Metroid Ravenous/);
+  assert.doesNotMatch(home, /data-release="2026-12-1\d"[^>]*>[\s\S]{0,200}cover-name/);
+  const ranks = home.match(/<aside class="rank">[\s\S]*?<\/aside>/)[0];
+  assert.doesNotMatch(ranks, /Grand Theft Auto VI/);
+  const anticipated = pages.get("/games/most-anticipated/").html;
+  assert.match(anticipated, /Already out[\s\S]*Grand Theft Auto VI/);
+  assert.match(home, /data-week-list/);
+  assert.match(home, /Asia\/Nicosia/);
+});
+
+test("free games and codes pages have schema, sources and related links", () => {
+  const free = pages.get("/games/free-games-this-week/").html;
+  assert.match(free, /<title>Free Games This Week/);
+  assert.match(free, /"@type":"Article"/);
+  assert.match(free, /"@type":"FAQPage"/);
+  assert.match(free, /Skull and Bones/);
+  assert.match(free, /blog\.playstation\.com/);
+  assert.match(free, /news\.xbox\.com/);
+  assert.match(free, /related:start/);
+  const hub = pages.get("/games/codes/").html;
+  assert.match(hub, /"@type":"CollectionPage"/);
+  for (const game of extras.codes.games) {
+    const html = pages.get(`/games/codes/${game.id}-codes/`).html;
+    assert.match(html, /"@type":"ItemList"/);
+    assert.match(html, /checked 10 December 2026/);
+    for (const code of game.codes) assert.ok(html.includes(code.code), `${game.id} ${code.code}`);
+    assert.match(html, /related:start/);
   }
 });

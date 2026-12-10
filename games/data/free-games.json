@@ -1,0 +1,337 @@
+{
+  "checked": "2026-12-10",
+  "note": "Only offers seen on the service's own page or announcement, or Epic's public free-games feed. Times are converted to Cyprus time (Asia/Nicosia, UTC+2). Refresh weekly; expired offers are also hidden by the page script.",
+  "services": [
+    {
+      "id": "epic",
+      "name": "Epic Games Store",
+      "kind": "Free to keep",
+      "how": "Claim on the Epic Games Store (PC) while the offer runs; the game stays in your library.",
+      "link": "https://store.epicgames.com/en-US/free-games",
+      "offers": [
+        {
+          "title": "Skull and Bones Deluxe Edition",
+          "platforms": "PC (Epic Games Store)",
+          "starts": "2026-12-10T16:00:00Z",
+          "ends": "2026-12-17T16:00:00Z",
+          "detail": "First mystery game of Epic's 2026 holiday giveaway.",
+          "sources": [
+            {
+              "name": "Epic Games Store: free games",
+              "url": "https://store.epicgames.com/en-US/free-games"
+            },
+            {
+              "name": "Comicbook.com",
+              "url": "https://comicbook.com/gaming/deals/epic-games-store-launcher-free-holiday-egs-skull-bones/"
+            }
+          ]
+        },
+        {
+          "title": "Mystery Game 2 (Holiday Sale 2026)",
+          "platforms": "PC (Epic Games Store)",
+          "starts": "2026-12-17T16:00:00Z",
+          "ends": "2026-12-18T16:00:00Z",
+          "detail": "Epic's feed lists the next mystery slot for one day. The title is revealed when it unlocks.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Epic Games Store: free games",
+              "url": "https://store.epicgames.com/en-US/free-games"
+            },
+            {
+              "name": "FreeGG",
+              "url": "https://freegg.gg/free-epic-games-this-week/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prime",
+      "name": "Prime Gaming (Amazon Luna)",
+      "kind": "Free to keep with Amazon Prime",
+      "how": "Prime members claim these PC games from Amazon's Luna claims page; most are Epic Games Store codes.",
+      "link": "https://luna.amazon.com/claims/home",
+      "offers": [
+        {
+          "title": "ABRISS – Build to Destroy",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-10",
+          "detail": "Arrives 10 December.",
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "Bloodshed",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-03",
+          "detail": "Arrived 3 December.",
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "Warhammer 40,000: Space Marine – Master Crafted Edition",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-03",
+          "detail": "Arrived 3 December.",
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "The Coma 2B: Catacomb",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-17",
+          "detail": "Coming 17 December.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "Unrailed!",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-22",
+          "detail": "Coming 22 December.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "Construction Simulator 3",
+          "platforms": "PC (GOG code)",
+          "starts": "2026-12-29",
+          "detail": "Coming 29 December.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ps-plus",
+      "name": "PlayStation Plus",
+      "kind": "Included with subscription",
+      "how": "Monthly games are for every PS Plus tier (Essential and up) and stay playable while you subscribe. Game Catalog titles need Extra or Premium.",
+      "link": "https://www.playstation.com/en-us/ps-plus/whats-new/",
+      "offers": [
+        {
+          "title": "Tony Hawk's Pro Skater 3+4 – Cross-Gen Edition",
+          "platforms": "PS5, PS4",
+          "starts": "2026-12-01",
+          "ends": "2027-01-04",
+          "detail": "Monthly game, all tiers. Add it by Monday 4 January 2027.",
+          "sources": [
+            {
+              "name": "PlayStation Blog",
+              "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+            }
+          ]
+        },
+        {
+          "title": "Dragon Ball Xenoverse 2",
+          "platforms": "PS5, PS4",
+          "starts": "2026-12-01",
+          "ends": "2027-01-04",
+          "detail": "Monthly game, all tiers. Add it by Monday 4 January 2027.",
+          "sources": [
+            {
+              "name": "PlayStation Blog",
+              "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+            }
+          ]
+        },
+        {
+          "title": "Amnesia: The Bunker",
+          "platforms": "PS4",
+          "starts": "2026-12-01",
+          "ends": "2027-01-04",
+          "detail": "Monthly game, all tiers. Add it by Monday 4 January 2027.",
+          "sources": [
+            {
+              "name": "PlayStation Blog",
+              "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+            }
+          ]
+        },
+        {
+          "title": "The Alters",
+          "platforms": "PS5 (Extra/Premium)",
+          "starts": "2026-12-09",
+          "detail": "Game Catalog. 9 December in the US and UK, 15 December worldwide.",
+          "sources": [
+            {
+              "name": "PlayStation Blog",
+              "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
+            }
+          ]
+        },
+        {
+          "title": "Astro Bot, Dynasty Warriors: Origins, Mass Effect Legendary Edition",
+          "platforms": "PS5 / PS4 (Extra/Premium)",
+          "starts": "2026-12-15",
+          "detail": "Game Catalog, from 15 December worldwide.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "PlayStation Blog",
+              "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
+            }
+          ]
+        },
+        {
+          "title": "LEGO Party!, Marvel Cosmic Invasion, Tales of the Shire",
+          "platforms": "PS5 / PS4 (Extra/Premium)",
+          "starts": "2026-12-15",
+          "detail": "Game Catalog. Sony lists 22 December for the US, UK and Japan and 15 December for other regions.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
+            }
+          ]
+        },
+        {
+          "title": "Ratchet & Clank (PS2), Tetris Forever",
+          "platforms": "PS5 / PS4 (Premium)",
+          "starts": "2026-12-15",
+          "detail": "Classics Catalog, Premium tier.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "game-pass",
+      "name": "Xbox Game Pass",
+      "kind": "Included with subscription",
+      "how": "Playable while you subscribe. Tiers are listed per game (Ultimate, Premium, PC Game Pass).",
+      "link": "https://www.xbox.com/en-US/xbox-game-pass",
+      "offers": [
+        {
+          "title": "Schedule I",
+          "platforms": "Xbox Series X|S, PC, Cloud (Ultimate, Premium, PC Game Pass)",
+          "starts": "2026-12-10",
+          "detail": "Joins 10 December.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "There Are No Ghosts at the Grand (Game Preview)",
+          "platforms": "PC (Ultimate, PC Game Pass)",
+          "starts": "2026-12-09",
+          "detail": "Day one, 9 December.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "The Grinch 2: Saving Christmas",
+          "platforms": "Xbox Series X|S, PC, Cloud (Ultimate, Premium, PC Game Pass)",
+          "starts": "2026-12-08",
+          "detail": "Joined 8 December.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "The Precinct",
+          "platforms": "Xbox Series X|S, PC, Cloud (Ultimate, Premium, PC Game Pass)",
+          "starts": "2026-12-08",
+          "detail": "Joined 8 December.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "The Outer Worlds 2",
+          "platforms": "Xbox Series X|S, PC, Cloud (now in Premium too)",
+          "starts": "2026-12-02",
+          "detail": "Added to Game Pass Premium on 2 December.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "Doki Doki Literature Club Plus!, Luna Abyss",
+          "platforms": "Xbox Series X|S, PC, Cloud",
+          "starts": "2026-12-15",
+          "detail": "Coming 15 December.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "Echo Generation 2",
+          "platforms": "Xbox Series X|S, PC, Cloud",
+          "starts": "2026-12-17",
+          "detail": "Coming 17 December.",
+          "upcoming": true,
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        }
+      ],
+      "leaving": "Leaving 15 December: A Game About Digging A Hole, Clone Drone in the Danger Zone, For The King II, Lost Records: Bloom & Rage, Monster Sanctuary, Symphonia."
+    }
+  ]
+}

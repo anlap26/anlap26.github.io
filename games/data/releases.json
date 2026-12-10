@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-25",
-  "asOf": "2026-11-25",
+  "updated": "2026-12-10",
+  "asOf": "2026-12-10",
   "note": "Source data for the Streetdate calendar. Edit this file, then run node scripts/build-games.mjs. confirmed = publisher page or cited public list. scheduled = public calendars agree and the day can still move. window = year only. tba = no public date.",
   "games": [
     {
@@ -130,6 +130,10 @@
       ],
       "sources": [
         {
+          "name": "Gematsu: The Witcher IV launches in 2028",
+          "url": "https://www.gematsu.com/2026/08/the-witcher-iv-launches-in-2028"
+        },
+        {
           "name": "Polygon, on the 2028 window",
           "url": "https://www.polygon.com/the-witcher-4-release-date-window-cd-projekt-red/"
         }
@@ -163,7 +167,7 @@
         "action"
       ],
       "anticipation": 92,
-      "blurb": "FromSoftware's multiplayer action game is a Nintendo Switch 2 exclusive. Players become Bloodsworn and fight in online matches of up to eight people. Nintendo's store page lists 2027 and does not name a day. On 29 October 2026 the studio's Japanese site said the planned 2026 release had moved to 2027.",
+      "blurb": "FromSoftware's multiplayer action game is a Nintendo Switch 2 exclusive. Players become Bloodsworn and fight in online matches of up to eight people. Nintendo's store page lists 2027 and does not name a day. On 29 October 2026 FromSoftware said the planned 2026 release had moved to 2027.",
       "facts": [
         "Online play needs a Nintendo Switch Online membership, according to Nintendo's store page.",
         "The day inside 2027 is still TBA."
@@ -174,6 +178,10 @@
       ],
       "official": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/",
       "sources": [
+        {
+          "name": "FromSoftware: release window change (29 Oct 2026)",
+          "url": "https://www.fromsoftware.jp/ww/pressrelease/20261029_theduskbloods_postponement.html"
+        },
         {
           "name": "Nintendo eShop",
           "url": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/"
@@ -187,7 +195,7 @@
         {
           "date": "2027",
           "precision": "year",
-          "confidence": "confirmed",
+          "confidence": "window",
           "platforms": [
             "switch-2"
           ],
@@ -316,8 +324,12 @@
         "racing"
       ],
       "anticipation": 84,
-      "blurb": "Playground's open-world racer launched on 19 May 2026 for PC and Xbox Series X|S, in the public 2026 release list. A PlayStation 5 version is listed by later calendars for 26 January 2027. That PS5 day is marked scheduled, because this page has not opened a Sony announcement for it.",
+      "blurb": "Playground's open-world racer set in Japan launched on 19 May 2026 for PC and Xbox Series X|S. The PlayStation 5 version is confirmed for 26 January 2027 by Forza Support and the PlayStation Store, with Premium Edition early access from 21 January.",
       "sources": [
+        {
+          "name": "Forza Support: FH6 on PS5 FAQ",
+          "url": "https://support.forza.net/hc/en-us/articles/56161269430675-Forza-Horizon-6-on-PlayStation-5-FAQ"
+        },
         {
           "name": "Wikipedia, 2026 release list",
           "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026"
@@ -342,12 +354,12 @@
         {
           "date": "2027-01-26",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "ps5"
           ],
           "kind": "port",
-          "note": "PS5 date from public calendars."
+          "note": "PS5 version 26 January 2027; Premium Edition early access from 21 January."
         }
       ]
     },
@@ -366,8 +378,12 @@
         "action-adventure"
       ],
       "anticipation": 82,
-      "blurb": "IO Interactive's James Bond game 007 First Light is dated 27 May 2026 for PC, PlayStation 5 and Xbox Series X|S in the public 2026 list. Calendars place a Switch 2 version later, on 18 March 2027. The Switch 2 day is scheduled rather than confirmed on a Nintendo page this site opened.",
+      "blurb": "IO Interactive's James Bond game 007 First Light launched on 27 May 2026 for PC, PlayStation 5 and Xbox Series X|S. IO Interactive and Nintendo's store page confirm the Switch 2 version for 18 March 2027.",
       "sources": [
+        {
+          "name": "Nintendo",
+          "url": "https://www.nintendo.com/us/store/products/007-first-light-deluxe-edition-switch-2/"
+        },
         {
           "name": "Wikipedia, 2026 release list",
           "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026"
@@ -393,12 +409,12 @@
         {
           "date": "2027-03-18",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "switch-2"
           ],
           "kind": "port",
-          "note": "Switch 2 date from public calendars."
+          "note": "IO Interactive: Switch 2 version 18 March 2027."
         }
       ]
     },
@@ -564,8 +580,12 @@
         "action-adventure"
       ],
       "anticipation": 72,
-      "blurb": "Metroid Ravenous is listed for 28 January 2027 on Switch 2 by several public release calendars. This page has not opened a Nintendo direct announcement for that day, so the date stays scheduled and can still move. No other platform is listed.",
+      "blurb": "Metroid Ravenous is the next 2D Metroid, announced by Nintendo in September 2026. Nintendo's own store pages and news post confirm 28 January 2027 as the launch day, exclusively on Switch 2.",
       "sources": [
+        {
+          "name": "Nintendo",
+          "url": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -575,12 +595,12 @@
         {
           "date": "2027-01-28",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "switch-2"
           ],
           "kind": "release",
-          "note": "Date from public calendars, not a Nintendo page opened for this entry."
+          "note": "Nintendo store page lists 28 January 2027."
         }
       ]
     },
@@ -598,8 +618,12 @@
         "action-adventure"
       ],
       "anticipation": 70,
-      "blurb": "Tomb Raider: Legacy of Atlantis is listed for 12 February 2027 on PlayStation 5, Xbox Series X|S, Switch 2 and PC. Public calendars agree on that day. This page marks it scheduled, because a publisher press page was not the source opened for the date. Crystal Dynamics is the studio publicly tied to the listing.",
+      "blurb": "Tomb Raider: Legacy of Atlantis launches on 12 February 2027 on PlayStation 5, Xbox Series X|S, Switch 2 and PC (Steam). Crystal Dynamics' pre-order post and the PlayStation Store both give that date; Amazon Game Studios publishes.",
       "sources": [
+        {
+          "name": "Tomb Raider (official)",
+          "url": "https://www.tombraider.com/news/video-games/pre-orders-are-open-for-tomb-raider-legacy-of-atlantis"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -609,7 +633,7 @@
         {
           "date": "2027-02-12",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "ps5",
             "xbox-series",
@@ -617,7 +641,7 @@
             "pc"
           ],
           "kind": "release",
-          "note": "Calendar date. Can still move."
+          "note": "Crystal Dynamics and PlayStation Store list 12 February 2027."
         }
       ]
     },
@@ -671,8 +695,12 @@
         "action-adventure"
       ],
       "anticipation": 66,
-      "blurb": "Naughty Dog's announced PlayStation 5 action-adventure Intergalactic: The Heretic Prophet does not have a public release date. It stays TBA on this calendar. No year is assigned, even where roundups guess at one.",
+      "blurb": "Naughty Dog's PlayStation 5 action-adventure Intergalactic: The Heretic Prophet has no public release date; the PlayStation Store says to be confirmed. Naughty Dog says it will fully reveal the game in 2027. Any 2027 launch is unconfirmed, so it stays TBA.",
       "sources": [
+        {
+          "name": "PlayStation (release date: to be confirmed)",
+          "url": "https://www.playstation.com/en-us/games/intergalactic-the-heretic-prophet/"
+        },
         {
           "name": "GamesRadar, undated announced games",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -686,7 +714,7 @@
             "ps5"
           ],
           "kind": "release",
-          "note": "Announced. No date."
+          "note": "No date. Naughty Dog says a full reveal comes in 2027; any 2027 launch is unconfirmed."
         }
       ]
     },
@@ -704,8 +732,12 @@
         "rpg"
       ],
       "anticipation": 64,
-      "blurb": "Persona 4 Revival is listed for 18 February 2027 on PC, PlayStation 5 and Xbox Series X|S, with a Switch 2 date of 20 May 2027 on the same public calendars. Both days are marked scheduled. Atlus is the series developer and Sega the usual publisher.",
+      "blurb": "Persona 4 Revival, Atlus's remake of Persona 4, launches on 18 February 2027 on PC, PlayStation 5, Xbox Series X|S and Game Pass. SEGA's announcement gives 20 May 2027 for the Nintendo Switch 2 version.",
       "sources": [
+        {
+          "name": "SEGA",
+          "url": "https://www.sega.co.jp/en/release/260608_4.html"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -715,24 +747,24 @@
         {
           "date": "2027-02-18",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc",
             "ps5",
             "xbox-series"
           ],
           "kind": "release",
-          "note": "Initial platforms on public calendars."
+          "note": "SEGA: 18 February 2027."
         },
         {
           "date": "2027-05-20",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "switch-2"
           ],
           "kind": "port",
-          "note": "Switch 2 date from public calendars."
+          "note": "SEGA: Switch 2 version 20 May 2027."
         }
       ]
     },
@@ -742,7 +774,8 @@
       "aka": [
         "Elder Scrolls 6",
         "TES 6",
-        "TES VI"
+        "TES VI",
+        "The Elder Scrolls VI: Sentinel"
       ],
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
@@ -752,6 +785,10 @@
       "anticipation": 62,
       "blurb": "Bethesda's next main Elder Scrolls game is announced and undated. This calendar does not give it a year, and it does not use an unconfirmed subtitle. Platforms are not locked here either, so the game stays TBA until Bethesda names a day.",
       "sources": [
+        {
+          "name": "VGC: Todd Howard on Sentinel (30 Nov 2026)",
+          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/"
+        },
         {
           "name": "GamesRadar, undated announced games",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -763,7 +800,7 @@
           "confidence": "tba",
           "platforms": [],
           "kind": "release",
-          "note": "Announced. No date and no platform list confirmed on this page."
+          "note": "No date or window. Bethesda named it The Elder Scrolls VI: Sentinel in November 2026; reported 2029 target is unconfirmed."
         }
       ]
     },
@@ -932,17 +969,17 @@
         "rpg"
       ],
       "anticipation": 52,
-      "blurb": "Kingdom Hearts IV is announced and still undated on this calendar. Public roundups mention PC, PlayStation 5, Switch 2 and Xbox Series X|S, but they do not share a locked year. No day is invented here. The game stays TBA until Square Enix names one.",
+      "blurb": "Kingdom Hearts IV is due in late 2027, according to a Square Enix press release from D23 on 15 August 2026 that also showed a world based on Disney and Pixar's Coco. No day has been announced, so Streetdate lists it as a 2027 window, not a date.",
       "sources": [
         {
-          "name": "GamesRadar, undated announced games",
-          "url": "https://www.gamesradar.com/video-game-release-dates/"
+          "name": "Square Enix press release: Kingdom Hearts IV releasing in late 2027",
+          "url": "https://press.na.square-enix.com/KINGDOM-HEARTS-IV-RELEASING-IN-LATE-2027"
         }
       ],
       "releases": [
         {
-          "precision": "none",
-          "confidence": "tba",
+          "precision": "year",
+          "confidence": "window",
           "platforms": [
             "pc",
             "ps5",
@@ -950,7 +987,8 @@
             "xbox-series"
           ],
           "kind": "release",
-          "note": "Platforms from public listings. No year confirmed here."
+          "note": "Square Enix says late 2027 (D23, 15 August 2026). No day announced.",
+          "date": "2027"
         }
       ]
     },
@@ -966,8 +1004,12 @@
         "action-adventure"
       ],
       "anticipation": 50,
-      "blurb": "Judas, from Ghost Story Games, is announced without a release day. Public listings pair it with PC and Xbox Series X|S and do not give a year this page is willing to lock. It stays TBA. No story details are repeated here beyond the fact of the announcement.",
+      "blurb": "Judas, from Ken Levine's Ghost Story Games, has no release date. Take-Two still lists it as TBA, and the PlayStation Store says to be confirmed. Reports that it may appear at The Game Awards 2026 are rumours, so it stays TBA here.",
       "sources": [
+        {
+          "name": "PlayStation (release date: to be confirmed)",
+          "url": "https://www.playstation.com/en-us/games/judas/"
+        },
         {
           "name": "GamesRadar, undated announced games",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -982,7 +1024,7 @@
             "xbox-series"
           ],
           "kind": "release",
-          "note": "Announced. No date."
+          "note": "No date. Take-Two lists it as TBA; Game Awards rumours are unconfirmed."
         }
       ]
     },
@@ -2663,8 +2705,12 @@
       "genres": [
         "horror"
       ],
-      "blurb": "Am I Nima is a PC horror game listed for 27 November 2026. Store listings describe it as psychological horror with hand-drawn art and choices. A studio credit and a publisher press release were not opened for this entry, so the day stays scheduled.",
+      "blurb": "Am I Nima is a word-fusing psychological horror game for PC from HO! Games, funded by Outersloth. It came out on Steam on 27 November 2026, as the studio's launch press release and the Steam page confirm.",
       "sources": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/3224600/Am_I_Nima/"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -2678,12 +2724,12 @@
         {
           "date": "2026-11-27",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc"
           ],
           "kind": "release",
-          "note": "PC listing. Studio credit not locked here."
+          "note": "Released 27 November 2026 (HO! Games)."
         }
       ]
     },
@@ -2697,8 +2743,12 @@
       "genres": [
         "action"
       ],
-      "blurb": "Arkheron is listed as an early-access launch on 27 November 2026 for PC, PlayStation 5 and Xbox Series X|S. Public calendars agree on the day and on the early-access label. A 1.0 date and a studio credit are not locked on this page.",
+      "blurb": "Arkheron, from Bonfire Studios, entered Early Access on 27 November 2026 on Steam, PlayStation 5 and Xbox Series X|S, per the studio's own announcement. Xbox lists it as leaving Game Pass on 31 December 2026. No 1.0 date is set.",
       "sources": [
+        {
+          "name": "Arkheron (official)",
+          "url": "https://www.arkheron.com/en_US/news/earlyaccess_announcement/"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -2708,14 +2758,14 @@
         {
           "date": "2026-11-27",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc",
             "ps5",
             "xbox-series"
           ],
           "kind": "early-access",
-          "note": "Early access. Studio credit not locked here."
+          "note": "Early Access opened 27 November 2026."
         }
       ]
     },
@@ -2913,6 +2963,10 @@
       "blurb": "Professor Layton and the New World of Steam is Level-5's puzzle adventure, dated 10 December 2026. The public list includes PC, Switch, Switch 2 and PlayStation 5, and credits Level-5's Osaka office. It is a new Layton mystery, not a port of an older case.",
       "sources": [
         {
+          "name": "LEVEL-5 product page",
+          "url": "https://www.layton.jp/jouki/en-us/product/"
+        },
+        {
           "name": "Wikipedia, 2026 release list",
           "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026"
         }
@@ -2948,6 +3002,10 @@
       ],
       "blurb": "Attack on Titan 3 is Omega Force's hack-and-slash game, published by Koei Tecmo on 10 December 2026. Platforms in the public list are PC, Switch 2, PlayStation 5 and Xbox Series X|S. It is a new game in the series, not a rerelease of the earlier Koei Tecmo titles.",
       "sources": [
+        {
+          "name": "KOEI TECMO America",
+          "url": "https://www.koeitecmoamerica.com/attackontitan3/us/"
+        },
         {
           "name": "Wikipedia, 2026 release list",
           "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2026"
@@ -3016,8 +3074,12 @@
         "simulation",
         "rpg"
       ],
-      "blurb": "Witchbrook, Chucklefish's magic-school life sim, is listed for 28 January 2027 on PC, Switch, Switch 2, Xbox Series X|S and PlayStation 5. The day comes from public calendars and is marked scheduled. It has been announced for a long time, and this page does not treat older windows as a formal delay list.",
+      "blurb": "Witchbrook, Chucklefish's magic-school life sim, launches on 28 January 2027 on PC, Switch, Switch 2, Xbox Series X|S, Xbox One and PlayStation 5. Chucklefish announced the date on its own dev blog on 27 October 2026.",
       "sources": [
+        {
+          "name": "Chucklefish dev blog",
+          "url": "https://www.witchbrook.com/release-date/"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -3027,7 +3089,7 @@
         {
           "date": "2027-01-28",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc",
             "switch",
@@ -3036,7 +3098,7 @@
             "ps5"
           ],
           "kind": "release",
-          "note": "Calendar date. Can still move."
+          "note": "Chucklefish: 28 January 2027."
         }
       ]
     },
@@ -3050,8 +3112,12 @@
       "genres": [
         "rpg"
       ],
-      "blurb": "Exodus is Archetype Entertainment's science-fiction RPG, listed for 7 April 2027 on PC, PlayStation 5 and Xbox Series X|S. Wizards of the Coast is the studio's publisher. The day is marked scheduled because it comes from public calendars rather than a press page opened for this entry.",
+      "blurb": "Exodus is Archetype Entertainment's science-fiction action RPG, published by Wizards of the Coast. The studio announced 7 April 2027 as launch day for PC, PlayStation 5 and Xbox Series X|S at Gamescom Opening Night Live 2026.",
       "sources": [
+        {
+          "name": "EXODUS (official)",
+          "url": "https://www.exodusgame.com/en-US/news/exodus-launches-april-7-2027-official-release-date-trailer"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -3061,14 +3127,14 @@
         {
           "date": "2027-04-07",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc",
             "ps5",
             "xbox-series"
           ],
           "kind": "release",
-          "note": "Calendar date. Can still move."
+          "note": "Archetype Entertainment: 7 April 2027."
         }
       ]
     },
@@ -3083,8 +3149,12 @@
         "rpg",
         "survival"
       ],
-      "blurb": "Outward 2 is listed as a PC early-access launch on 8 February 2027. Nine Dots Studio made the first Outward, and that credit is used here for the sequel. The day is scheduled, and a 1.0 date is not on this page.",
+      "blurb": "Outward 2 from Nine Dots Studio enters Early Access on PC (Steam, Epic Games Store and GOG) on 8 February 2027, the studio confirmed on 8 October 2026 after an earlier delay. No 1.0 date is on this page.",
       "sources": [
+        {
+          "name": "Nine Dots Studio",
+          "url": "https://www.ninedotsstudio.com/news/outward-2-new-release-date"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -3094,12 +3164,12 @@
         {
           "date": "2027-02-08",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc"
           ],
           "kind": "early-access",
-          "note": "Early access on public calendars."
+          "note": "Nine Dots Studio: Early Access 8 February 2027."
         }
       ]
     },
@@ -3117,8 +3187,12 @@
         "puzzle",
         "rpg"
       ],
-      "blurb": "Danganronpa 2x2 is listed for 14 January 2027 on PC, PlayStation 5, Switch and Switch 2. Spike Chunsoft is the series developer, and that credit is used here. The day is scheduled from public calendars and can still move.",
+      "blurb": "Danganronpa 2x2 launches on 14 January 2027 on PC (Steam and Epic Games Store), PlayStation 5, Xbox Series X|S, Switch and Switch 2, according to Spike Chunsoft's own announcement. Gemdrops is credited as developer by outlets such as Gematsu.",
       "sources": [
+        {
+          "name": "Spike Chunsoft",
+          "url": "https://www.spike-chunsoft.com/news/danganronpa-2x2-scheduled-for-release-in-north-america-and-europe/"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -3128,15 +3202,16 @@
         {
           "date": "2027-01-14",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc",
             "ps5",
             "switch",
-            "switch-2"
+            "switch-2",
+            "xbox-series"
           ],
           "kind": "release",
-          "note": "Calendar date. Can still move."
+          "note": "Spike Chunsoft: 14 January 2027."
         }
       ]
     },
@@ -3150,8 +3225,12 @@
       "genres": [
         "shooter"
       ],
-      "blurb": "Metro 2039 is listed for 4 February 2027 on PC, PlayStation 5 and Xbox Series X|S. 4A Games and Deep Silver are the series' usual studio and publisher, and those credits are used with that caveat. The day is scheduled, not confirmed from a press page opened for this entry.",
+      "blurb": "Metro 2039 from 4A Games and Deep Silver launches on 4 February 2027 on PC, PlayStation 5 and Xbox Series X|S. Deep Silver's official news post and the PlayStation Blog both confirm the date.",
       "sources": [
+        {
+          "name": "Deep Silver",
+          "url": "https://www.deepsilver.com/games/metro2039/news/metro-2039-launches-february-4th-2027"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -3161,14 +3240,14 @@
         {
           "date": "2027-02-04",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "pc",
             "ps5",
             "xbox-series"
           ],
           "kind": "release",
-          "note": "Calendar date. Studio credit follows the series."
+          "note": "Deep Silver: 4 February 2027."
         }
       ]
     },
@@ -3180,8 +3259,12 @@
       "genres": [
         "horror"
       ],
-      "blurb": "Until Dawn 2 is listed as a PlayStation 5 horror game for 28 January 2027. Public calendars agree on the day. A studio credit is not locked on this page, so none is shown. The date stays scheduled and can still move.",
+      "blurb": "Until Dawn 2 is a PlayStation 5 horror sequel from Firesprite, launching on 28 January 2027. The developer confirmed the date on the PlayStation Blog on 3 September 2026, and the PlayStation Store lists the same day.",
       "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/"
+        },
         {
           "name": "GamesRadar release schedule",
           "url": "https://www.gamesradar.com/video-game-release-dates/"
@@ -3191,12 +3274,12 @@
         {
           "date": "2027-01-28",
           "precision": "day",
-          "confidence": "scheduled",
+          "confidence": "confirmed",
           "platforms": [
             "ps5"
           ],
           "kind": "release",
-          "note": "Calendar date. Studio not locked here."
+          "note": "PlayStation Blog: 28 January 2027."
         }
       ]
     },

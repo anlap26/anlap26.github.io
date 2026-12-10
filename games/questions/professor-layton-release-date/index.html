@@ -33,7 +33,7 @@
 <header class="top">
   <div class="shell bar">
     <a class="brand" href="/games/"><span class="logo">STREET<b>DATE</b></span></a>
-    <nav class="nav" aria-label="Games"><a href="/games/calendar/">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/fnati/">FNATI</a></nav>
+    <nav class="nav" aria-label="Games"><a href="/games/calendar/">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/free-games-this-week/">Free Games</a><a href="/games/codes/">Codes</a><a href="/games/fnati/">FNATI</a></nav>
     <form class="find" action="/games/all/" method="get" role="search">
       <label class="sr" for="site-q">Search games</label>
       <input id="site-q" name="q" type="search" placeholder="Search" autocomplete="off">
@@ -50,9 +50,9 @@
         <div>
           <p class="big-date">Thursday 10 December 2026</p>
           <p class="badge upcoming">Upcoming</p>
-          <p class="count" data-date="2026-12-10"><span class="count-k">Releases in</span><span class="count-n" data-days>15</span><span class="count-u" data-unit>days</span></p>
+          <p class="count" data-date="2026-12-10"><span class="count-k">Releases in</span><span class="count-n" data-days>0</span><span class="count-u" data-unit>days</span></p>
           <div class="pills"><a class="pill" href="/games/platforms/pc/">PC</a><a class="pill" href="/games/platforms/switch/">Switch</a><a class="pill" href="/games/platforms/switch-2/">Switch 2</a><a class="pill" href="/games/platforms/ps5/">PS5</a></div>
-          <p><a class="cta" rel="sponsored nofollow noopener" href="https://www.amazon.de/s?k=Professor+Layton+and+the+New+World+of+Steam+PC&amp;tag=cynews24-21">Pre-order on Amazon</a></p>
+          <p><a class="cta" rel="sponsored nofollow noopener" href="https://www.amazon.de/s?k=Professor+Layton+and+the+New+World+of+Steam+PC&amp;tag=cynews24-21">Buy on Amazon</a></p>
           <p class="credit">Image: © Level-5</p>
         </div>
       </section>
@@ -65,12 +65,14 @@
   <div class="shell foot-grid">
     <div>
       <p class="brand-name">STREETDATE</p>
-      <p>Notable video game release dates, checked against public announcements. Last updated 25 November 2026.</p>
+      <p>Notable video game release dates, checked against public announcements. Last updated 10 December 2026.</p>
     </div>
     <nav aria-label="Footer">
       <a href="/games/calendar/">Release calendar</a>
       <a href="/games/this-week/">This week</a>
       <a href="/games/most-anticipated/">Most anticipated</a>
+      <a href="/games/free-games-this-week/">Free games this week</a>
+      <a href="/games/codes/">Game codes</a>
       <a href="/games/genres/">Genres</a>
       <a href="/games/platforms/switch/">Switch</a>
       <a href="/games/platforms/mobile/">Mobile</a>
@@ -101,6 +103,50 @@ document.querySelectorAll("[data-date]").forEach((node) => {
   else if (days === 0) node.textContent = "Releases today";
   else node.textContent = "Out now";
 });
+(function () {
+  // Safety filter: hide anything outside the current week / already past, in Cyprus time.
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var parts = {};
+  try {
+    new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Nicosia", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+  } catch (e) { return; }
+  var today = parts.year + "-" + parts.month + "-" + parts.day;
+  function shift(ymd, n) { var a = ymd.split("-").map(Number); return new Date(Date.UTC(a[0], a[1] - 1, a[2] + n)).toISOString().slice(0, 10); }
+  function label(ymd) { var a = ymd.split("-").map(Number); return a[2] + " " + MONTHS[a[1] - 1] + " " + a[0]; }
+  var a = today.split("-").map(Number);
+  var wd = new Date(Date.UTC(a[0], a[1] - 1, a[2])).getUTCDay();
+  var start = shift(today, wd === 0 ? -6 : 1 - wd), end = shift(start, 6);
+  document.querySelectorAll("[data-week-list]").forEach(function (list) {
+    var shown = 0;
+    list.querySelectorAll("[data-release]").forEach(function (item) {
+      var d = item.getAttribute("data-release"), ok = d >= start && d <= end;
+      item.hidden = !ok; if (ok) shown++;
+    });
+    if (!shown) { list.hidden = true; var box = list.parentNode.querySelector("[data-week-empty]"); if (box) box.hidden = false; }
+  });
+  var sa = start.split("-").map(Number), ea = end.split("-").map(Number);
+  var span = sa[0] === ea[0] && sa[1] === ea[1] ? sa[2] + "–" + ea[2] + " " + MONTHS[ea[1] - 1] + " " + ea[0] : label(start) + " – " + label(end);
+  document.querySelectorAll("[data-week-span]").forEach(function (node) { node.textContent = span; });
+  document.querySelectorAll("[data-upcoming-list]").forEach(function (list) {
+    var n = 0;
+    Array.prototype.forEach.call(list.children, function (item) {
+      var d = item.getAttribute("data-release");
+      var past = !!d && d < today;
+      item.hidden = past;
+      if (!past) { n++; var num = item.querySelector(".n"); if (num) num.textContent = String(n); }
+    });
+  });
+  var now = Date.now();
+  document.querySelectorAll("[data-ends]").forEach(function (item) {
+    var t = Date.parse(item.getAttribute("data-ends"));
+    if (!isNaN(t) && t < now) item.hidden = true;
+  });
+  document.querySelectorAll("[data-starts]").forEach(function (item) {
+    var t = Date.parse(item.getAttribute("data-starts"));
+    var tag = item.querySelector("[data-soon]");
+    if (tag && !isNaN(t) && t <= now) tag.hidden = true;
+  });
+})();
 document.querySelectorAll(".month-scroller").forEach((scroller) => {
   const current = scroller.querySelector('[aria-current="true"]');
   if (!current) return;
