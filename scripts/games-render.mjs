@@ -599,11 +599,11 @@ function coverCard(game, asOf) {
 // Homepage promo card for our own free browser game Orbit Gap (shown in the "Coming this week" row).
 const ORBIT_GAP_CARD = `<li class="cover orbit-card">
     <a class="cover-link" href="/games/play/orbit-gap/" aria-label="Orbit Gap: play free">
-      <span class="chip orbit-free">FREE</span>
-      <svg class="art orbit-art" viewBox="0 0 320 180" width="320" height="180" role="img" aria-label="Orbit Gap game art: a glowing orb circling between rings with gaps"><defs><radialGradient id="og-bg" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#2a1b5e"/><stop offset="1" stop-color="#07080f"/></radialGradient><radialGradient id="og-orb"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#3ce7ff"/><stop offset="1" stop-color="#2f6bff"/></radialGradient></defs><rect width="320" height="180" rx="10" fill="url(#og-bg)"/><circle cx="160" cy="90" r="62" fill="none" stroke="#7a3cff" stroke-width="7" stroke-linecap="round" stroke-dasharray="330 60" transform="rotate(200 160 90)"/><circle cx="160" cy="90" r="44" fill="none" stroke="#ff4ecd" stroke-width="7" stroke-linecap="round" stroke-dasharray="220 56" transform="rotate(40 160 90)"/><circle cx="160" cy="90" r="26" fill="none" stroke="#3ce7ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="120 44" transform="rotate(120 160 90)"/><circle cx="160" cy="90" r="4" fill="#c15bff"/><circle cx="204" cy="90" r="9" fill="url(#og-orb)"/><path d="M196 62a40 40 0 0 1 8 28" fill="none" stroke="#3ce7ff" stroke-width="2" stroke-dasharray="3 5" opacity="0.8"/></svg>
+      <span class="chip orbit-free">Free</span>
+      <img class="art" src="/games/art/orbit-gap.webp" alt="Orbit Gap key art: a glowing orb circling between rings with gaps" width="1232" height="706">
       <span class="cover-name">Orbit Gap</span>
     </a>
-    <div class="cover-meta"><p class="orbit-line">Our free one-tap browser game</p><a class="cta slim orbit-play" href="/games/play/orbit-gap/">Play free</a></div>
+    <div class="cover-meta"><span class="pill">Browser</span><span class="pill">One-tap</span><a class="cta slim" href="/games/play/orbit-gap/">Play free</a></div>
   </li>`;
 
 function weekCoversWithOrbit(games, asOf) {
