@@ -46,6 +46,7 @@ const KIND = new Set(["release", "port", "early-access", "expansion", "full-rele
 export const MANUAL_PAGES = [
   { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
   { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
+  { path: "/games/play/orbit-gap/", lastmod: "2026-12-11" },
 ];
 
 export const FNATI_GUIDES = [

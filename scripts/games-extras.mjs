@@ -6,6 +6,7 @@ const TZ = "Asia/Nicosia";
 export const EXTRA_NAV = [
   { label: "Free Games", path: "/games/free-games-this-week/", id: "free" },
   { label: "Codes", path: "/games/codes/", id: "codes" },
+  { label: "Play", path: "/games/play/orbit-gap/", id: "play" },
 ];
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

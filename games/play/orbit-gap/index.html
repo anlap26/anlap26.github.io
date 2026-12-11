@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbit Gap Game: Free One-Tap Browser Game, Can You Reach Level 10? | Streetdate</title>
+<meta name="description" content="Orbit Gap game: a free one-tap browser game. Tap to flip direction, slip through the gaps in the glowing rings and reach level 10. Plays on phone and desktop, no download.">
+<meta name="keywords" content="orbit gap game, one tap game, one button game online, free browser game, tap game online, reaction game, skill game online, arcade game no download, mobile browser game">
+<link rel="canonical" href="https://anlap26.github.io/games/play/orbit-gap/">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbit Gap Game: Free One-Tap Browser Game, Can You Reach Level 10? | Streetdate">
+<meta property="og:description" content="Orbit Gap game: a free one-tap browser game. Tap to flip direction, slip through the gaps in the glowing rings and reach level 10. Plays on phone and desktop, no download.">
+<meta property="og:url" content="https://anlap26.github.io/games/play/orbit-gap/">
+<meta property="og:image" content="https://anlap26.github.io/games/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Orbit Gap Game: Free One-Tap Browser Game, Can You Reach Level 10? | Streetdate">
+<meta name="twitter:description" content="Orbit Gap game: a free one-tap browser game. Tap to flip direction, slip through the gaps in the glowing rings and reach level 10.">
+<link rel="icon" href="/games/favicon.ico" sizes="16x16 32x32">
+<link rel="icon" href="/games/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/games/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/games/apple-touch-icon.png">
+<link rel="manifest" href="/games/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@420;560;700&family=Oxanium:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","WebApplication"],"@id":"https://anlap26.github.io/games/play/orbit-gap/#game","name":"Orbit Gap","url":"https://anlap26.github.io/games/play/orbit-gap/","description":"Free one-tap browser game: flip your orbit direction, slip through the gaps in the rings and try to reach level 10.","applicationCategory":"GameApplication","genre":["Arcade","Skill","One-tap"],"gamePlatform":["Web browser","Android","iOS","Desktop"],"operatingSystem":"Any (web browser)","playMode":"SinglePlayer","browserRequirements":"Requires JavaScript and HTML5 canvas","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Streetdate","url":"https://anlap26.github.io/games/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Streetdate","item":"https://anlap26.github.io/games/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://anlap26.github.io/games/play/orbit-gap/"},{"@type":"ListItem","position":3,"name":"Orbit Gap","item":"https://anlap26.github.io/games/play/orbit-gap/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you play Orbit Gap?","acceptedAnswer":{"@type":"Answer","text":"Your orb circles the middle. Tap, click or press Space to flip its direction so it passes through the gap in the next ring. Each ring you pass adds one point and shrinks the next gap."}},{"@type":"Question","name":"What is the goal in Orbit Gap?","acceptedAnswer":{"@type":"Answer","text":"Every 5 rings is a new level. The goal is level 10, which means passing 50 rings in one run. Your best score is saved in your browser."}},{"@type":"Question","name":"Does Orbit Gap work on a phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in any modern browser on phones, tablets and computers, with touch, mouse or keyboard, and needs no download."}}]}]}</script>
+<link rel="stylesheet" href="/games/styles.css">
+<style>
+.og-wrap { max-width: 520px; margin: 0 auto; }
+.og-hud { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin: .6rem 0; }
+.og-hud div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .4rem .3rem; text-align: center; }
+.og-hud span { display: block; color: var(--muted); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; }
+.og-hud strong { font-family: var(--display); font-size: 1.35rem; }
+.og-stage { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #07080f; box-shadow: var(--shadow); touch-action: none; -webkit-user-select: none; user-select: none; }
+#og { display: block; width: 100%; height: auto; cursor: pointer; }
+.og-tip { color: var(--muted); text-align: center; margin: .6rem 0 0; font-size: .92rem; }
+.og-goal { text-align: center; margin: .2rem 0 .4rem; color: var(--muted); }
+.og-goal b { color: var(--cyan); }
+</style>
+<script src="/games/ga.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="shell bar">
+    <a class="brand" href="/games/"><span class="logo">STREET<b>DATE</b></span></a>
+    <nav class="nav" aria-label="Games"><a href="/games/calendar/">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/free-games-this-week/">Free Games</a><a href="/games/codes/">Codes</a><a href="/games/play/orbit-gap/" aria-current="page">Play</a><a href="/games/fnati/">FNATI</a></nav>
+    <form class="find" action="/games/all/" method="get" role="search">
+      <label class="sr" for="site-q">Search games</label>
+      <input id="site-q" name="q" type="search" placeholder="Search" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</header>
+<main id="content" class="shell">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/games/">Streetdate</a><span aria-hidden="true"> / </span><span>Play</span><span aria-hidden="true"> / </span><span>Orbit Gap</span></nav>
+<div class="og-wrap">
+<h1>Orbit Gap game: free one-tap browser game</h1>
+<p class="og-goal">Tap to flip direction and slip through the gaps. Goal: <b>reach level 10</b> (50 rings). Can you beat it?</p>
+<div class="og-hud" aria-live="polite">
+  <div><span>Score</span><strong id="og-score">0</strong></div>
+  <div><span>Level</span><strong id="og-level">1</strong></div>
+  <div><span>Best</span><strong id="og-best">0</strong></div>
+  <div><span>Best level</span><strong id="og-bestlvl">1</strong></div>
+</div>
+<div class="og-stage"><canvas id="og" width="600" height="800" aria-label="Orbit Gap game area. Tap, click or press Space to flip direction."></canvas></div>
+<p class="og-tip">Tap the game, click, or press <b>Space</b> to flip direction. Rounds are short: one mistake ends the run.</p>
+
+<section>
+<h2>How to play Orbit Gap</h2>
+<ul>
+<li>Your glowing orb circles the centre. Glowing rings close in from outside, and each ring has one gap.</li>
+<li>Tap, click or press Space to reverse direction, so the orb meets the gap instead of the ring.</li>
+<li>Every ring you pass scores 1. Every 5 rings is a new level: the orb speeds up and the gaps get narrower.</li>
+<li>Touch a ring and the run ends. Beat your best score, then try for level 10.</li>
+</ul>
+</section>
+<section>
+<h2>Orbit Gap FAQ</h2>
+<h3>What is the goal in Orbit Gap?</h3>
+<p>Every 5 rings is a new level. The goal is level 10, which means passing 50 rings in one run. Your best score and best level are saved in your browser.</p>
+<h3>Does Orbit Gap work on a phone?</h3>
+<p>Yes. It runs in any modern browser on phones, tablets and computers, with touch, mouse or keyboard, and needs no download or sign-up.</p>
+</section>
+<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">Related</h2><nav class="related"><a href="/games/">Video game release calendar 2026 and 2027</a><a href="/games/most-anticipated/">Most anticipated games 2027</a><a href="/games/this-week/">Game releases this week</a><a href="/games/free-games-this-week/">Free games this week: Epic, PS Plus, Game Pass, Prime</a><a href="/games/codes/">Game codes: Genshin, Star Rail, ZZZ, Blox Fruits</a><a href="/games/fnati/">FNATI release date 2026</a><a href="/games/fnaf-name-generator/">FNaF name generator</a></nav></section><!-- related:end -->
+</div>
+</main>
+<footer class="foot">
+  <div class="shell foot-grid">
+    <div>
+      <p class="brand-name">STREETDATE</p>
+      <p>Notable video game release dates, checked against public announcements, plus free browser games to play.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/games/calendar/">Release calendar</a>
+      <a href="/games/this-week/">This week</a>
+      <a href="/games/most-anticipated/">Most anticipated</a>
+      <a href="/games/free-games-this-week/">Free games this week</a>
+      <a href="/games/codes/">Game codes</a>
+      <a href="/games/play/orbit-gap/">Play Orbit Gap</a>
+      <a href="/games/fnati/">FNATI release date</a>
+      <a href="/games/all/">All games</a>
+      <a href="/games/privacy/">Privacy</a>
+      <a href="/games/privacy/#cookies" data-cookie-settings>Cookie settings</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("og"), ctx = cv.getContext("2d");
+  var W = 600, H = 800, CX = 300, CY = 400, PR = 118, ORBW = 13;
+  var KEY = "streetdate-orbit-gap-best";
+  var elScore = document.getElementById("og-score"), elLevel = document.getElementById("og-level");
+  var elBest = document.getElementById("og-best"), elBestLvl = document.getElementById("og-bestlvl");
+  var best = { score: 0, level: 1 };
+  try { var s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s) { best.score = s.score | 0; best.level = s.level | 0 || 1; } } catch (e) {}
+
+  var st, rings, parts, pops, shake, flash, tPrev, stars = [];
+  for (var i = 0; i < 70; i++) stars.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.6 + .3, a: Math.random() * .6 + .2 });
+
+  function levelOf(score) { return Math.floor(score / 5) + 1; }
+  function reset() {
+    st = { mode: "ready", angle: -Math.PI / 2, dir: 1, score: 0, level: 1, over: 0, levelFlash: 0, newBest: false };
+    rings = []; parts = []; pops = []; shake = 0; flash = 0;
+    spawn(440); spawn(760); spawn(1080);
+    hud();
+  }
+  function spawn(r) {
+    var lvl = levelOf(st.score + rings.length);
+    var gap = Math.max(0.42, 1.08 - (lvl - 1) * 0.065);
+    rings.push({ r: r, gap: Math.random() * Math.PI * 2, w: gap, passed: false, hue: rings.length % 2 });
+  }
+  function hud() {
+    elScore.textContent = st.score; elLevel.textContent = st.level;
+    elBest.textContent = best.score; elBestLvl.textContent = best.level;
+  }
+  function angDiff(a, b) { var d = (a - b) % (Math.PI * 2); if (d > Math.PI) d -= Math.PI * 2; if (d < -Math.PI) d += Math.PI * 2; return d; }
+  function burst(x, y, color, n, sp) {
+    for (var i = 0; i < n; i++) { var a = Math.random() * Math.PI * 2, v = Math.random() * sp + sp * .3; parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, c: color }); }
+  }
+  function orbPos() { return { x: CX + Math.cos(st.angle) * PR, y: CY + Math.sin(st.angle) * PR }; }
+
+  function flip() {
+    if (st.mode === "ready") { st.mode = "play"; return; }
+    if (st.mode === "over") { if (st.over > 0.6) reset(); return; }
+    st.dir *= -1;
+    var p = orbPos(); burst(p.x, p.y, "#3ce7ff", 6, 120);
+  }
+  function die() {
+    st.mode = "over"; st.over = 0; shake = 18; flash = 1;
+    var p = orbPos(); burst(p.x, p.y, "#ff4ecd", 40, 320);
+    if (st.score > best.score) { best.score = st.score; st.newBest = true; }
+    if (st.level > best.level) best.level = st.level;
+    try { localStorage.setItem(KEY, JSON.stringify(best)); } catch (e) {}
+    hud();
+  }
+
+  function update(dt) {
+    var lvl = st.level;
+    if (st.mode === "play") {
+      var omega = 2.5 + Math.min(2.2, (lvl - 1) * 0.22);
+      st.angle += st.dir * omega * dt;
+      var speed = 150 + Math.min(170, (lvl - 1) * 17);
+      var margin = ORBW / PR * 0.55 + 0.035;
+      for (var i = 0; i < rings.length; i++) {
+        var g = rings[i];
+        g.r -= speed * dt;
+        if (!g.passed && g.r <= PR + ORBW) {
+          var d = Math.abs(angDiff(st.angle, g.gap));
+          if (d < g.w / 2 - margin * 0.6) {
+            g.passed = true; st.score++;
+            var nl = levelOf(st.score);
+            var p = orbPos(); burst(p.x, p.y, "#c15bff", 14, 200);
+            pops.push({ text: d > g.w / 2 - margin * 2.2 ? "CLOSE!" : "+1", life: 1, close: d > g.w / 2 - margin * 2.2 });
+            if (nl > st.level) { st.level = nl; st.levelFlash = 1.6; }
+            hud();
+          } else { die(); }
+        }
+      }
+      rings = rings.filter(function (g) { return g.r > 30; });
+      while (rings.length < 3) { var far = 0; rings.forEach(function (g) { far = Math.max(far, g.r); }); spawn(Math.max(far + 320, 440)); }
+    }
+    if (st.mode === "over") st.over += dt;
+    if (st.levelFlash > 0) st.levelFlash -= dt;
+    shake *= Math.pow(0.002, dt); flash *= Math.pow(0.02, dt);
+    parts.forEach(function (p) { p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * 1.6; });
+    parts = parts.filter(function (p) { return p.life > 0; });
+    pops.forEach(function (p) { p.life -= dt * 1.1; });
+    pops = pops.filter(function (p) { return p.life > 0; });
+    if (st.mode === "ready") st.angle += 0.9 * dt;
+  }
+
+  function drawRing(g) {
+    var a0 = g.gap + g.w / 2, a1 = g.gap - g.w / 2 + Math.PI * 2;
+    ctx.save();
+    ctx.lineWidth = 16;
+    ctx.strokeStyle = g.passed ? "rgba(120,130,180,.35)" : (g.hue ? "#c15bff" : "#7a5cff");
+    ctx.shadowColor = g.passed ? "transparent" : "#a45bff"; ctx.shadowBlur = g.passed ? 0 : 22;
+    ctx.beginPath(); ctx.arc(CX, CY, g.r, a0, a1); ctx.stroke();
+    if (!g.passed) {
+      ctx.lineWidth = 5; ctx.strokeStyle = "#3ce7ff"; ctx.shadowColor = "#3ce7ff"; ctx.shadowBlur = 14;
+      [a0, a1].forEach(function (a) { ctx.beginPath(); ctx.arc(CX, CY, g.r, a - 0.012, a + 0.012); ctx.stroke(); });
+    }
+    ctx.restore();
+  }
+  function text(t, x, y, size, color, font) {
+    ctx.fillStyle = color; ctx.font = (font || "800") + " " + size + "px Oxanium, Outfit, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(t, x, y);
+  }
+  function panel(y, h) {
+    ctx.save(); ctx.fillStyle = "rgba(8,9,18,.82)"; ctx.strokeStyle = "rgba(120,90,255,.55)"; ctx.lineWidth = 2;
+    var x = 50, w = W - 100; ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(x, y, w, h, 22); else ctx.rect(x, y, w, h);
+    ctx.fill(); ctx.stroke(); ctx.restore();
+  }
+  function draw() {
+    ctx.save();
+    if (shake > .3) ctx.translate((Math.random() - .5) * shake, (Math.random() - .5) * shake);
+    var bg = ctx.createRadialGradient(CX, CY, 40, CX, CY, 520);
+    bg.addColorStop(0, "#161235"); bg.addColorStop(1, "#06070d");
+    ctx.fillStyle = bg; ctx.fillRect(-20, -20, W + 40, H + 40);
+    stars.forEach(function (s) { ctx.globalAlpha = s.a; ctx.fillStyle = "#cfd6ff"; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 7); ctx.fill(); });
+    ctx.globalAlpha = 1;
+    // orbit path
+    ctx.strokeStyle = "rgba(160,170,230,.22)"; ctx.lineWidth = 2; ctx.setLineDash([6, 10]);
+    ctx.beginPath(); ctx.arc(CX, CY, PR, 0, 7); ctx.stroke(); ctx.setLineDash([]);
+    // core
+    var core = ctx.createRadialGradient(CX, CY, 4, CX, CY, 70);
+    core.addColorStop(0, "rgba(60,231,255,.55)"); core.addColorStop(1, "rgba(60,231,255,0)");
+    ctx.fillStyle = core; ctx.beginPath(); ctx.arc(CX, CY, 70, 0, 7); ctx.fill();
+    text(String(st.score), CX, CY - 6, 64, "#f5f7ff");
+    text("LEVEL " + st.level, CX, CY + 40, 20, "#a3accb", "700");
+
+    rings.slice().sort(function (a, b) { return b.r - a.r; }).forEach(drawRing);
+
+    var p = orbPos();
+    // trail
+    for (var k = 1; k <= 9; k++) {
+      var a = st.angle - st.dir * k * 0.07;
+      ctx.globalAlpha = (1 - k / 10) * .45; ctx.fillStyle = "#3ce7ff";
+      ctx.beginPath(); ctx.arc(CX + Math.cos(a) * PR, CY + Math.sin(a) * PR, ORBW * (1 - k / 12), 0, 7); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    ctx.save(); ctx.shadowColor = "#3ce7ff"; ctx.shadowBlur = 26; ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.arc(p.x, p.y, ORBW, 0, 7); ctx.fill(); ctx.restore();
+
+    parts.forEach(function (q) { ctx.globalAlpha = Math.max(0, q.life); ctx.fillStyle = q.c; ctx.beginPath(); ctx.arc(q.x, q.y, 4, 0, 7); ctx.fill(); });
+    ctx.globalAlpha = 1;
+    pops.forEach(function (q) { ctx.globalAlpha = Math.max(0, q.life); text(q.text, CX, CY - PR - 60 - (1 - q.life) * 30, q.close ? 34 : 28, q.close ? "#ffd84e" : "#3ce7ff"); });
+    ctx.globalAlpha = 1;
+
+    if (st.levelFlash > 0 && st.mode === "play") {
+      ctx.globalAlpha = Math.min(1, st.levelFlash);
+      text("LEVEL " + st.level + "!", CX, 120, 56, "#ff4ecd");
+      if (st.level === 10) text("GOAL REACHED", CX, 175, 30, "#ffd84e");
+      ctx.globalAlpha = 1;
+    }
+    if (st.mode === "ready") {
+      panel(200, 400);
+      text("ORBIT GAP", CX, 262, 64, "#f5f7ff");
+      text("One tap. Flip. Slip through.", CX, 318, 26, "#a3accb", "560");
+      text("GOAL: LEVEL 10", CX, 380, 38, "#3ce7ff");
+      text("Best score: " + best.score, CX, 428, 26, "#a3accb", "560");
+      text("TAP TO START", CX, 520, 40, "#ff4ecd");
+      text("Tap / click / Space = flip direction", CX, 566, 22, "#a3accb", "560");
+    }
+    if (st.mode === "over") {
+      panel(210, 380);
+      text(st.level >= 10 ? "LEVEL 10 BEATEN!" : "CRASHED", CX, 270, 56, st.level >= 10 ? "#ffd84e" : "#ff4ecd");
+      text("Score " + st.score + "   ·   Level " + st.level, CX, 336, 32, "#f5f7ff", "700");
+      text(st.newBest ? "NEW BEST!" : "Best " + best.score + "  ·  Best level " + best.level, CX, 386, 28, st.newBest ? "#ffd84e" : "#a3accb", "700");
+      text(st.level >= 10 ? "Can you go further?" : "Can you reach level 10?", CX, 446, 28, "#3ce7ff", "700");
+      if (st.over > 0.6) text("TAP TO RETRY", CX, 530, 38, "#f5f7ff");
+    }
+    ctx.restore();
+    if (flash > .02) { ctx.fillStyle = "rgba(255,78,205," + (flash * .35) + ")"; ctx.fillRect(0, 0, W, H); }
+  }
+
+  function loop(t) {
+    if (!tPrev) tPrev = t;
+    var dt = Math.min(0.05, (t - tPrev) / 1000); tPrev = t;
+    update(dt); draw();
+    requestAnimationFrame(loop);
+  }
+
+  var stage = cv.parentNode;
+  stage.addEventListener("pointerdown", function (e) { e.preventDefault(); flip(); });
+  window.addEventListener("keydown", function (e) {
+    if (e.code === "Space" || e.code === "ArrowUp" || e.code === "Enter") { if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return; e.preventDefault(); if (!e.repeat) flip(); }
+  });
+  // Debug/testing hook (read-only state for automated checks).
+  window.__orbitGap = { get state() { return st; }, get rings() { return rings; }, PR: PR, flip: flip, reset: reset };
+
+  reset();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { draw(); });
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
