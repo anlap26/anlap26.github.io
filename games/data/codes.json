@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Streetdate did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
@@ -26,9 +26,14 @@
       ],
       "codes": [
         {
+          "code": "GS73XIABBB",
+          "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
+          "note": "Newest (9 December). Listed by Gachafeed, HoyoBuild and KodeGG. Same reward group as GS73XOQOTQ: only one of the two can be redeemed per account."
+        },
+        {
           "code": "GS73XOQOTQ",
           "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
-          "note": "Newest (9 December). Listed by Gachafeed and KodeGG; not yet on HoyoBuild."
+          "note": "Listed by Gachafeed, HoyoBuild and KodeGG (added 9 December). Same reward group as GS73XIABBB: HoyoBuild says only one of the two can be redeemed per account."
         },
         {
           "code": "ANASTASYA",
