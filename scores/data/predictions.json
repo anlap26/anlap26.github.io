@@ -7605,10 +7605,14 @@
       "awayPoints": 27,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls an away win for Amed SFK. Çorum FK: 16 points from 14 matches. 23 goals for and 29 against. Recent form, most recent first: LLLLW. Strength 0.86. Amed SFK: 27 points from 14 matches. 31 goals for and 19 against. Recent form, most recent first: DWLLW. Strength 1.85. Edge after a fixed +0.25 home adjustment is -0.73. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "4",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-11T19:31:13.813Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 0–4, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "bundesliga:401884704",
