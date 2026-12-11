@@ -45,7 +45,7 @@ const KIND = new Set(["release", "port", "early-access", "expansion", "full-rele
 // Hand-written Streetdate pages outside the generated folders (survive rebuilds).
 export const MANUAL_PAGES = [
   { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
-  { path: "/games/game-awards-2026/", lastmod: "2026-12-10" },
+  { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
 ];
 
 export const FNATI_GUIDES = [
@@ -980,7 +980,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
         ${monthTabs(months, month)}
         ${thisWeek.length ? `<ol class="covers" data-week-list>${thisWeek.map((game) => coverCard(game, asOf)).join("")}</ol><p class="empty" data-week-empty hidden>No notable release falls in this week. <a href="/games/calendar/">Open the calendar</a>.</p>` : `<p class="empty">No notable release falls in this week.</p>`}
         <p class="more"><a href="/games/this-week/">View full week</a></p>
-        <!-- launch-guides:start --><nav class="related" aria-label="Launch guides"><a href="/games/free-games-this-week/">Free games this week: Epic, PS Plus, Game Pass, Prime</a><a href="/games/codes/">Game codes: Genshin, Star Rail, ZZZ, Blox Fruits</a><a href="/games/path-of-exile-2-release-time/">Path of Exile 2 1.0 release time: unlock in your time zone</a><a href="/games/game-awards-2026/">The Game Awards 2026 nominees and how to watch</a></nav><!-- launch-guides:end -->
+        <!-- launch-guides:start --><nav class="related" aria-label="Launch guides"><a href="/games/free-games-this-week/">Free games this week: Epic, PS Plus, Game Pass, Prime</a><a href="/games/codes/">Game codes: Genshin, Star Rail, ZZZ, Blox Fruits</a><a href="/games/path-of-exile-2-release-time/">Path of Exile 2 1.0 release time: unlock in your time zone</a><a href="/games/game-awards-2026/">The Game Awards 2026 announcements, release dates and winners</a></nav><!-- launch-guides:end -->
       </section>
     </div>
     <section>
