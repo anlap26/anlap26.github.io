@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "464"
+          "value": "470"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "153.0"
+          "value": "154.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.03"
+          "value": "3.05"
         },
         {
           "label": "Most goals for",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 464 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 153.0 matches and 3.03 goals per match.",
+        "Added together, those clubs have 470 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 154.0 matches and 3.05 goals per match.",
         "Barcelona have the most goals for on that table, 62. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -109,11 +109,11 @@
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "141.0"
+          "value": "142.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.11"
+          "value": "3.08"
         },
         {
           "label": "Most goals for",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 438 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 141.0 matches and 3.11 goals per match.",
+        "Added together, those clubs have 438 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 142.0 matches and 3.08 goals per match.",
         "AS Roma have the most goals for on that table, 40. AS Roma have the fewest goals against, 12.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -289,7 +289,7 @@
         },
         {
           "label": "Serie A goals per match",
-          "value": "3.11"
+          "value": "3.08"
         },
         {
           "label": "Serie A goals",
@@ -297,11 +297,11 @@
         },
         {
           "label": "La Liga goals per match",
-          "value": "3.03"
+          "value": "3.05"
         },
         {
           "label": "La Liga goals",
-          "value": "464"
+          "value": "470"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.43 goals per match from 374 goals. Serie A 3.11 goals per match from 438 goals. La Liga 3.03 goals per match from 464 goals. Ligue 1 2.95 goals per match from 348 goals. Premier League 2.75 goals per match from 385 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.43 goals per match from 374 goals. Serie A 3.08 goals per match from 438 goals. La Liga 3.05 goals per match from 470 goals. Ligue 1 2.95 goals per match from 348 goals. Premier League 2.75 goals per match from 385 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -595,14 +595,14 @@
       "events": []
     },
     {
-      "slug": "preview-fulham-brentford-401879206",
-      "title": "Fulham vs Brentford pre-match comparison",
-      "firstPublished": "2026-12-11",
+      "slug": "preview-manchester-city-chelsea-401878742",
+      "title": "Manchester City vs Chelsea pre-match comparison",
+      "firstPublished": "2026-12-12",
       "generatedOn": "2026-12-12",
       "facts": [
         {
           "label": "Match",
-          "value": "Fulham vs Brentford"
+          "value": "Manchester City vs Chelsea"
         },
         {
           "label": "Competition",
@@ -614,197 +614,96 @@
         },
         {
           "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
+          "value": "19:30 Europe/Nicosia"
         },
         {
-          "label": "Fulham position",
-          "value": "16"
+          "label": "Manchester City position",
+          "value": "2"
         },
         {
-          "label": "Fulham points",
-          "value": "13"
+          "label": "Manchester City points",
+          "value": "27"
         },
         {
-          "label": "Fulham played",
+          "label": "Manchester City played",
           "value": "14"
         },
         {
-          "label": "Fulham goals for",
-          "value": "15"
+          "label": "Manchester City goals for",
+          "value": "27"
         },
         {
-          "label": "Fulham goals against",
-          "value": "18"
-        },
-        {
-          "label": "Brentford position",
-          "value": "6"
-        },
-        {
-          "label": "Brentford points",
-          "value": "22"
-        },
-        {
-          "label": "Brentford played",
-          "value": "14"
-        },
-        {
-          "label": "Brentford goals for",
-          "value": "26"
-        },
-        {
-          "label": "Brentford goals against",
-          "value": "13"
-        },
-        {
-          "label": "Stadium",
-          "value": "Craven Cottage"
-        },
-        {
-          "label": "Fulham form",
-          "value": "DDLDD"
-        },
-        {
-          "label": "Brentford form",
-          "value": "DDWWL"
-        }
-      ],
-      "paragraphs": [
-        "Fulham against Brentford is on the Premier League scoreboard for Sat 12 Dec at 17:00 Europe/Nicosia, at Craven Cottage.",
-        "Fulham are 16th in the fetched table, with 13 points from 14 matches, 15 goals for and 18 against.",
-        "Brentford are 6th, with 22 points from 14 matches, 26 goals for and 13 against.",
-        "Fetched recent results for Fulham, most recent first: DDLDD.",
-        "Fetched recent results for Brentford, most recent first: DDWWL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "fulham",
-          "name": "Fulham"
-        },
-        {
-          "slug": "brentford",
-          "name": "Brentford"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879206",
-          "leagueId": "epl",
-          "label": "Fulham vs Brentford"
-        }
-      ]
-    },
-    {
-      "slug": "preview-ipswich-town-newcastle-united-401878744",
-      "title": "Ipswich Town vs Newcastle United pre-match comparison",
-      "firstPublished": "2026-12-11",
-      "generatedOn": "2026-12-12",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Ipswich Town vs Newcastle United"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 12 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
-        },
-        {
-          "label": "Ipswich Town position",
+          "label": "Manchester City goals against",
           "value": "17"
         },
         {
-          "label": "Ipswich Town points",
-          "value": "12"
+          "label": "Chelsea position",
+          "value": "7"
         },
         {
-          "label": "Ipswich Town played",
+          "label": "Chelsea points",
+          "value": "22"
+        },
+        {
+          "label": "Chelsea played",
           "value": "14"
         },
         {
-          "label": "Ipswich Town goals for",
-          "value": "18"
+          "label": "Chelsea goals for",
+          "value": "27"
         },
         {
-          "label": "Ipswich Town goals against",
-          "value": "28"
-        },
-        {
-          "label": "Newcastle United position",
-          "value": "12"
-        },
-        {
-          "label": "Newcastle United points",
-          "value": "19"
-        },
-        {
-          "label": "Newcastle United played",
-          "value": "14"
-        },
-        {
-          "label": "Newcastle United goals for",
-          "value": "18"
-        },
-        {
-          "label": "Newcastle United goals against",
-          "value": "20"
+          "label": "Chelsea goals against",
+          "value": "24"
         },
         {
           "label": "Stadium",
-          "value": "Portman Road"
+          "value": "Etihad Stadium"
         },
         {
-          "label": "Ipswich Town form",
-          "value": "LLDLL"
+          "label": "Manchester City form",
+          "value": "DWDDLLLW"
         },
         {
-          "label": "Newcastle United form",
-          "value": "LWWDD"
+          "label": "Chelsea form",
+          "value": "WWLLLWLW"
         }
       ],
       "paragraphs": [
-        "Ipswich Town against Newcastle United is on the Premier League scoreboard for Sat 12 Dec at 17:00 Europe/Nicosia, at Portman Road.",
-        "Ipswich Town are 17th in the fetched table, with 12 points from 14 matches, 18 goals for and 28 against.",
-        "Newcastle United are 12th, with 19 points from 14 matches, 18 goals for and 20 against.",
-        "Fetched recent results for Ipswich Town, most recent first: LLDLL.",
-        "Fetched recent results for Newcastle United, most recent first: LWWDD.",
+        "Manchester City against Chelsea is on the Premier League scoreboard for Sat 12 Dec at 19:30 Europe/Nicosia, at Etihad Stadium.",
+        "Manchester City are 2nd in the fetched table, with 27 points from 14 matches, 27 goals for and 17 against.",
+        "Chelsea are 7th, with 22 points from 14 matches, 27 goals for and 24 against.",
+        "Fetched recent results for Manchester City, most recent first: DWDDLLLW.",
+        "Fetched recent results for Chelsea, most recent first: WWLLLWLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "ipswich-town",
-          "name": "Ipswich Town"
+          "slug": "manchester-city",
+          "name": "Manchester City"
         },
         {
-          "slug": "newcastle-united",
-          "name": "Newcastle United"
+          "slug": "chelsea",
+          "name": "Chelsea"
         }
       ],
       "events": [
         {
-          "eventId": "401878744",
+          "eventId": "401878742",
           "leagueId": "epl",
-          "label": "Ipswich Town vs Newcastle United"
+          "label": "Manchester City vs Chelsea"
         }
       ]
     },
     {
-      "slug": "preview-liverpool-leeds-united-401878743",
-      "title": "Liverpool vs Leeds United pre-match comparison",
-      "firstPublished": "2026-12-11",
+      "slug": "preview-arsenal-afc-bournemouth-401878746",
+      "title": "Arsenal vs AFC Bournemouth pre-match comparison",
+      "firstPublished": "2026-12-12",
       "generatedOn": "2026-12-12",
       "facts": [
         {
           "label": "Match",
-          "value": "Liverpool vs Leeds United"
+          "value": "Arsenal vs AFC Bournemouth"
         },
         {
           "label": "Competition",
@@ -812,88 +711,189 @@
         },
         {
           "label": "Date",
-          "value": "Sat 12 Dec"
+          "value": "Sun 13 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
+          "value": "16:00 Europe/Nicosia"
         },
         {
-          "label": "Liverpool position",
-          "value": "3"
+          "label": "Arsenal position",
+          "value": "1"
         },
         {
-          "label": "Liverpool points",
-          "value": "25"
+          "label": "Arsenal points",
+          "value": "31"
         },
         {
-          "label": "Liverpool played",
+          "label": "Arsenal played",
           "value": "14"
         },
         {
-          "label": "Liverpool goals for",
+          "label": "Arsenal goals for",
           "value": "21"
         },
         {
-          "label": "Liverpool goals against",
-          "value": "15"
+          "label": "Arsenal goals against",
+          "value": "11"
         },
         {
-          "label": "Leeds United position",
-          "value": "5"
+          "label": "AFC Bournemouth position",
+          "value": "8"
         },
         {
-          "label": "Leeds United points",
-          "value": "23"
+          "label": "AFC Bournemouth points",
+          "value": "22"
         },
         {
-          "label": "Leeds United played",
+          "label": "AFC Bournemouth played",
           "value": "14"
         },
         {
-          "label": "Leeds United goals for",
-          "value": "19"
+          "label": "AFC Bournemouth goals for",
+          "value": "20"
         },
         {
-          "label": "Leeds United goals against",
-          "value": "12"
+          "label": "AFC Bournemouth goals against",
+          "value": "17"
         },
         {
           "label": "Stadium",
-          "value": "Anfield"
+          "value": "Emirates Stadium"
         },
         {
-          "label": "Liverpool form",
-          "value": "LWDWWLWW"
+          "label": "Arsenal form",
+          "value": "DDDDWWWW"
         },
         {
-          "label": "Leeds United form",
-          "value": "WLWWW"
+          "label": "AFC Bournemouth form",
+          "value": "LLDWW"
         }
       ],
       "paragraphs": [
-        "Liverpool against Leeds United is on the Premier League scoreboard for Sat 12 Dec at 17:00 Europe/Nicosia, at Anfield.",
-        "Liverpool are 3rd in the fetched table, with 25 points from 14 matches, 21 goals for and 15 against.",
-        "Leeds United are 5th, with 23 points from 14 matches, 19 goals for and 12 against.",
-        "Fetched recent results for Liverpool, most recent first: LWDWWLWW.",
-        "Fetched recent results for Leeds United, most recent first: WLWWW.",
+        "Arsenal against AFC Bournemouth is on the Premier League scoreboard for Sun 13 Dec at 16:00 Europe/Nicosia, at Emirates Stadium.",
+        "Arsenal are 1st in the fetched table, with 31 points from 14 matches, 21 goals for and 11 against.",
+        "AFC Bournemouth are 8th, with 22 points from 14 matches, 20 goals for and 17 against.",
+        "Fetched recent results for Arsenal, most recent first: DDDDWWWW.",
+        "Fetched recent results for AFC Bournemouth, most recent first: LLDWW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "liverpool",
-          "name": "Liverpool"
+          "slug": "arsenal",
+          "name": "Arsenal"
         },
         {
-          "slug": "leeds-united",
-          "name": "Leeds United"
+          "slug": "afc-bournemouth",
+          "name": "AFC Bournemouth"
         }
       ],
       "events": [
         {
-          "eventId": "401878743",
+          "eventId": "401878746",
           "leagueId": "epl",
-          "label": "Liverpool vs Leeds United"
+          "label": "Arsenal vs AFC Bournemouth"
+        }
+      ]
+    },
+    {
+      "slug": "preview-brighton-hove-albion-everton-401878745",
+      "title": "Brighton & Hove Albion vs Everton pre-match comparison",
+      "firstPublished": "2026-12-12",
+      "generatedOn": "2026-12-12",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Brighton & Hove Albion vs Everton"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 13 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "16:00 Europe/Nicosia"
+        },
+        {
+          "label": "Brighton & Hove Albion position",
+          "value": "4"
+        },
+        {
+          "label": "Brighton & Hove Albion points",
+          "value": "24"
+        },
+        {
+          "label": "Brighton & Hove Albion played",
+          "value": "14"
+        },
+        {
+          "label": "Brighton & Hove Albion goals for",
+          "value": "26"
+        },
+        {
+          "label": "Brighton & Hove Albion goals against",
+          "value": "10"
+        },
+        {
+          "label": "Everton position",
+          "value": "13"
+        },
+        {
+          "label": "Everton points",
+          "value": "18"
+        },
+        {
+          "label": "Everton played",
+          "value": "14"
+        },
+        {
+          "label": "Everton goals for",
+          "value": "16"
+        },
+        {
+          "label": "Everton goals against",
+          "value": "19"
+        },
+        {
+          "label": "Stadium",
+          "value": "American Express Stadium"
+        },
+        {
+          "label": "Brighton & Hove Albion form",
+          "value": "DDDLW"
+        },
+        {
+          "label": "Everton form",
+          "value": "DLDLW"
+        }
+      ],
+      "paragraphs": [
+        "Brighton & Hove Albion against Everton is on the Premier League scoreboard for Sun 13 Dec at 16:00 Europe/Nicosia, at American Express Stadium.",
+        "Brighton & Hove Albion are 4th in the fetched table, with 24 points from 14 matches, 26 goals for and 10 against.",
+        "Everton are 13th, with 18 points from 14 matches, 16 goals for and 19 against.",
+        "Fetched recent results for Brighton & Hove Albion, most recent first: DDDLW.",
+        "Fetched recent results for Everton, most recent first: DLDLW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "brighton-hove-albion",
+          "name": "Brighton & Hove Albion"
+        },
+        {
+          "slug": "everton",
+          "name": "Everton"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878745",
+          "leagueId": "epl",
+          "label": "Brighton & Hove Albion vs Everton"
         }
       ]
     }

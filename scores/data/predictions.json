@@ -8085,10 +8085,14 @@
       "awayPoints": 20,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls an away win for Alavés. Levante: 12 points from 15 matches. 19 goals for and 27 against. Recent form, most recent first: LLLDW. Strength 0.72. Alavés: 20 points from 15 matches. 22 goals for and 21 against. Recent form, most recent first: DWWWW. Strength 1.85. Edge after a fixed +0.25 home adjustment is -0.88. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "3",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-12T16:17:15.440Z",
+      "review": "What matched: the scoreline is 3–3, which is a draw. Where it was wrong: the pre-match call was a away win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "superlig:401888226",
@@ -8113,10 +8117,14 @@
       "awayPoints": 10,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a draw. Alanyaspor: 13 points from 14 matches. 12 goals for and 23 against. Recent form, most recent first: DLLLL. Strength 0.52. Samsunspor: 10 points from 14 matches. 17 goals for and 35 against. Recent form, most recent first: LWLWL. Strength 0.72. Edge after a fixed +0.25 home adjustment is 0.05. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "2",
+        "code": "A"
+      },
+      "hit": false,
+      "settledAt": "2026-12-12T16:17:15.440Z",
+      "review": "What matched: the scoreline is 1–2, which is a away win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "seriea:401874820",
@@ -8141,10 +8149,14 @@
       "awayPoints": 10,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a draw. Cagliari: 16 points from 14 matches. 11 goals for and 21 against. Recent form, most recent first: LLLWL. Strength 0.82. Venezia: 10 points from 14 matches. 10 goals for and 26 against. Recent form, most recent first: WDLWL. Strength 0.82. Edge after a fixed +0.25 home adjustment is 0.25. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "0",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T16:17:15.440Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 0–0, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899496",
@@ -8169,10 +8181,14 @@
       "awayPoints": 17,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls a home win for Juve Stabia. Juve Stabia: 16 points from 16 matches. 19 goals for and 23 against. Recent form, most recent first: DWLLL. Strength 0.88. Padova: 17 points from 16 matches. 16 goals for and 23 against. Recent form, most recent first: LDLLD. Strength 0.73. Edge after a fixed +0.25 home adjustment is 0.4. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T16:17:15.440Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "serieb:401899495",
@@ -8197,10 +8213,14 @@
       "awayPoints": 22,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls a home win for Mantova. Mantova: 29 points from 16 matches. 27 goals for and 18 against. Recent form, most recent first: WDWWL. Strength 1.97. Benevento: 22 points from 16 matches. 25 goals for and 20 against. Recent form, most recent first: WLLWL. Strength 1.35. Edge after a fixed +0.25 home adjustment is 0.87. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": false,
+      "settledAt": "2026-12-12T16:17:15.440Z",
+      "review": "What matched: the scoreline is 1–1, which is a draw. Where it was wrong: the pre-match call was a home win, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "serieb:401899493",
@@ -8225,10 +8245,14 @@
       "awayPoints": 26,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls a draw. Pisa: 23 points from 16 matches. 24 goals for and 21 against. Recent form, most recent first: LWLDW. Strength 1.45. Ascoli: 26 points from 16 matches. 27 goals for and 19 against. Recent form, most recent first: DDWLD. Strength 1.53. Edge after a fixed +0.25 home adjustment is 0.17. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T16:17:15.440Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 1–1, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "bundesliga:401884709",
