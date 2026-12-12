@@ -1,0 +1,69 @@
+const { chromium } = require('playwright-core');
+const BASE = process.argv[2], SHOT = process.argv[3] === 'shots';
+(async () => {
+  const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader','--ignore-gpu-blocklist'] });
+  let bad = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) bad++; };
+  for (const [vw, vh] of [[390, 844], [360, 740]]) {
+    const ctx = await b.newContext({ viewport: { width: vw, height: vh }, deviceScaleFactor: 2, hasTouch: true, isMobile: true });
+    const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+    await p.goto(BASE + '/play/pava-run/?q=0', { waitUntil: 'load' }); await p.waitForTimeout(2500);
+    await p.locator('#pr-go').click(); await p.waitForTimeout(600);
+    const hasSim = await p.evaluate(() => !!window.__pavaRun.sim);
+    console.log('== ' + vw + 'x' + vh + ' sim=' + hasSim);
+    // 1) stuck hold on the steepest downhills: jump with hold that never releases, must land within 3 s
+    const spots = await p.evaluate(() => { const r = window.__pavaRun, a = []; for (let i = 8; i < 4000; i += 6) { const d = r.seg(i + 25).y1 - r.seg(i).y1; let clean = true; for (let k = i; k < i + 30; k++) { const s = r.seg(k); if (s.gap || s.stream || s.drop) { clean = false; break; } } if (clean && d < -2500) a.push({ i, d }); } a.sort((x, y) => x.d - y.d); const out = []; for (const s of a) if (!out.some(o => Math.abs(o.i - s.i) < 80)) out.push(s); return out.slice(0, 4); });
+    ok(spots.length >= 1, 'found downhill spots ' + JSON.stringify(spots.map(s => s.i + ':' + Math.round(s.d))));
+    for (const sp of spots) {
+      const res = await p.evaluate(async (sp) => {
+        const r = window.__pavaRun, s = r.state; s.god = true; r.freeze && r.freeze(true);
+        s.pos = (sp.i - 2) * 200; s.speed = 5200; s.air = false; s.fall = false; s.py = s.ground = r.seg(sp.i - 2).y1; s.camRef = s.py; s.t = 20; s.inv = 9;
+        r.clearAhead(200); r.hold(true); r.jump();
+        let t = 0, landedAt = -1, maxAlt = 0; const step = 1 / 15;
+        if (r.sim) { for (let k = 0; k < 60; k++) { r.sim(step, 1); t += step; maxAlt = Math.max(maxAlt, s.py - s.ground); if (!s.air && landedAt < 0 && t > .1) landedAt = t; r.hold(true); } }
+        else { const t0 = performance.now(); await new Promise(res => { const iv = setInterval(() => { const dt = (performance.now() - t0) / 1000; maxAlt = Math.max(maxAlt, s.py - s.ground); if (!s.air && landedAt < 0 && dt > .1) landedAt = dt; if (dt > 4) { clearInterval(iv); res(); } }, 30); }); }
+        return { landedAt, maxAlt: Math.round(maxAlt), airAfter: s.air };
+      }, sp);
+      ok(res.landedAt > 0 && res.landedAt <= 3, 'stuck hold on downhill @' + sp.i + ' lands within 3 s: ' + JSON.stringify(res));
+    }
+    // 2) long run at 15 fps virtual: stuck holds, periodic jumps/flaps, every air episode bounded
+    if (hasSim) {
+      const L = await p.evaluate(() => {
+        const r = window.__pavaRun; r.reset(); r.start(); let s = r.state; s.god = true; r.freeze(true); r.hold(true);
+        const dt = 1 / 15; let ep = null, worstFree = 0, worstAny = 0, eps = 0, over = 0, tt = 0, lastJ = 0, biomes = {};
+        for (let k = 0; k < 15 * 150; k++) {
+          tt += dt; if (s.mode !== 'play') { r.reset(); r.start(); s = r.state; s.god = true; }
+          const pi = Math.floor((s.pos + 800) / 200);
+          if (s.prompt && (r.seg(pi + 3).gap || r.seg(pi + 3).stream)) r.jump();
+          else if (!s.air && tt - lastJ > 1.4) { r.jump(); lastJ = tt; }
+          else if (s.air && s.flaps > 0 && k % 9 === 0) r.jump();
+          if (k % 30 === 0) r.hold(true);
+          r.sim(dt, 1); biomes[s.bgB] = 1;
+          if (s.air && !s.fall) { if (!ep) { ep = { t: 0, gap: false }; eps++; } ep.t += dt; if (s.overGap) ep.gap = true; }
+          else if (ep) { if (ep.gap) { worstAny = Math.max(worstAny, ep.t); over++; } else worstFree = Math.max(worstFree, ep.t); ep = null; }
+          if (ep && ep.t > 8) break;
+        }
+        r.hold(false); for (let k = 0; k < 100 && s.air && !s.fall; k++) r.sim(dt, 1); ep = s.air && !s.fall ? ep : null;
+        return { eps, worstFree: +worstFree.toFixed(2), gapCrossings: over, worstGap: +worstAny.toFixed(2), pos: Math.round(s.pos), biomes: Object.keys(biomes), stillAir: !!ep };
+      });
+      ok(L.worstFree <= 2.5 && L.worstGap <= 4.6 && !L.stillAir, '150 s run at 15 fps, held buttons: ' + JSON.stringify(L));
+      await p.evaluate(() => window.__pavaRun.freeze(false));
+    }
+    // 3) release events clear hold
+    const rel = await p.evaluate(() => { const r = window.__pavaRun, s = r.state, o = []; for (const ev of ['blur', 'touchcancel', 'pointercancel']) { s.btnHold = s.ptrHold = s.keyHold = true; window.dispatchEvent(new Event(ev)); o.push(!s.btnHold && !s.ptrHold && !s.keyHold); } s.keyHold = true; document.dispatchEvent(new Event('visibilitychange')); o.push(!s.keyHold); return o; });
+    ok(rel.every(Boolean), 'hold cleared on blur/touchcancel/pointercancel/visibilitychange ' + rel);
+    // 4) overflow + errors
+    const ov = await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
+    ok(ov, 'no horizontal overflow'); ok(errs.length === 0, 'no console errors ' + errs.join('|'));
+    if (SHOT && vw === 390) {
+      await p.evaluate(() => { const r = window.__pavaRun, s = r.state; r.freeze(false); r.warp('garden'); r.clearAhead(150); s.god = true; r.hold(false); });
+      await p.waitForTimeout(1500);
+      await p.evaluate(() => { const r = window.__pavaRun, s = r.state; r.clearAhead(60); const l = s.lane; r.spawn(-1, 'corn', 9); r.spawn(-1, 'melon', 11); r.spawn(0, 'choc', 9); r.spawn(0, 'can', 13); r.spawn(1, 'pumpkin', 10); r.spawn(1, 'avo', 14); r.spawn(-1, 'berry', 14); });
+      await p.waitForTimeout(250); await p.screenshot({ path: '/workspace/pava-run/items-v5b-390x844.png' });
+      await p.evaluate(() => { const r = window.__pavaRun, s = r.state; r.clearAhead(200); r.freeze(true); r.jump(); });
+      let shot = false; for (let i = 0; i < 90; i++) { const st = await p.evaluate(() => { const r = window.__pavaRun, s = r.state; r.sim(1 / 30, 1); return { air: s.air, land: s.land, air0: s.airT }; }); if (!st.air && st.land > 0) { await p.waitForTimeout(250); await p.screenshot({ path: '/workspace/pava-run/jumpfix-v5b-390x844.png' }); shot = true; break; } }
+      ok(shot, 'normal jump lands (screenshot)');
+    }
+    await ctx.close();
+  }
+  await b.close(); console.log(bad ? 'FAILURES ' + bad : 'ALL PASS');
+})();

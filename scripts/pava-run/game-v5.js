@@ -121,6 +121,8 @@ function game() {
   var blobC = document.createElement("canvas"); blobC.width = blobC.height = 64; var bx = blobC.getContext("2d"), bgr = bx.createRadialGradient(32, 32, 2, 32, 32, 31); bgr.addColorStop(0, "rgba(0,0,0,.55)"); bgr.addColorStop(.6, "rgba(0,0,0,.25)"); bgr.addColorStop(1, "rgba(0,0,0,0)"); bx.fillStyle = bgr; bx.fillRect(0, 0, 64, 64);
   var blobT = new THREE.CanvasTexture(blobC);
   var blobMat = new THREE.MeshBasicMaterial({ map: blobT, side: THREE.DoubleSide, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
+  var glowC = document.createElement("canvas"); glowC.width = glowC.height = 64; var gx = glowC.getContext("2d"), ggr = gx.createRadialGradient(32, 32, 3, 32, 32, 31); ggr.addColorStop(0, "rgba(255,236,150,.85)"); ggr.addColorStop(.45, "rgba(255,214,90,.32)"); ggr.addColorStop(1, "rgba(255,200,60,0)"); gx.fillStyle = ggr; gx.fillRect(0, 0, 64, 64);
+  var glowT = new THREE.CanvasTexture(glowC), glowMat = new THREE.MeshBasicMaterial({ map: glowT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }), glowGeo = new THREE.PlaneGeometry(1, 1);
   var waterT = null;
   function waterMat(dark) {
     if (!waterT) { waterT = T("tex-water", 1); }
@@ -159,7 +161,7 @@ function game() {
   var IW = 1200, IH = 400;
   function itemGeom(k) {
     if (itemGeo[k]) return itemGeo[k];
-    var m = AT[k], h = m[3] * 0.0016, w = m[2] * 0.0016, g = new THREE.PlaneGeometry(w, h); g.translate(0, h / 2, 0);
+    var m = AT[k], h = m[3] * 0.0028, w = m[2] * 0.0028, g = new THREE.PlaneGeometry(w, h); g.translate(0, h / 2, 0);
     var uv = g.attributes.uv; var u0 = m[0] / IW, u1 = (m[0] + m[2]) / IW, v0 = 1 - (m[1] + m[3]) / IH, v1 = 1 - m[1] / IH;
     uv.setXY(0, u0, v1); uv.setXY(1, u1, v1); uv.setXY(2, u0, v0); uv.setXY(3, u1, v0); uv.needsUpdate = true;
     return (itemGeo[k] = g);
@@ -309,7 +311,8 @@ function game() {
   function placeItem(mm, s, it) { it.si = s.i;
     var off = it.lane * LX * ROADW, x = wx(s, off, 0), z = wz(s, off, 0);
     mm.position.set(x * K, (s.y1 + it.h) * K, -z * K); mm.rotation.y = -s.th; mm.renderOrder = 3;
-    if (!it.h) { var bl = new THREE.Mesh(blobGeo, blobMat); bl.scale.set(.45, 1, .25); bl.position.set(0, .02, 0); mm.add(bl); }
+    if (!it.h) { var bl = new THREE.Mesh(blobGeo, blobMat); bl.scale.set(.8, 1, .42); bl.position.set(0, .02, 0); mm.add(bl); }
+    if (KINDS[it.k] && KINDS[it.k].good) { var gl = new THREE.Mesh(glowGeo, glowMat); var gm = AT[it.k]; gl.scale.set(gm[2] * 0.0028 * 1.6, gm[3] * 0.0028 * 1.5, 1); gl.position.set(0, gm[3] * 0.0028 * .5, -.02); gl.renderOrder = 2; mm.add(gl); }
   }
   function billboardMesh(list, sh) {
     var n = list.length, pos = new Float32Array(n * 12), uv = new Float32Array(n * 8), nor = new Float32Array(n * 12), idx = [];
@@ -418,13 +421,20 @@ function game() {
     if (st.mode !== "ready") return; st.mode = "play"; $("pr-start").hidden = true; fit(); focusStage(); lazy(); music(true);
     if (!tutSeen) { st.tut = 1; st.banner = { t: "Swipe \u2190 \u2192 to switch lanes", life: 2.8, s: 34 }; }
   }
+  function gapNeed(pi, pz) {
+    var look = Math.ceil(st.speed * 0.5 / SEGL) + 1, kk = -1, q;
+    for (q = 0; q <= look; q++) if (seg(pi + q).gap) { kk = pi + q; break; }
+    if (kk < 0) return 0;
+    var e = kk; while (seg(e).gap && e < kk + 60) e++;
+    return (e * SEGL - pz) / Math.max(1500, st.speed) + .4;
+  }
   function move(d) { if (st.mode === "ready") { start(); return; } if (st.mode !== "play") return; st.lane = clamp(st.lane + d, -1, 1); }
-  function launch(v) { st.air = true; st.vy = v; st.flapT = .3; st.dip = 45; st.gft = 0; burst(st.sx, st.sy - 10, "#d9c096", 6, 1); }
+  function launch(v, cap) { st.air = true; st.airT = 0; st.airCap = cap || 1.2; st.airMax = st.airCap + .3; st.vy = v; st.flapT = .3; st.dip = 45; st.gft = 0; burst(st.sx, st.sy - 10, "#d9c096", 6, 1); }
   function jump() {
     if (st.mode === "ready") { start(); return; }
     if (st.mode !== "play" || st.fall) return;
     if (!st.air) launch(1500);
-    else if (st.flaps > 0) { st.flaps--; st.vy = Math.max(st.vy, 0) + 720; st.flapT = .35; st.gft = 0; feathers(); }
+    else if (st.flaps > 0) { st.flaps--; st.vy = Math.max(st.vy, 0) + 720; st.airCap = Math.min(st.airMax, st.airCap + .15); st.flapT = .35; st.gft = 0; feathers(); }
   }
   function music(on) { if (!MUSIC) return; if (!audio) { audio = new Audio(MUSIC.indexOf("/") < 0 ? A + MUSIC : MUSIC); audio.loop = true; audio.volume = .55; } if (on && !muted) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); } else audio.pause(); }
   function setMute(m) { muted = m; try { localStorage.setItem(MKEY, m ? "1" : "0"); } catch (e) {} var b = $("pr-mute"); b.textContent = m ? "\uD83D\uDD07" : "\uD83D\uDD0A"; b.setAttribute("aria-pressed", m ? "true" : "false"); b.setAttribute("aria-label", m ? "Unmute music" : "Mute music"); music(st && st.mode === "play"); }
@@ -519,6 +529,8 @@ function game() {
     st.x += (st.lane - st.x) * Math.min(1, dt * 11);
     st.lean += (clamp((st.lane - st.x) * .35, -.3, .3) - st.lean) * Math.min(1, dt * 14);
     st.hold = st.keyHold || st.btnHold || st.ptrHold;
+    if (st.hold) st.holdT = (st.holdT || 0) + dt; else st.holdT = 0;
+    if (st.holdT > 2.5) st.keyHold = st.btnHold = st.ptrHold = st.hold = false; // a hold can never last forever (lost pointerup)
     if (st.land > 0) st.land -= dt; if (st.flapT > 0) st.flapT -= dt; if (st.inv > 0) st.inv -= dt;
     if (st.shake > 0) st.shake = Math.max(0, st.shake - dt * 40); if (st.flash > 0) st.flash -= dt * 2.5;
     if (st.mode === "play") { st.t += dt; st.speed = Math.min(9000, 3800 + st.t * 42); }
@@ -543,14 +555,18 @@ function game() {
         }
       }
     } else if (st.air) {
-      st.vy -= GRAV * dt; st.glide = st.vy < 0;
-      if (st.glide) { st.vy = Math.max(st.vy, st.hold ? -95 : -210); st.gft += dt; if (st.gft > 1) { st.gft = 0; st.flapT = .35; } }
+      st.airT = (st.airT || 0) + dt;
+      var need = gapNeed(pi, pz), forced = (st.airT > st.airCap && need <= 0) || st.airT > 3.5;
+      st.vy -= GRAV * dt; st.glide = st.vy < 0 && !forced;
+      if (forced) st.vy = Math.min(st.vy, -1800);
+      else if (st.glide) { st.vy = Math.max(st.vy, st.hold ? -95 : -210); st.gft += dt; if (st.gft > 1) { st.gft = 0; st.flapT = .35; } }
       st.py += st.vy * dt; if (ps.gap) st.overGap = true;
+      if (need <= 0 && !ps.gap) { var lim = forced ? Math.max(0, 650 - 3500 * Math.max(0, st.airT - st.airCap)) : 650; if (st.py > g + lim) st.py = g + lim; } // stay close to the terrain (downhill never leaves her high above the road)
       if (st.py <= g) { if (ps.gap) { if (st.py < g - 40) startFall(); } else land(g); }
     } else if (st.mode === "play") {
       if (!st.tutDone && (seg(pi + 1).gap || seg(pi + 2).gap)) { st.tutDone = true; launch(1500); pop("Jump!", "#ffffff", 50); }
       else if (ps.gap) startFall();
-      else { st.py = g; if (ps.drop && !ps.used) { ps.used = 1; launch(950); pop("Glide!", "#bdf7ff", 48); } }
+      else { st.py = g; if (ps.drop && !ps.used) { ps.used = 1; launch(950, 2.0); pop("Glide!", "#bdf7ff", 48); } }
     } else st.py = g;
     var tgt = st.fall ? g : st.air ? Math.max(g, st.py - 230) : g;
     st.camRef += (tgt - st.camRef) * Math.min(1, dt * (st.air ? 5 : 12));
@@ -662,7 +678,9 @@ function game() {
     var fps = 1000 / (qT / qN); qT = 0; qN = 0;
     if (fps < 45 && Q > 0) { Q--; applyQ(); console.info("Pava Run quality ->", Q); }
   }
-  function loop(t) { if (!tPrev) tPrev = t; var raw = t - tPrev, dt = Math.min(0.05, raw / 1000); tPrev = t; ft.push(raw); if (ft.length > 240) ft.shift(); update(dt); render3d(dt); drawUI(); adapt(raw); requestAnimationFrame(loop); }
+  function tick(dt) { dt = Math.min(0.05, Math.max(0, dt)); var n = Math.max(1, Math.ceil(dt / 0.0167)); for (var i = 0; i < n; i++) update(dt / n); }
+  var frozen = false;
+  function loop(t) { if (!tPrev) tPrev = t; var raw = t - tPrev, dt = Math.min(0.05, raw / 1000); tPrev = t; ft.push(raw); if (ft.length > 240) ft.shift(); if (!frozen) tick(dt); render3d(dt); drawUI(); adapt(raw); requestAnimationFrame(loop); }
 
   // ---------- controls (same as v4)
   var sx0 = null, sy0 = 0, swiped = false;
@@ -694,7 +712,9 @@ function game() {
   var jb = $("pr-jump");
   jb.addEventListener("pointerdown", function (e) { e.preventDefault(); e.stopPropagation(); st.btnHold = true; jump(); });
   ["pointerup", "pointercancel", "pointerleave"].forEach(function (ev) { jb.addEventListener(ev, function () { st.btnHold = false; }); });
-  window.addEventListener("pointerup", function () { st.btnHold = false; });
+  function releaseHolds() { st.btnHold = false; st.ptrHold = false; st.keyHold = false; st.hold = false; sx0 = null; }
+  ["pointerup", "pointercancel", "touchend", "touchcancel", "blur"].forEach(function (ev) { window.addEventListener(ev, function () { if (ev === "pointerup" || ev === "touchend") { st.btnHold = false; st.ptrHold = false; } else releaseHolds(); }); });
+  document.addEventListener("visibilitychange", releaseHolds);
   $("pr-mute").addEventListener("click", function () { setMute(!muted); });
   $("pr-fs").addEventListener("click", toggleFull);
   document.addEventListener("fullscreenchange", function () { if (!document.fullscreenElement) pseudoFull(false); setTimeout(fit, 60); });
@@ -707,6 +727,7 @@ function game() {
       var s = seg(i), p = seg(i - 1), id = BIOMES[s.b].id;
       if (what === "chasm" && s.gap && !p.gap) { found = i; back = 26; break; }
       if ((what === "seachasm" || what === "villagechasm") && s.gap && !p.gap && what.indexOf(id) === 0) { found = i; back = 26; break; }
+      if (what === "downhill" && !s.noIt && seg(i + 60).y1 - s.y1 < -2500) { var ok2 = true; for (var j3 = i; j3 < i + 60; j3++) if (seg(j3).gap || seg(j3).stream) { ok2 = false; break; } if (ok2) { found = i; break; } }
       if (what === "drop" && s.drop) { found = i; back = 8; break; }
       if (what === "curve" && Math.abs(s.c) > 7.5 && !s.noIt) { found = i; back = 12; break; }
       if (what === "hill" && !s.noIt && seg(i + 60).y1 - s.y1 > 2000) { var ok = true; for (var j = i; j < i + 60; j++) if (seg(j).noIt) { ok = false; break; } if (ok) { found = i; break; } }
@@ -721,7 +742,8 @@ function game() {
   window.__pavaRun = {
     get state() { return st; }, move: move, jump: jump, start: start, reset: reset, warp: warp, spawnFriend: spawnFriend, setMute: setMute, renderer: "webgl",
     get quality() { return Q; }, setQuality: function (q) { Q = q; applyQ(); },
-    hold: function (v) { st.keyHold = !!v; },
+    freeze: function (b) { frozen = !!b; }, sim: function (dt, n) { for (var i = 0; i < n; i++) tick(dt); },
+    hold: function (v) { st.keyHold = !!v; st.holdT = 0; },
     spawn: function (lane, k, ahead, h) { var s = seg(Math.floor(st.pos / SEGL) + (ahead || 8)); var it = { lane: lane, k: k, h: h || 0 }; s.it.push(it); var ci = Math.floor(s.i / CH); if (chunks[ci]) { var mm = new THREE.Mesh(itemGeom(k), itemMat); placeItem(mm, s, it); it.mesh = mm; chunks[ci].g.add(mm); } return s.i; },
     clearAhead: function (n) { var pi = Math.floor(st.pos / SEGL); for (var i = pi; i < pi + (n || 80); i++) seg(i).it.forEach(function (it) { it.dead = 1; if (it.mesh) it.mesh.visible = false; }); st.fr = null; st.frT = 1e6; },
     seg: function (i) { return seg(i); }, chasms: function () { return GN.chasms.slice(); },
@@ -733,6 +755,11 @@ function game() {
   if (window.visualViewport) window.visualViewport.addEventListener("resize", fit);
   reset(); setMute(muted); requestAnimationFrame(loop);
 }
+
+
+
+
+
 
 
 
