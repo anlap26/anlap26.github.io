@@ -54,3 +54,6 @@ The scores rebuild does not need a new secret. ESPN’s scoreboard is public. In
 ## Games related pages (`/games/` only)
 
 Game date/question pages get a Related guides block from `scripts/games-render.mjs`. Refresh with `npm run build:games`. Do not run this as part of a scores change, and never edit `/scores/` for this.
+
+## Plibli on plibli.com
+`games/` is the single source for https://plibli.com/ (brand Plibli, formerly Streetdate). Edit data, run `npm run build:games`, commit and push as before. The repo anlap26/plibli (workflow "Deploy plibli.com", hourly + on demand) checks this repo out, runs `node scripts/publish-plibli.mjs` (root-based copy, canonical/sitemap/robots on plibli.com) and publishes it with GitHub Pages. To deploy at once after a push: `gh workflow run deploy.yml -R anlap26/plibli`. With `live: true` in `scripts/plibli-site.json`, every build also adds canonical + redirect to plibli.com on the old `/games/*` pages. Never move or edit `/scores/`.
