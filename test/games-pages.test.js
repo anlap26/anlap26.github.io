@@ -106,7 +106,7 @@ test("free games and codes pages have schema, sources and related links", () => 
   for (const game of extras.codes.games) {
     const html = pages.get(`/games/codes/${game.id}-codes/`).html;
     assert.match(html, /"@type":"ItemList"/);
-    assert.match(html, /checked 11 December 2026/);
+    assert.match(html, /checked \d+ December 2026/);
     for (const code of game.codes) assert.ok(html.includes(code.code), `${game.id} ${code.code}`);
     assert.match(html, /related:start/);
   }

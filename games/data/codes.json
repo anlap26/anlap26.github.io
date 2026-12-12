@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Streetdate did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
@@ -25,6 +25,11 @@
         }
       ],
       "codes": [
+        {
+          "code": "GS73XANLRT",
+          "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
+          "note": "Newest (12 December). Listed by HoyoBuild and KodeGG. Same reward group as GS73XIABBB and GS73XOQOTQ: only one of the three can be redeemed per account."
+        },
         {
           "code": "GS73XIABBB",
           "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
@@ -95,6 +100,26 @@
         }
       ],
       "codes": [
+        {
+          "code": "4A5DU8BBHXT3",
+          "reward": "100 Stellar Jade, 4 Refined Aether",
+          "note": "Version 4.8 special program code: valid for about two days only (expires 13 December 2026, 5:00 PM). Listed by Gachafeed and HoyoBuild."
+        },
+        {
+          "code": "7SLDDQTSZESF",
+          "reward": "100 Stellar Jade, 5 Traveler's Guide",
+          "note": "Version 4.8 special program code: valid for about two days only (expires 13 December 2026, 5:00 PM). Listed by Gachafeed and HoyoBuild."
+        },
+        {
+          "code": "HT4DV8SBYFTB",
+          "reward": "100 Stellar Jade, 50,000 Credits",
+          "note": "Version 4.8 special program code: valid for about two days only (expires 13 December 2026, 5:00 PM). Listed by Gachafeed and HoyoBuild."
+        },
+        {
+          "code": "7B4VU9SSYEVT",
+          "reward": "50 Stellar Jade, 10,000 Credits",
+          "note": "Added 11 December. Listed by Gachafeed and HoyoBuild."
+        },
         {
           "code": "AEONAHA",
           "reward": "Character release code; trackers list different rewards",
