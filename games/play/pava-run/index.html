@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- plibli-redirect:start -->
+<meta http-equiv="refresh" content="0;url=https://plibli.com/play/pava-run/">
+<script>location.replace("https://plibli.com/play/pava-run/"+location.search+location.hash)</script>
+<!-- plibli-redirect:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pava Run – Free Peacock Runner Game Online | Plibli</title>
+<meta name="description" content="Pava Run: a free peacock runner game online. Swipe between 3 lanes, feed Pava the peahen corn, watermelon and seeds, dodge chocolate, cats and hoses. Plays on phone and desktop, no download.">
+<meta name="keywords" content="pava run, peacock game, peacock runner game, peahen game, bird game online, free runner game online, endless runner browser game, lane runner game, swipe game online, free browser game, mobile browser game, no download game">
+<link rel="canonical" href="https://plibli.com/play/pava-run/">
+<meta name="theme-color" content="#4f9e35">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pava Run – Free Peacock Runner Game Online | Plibli">
+<meta property="og:description" content="Pava Run: a free peacock runner game online. Swipe between 3 lanes, feed Pava the peahen corn, watermelon and seeds, dodge chocolate, cats and hoses. Plays on phone and desktop, no download.">
+<meta property="og:url" content="https://plibli.com/play/pava-run/">
+<meta property="og:image" content="https://plibli.com/play/pava-run/og-pava-run.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pava the peahen running along a garden path past corn and watermelon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pava Run – Free Peacock Runner Game Online | Plibli">
+<meta name="twitter:description" content="Swipe between 3 lanes, feed Pava the peahen and dodge chocolate, cats and hoses. Free, no download.">
+<meta name="twitter:image" content="https://plibli.com/play/pava-run/og-pava-run.jpg">
+<link rel="preload" as="image" href="/games/play/pava-run/pava.webp">
+<link rel="icon" href="/games/favicon.ico" sizes="16x16 32x32">
+<link rel="icon" href="/games/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/games/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/games/apple-touch-icon.png">
+<link rel="manifest" href="/games/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@420;560;700&family=Oxanium:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","WebApplication"],"@id":"https://plibli.com/play/pava-run/#game","name":"Pava Run","url":"https://plibli.com/play/pava-run/","image":"https://plibli.com/play/pava-run/og-pava-run.jpg","description":"Free 3-lane peacock runner game: swipe to feed Pava the peahen good food and dodge bad food, cats and garden hoses.","applicationCategory":"GameApplication","genre":["Arcade","Runner","Casual"],"gamePlatform":["Web browser","Android","iOS","Desktop"],"operatingSystem":"Any (web browser)","playMode":"SinglePlayer","browserRequirements":"Requires JavaScript and HTML5 canvas","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"character":{"@type":"Person","name":"Pava"},"publisher":{"@type":"Organization","name":"Plibli","url":"https://plibli.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Plibli","item":"https://plibli.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://plibli.com/play/orbit-gap/"},{"@type":"ListItem","position":3,"name":"Pava Run","item":"https://plibli.com/play/pava-run/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you play Pava Run?","acceptedAnswer":{"@type":"Answer","text":"Pava runs along a garden path with three lanes. Swipe left or right on a phone, or use the arrow keys or A and D on a computer, to switch lanes. Run through good food to feed Pava and avoid bad food and obstacles."}},{"@type":"Question","name":"What ends the game in Pava Run?","acceptedAnswer":{"@type":"Answer","text":"Pava has three hearts. Running into chocolate, avocado, salty chips, a watering can, a garden hose or the cat costs one heart. After three hits the run is over. The path gets faster the longer you run."}},{"@type":"Question","name":"Is Pava a real peacock?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pava is a real peahen, a female peafowl, who lives in a garden in Cyprus with her friends Hen and a rooster. Peahens have short tails; only male peacocks grow the big fan."}},{"@type":"Question","name":"Does Pava Run work on a phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in any modern browser on phones, tablets and computers, with touch or keyboard, and needs no download or sign-up. Your best score is saved in your browser."}}]}]}</script>
+<link rel="stylesheet" href="/games/styles.css">
+<style>
+.pr-wrap { max-width: 520px; margin: 0 auto; }
+.pr-hud { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .6rem 0; }
+.pr-hud div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .4rem .3rem; text-align: center; }
+.pr-hud span { display: block; color: var(--muted); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; }
+.pr-hud strong { font-family: var(--display); font-size: 1.35rem; }
+.pr-stage { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #6fbf4f; box-shadow: var(--shadow); touch-action: none; -webkit-user-select: none; user-select: none; }
+#pr { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: contain; margin: 0 auto; }
+.pr-card { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .55rem; padding: 1.2rem; text-align: center; background: rgba(10,30,14,.72); color: #fff; }
+.pr-card[hidden] { display: none; }
+.pr-card h2 { margin: 0; font-family: var(--display); font-size: 2rem; color: #ffd84e; }
+.pr-card p { margin: 0; max-width: 24rem; }
+.pr-big { font-family: var(--display); font-size: 1.5rem; }
+.pr-btn { font: inherit; font-weight: 700; border: 0; border-radius: 999px; padding: .75rem 1.6rem; cursor: pointer; background: #ffd84e; color: #1d2b12; min-width: 11rem; }
+.pr-btn.alt { background: #fff; }
+.pr-fact { background: rgba(255,255,255,.12); border-radius: 14px; padding: .7rem .9rem; font-size: .95rem; }
+.pr-fact a { color: #ffe680; font-weight: 700; }
+.pr-tip { color: var(--muted); text-align: center; margin: .6rem 0 0; font-size: .92rem; }
+.pr-goal { text-align: center; margin: .2rem 0 .4rem; color: var(--muted); }
+</style>
+<script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="shell bar">
+    <a class="brand" href="/games/"><span class="logo">PLI<b>BLI</b></span></a>
+    <nav class="nav" aria-label="Games"><a href="/games/calendar/">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/free-games-this-week/">Free Games</a><a href="/games/codes/">Codes</a><a href="/games/play/orbit-gap/" aria-current="page">Play</a><a href="/games/fnati/">FNATI</a></nav>
+    <form class="find" action="/games/all/" method="get" role="search">
+      <label class="sr" for="site-q">Search games</label>
+      <input id="site-q" name="q" type="search" placeholder="Search" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</header>
+<main id="content" class="shell">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/games/">Plibli</a><span aria-hidden="true"> / </span><span>Play</span><span aria-hidden="true"> / </span><span>Pava Run</span></nav>
+<div class="pr-wrap">
+<h1>Pava Run: free peacock runner game online</h1>
+<p class="pr-goal">Swipe between 3 lanes, feed Pava the peahen and dodge the bad stuff. How many times can you feed her?</p>
+<div class="pr-hud" aria-live="polite">
+  <div><span>Fed</span><strong id="pr-fed">0</strong></div>
+  <div><span>Hearts</span><strong id="pr-hearts">❤️❤️❤️</strong></div>
+  <div><span>Best</span><strong id="pr-best">0</strong></div>
+</div>
+<div class="pr-stage">
+  <canvas id="pr" width="600" height="900" aria-label="Pava Run game area. Swipe or use the arrow keys to change lanes."></canvas>
+  <div class="pr-card" id="pr-start">
+    <h2>PAVA RUN</h2>
+    <p>Swipe left or right (or use ← → / A D) to switch lanes.</p>
+    <p>🌽 🍉 Eat corn, watermelon, seeds and berries.<br>🍫 🥑 Dodge chocolate, avocado, chips, cans, hoses and the cat.</p>
+    <button class="pr-btn" id="pr-go" type="button">Start running</button>
+  </div>
+  <div class="pr-card" id="pr-over" hidden>
+    <h2>Game over</h2>
+    <p class="pr-big">Pava ate <span id="pr-score">0</span> treats</p>
+    <p>Best: <b id="pr-best2">0</b> <span id="pr-newbest" hidden>· New best! 🎉</span></p>
+    <button class="pr-btn" id="pr-again" type="button">Play again</button>
+    <button class="pr-btn alt" id="pr-share" type="button">Share my score</button>
+    <p id="pr-copied" hidden>Copied! Paste it to challenge a friend.</p>
+    <p class="pr-fact"><b>Fun fact:</b> <span id="pr-fact"></span><br><a id="pr-factlink" href="https://lemonstudiocy.com/feeding/" target="_blank" rel="noopener">Can my bird eat this?</a></p>
+  </div>
+</div>
+<p class="pr-tip">Phone: swipe or tap the left/right side. Computer: <b>←</b> <b>→</b> or <b>A</b> <b>D</b>. Three hits and the run ends.</p>
+
+<section>
+<h2>How to play Pava Run</h2>
+<ul>
+<li>Pava runs along a garden path with three lanes. Swipe left or right, tap a side of the screen, or press the arrow keys or A and D to switch lanes.</li>
+<li>Run through good food: corn, watermelon, pumpkin seeds, sunflower seeds and blueberries. Every treat counts as one feed.</li>
+<li>Avoid chocolate, avocado and salty chips, which are bad for birds, plus the watering can, the garden hose and the cat.</li>
+<li>You have three hearts. Each hit costs one, and the path speeds up the longer Pava runs.</li>
+</ul>
+</section>
+<section>
+<h2>Who is Pava?</h2>
+<p>Pava is a real peahen, a female peafowl, who lives in a garden in Cyprus. She hatched together with her friend Hen, and she shares the garden with a rooster who walks a little differently and cheers from the fence. Peahens are silvery brown with a shiny green-blue neck and a small crest; the big fan tail belongs only to male peacocks. Read more about her and about safe bird food on <a href="https://lemonstudiocy.com/">Pava, Hen &amp; Rooster</a>.</p>
+</section>
+<section>
+<h2>Pava Run FAQ</h2>
+<h3>How do you play Pava Run?</h3>
+<p>Pava runs along a garden path with three lanes. Swipe left or right on a phone, or use the arrow keys or A and D on a computer, to switch lanes. Run through good food to feed Pava and avoid bad food and obstacles.</p>
+<h3>What ends the game in Pava Run?</h3>
+<p>Pava has three hearts. Running into chocolate, avocado, salty chips, a watering can, a garden hose or the cat costs one heart. After three hits the run is over. The path gets faster the longer you run.</p>
+<h3>Is Pava a real peacock?</h3>
+<p>Yes. Pava is a real peahen, a female peafowl, who lives in a garden in Cyprus with her friends Hen and a rooster. Peahens have short tails; only male peacocks grow the big fan.</p>
+<h3>Does Pava Run work on a phone?</h3>
+<p>Yes. It runs in any modern browser on phones, tablets and computers, with touch or keyboard, and needs no download or sign-up. Your best score is saved in your browser.</p>
+</section>
+<section class="related-pages" aria-labelledby="more-games-h"><h2 id="more-games-h">More games</h2><nav class="related"><a href="/games/play/orbit-gap/">Orbit Gap: free one-tap browser game</a><a href="/games/free-games-this-week/">Free games this week: Epic, PS Plus, Game Pass, Prime</a><a href="/games/fnaf-name-generator/">FNaF name generator</a><a href="/games/">Video game release calendar 2026 and 2027</a><a href="/games/codes/">Game codes: Genshin, Star Rail, ZZZ, Blox Fruits</a></nav></section>
+</div>
+</main>
+<footer class="foot">
+  <div class="shell foot-grid">
+    <div>
+      <p class="brand-name">PLIBLI</p>
+      <p>Notable video game release dates, checked against public announcements, plus free browser games to play.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/games/calendar/">Release calendar</a>
+      <a href="/games/this-week/">This week</a>
+      <a href="/games/most-anticipated/">Most anticipated</a>
+      <a href="/games/free-games-this-week/">Free games this week</a>
+      <a href="/games/codes/">Game codes</a>
+      <a href="/games/play/orbit-gap/">Play Orbit Gap</a>
+      <a href="/games/play/pava-run/">Play Pava Run</a>
+      <a href="/games/fnati/">FNATI release date</a>
+      <a href="/games/all/">All games</a>
+      <a href="/games/privacy/">Privacy</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("pr"), ctx = cv.getContext("2d");
+  var W = 600, H = 900, CX = 300, HOR = 250, PY = 760, LANE = 190;
+  var KEY = "plibli-pava-run-best", SHARE = "https://plibli.com/play/pava-run/";
+  var G = "https://lemonstudiocy.com/";
+  var KINDS = {
+    corn: { good: 1, name: "corn", fact: "Corn is a classic treat for peafowl and chickens: cracked or whole corn is a normal scratch grain. Just never feed mouldy corn.", url: G + "can-chickens-and-peacocks-eat-corn/", link: "Can peacocks eat corn?" },
+    melon: { good: 1, name: "watermelon", fact: "Peafowl can eat watermelon: the flesh, seeds and rind. It is a cool treat on hot Cyprus days, not a meal.", url: G + "can-chickens-and-peacocks-eat-watermelon/", link: "Can peacocks eat watermelon?" },
+    pumpkin: { good: 1, name: "pumpkin seeds", fact: "Raw pumpkin seeds are a crunchy treat for peafowl. Salted snack seeds are not.", url: G + "can-chickens-and-peacocks-eat-pumpkin-seeds/", link: "Can peacocks eat pumpkin seeds?" },
+    sunflower: { good: 1, name: "sunflower seeds", fact: "Sunflower seeds are fine raw and unsalted, in small amounts. They are high in fat, so they stay a treat.", url: G + "can-chickens-and-peacocks-eat-sunflower-seeds/", link: "Can peacocks eat sunflower seeds?" },
+    berry: { good: 1, name: "blueberries", fact: "A few fresh blueberries make a healthy snack for peafowl and chickens.", url: G + "can-chickens-and-peacocks-eat-blueberries/", link: "Can peacocks eat blueberries?" },
+    choc: { bad: 1, name: "chocolate", fact: "Never give birds chocolate: theobromine and caffeine are poisonous to them. Good dodge!", url: G + "can-chickens-and-peacocks-eat-chocolate/", link: "Can peacocks eat chocolate?" },
+    avo: { bad: 1, name: "avocado", fact: "Avocado is a no for birds: it contains persin, which can damage a bird's heart.", url: G + "can-chickens-and-peacocks-eat-avocado/", link: "Can peacocks eat avocado?" },
+    chips: { bad: 1, name: "salty chips", fact: "Salty snacks like chips are not bird food. Not sure about a food? Check it in the bird food checker.", url: G + "feeding/", link: "Can my bird eat this? Food checker" },
+    can: { obs: 1, name: "watering can" }, hose: { obs: 1, name: "garden hose" }, cat: { obs: 1, name: "cat" }
+  };
+  var GOOD = ["corn", "corn", "melon", "pumpkin", "sunflower", "berry"], BAD = ["choc", "avo", "chips", "can", "hose", "cat"];
+  var img = new Image(), imgOk = false; img.onload = function () { imgOk = true; }; img.src = "/games/play/pava-run/pava.webp";
+  var $ = function (id) { return document.getElementById(id); };
+  var best = 0; try { best = parseInt(localStorage.getItem(KEY) || "0", 10) || 0; } catch (e) {}
+  var st, objs, parts, pops, tPrev, seen;
+  function reset() {
+    st = { mode: "ready", lane: 0, x: 0, face: 1, fed: 0, hearts: 3, speed: 4, t: 0, dist: 0, spawn: 0.6, inv: 0, run: 0, cheer: 0, cheerText: "", hitFlash: 0, newBest: false };
+    objs = []; parts = []; pops = []; seen = {};
+    $("pr-over").hidden = true; hud();
+  }
+  function hud() { $("pr-fed").textContent = st.fed; $("pr-best").textContent = best; $("pr-hearts").textContent = "\u2764\uFE0F".repeat(st.hearts) + "\uD83E\uDD0D".repeat(3 - st.hearts); }
+  function hdrH() { var h = document.querySelector("header.top"); return h && /sticky|fixed/.test(getComputedStyle(h).position) ? h.offsetHeight : 0; }
+  function fit() { cv.style.maxHeight = Math.max(360, window.innerHeight - hdrH() - 12) + "px"; }
+  function focusStage() { var y = stage.getBoundingClientRect().top + window.scrollY - hdrH() - 6; if (Math.abs(window.scrollY - y) > 4) window.scrollTo({ top: y, behavior: "smooth" }); }
+  function start() { if (st.mode === "ready") { st.mode = "play"; $("pr-start").hidden = true; focusStage(); } }
+  function move(d) {
+    if (st.mode === "ready") { start(); return; }
+    if (st.mode !== "play") return;
+    var n = Math.max(-1, Math.min(1, st.lane + d));
+    if (n !== st.lane) { st.lane = n; st.face = d > 0 ? -1 : 1; }
+  }
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function spawnRow() {
+    var lanes = [-1, 0, 1].sort(function () { return Math.random() - .5; });
+    var nBad = Math.random() < Math.min(.85, .35 + st.t / 90) ? (Math.random() < Math.min(.5, st.t / 120) ? 2 : 1) : 0;
+    for (var i = 0; i < nBad; i++) objs.push({ lane: lanes[i], d: 14, k: pick(BAD) });
+    var nGood = Math.random() < .8 ? 1 : 0;
+    for (var j = nBad; j < nBad + nGood && j < 3; j++) {
+      var k = pick(GOOD); for (var q = 0; q < 3; q++) objs.push({ lane: lanes[j], d: 14 + q * 1.3, k: k });
+    }
+  }
+  function burst(x, y, c, n) { for (var i = 0; i < n; i++) { var a = Math.random() * 6.28, v = 80 + Math.random() * 220; parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 80, life: 1, c: c }); } }
+  function hit(o) {
+    var K = KINDS[o.k]; seen[o.k] = 1;
+    if (K.good) {
+      st.fed++; burst(CX + st.x * LANE, PY - 60, "#ffd84e", 10); pops.push({ t: "+1", x: CX + st.x * LANE, life: 1, c: "#ffd84e" });
+      if (st.fed % 15 === 0) { st.cheer = 2.2; st.cheerText = pick(["Go Pava!", "Yum!", "Well done!"]); }
+      if (navigator.vibrate) try { navigator.vibrate(8); } catch (e) {}
+    } else {
+      if (st.inv > 0) return;
+      st.hearts--; st.inv = 1.3; st.hitFlash = 1;
+      burst(CX + st.x * LANE, PY - 60, "#ff5a5a", 18); pops.push({ t: K.bad ? "Yuck!" : "Ouch!", x: CX + st.x * LANE, life: 1.2, c: "#ff5a5a" });
+      if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) {}
+      if (st.hearts <= 0) gameOver();
+    }
+    o.dead = 1; hud();
+  }
+  function gameOver() {
+    st.mode = "over";
+    if (st.fed > best) { best = st.fed; st.newBest = st.fed > 0; try { localStorage.setItem(KEY, String(best)); } catch (e) {} }
+    hud();
+    $("pr-score").textContent = st.fed; $("pr-best2").textContent = best;
+    $("pr-newbest").hidden = !st.newBest;
+    var keys = Object.keys(seen).filter(function (k) { return KINDS[k].fact; });
+    if (!keys.length) keys = ["corn"];
+    var K = KINDS[pick(keys)];
+    $("pr-fact").textContent = K.fact; var a = $("pr-factlink"); a.href = K.url; a.textContent = K.link + " \u2192";
+    $("pr-copied").hidden = true;
+    setTimeout(function () { $("pr-over").hidden = false; $("pr-again").focus({ preventScroll: true }); }, 450);
+  }
+  function shareText() { return "I fed Pava " + st.fed + (st.fed === 1 ? " time" : " times") + " in Pava Run! Can you beat me? " + SHARE; }
+  function share() {
+    var text = shareText();
+    if (navigator.share) { navigator.share({ title: "Pava Run", text: text }).catch(function () {}); return; }
+    var done = function () { $("pr-copied").hidden = false; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    else { fallbackCopy(text); done(); }
+  }
+  function fallbackCopy(text) { var t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(t); }
+
+  function update(dt) {
+    st.run += dt;
+    st.x += (st.lane - st.x) * Math.min(1, dt * 14);
+    if (st.mode === "play") {
+      st.t += dt; st.speed = Math.min(11, 4 + st.t * 0.07); st.dist += st.speed * dt;
+      st.spawn -= dt; if (st.spawn <= 0) { spawnRow(); st.spawn = Math.max(0.55, 1.25 - st.t * 0.008); }
+      for (var i = 0; i < objs.length; i++) {
+        var o = objs[i], prev = o.d; o.d -= st.speed * dt;
+        if (!o.dead && prev > 1.0 && o.d <= 1.0) { if (Math.abs(st.x - o.lane) < .45) hit(o); else seen[o.k] = 1; }
+      }
+      objs = objs.filter(function (o) { return o.d > 0.35 && !o.dead; });
+    } else if (st.mode === "ready") st.dist += 2 * dt;
+    if (st.inv > 0) st.inv -= dt; if (st.cheer > 0) st.cheer -= dt; if (st.hitFlash > 0) st.hitFlash -= dt * 2;
+    parts.forEach(function (p) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 500 * dt; p.life -= dt * 1.5; });
+    parts = parts.filter(function (p) { return p.life > 0; });
+    pops.forEach(function (p) { p.life -= dt; }); pops = pops.filter(function (p) { return p.life > 0; });
+  }
+  function proj(lane, d) { var s = 1 / d; return { x: CX + lane * LANE * s, y: HOR + (PY - HOR) * s, s: s }; }
+  function roadX(edge, y) { var s = (y - HOR) / (PY - HOR); return CX + edge * (LANE * 1.5 + 12) * s; }
+  function circle(x, y, r, c) { ctx.fillStyle = c; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.29); ctx.fill(); }
+  function ell(x, y, rx, ry, c, rot) { ctx.fillStyle = c; ctx.beginPath(); ctx.ellipse(x, y, rx, ry, rot || 0, 0, 6.29); ctx.fill(); }
+  function drawBg() {
+    var sky = ctx.createLinearGradient(0, 0, 0, HOR); sky.addColorStop(0, "#7cc8ff"); sky.addColorStop(1, "#d9f1ff");
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, HOR);
+    circle(500, 70, 34, "#fff3a6");
+    [[90, 70], [250, 45], [420, 110]].forEach(function (c, i) { var x = (c[0] + st.run * (6 + i * 2)) % 700 - 50; ell(x, c[1], 46, 16, "rgba(255,255,255,.9)"); ell(x + 26, c[1] - 10, 30, 16, "rgba(255,255,255,.9)"); });
+    // hills + trees on the horizon
+    ctx.fillStyle = "#8fcf6a"; ctx.beginPath(); ctx.moveTo(0, HOR); ctx.quadraticCurveTo(150, HOR - 60, 300, HOR - 10); ctx.quadraticCurveTo(450, HOR - 50, 600, HOR); ctx.fill();
+    [[40, 0], [130, 1], [480, 0], [565, 1]].forEach(function (t) { ctx.fillStyle = "#7a5230"; ctx.fillRect(t[0] - 4, HOR - 40, 8, 40); circle(t[0], HOR - 52, 30, "#3f9b3f"); circle(t[0] - 12, HOR - 58, 5, "#ffe14d"); circle(t[0] + 10, HOR - 44, 5, "#ffe14d"); circle(t[0] + 4, HOR - 66, 5, "#ffe14d"); });
+    var gr = ctx.createLinearGradient(0, HOR, 0, H); gr.addColorStop(0, "#6fbf4f"); gr.addColorStop(1, "#4f9e35"); ctx.fillStyle = gr; ctx.fillRect(0, HOR, W, H - HOR);
+    // fence + friends (left) near horizon
+    var fy = HOR + 14; ctx.fillStyle = "#b07a45"; ctx.fillRect(0, fy - 22, 200, 5); ctx.fillRect(0, fy - 10, 200, 5);
+    for (var x = 8; x < 200; x += 22) ctx.fillRect(x, fy - 30, 6, 32);
+    drawHen(70, fy - 30); drawRooster(140, fy + 4);
+    if (st.cheer > 0) { ctx.globalAlpha = Math.min(1, st.cheer); ctx.fillStyle = "#fff"; ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(40, fy - 110, 150, 40, 14); else ctx.rect(40, fy - 110, 150, 40); ctx.fill(); txt(st.cheerText, 115, fy - 89, 22, "#2b6b2b"); ctx.globalAlpha = 1; }
+    // road
+    var y1 = H + 60; ctx.fillStyle = "#e6c98f"; ctx.beginPath(); ctx.moveTo(roadX(-1, HOR), HOR); ctx.lineTo(roadX(1, HOR), HOR); ctx.lineTo(roadX(1, y1), y1); ctx.lineTo(roadX(-1, y1), y1); ctx.fill();
+    ctx.strokeStyle = "#c9a565"; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(roadX(-1, HOR), HOR); ctx.lineTo(roadX(-1, y1), y1); ctx.moveTo(roadX(1, HOR), HOR); ctx.lineTo(roadX(1, y1), y1); ctx.stroke();
+    // lane dashes
+    ctx.fillStyle = "rgba(255,255,255,.75)";
+    for (var k = 0; k < 16; k++) { var d = 14 - ((st.dist * 1 + k) % 16) + 0.4; if (d < .5) continue; [-.5, .5].forEach(function (l) { var a = proj(l, d), b = proj(l, d + 0.45); ctx.beginPath(); ctx.moveTo(a.x - 4 * a.s, a.y); ctx.lineTo(a.x + 4 * a.s, a.y); ctx.lineTo(b.x + 4 * b.s, b.y); ctx.lineTo(b.x - 4 * b.s, b.y); ctx.fill(); }); }
+    // flowers on the grass
+    for (var f = 0; f < 10; f++) { var dd = 14 - ((st.dist + f * 1.6) % 16) + .4; if (dd < .45) continue; var p = proj(f % 2 ? 2.1 : -2.1, dd); circle(p.x, p.y, 7 * p.s + 1, f % 3 ? "#ff8fb1" : "#fff"); circle(p.x, p.y, 3 * p.s + .5, "#ffd84e"); }
+  }
+  function drawHen(x, y) { var b = Math.sin(st.run * 6) * 2; ell(x, y - 18 + b, 20, 16, "#fffaf0"); circle(x + 14, y - 34 + b, 10, "#fffaf0"); ctx.fillStyle = "#e33"; ctx.beginPath(); ctx.arc(x + 14, y - 46 + b, 5, 0, 6.29); ctx.fill(); ctx.fillStyle = "#f5a623"; ctx.beginPath(); ctx.moveTo(x + 23, y - 36 + b); ctx.lineTo(x + 31, y - 33 + b); ctx.lineTo(x + 23, y - 30 + b); ctx.fill(); circle(x + 17, y - 36 + b, 2, "#222"); ell(x - 14, y - 26 + b, 9, 5, "#f2e8d5", -0.6); }
+  function drawRooster(x, y) { // sits comfortably by the fence and cheers with a wing
+    var w = Math.sin(st.run * 5) * .5; ell(x, y - 14, 18, 13, "#c0602a"); ell(x - 16, y - 22, 9, 14, "#1f5f4a", -0.5); circle(x + 12, y - 30, 9, "#d9772f");
+    ctx.fillStyle = "#e22"; ctx.beginPath(); ctx.arc(x + 9, y - 41, 4, 0, 6.29); ctx.arc(x + 15, y - 42, 4, 0, 6.29); ctx.fill(); ell(x + 18, y - 22, 3, 5, "#e22");
+    ctx.fillStyle = "#f5a623"; ctx.beginPath(); ctx.moveTo(x + 20, y - 32); ctx.lineTo(x + 28, y - 29); ctx.lineTo(x + 20, y - 26); ctx.fill(); circle(x + 15, y - 32, 2, "#222");
+    ctx.save(); ctx.translate(x + 2, y - 18); ctx.rotate(-0.9 - w); ell(10, 0, 12, 5, "#a14d20"); ctx.restore(); ell(x, y - 2, 16, 3, "rgba(0,0,0,.15)"); }
+  function heart(x, y, on) { ctx.fillStyle = on ? "#ff4d6d" : "rgba(255,255,255,.35)"; ctx.beginPath(); ctx.moveTo(x, y + 12); ctx.bezierCurveTo(x - 20, y - 2, x - 10, y - 18, x, y - 7); ctx.bezierCurveTo(x + 10, y - 18, x + 20, y - 2, x, y + 12); ctx.fill(); }
+  function txt(t, x, y, size, color, weight) { ctx.fillStyle = color; ctx.font = (weight || "800") + " " + size + "px Oxanium, Outfit, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(t, x, y); }
+  function drawObj(o) {
+    var p = proj(o.lane, o.d), s = p.s * 1.45, x = p.x, y = p.y;
+    ell(x, y + 4 * s, 34 * s, 9 * s, "rgba(0,0,0,.14)");
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    switch (o.k) {
+      case "corn": ctx.rotate(-.35); ell(0, -34, 16, 34, "#ffd23f"); ctx.fillStyle = "#e9a91b"; for (var i = -2; i <= 2; i++) for (var j = 0; j < 6; j++) circle(i * 6, -60 + j * 10, 2.2, "#e8b024"); ell(-14, -18, 9, 26, "#5cb85c", .4); ell(14, -18, 9, 26, "#4cae4c", -.4); break;
+      case "melon": ctx.fillStyle = "#2e8b3a"; ctx.beginPath(); ctx.arc(0, -16, 38, Math.PI, 0); ctx.fill(); ctx.fillStyle = "#ff5a6e"; ctx.beginPath(); ctx.arc(0, -16, 31, Math.PI, 0); ctx.fill(); for (var m = -2; m <= 2; m++) ell(m * 10, -30 + Math.abs(m) * 3, 2, 4, "#222"); break;
+      case "pumpkin": for (var a = 0; a < 5; a++) ell(-20 + a * 10, -14 - (a % 2) * 12, 7, 12, "#e8e0b0", (a - 2) * .4); for (var b = 0; b < 5; b++) ell(-20 + b * 10, -14 - (b % 2) * 12, 4, 8, "#a5c25a", (b - 2) * .4); break;
+      case "sunflower": for (var c = 0; c < 5; c++) { ell(-22 + c * 11, -12 - (c % 2) * 12, 6, 12, "#333", (c - 2) * .3); ell(-22 + c * 11, -12 - (c % 2) * 12, 2, 9, "#eee", (c - 2) * .3); } break;
+      case "berry": [[-12, -14], [12, -14], [0, -32]].forEach(function (q) { circle(q[0], q[1], 13, "#3a4fb5"); circle(q[0] - 4, q[1] - 4, 4, "#8fa0ff"); }); break;
+      case "choc": ctx.fillStyle = "#5a3317"; ctx.fillRect(-26, -54, 52, 52); ctx.fillStyle = "#7a4a26"; for (var u = 0; u < 3; u++) for (var v = 0; v < 3; v++) ctx.fillRect(-23 + u * 17, -51 + v * 17, 14, 14); ctx.fillStyle = "#d33"; ctx.fillRect(-26, -20, 52, 18); break;
+      case "avo": ell(0, -32, 24, 32, "#3d6b2a"); ell(0, -30, 19, 27, "#c8e07a"); circle(0, -24, 11, "#8a5a2b"); break;
+      case "chips": ctx.fillStyle = "#e53935"; ctx.beginPath(); ctx.moveTo(-26, -2); ctx.lineTo(-30, -60); ctx.lineTo(30, -60); ctx.lineTo(26, -2); ctx.fill(); ell(0, -62, 22, 8, "#f6c343"); ell(-10, -66, 10, 6, "#f9d66b"); txt("SALT", 0, -30, 13, "#fff"); break;
+      case "can": ctx.fillStyle = "#2a8fd6"; ctx.fillRect(-22, -50, 44, 48); ctx.strokeStyle = "#2a8fd6"; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(20, -40); ctx.lineTo(46, -64); ctx.stroke(); ell(48, -66, 9, 5, "#1d6fa8", -.7); ctx.beginPath(); ctx.arc(-24, -30, 14, Math.PI * .5, Math.PI * 1.5); ctx.stroke(); break;
+      case "hose": ctx.strokeStyle = "#2fbf4a"; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-60, -8); ctx.bezierCurveTo(-30, -30, -10, 10, 10, -10); ctx.bezierCurveTo(30, -30, 40, 0, 60, -12); ctx.stroke(); ctx.fillStyle = "#f4b400"; ctx.fillRect(56, -18, 12, 12); break;
+      case "cat": ell(0, -26, 26, 22, "#f08a24"); circle(0, -56, 18, "#f08a24"); ctx.fillStyle = "#f08a24"; ctx.beginPath(); ctx.moveTo(-16, -66); ctx.lineTo(-12, -84); ctx.lineTo(-3, -70); ctx.moveTo(16, -66); ctx.lineTo(12, -84); ctx.lineTo(3, -70); ctx.fill(); circle(-7, -58, 3, "#222"); circle(7, -58, 3, "#222"); ell(0, -50, 3, 2, "#e0607e"); ctx.strokeStyle = "#f08a24"; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(22, -14); ctx.quadraticCurveTo(44, -20, 40, -46); ctx.stroke(); break;
+    }
+    ctx.restore();
+  }
+  function drawPava() {
+    var x = CX + st.x * LANE, bob = st.mode === "over" ? 0 : Math.abs(Math.sin(st.run * 12)) * 8, h = 170, w = imgOk ? h * img.width / img.height : 130;
+    ell(x, PY + 6, 62, 14, "rgba(0,0,0,.18)");
+    if (st.inv > 0 && Math.floor(st.inv * 12) % 2) return;
+    ctx.save(); ctx.translate(x, PY - bob); ctx.scale(st.face, 1); ctx.rotate(st.mode === "play" ? Math.sin(st.run * 12) * .04 : 0);
+    if (imgOk) ctx.drawImage(img, -w / 2, -h, w, h); else { ell(0, -60, 50, 40, "#8a8172"); circle(-34, -110, 20, "#1f8a8a"); }
+    ctx.restore();
+  }
+  function draw() {
+    drawBg();
+    objs.slice().sort(function (a, b) { return b.d - a.d; }).forEach(function (o) { if (o.d > 1.0) drawObj(o); });
+    drawPava();
+    objs.forEach(function (o) { if (o.d <= 1.0) drawObj(o); });
+    parts.forEach(function (p) { ctx.globalAlpha = Math.max(0, p.life); circle(p.x, p.y, 5, p.c); }); ctx.globalAlpha = 1;
+    pops.forEach(function (p) { ctx.globalAlpha = Math.max(0, Math.min(1, p.life)); txt(p.t, p.x, PY - 200 - (1 - p.life) * 60, 40, p.c); }); ctx.globalAlpha = 1;
+    if (st.mode !== "ready") { ctx.fillStyle = "rgba(0,0,0,.28)"; ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(12, 12, 200, 48, 24); else ctx.rect(12, 12, 200, 48); ctx.fill(); for (var hh = 0; hh < 3; hh++) heart(40 + hh * 34, 36, hh < st.hearts); txt("\uD83C\uDF3D " + st.fed, 520, 36, 30, "#fff"); }
+    if (st.hitFlash > 0) { ctx.fillStyle = "rgba(255,60,60," + st.hitFlash * .3 + ")"; ctx.fillRect(0, 0, W, H); }
+  }
+  function loop(t) { if (!tPrev) tPrev = t; var dt = Math.min(0.05, (t - tPrev) / 1000); tPrev = t; update(dt); draw(); requestAnimationFrame(loop); }
+
+  // controls: swipe / tap side on touch, arrows or A/D on keyboard
+  var stage = cv.parentNode, sx = null, sy = 0, swiped = false;
+  stage.addEventListener("pointerdown", function (e) { if (e.target.closest("button,a")) return; sx = e.clientX; sy = e.clientY; swiped = false; });
+  stage.addEventListener("pointermove", function (e) { if (sx === null || swiped) return; var dx = e.clientX - sx; if (Math.abs(dx) > 28 && Math.abs(dx) > Math.abs(e.clientY - sy)) { move(dx > 0 ? 1 : -1); swiped = true; } });
+  stage.addEventListener("pointerup", function (e) {
+    if (sx === null) return; if (!swiped) { if (st.mode === "ready") start(); else { var r = cv.getBoundingClientRect(); move(e.clientX - r.left < r.width / 2 ? -1 : 1); } } sx = null; });
+  window.addEventListener("keydown", function (e) {
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    var c = e.code;
+    if (c === "ArrowLeft" || c === "KeyA") { e.preventDefault(); move(-1); }
+    else if (c === "ArrowRight" || c === "KeyD") { e.preventDefault(); move(1); }
+    else if ((c === "Space" || c === "Enter") && st.mode === "ready") { e.preventDefault(); start(); }
+  });
+  $("pr-go").addEventListener("click", start);
+  $("pr-again").addEventListener("click", function () { reset(); start(); });
+  $("pr-share").addEventListener("click", share);
+  // read-only hook for automated checks
+  window.__pavaRun = { get state() { return st; }, get objs() { return objs; }, move: move, start: start, reset: reset, spawn: function (lane, k, d) { objs.push({ lane: lane, d: d || 3, k: k }); } };
+  fit(); window.addEventListener("resize", fit);
+  reset(); requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

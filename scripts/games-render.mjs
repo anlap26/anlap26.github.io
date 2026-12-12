@@ -46,7 +46,8 @@ const KIND = new Set(["release", "port", "early-access", "expansion", "full-rele
 export const MANUAL_PAGES = [
   { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
   { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
-  { path: "/games/play/orbit-gap/", lastmod: "2026-12-11" },
+  { path: "/games/play/orbit-gap/", lastmod: "2026-12-12" },
+  { path: "/games/play/pava-run/", lastmod: "2026-12-12" },
 ];
 
 export const FNATI_GUIDES = [
@@ -605,11 +606,21 @@ const ORBIT_GAP_CARD = `<li class="cover orbit-card">
     <div class="cover-meta"><span class="pill">Browser</span><span class="pill">One-tap</span><a class="cta slim" href="/games/play/orbit-gap/">Play free</a></div>
   </li>`;
 
+// Homepage promo card for our second free browser game Pava Run (shown right after Orbit Gap).
+const PAVA_RUN_CARD = `<li class="cover orbit-card">
+    <a class="cover-link" href="/games/play/pava-run/" aria-label="Pava Run: play free">
+      <span class="chip orbit-free">Free</span>
+      <img class="art" src="/games/art/pava-run.webp" alt="Pava Run key art: Pava the peahen running along a garden path past corn and watermelon" width="1232" height="706" loading="lazy">
+      <span class="cover-name">Pava Run</span>
+    </a>
+    <div class="cover-meta"><span class="pill">Browser</span><span class="pill">Runner</span><a class="cta slim" href="/games/play/pava-run/">Play free</a></div>
+  </li>`;
+
 function weekCoversWithOrbit(games, asOf) {
   const cards = games.map((game) => coverCard(game, asOf));
   const poe = games.findIndex((game) => game.id === "path-of-exile-2");
-  if (poe >= 0) cards.splice(poe + 1, 0, ORBIT_GAP_CARD);
-  else cards.unshift(ORBIT_GAP_CARD);
+  if (poe >= 0) cards.splice(poe + 1, 0, ORBIT_GAP_CARD, PAVA_RUN_CARD);
+  else cards.unshift(ORBIT_GAP_CARD, PAVA_RUN_CARD);
   return cards.join("");
 }
 
