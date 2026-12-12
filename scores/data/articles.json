@@ -193,19 +193,19 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "348"
+          "value": "350"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "118.0"
+          "value": "119.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.95"
+          "value": "2.94"
         },
         {
           "label": "Most goals for",
-          "value": "Paris Saint-Germain 29"
+          "value": "Paris Saint-Germain 31"
         },
         {
           "label": "Fewest goals against",
@@ -214,8 +214,8 @@
       ],
       "paragraphs": [
         "This piece uses the Ligue 1 table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 348 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 118.0 matches and 2.95 goals per match.",
-        "Paris Saint-Germain have the most goals for on that table, 29. Lille have the fewest goals against, 11.",
+        "Added together, those clubs have 350 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 119.0 matches and 2.94 goals per match.",
+        "Paris Saint-Germain have the most goals for on that table, 31. Lille have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -305,11 +305,11 @@
         },
         {
           "label": "Ligue 1 goals per match",
-          "value": "2.95"
+          "value": "2.94"
         },
         {
           "label": "Ligue 1 goals",
-          "value": "348"
+          "value": "350"
         },
         {
           "label": "Premier League goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 393 goals. Serie A 3.08 goals per match from 438 goals. La Liga 3.05 goals per match from 472 goals. Ligue 1 2.95 goals per match from 348 goals. Premier League 2.73 goals per match from 390 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 393 goals. Serie A 3.08 goals per match from 438 goals. La Liga 3.05 goals per match from 472 goals. Ligue 1 2.94 goals per match from 350 goals. Premier League 2.73 goals per match from 390 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -384,18 +384,6 @@
           "value": "1"
         },
         {
-          "label": "Super Lig first",
-          "value": "Galatasaray 35"
-        },
-        {
-          "label": "Super Lig second",
-          "value": "Trabzonspor 34"
-        },
-        {
-          "label": "Super Lig gap",
-          "value": "1"
-        },
-        {
           "label": "UEFA Europa League first",
           "value": "Juventus 16"
         },
@@ -420,22 +408,34 @@
           "value": "2"
         },
         {
-          "label": "Serie B first",
-          "value": "Palermo 35"
+          "label": "Eredivisie first",
+          "value": "PSV Eindhoven 35"
         },
         {
-          "label": "Serie B second",
-          "value": "Modena 33"
+          "label": "Eredivisie second",
+          "value": "Ajax Amsterdam 32"
         },
         {
-          "label": "Serie B gap",
-          "value": "2"
+          "label": "Eredivisie gap",
+          "value": "3"
+        },
+        {
+          "label": "Primeira Liga first",
+          "value": "FC Porto 37"
+        },
+        {
+          "label": "Primeira Liga second",
+          "value": "Benfica 34"
+        },
+        {
+          "label": "Primeira Liga gap",
+          "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the Championship: Middlesbrough on 42, Wolverhampton Wanderers on 42.",
-        "Championship: Middlesbrough 42, Wolverhampton Wanderers 42, gap 0. UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 35, Modena 33, gap 2.",
+        "Championship: Middlesbrough 42, Wolverhampton Wanderers 42, gap 0. UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Premiership: Rangers 42, Celtic 40, gap 2. Eredivisie: PSV Eindhoven 35, Ajax Amsterdam 32, gap 3. Primeira Liga: FC Porto 37, Benfica 34, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -449,7 +449,7 @@
       "facts": [
         {
           "label": "Paris Saint-Germain",
-          "value": "10 wins"
+          "value": "11 wins"
         },
         {
           "label": "Barcelona",
@@ -518,8 +518,8 @@
       ],
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
-        "The longest current run in this set is Paris Saint-Germain, 10 wins.",
-        "Paris Saint-Germain: 10 wins. Barcelona: 6 wins. AC Milan: 5 wins. Apoel Nicosia: 4 defeats. Arsenal: 4 draws. Atlético Madrid: 2 defeats. Borussia Dortmund: 2 wins. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. Bayern Munich: 1 wins. Internazionale: 1 draws. Juventus: 1 wins. Liverpool: 1 draws. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws.",
+        "The longest current run in this set is Paris Saint-Germain, 11 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 6 wins. AC Milan: 5 wins. Apoel Nicosia: 4 defeats. Arsenal: 4 draws. Atlético Madrid: 2 defeats. Borussia Dortmund: 2 wins. Chelsea: 2 wins. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. Bayern Munich: 1 wins. Internazionale: 1 draws. Juventus: 1 wins. Liverpool: 1 draws. Manchester City: 1 draws. Manchester United: 1 wins. Real Madrid: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
