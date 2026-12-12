@@ -1,4 +1,4 @@
-import { buildExtraPages, EXTRA_NAV } from "./games-extras.mjs";
+import { buildExtraPages, EXTRA_NAV, codesAnnounceHtml } from "./games-extras.mjs";
 
 const HOST = "https://anlap26.github.io";
 let UPDATED = "25 November 2026";
@@ -709,7 +709,8 @@ function page(spec) {
       jsonld: { "@context": "https://schema.org", "@graph": graph },
       body: `${crumbsHtml(spec.crumbs)}
 <h1 class="${esc(spec.h1Class || "")}">${esc(spec.h1)}</h1>
-${spec.deferIntro ? "" : spec.intro.map((paragraph) => `<p class="lede">${esc(paragraph)}</p>`).join("")}
+${spec.lead ? `${spec.lead}
+` : ""}${spec.deferIntro ? "" : spec.intro.map((paragraph) => `<p class="lede">${esc(paragraph)}</p>`).join("")}
 ${spec.main}
 ${spec.deferIntro ? `<section class="about">${spec.intro.map((paragraph) => `<p class="lede">${esc(paragraph)}</p>`).join("")}</section>` : ""}`,
     }),
@@ -976,7 +977,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
         .sort((a, b) => (b.anticipation || 0) - (a.anticipation || 0) || compareRelease(a.lead, b.lead))[0] || anticipated[0];
       const genre = GENRES[featured.genres[0]].name.toUpperCase();
       const line = featured.blurb.split(/(?<=\.)\s/)[0];
-      return `<div class="stage">
+      return `${codesAnnounceHtml(extras?.codes, esc)}<div class="stage">
       <section class="hero">
         <div class="hero-art">${artMarkup(featured, "hero")}</div>
         <div class="hero-copy">

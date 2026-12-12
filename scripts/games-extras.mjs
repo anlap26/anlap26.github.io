@@ -60,6 +60,29 @@ function faqHtml(faqs, esc) {
   return `<section class="faq"><h2>Questions</h2>${faqs.map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}</section>`;
 }
 
+// "New codes" announcement. Driven by codes.json "announce": { date, games: [{ id, codes: [...], note }] }.
+// Wrapped in codes-announce markers so it can be replaced on later days; omitted when there is nothing new.
+export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
+  const a = codes?.announce;
+  if (!a || !a.games?.length) return "";
+  const byId = new Map(codes.games.map((g) => [g.id, g]));
+  const d = Number(a.date.slice(8, 10));
+  const mon = MONTHS[Number(a.date.slice(5, 7)) - 1].slice(0, 3);
+  const items = a.games.filter((x) => byId.has(x.id) && x.codes?.length);
+  if (!items.length) return "";
+  const summary = items.map((x) => `<a href="${esc(codesPath(byId.get(x.id)))}">${esc(byId.get(x.id).name)} +${x.codes.length}</a>${x.note ? ` <span class="codes-announce-note">(${esc(x.note)})</span>` : ""}`).join(", ");
+  const rows = items.map((x) => {
+    const g = byId.get(x.id);
+    const list = x.codes.map((c) => {
+      const code = typeof c === "string" ? c : c.code;
+      const exp = typeof c === "string" ? "" : c.expires;
+      return `<code>${esc(code)}</code>${exp ? `<small>expires ${esc(exp)}</small>` : ""}`;
+    }).join(" ");
+    return `<li><a class="codes-announce-game" href="${esc(codesPath(g))}">${esc(g.name)}</a> <span class="codes-announce-codes">${list}</span></li>`;
+  }).join("");
+  return `<!-- codes-announce:start -->\n<aside class="codes-announce" aria-label="New game codes"><p class="codes-announce-head"><span class="codes-announce-tag">New</span> <strong>${hub ? "New today" : "New codes"} · ${d} ${mon}:</strong> ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n<!-- codes-announce:end -->\n`;
+}
+
 export function codesPath(game) {
   return `/games/codes/${game.id}-codes/`;
 }
@@ -148,6 +171,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       description: hubDescription,
       keywords: `game codes ${label.toLowerCase()}, redeem codes, ${codes.games.map((g) => `${g.name.toLowerCase()} codes`).join(", ")}, active codes, Streetdate`,
       h1: `Game codes (${label})`,
+      lead: codesAnnounceHtml(codes, esc, { hub: true }),
       crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }],
       intro: [`Active redeem codes for popular games, checked on ${dayLabel(checked)}. ${codes.rule}`],
       extraLd: [
@@ -170,6 +194,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         { q: `How do I redeem ${game.name} codes?`, a: game.redeemHow },
         { q: `Which ${game.name} codes have expired?`, a: game.expired?.length ? `Recently expired: ${game.expired.join(", ")}. Expired codes are not listed above.` : "Expired codes are removed from the list above." },
       ];
+      const ann = codes.announce && codes.announce.date === checked ? codes.announce.games.find((x) => x.id === game.id) : null;
+      const newCodes = new Set((ann?.codes || []).map((c) => (typeof c === "string" ? c : c.code)));
       const others = codes.games.filter((g) => g.id !== game.id).map((g) => [codesPath(g), `${g.name} codes`]);
       pages.push(page({
         path,
@@ -188,7 +214,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
           faqLd(faqs),
         ],
         main: `<section><div class="section-head"><h2>Active codes</h2><span>checked ${esc(dayLabel(checked))}</span></div>
-        <ul class="codes">${game.codes.map((c) => `<li><code>${esc(c.code)}</code><span>${esc(c.reward)}${c.note ? ` <em>${esc(c.note)}</em>` : ""}</span></li>`).join("")}</ul>
+        <ul class="codes">${game.codes.map((c) => `<li${newCodes.has(c.code) ? ' class="is-new"' : ""}><code>${esc(c.code)}</code>${newCodes.has(c.code) ? ' <span class="codes-new-badge">NEW</span>' : ""}<span>${esc(c.reward)}${c.note ? ` <em>${esc(c.note)}</em>` : ""}</span></li>`).join("")}</ul>
         <p class="offer-src">Sources: ${sourceLinks(game.sources, esc)}. ${game.extraNote ? esc(game.extraNote) : ""}</p>
         </section>
         <section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>

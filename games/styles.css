@@ -414,3 +414,43 @@ th { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.06em; text-trans
 @media (max-width: 600px) {
   .covers[data-week-list] .orbit-card { order: -1; }
 }
+
+/* New codes announcement (homepage + codes hub) and NEW badges on code lists. */
+.codes-announce {
+  margin: 0.6rem 0 1rem;
+  padding: 0.8rem 1rem;
+  background: linear-gradient(135deg, rgba(60, 231, 255, 0.10), rgba(193, 91, 255, 0.10)), var(--panel);
+  border: 1px solid rgba(60, 231, 255, 0.45);
+  border-radius: 0.9rem;
+}
+.codes-announce-head { margin: 0 0 0.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem; }
+.codes-announce-head strong { font-family: var(--display); font-size: 1.05rem; }
+.codes-announce-tag, .codes-new-badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #06121a;
+  background: linear-gradient(90deg, var(--cyan), #8af3ff);
+}
+.codes-announce-note, .codes-announce small { color: var(--muted); font-size: 0.85rem; }
+.codes-announce-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.codes-announce-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.6rem; }
+.codes-announce-game { font-weight: 700; min-width: 9.5rem; }
+.codes-announce-codes { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.4rem; }
+.codes-announce code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 700;
+  user-select: all;
+  letter-spacing: 0.02em;
+  padding: 0.05rem 0.45rem;
+  border-radius: 0.4rem;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+}
+.codes-announce-all { display: inline-block; margin-top: 0.5rem; font-size: 0.9rem; }
+.codes li.is-new code { color: #bff6ff; }
+.codes-new-badge { align-self: center; }

@@ -1,5 +1,35 @@
 {
   "checked": "2026-12-12",
+  "announce": {
+    "date": "2026-12-12",
+    "games": [
+      {
+        "id": "genshin-impact",
+        "codes": [
+          "GS73XANLRT"
+        ]
+      },
+      {
+        "id": "honkai-star-rail",
+        "codes": [
+          {
+            "code": "4A5DU8BBHXT3",
+            "expires": "13 Dec"
+          },
+          {
+            "code": "7SLDDQTSZESF",
+            "expires": "13 Dec"
+          },
+          {
+            "code": "HT4DV8SBYFTB",
+            "expires": "13 Dec"
+          },
+          "7B4VU9SSYEVT"
+        ],
+        "note": "3 expire 13 Dec"
+      }
+    ]
+  },
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Streetdate did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
