@@ -9365,10 +9365,14 @@
       "awayPoints": 12,
       "awayPlayed": 16,
       "explanation": "Model form-table-v1 calls a home win for Sampdoria. Sampdoria: 20 points from 16 matches. 18 goals for and 24 against. Recent form, most recent first: WLLWW. Strength 1.41. Vicenza: 12 points from 16 matches. 19 goals for and 33 against. Recent form, most recent first: LDDLD. Strength 0.56. Edge after a fixed +0.25 home adjustment is 1.11. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T21:14:23.980Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "seriea:401874821",
