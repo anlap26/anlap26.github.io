@@ -1042,7 +1042,7 @@ function buildLevelGrid() {
   $("dm-totstars").textContent = save.s.reduce((a, b) => a + (b || 0), 0) + "/" + LEVELS.length * 3;
 }
 function refreshMenu() { $("dm-play").textContent = save.u > 1 || save.s[0] ? "Continue: level " + Math.min(save.u, LEVELS.length) : "Play"; }
-$("dm-play").addEventListener("click", () => { Snd.init(); if (!save.intro) playIntro(() => startLevel(0)); else startLevel(Math.min(save.u, LEVELS.length) - 1); });
+$("dm-play").addEventListener("click", () => { Snd.init(); startLevel(save.intro ? Math.min(save.u, LEVELS.length) - 1 : 0); });
 $("dm-lvbtn").addEventListener("click", () => { buildLevelGrid(); setMode("levels"); });
 $("dm-lvback").addEventListener("click", () => { refreshMenu(); setMode("menu"); });
 $("dm-introbtn").addEventListener("click", () => { Snd.init(); playIntro(() => { refreshMenu(); setMode("menu"); }); });
@@ -1071,11 +1071,23 @@ addEventListener("resize", () => setTimeout(resize, 60));
 document.addEventListener("fullscreenchange", () => setTimeout(resize, 80));
 
 // ---------- intro film ----------
+let introPrev = "menu", introBooted = false;
+// returning to the page (bfcache restore, or back from another app/tab) shows the horse intro again
+function replayIntro() {
+  if (!introBooted || S.mode === "intro") return;
+  if (S.mode === "play") pause();
+  const back = S.mode;
+  playIntro(() => { if (S.mode !== "intro") return; if (back === "play" || back === "pause") setMode("pause"); else { refreshMenu(); setMode("menu"); } });
+}
+window.addEventListener("pageshow", (e) => { if (e.persisted) replayIntro(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) { introWasHidden = true; } else if (introWasHidden) { introWasHidden = false; replayIntro(); } });
+let introWasHidden = false;
+
 function playIntro(done) {
   const box = $("dm-intro"), v = $("dm-video"), cap = $("dm-cap");
   let finished = false;
   const end = () => { if (finished) return; finished = true; v.pause(); box.hidden = true; save.intro = 1; persist(); clearInterval(timer); done(); };
-  box.hidden = false; setMode("intro"); v.muted = !!save.mute; v.currentTime = 0;
+  box.hidden = false; introPrev = S.mode === "intro" ? introPrev : S.mode; setMode("intro"); v.muted = true; v.currentTime = 0; // muted so it can autoplay on every visit
   if (!v.src) v.src = BASE + "intro.mp4";
   const lines = [[0, "The last dragon of the north is lost…"], [4.4, "Anna follows its trail to the Ruins of Faces."], [7.2, "Find the dragon eggs. Wake the dragon."]];
   const timer = setInterval(() => { let s = ""; for (const [t, l] of lines) if (v.currentTime >= t) s = l; cap.textContent = s; if (v.ended) end(); }, 150);
@@ -1129,6 +1141,7 @@ async function boot() {
   // menu backdrop: a slow orbit over the first level
   if (renderer) { L = S.L = buildLevel(0); buildColliders(); prepLevel(); buildWorld3D(); const [sx, sz] = ctr(L.start); Object.assign(S, { x: sx + 4, z: sz + 6, y: 0 }); S.seen = new Uint8Array(L.N); S.dragon = false; heroMesh.visible = false; }
   $("dm-loading").hidden = true; setMode("menu");
+  introBooted = true; playIntro(() => { if (S.mode === "intro") { refreshMenu(); setMode("menu"); } }); // the horse intro plays on every page load
   requestAnimationFrame(frame);
 }
 // 2D mode swaps the canvas element; keep the reference current
