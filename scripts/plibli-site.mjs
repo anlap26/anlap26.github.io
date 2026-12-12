@@ -62,9 +62,11 @@ export async function publishRoot(root, outDir, domain) {
   }
   await writeFile(path.join(outDir, "CNAME"), domain + "\n");
   await writeFile(path.join(outDir, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: https://" + domain + "/sitemap.xml\n");
+  // ads.txt: authorises Google AdSense to sell ads on plibli.com (AdSense site verification)
+  await writeFile(path.join(outDir, "ads.txt"), "google.com, pub-1547877294743851, DIRECT, f08c47fec0942fa0\n");
   await writeFile(path.join(outDir, ".nojekyll"), "");
   await writeFile(path.join(outDir, "404.html"), '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page not found | Plibli</title><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/styles.css"><script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><main style="max-width:40rem;margin:4rem auto;padding:0 1rem"><h1>Page not found</h1><p>This page does not exist. Try the <a href="/">Plibli home page</a>, the <a href="/calendar/">release calendar</a> or <a href="/codes/">game codes</a>.</p></main></body></html>\n');
-  return count + 4;
+  return count + 5;
 }
 
 // Old site: canonical -> plibli.com + redirect to the same path, for every games/**/*.html
