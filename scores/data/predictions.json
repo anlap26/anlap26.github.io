@@ -7957,10 +7957,14 @@
       "awayPoints": 24,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls an away win for Kasimpasa. Erzurum BB: 15 points from 14 matches. 12 goals for and 23 against. Recent form, most recent first: DLLLL. Strength 0.61. Kasimpasa: 24 points from 14 matches. 22 goals for and 16 against. Recent form, most recent first: DLWWD. Strength 1.73. Edge after a fixed +0.25 home adjustment is -0.88. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "0",
+        "away": "1",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T13:26:41.466Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 0–1, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "elc:401880094",
