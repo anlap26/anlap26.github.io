@@ -447,7 +447,7 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@420;560;700&family=Oxanium:wght@600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">${jsonScript(jsonld)}</script>
 <link rel="stylesheet" href="/games/styles.css">
-<script src="/games/ga.js" defer></script>
+<script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -484,7 +484,6 @@ ${body}
       <a href="/games/faq/">Release date FAQ</a>
       <a href="/games/all/">All games</a>
       <a href="/games/privacy/">Privacy</a>
-      <a href="/games/privacy/#cookies" data-cookie-settings>Cookie settings</a>
       <a href="/scores/">Live sports scores</a>
       <a href="/">Calculators</a>
     </nav>
