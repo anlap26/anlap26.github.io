@@ -38,13 +38,16 @@
 <style>
 .dm-wrap { max-width: 980px; margin: 0 auto; }
 .dm-goal { text-align: center; margin: .2rem 0 .6rem; color: var(--muted); }
-.dm-stage { --u: 1; scroll-margin-top: 72px; position: relative; width: 100%; aspect-ratio: 9 / 16; max-height: calc(100svh - 64px); margin: 0 auto; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #3a2410 url(/games/play/dragon-maze/intro-poster.jpg) center / cover; box-shadow: var(--shadow); touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; color: #fff; font-family: var(--body, Outfit, system-ui, sans-serif); }
+.dm-stage { --u: 1; scroll-margin-top: 72px; position: relative; width: 100%; aspect-ratio: 9 / 16; max-height: calc(100svh - 64px); margin: 0 auto; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #3a2410 url(/games/play/dragon-maze/intro-poster.jpg) center / cover; box-shadow: var(--shadow); -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; color: #fff; font-family: var(--body, Outfit, system-ui, sans-serif); }
 @media (min-width: 700px) { .dm-stage { aspect-ratio: 16 / 10; } }
 #dm-c { display: block; width: 100%; height: 100%; }
 .dm-stage:fullscreen, .dm-stage.dm-full { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
 .dm-stage.dm-full { position: fixed; inset: 0; z-index: 9999; }
 html.dm-noscroll, html.dm-noscroll body { overflow: hidden; }
-.dm-stage * { touch-action: none; }
+/* Page scroll stays native on the cover, menus, pause and end cards. Only while a run is active (or in fullscreen) the stage swallows touch gestures for swipes. */
+.dm-stage { touch-action: pan-x pan-y; }
+.dm-stage.dm-playing, .dm-stage.dm-playing *, .dm-stage:fullscreen, .dm-stage:fullscreen *, .dm-stage.dm-full, .dm-stage.dm-full * { touch-action: none; }
+.dm-stage:not(.dm-playing) .dm-card, .dm-stage:not(.dm-playing) .dm-card * { touch-action: auto; }
 .dm-hud { position: absolute; left: 0; right: 0; top: 0; display: flex; justify-content: center; gap: calc(var(--u) * 8px); padding: calc(var(--u) * 10px) calc(var(--u) * 56px) 0; pointer-events: none; font-weight: 700; font-size: calc(var(--u) * 14px); text-shadow: 0 1px 3px rgba(0,0,0,.7); opacity: 0; transition: opacity .3s; }
 .dm-playing .dm-hud, .dm-playing .dm-ctl { opacity: 1; }
 .dm-pill { background: rgba(40,22,8,.55); border: 1px solid rgba(255,220,160,.35); border-radius: 999px; padding: calc(var(--u) * 4px) calc(var(--u) * 10px); white-space: nowrap; display: inline-flex; align-items: center; gap: calc(var(--u) * 5px); }
@@ -133,7 +136,7 @@ html.dm-noscroll, html.dm-noscroll body { overflow: hidden; }
   <button class="dm-ico" id="dm-mute" type="button" aria-label="Sound on or off" aria-pressed="false">🔊</button>
   <div class="dm-card" id="dm-menu" hidden>
     <img class="dm-hero" src="/games/play/dragon-maze/hero-front.webp" width="420" height="560" alt="Anna, a young warrior with long white braids, a cream fur-trimmed cloak and tall fur boots">
-    <h2>EIRA<small>and the Lost Dragon</small></h2>
+    <h2>ANNA<small>and the Lost Dragon</small></h2>
     <p class="dm-small">Find the dragon eggs in the Ruins of Faces and wake the last dragon.</p>
     <button class="dm-btn" id="dm-play" type="button">Play</button>
     <div class="dm-row"><button class="dm-btn alt" id="dm-lvbtn" type="button" style="min-width:0">Levels</button><button class="dm-btn ghost" id="dm-introbtn" type="button" style="min-width:0">▶ Watch intro</button></div>

@@ -58,7 +58,14 @@ test("every level has its falling columns and rolling boulders on free corridor 
   const dir = new URL("../games/play/dragon-maze/", import.meta.url);
   const html = await readFile(new URL("index.html", dir), "utf8"), js = await readFile(new URL("dragon-maze.js", dir), "utf8");
   assert.match(html, /Anna and the Lost Dragon/);
-  assert.ok(!/Eira/.test(html) && !/Eira/.test(js), "no leftover Eira");
+  assert.ok(!/eira/i.test(html) && !/eira/i.test(js), "no leftover old name");
+  assert.match(html, /<h2>ANNA<small>and the Lost Dragon/);
   assert.match(html, /swipe left or right/i);
   assert.ok(!/dm-rotl|dm-joy/.test(html));
+});
+
+test("page scroll is not blocked by touch-action outside an active run", async () => {
+  const html = await readFile(new URL("../games/play/dragon-maze/index.html", import.meta.url), "utf8");
+  assert.ok(!/^\.dm-stage \* \{[^}]*touch-action:\s*none/m.test(html), "no blanket touch-action:none on the stage");
+  assert.match(html, /\.dm-stage\.dm-playing[^{]*\{[^}]*touch-action:\s*none/);
 });
