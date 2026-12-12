@@ -1,4 +1,4 @@
-name: Refresh Streetdate week
+name: Refresh Plibli week
 
 # Rebuilds /games/ shortly after midnight in Cyprus (22:05 UTC in winter, 21:05 UTC in summer)
 # so "Coming this week" and the This Week page always match the current week.
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Rebuild Streetdate pages for today's date in Asia/Nicosia
+      - name: Rebuild Plibli pages for today's date in Asia/Nicosia
         run: node scripts/build-games.mjs
       - name: Commit when the pages changed
         run: |
@@ -31,9 +31,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add games sitemap.xml
           if git diff --cached --quiet; then
-            echo "No Streetdate changes"
+            echo "No Plibli changes"
           else
-            git commit -m "Refresh Streetdate week [skip-social]"
+            git commit -m "Refresh Plibli week [skip-social]"
             git pull --rebase
             git push
           fi

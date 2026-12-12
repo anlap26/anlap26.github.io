@@ -1,6 +1,6 @@
 (function () {
   var ID = "G-SMGK361R15";
-  var KEY = "streetdate-consent";
+  var KEY = "plibli-consent";
   var COPY = {
     title: "Cookies",
     text: "Cookies stay off until you accept. Before that, Google may count visits anonymously, without cookies.",

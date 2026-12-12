@@ -2,6 +2,7 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { buildGamesSite, gamesSitemap, todayIn, FNATI_GUIDES, MANUAL_PAGES } from "./games-render.mjs";
 import { sitemapIndex } from "./seo-render.mjs";
+import { legacyPass, readConfig } from "./plibli-site.mjs";
 
 const root = process.cwd();
 const dataUrl = new URL("../games/data/releases.json", import.meta.url);
@@ -42,4 +43,10 @@ const manualBlock = MANUAL_PAGES.map((entry) => `  <url><loc>https://anlap26.git
 const sitemap = gamesSitemap(pages.map((page) => page.path), lastmod).replace("</urlset>", `${fnatiBlock}\n${manualBlock}\n</urlset>`);
 await writeFile(path.join(root, "games/sitemap.xml"), sitemap);
 await writeFile(path.join(root, "sitemap.xml"), sitemapIndex());
-console.log(`Wrote ${pages.length} Streetdate pages`);
+console.log(`Wrote ${pages.length} Plibli pages`);
+
+// Once plibli.com is live (scripts/plibli-site.json -> live: true) the old anlap26.github.io/games/* pages get a
+// canonical + instant redirect to the same path on plibli.com. The deployable plibli.com copy is made by
+// scripts/publish-plibli.mjs (run by the anlap26/plibli deploy workflow), not here.
+const siteConfig = await readConfig(root);
+if (siteConfig.live) console.log(`Legacy pages pointed at ${siteConfig.domain}: ${await legacyPass(root, siteConfig.domain)}`);

@@ -9,7 +9,7 @@ const extras = { freeGames: await readData("free-games.json"), codes: await read
 const site = buildGamesSite(data, { extras });
 const pages = new Map(site.pages.map((page) => [page.path, page]));
 
-test("streetdate pages are unique, linked, and labelled", () => {
+test("plibli pages are unique, linked, and labelled", () => {
   assert.ok(site.pages.length > 80);
   const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), ...MANUAL_PAGES.map((entry) => entry.path), "/games/privacy/"]);
   for (const page of site.pages) {

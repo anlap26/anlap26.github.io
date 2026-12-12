@@ -1,0 +1,5 @@
+{
+  "domain": "plibli.com",
+  "_comment": "Set live=true ONLY after https://plibli.com/ opens over HTTPS. While false, anlap26.github.io/games/* keeps its own canonical and does not redirect. When true, build-games.mjs makes every games/**/*.html canonical to plibli.com and redirects to the same path there.",
+  "live": false
+}

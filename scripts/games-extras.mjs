@@ -1,4 +1,4 @@
-// Free-games and codes pages for Streetdate. Data lives in games/data/free-games.json
+// Free-games and codes pages for Plibli. Data lives in games/data/free-games.json
 // and games/data/codes.json; nothing here invents an offer or a code.
 const HOST = "https://anlap26.github.io";
 const TZ = "Asia/Nicosia";
@@ -50,8 +50,8 @@ function articleLd({ path, headline, description, checked }) {
     dateModified: checked,
     inLanguage: "en",
     mainEntityOfPage: { "@id": `${HOST}${path}#webpage` },
-    author: { "@type": "Organization", name: "Streetdate" },
-    publisher: { "@type": "Organization", name: "Streetdate", logo: { "@type": "ImageObject", url: `${HOST}/games/icon-512.png` } },
+    author: { "@type": "Organization", name: "Plibli" },
+    publisher: { "@type": "Organization", name: "Plibli", logo: { "@type": "ImageObject", url: `${HOST}/games/icon-512.png` } },
     image: `${HOST}/games/icon-512.png`,
   };
 }
@@ -118,19 +118,19 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       ${service.leaving ? `<p class="hint">${esc(service.leaving)}</p>` : ""}
     </section>`).join("");
     const faqs = [
-      { q: "What is free on the Epic Games Store this week?", a: `${epicNow.join(", ") || "See the Epic section"}. Epic's own feed gives the start and end times; Streetdate shows them in Cyprus time (UTC+2). Claimed games stay in your Epic library.` },
+      { q: "What is free on the Epic Games Store this week?", a: `${epicNow.join(", ") || "See the Epic section"}. Epic's own feed gives the start and end times; Plibli shows them in Cyprus time (UTC+2). Claimed games stay in your Epic library.` },
       { q: "Are PS Plus and Game Pass games really free?", a: "No. They are included with a paid subscription and stay playable only while you subscribe. Epic giveaways and Prime Gaming PC claims are yours to keep once claimed (Prime claims need an Amazon Prime membership)." },
       { q: "When do the PS Plus December 2026 games end?", a: "PlayStation's blog says Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker can be added from Tuesday 1 December 2026 until Monday 4 January 2027." },
       { q: "How often is this page checked?", a: `Every offer here was checked on ${dayLabel(checked)} against the service's own page or announcement. Offers whose end time has passed are hidden automatically.` },
     ];
-    const title = `Free Games This Week – Epic, PS Plus, Game Pass (${shortMonth} ${checked.slice(0, 4)}) | Streetdate`;
+    const title = `Free Games This Week – Epic, PS Plus, Game Pass (${shortMonth} ${checked.slice(0, 4)}) | Plibli`;
     const description = `Free games this week (${shortMonth} ${checked.slice(0, 4)}): Epic Games Store giveaway, Prime Gaming PC claims, PS Plus and Game Pass additions, each with source and check date.`;
     pages.push(page({
       path,
       current: "free",
       title,
       description,
-      keywords: `free games this week, free epic games this week, epic games free game, ps plus december 2026, ps plus monthly games, game pass december 2026, prime gaming december 2026, free pc games ${label.toLowerCase()}, Streetdate`,
+      keywords: `free games this week, free epic games this week, epic games free game, ps plus december 2026, ps plus monthly games, game pass december 2026, prime gaming december 2026, free pc games ${label.toLowerCase()}, Plibli`,
       h1: `Free games this week (${label})`,
       crumbs: [...baseCrumbs(), { href: path, label: "Free games this week" }],
       intro: [
@@ -138,7 +138,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         "Epic and Prime Gaming games are free to keep once claimed. PS Plus and Game Pass games are included with a subscription. Times are in Cyprus time (UTC+2).",
       ],
       extraLd: [
-        articleLd({ path, headline: title.replace(/ \| Streetdate$/, ""), description, checked }),
+        articleLd({ path, headline: title.replace(/ \| Plibli$/, ""), description, checked }),
         {
           "@type": "ItemList",
           name: `Free and included games, ${label}`,
@@ -158,10 +158,10 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
     const checked = codes.checked;
     const label = monthYear(checked);
     const hubPath = "/games/codes/";
-    const hubTitle = `Game Codes ${label}: Genshin, Star Rail, ZZZ, Blox Fruits | Streetdate`;
+    const hubTitle = `Game Codes ${label}: Genshin, Star Rail, ZZZ, Blox Fruits | Plibli`;
     const hubDescription = `Active game codes for ${label}: ${codes.games.map((g) => g.name).join(", ")}, checked ${dayLabel(checked)} with sources.`;
     const hubFaqs = [
-      { q: "How does Streetdate check codes?", a: codes.rule },
+      { q: "How does Plibli check codes?", a: codes.rule },
       { q: "Why did a code not work?", a: "Codes expire without warning, work once per account, can be server-specific and are often case-sensitive. Copy the code exactly and redeem it on the official page or in game." },
     ];
     pages.push(page({
@@ -169,13 +169,13 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       current: "codes",
       title: hubTitle,
       description: hubDescription,
-      keywords: `game codes ${label.toLowerCase()}, redeem codes, ${codes.games.map((g) => `${g.name.toLowerCase()} codes`).join(", ")}, active codes, Streetdate`,
+      keywords: `game codes ${label.toLowerCase()}, redeem codes, ${codes.games.map((g) => `${g.name.toLowerCase()} codes`).join(", ")}, active codes, Plibli`,
       h1: `Game codes (${label})`,
       lead: codesAnnounceHtml(codes, esc, { hub: true }),
       crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }],
       intro: [`Active redeem codes for popular games, checked on ${dayLabel(checked)}. ${codes.rule}`],
       extraLd: [
-        { "@type": "CollectionPage", "@id": `${HOST}${hubPath}#collection`, name: hubTitle.replace(/ \| Streetdate$/, ""), url: `${HOST}${hubPath}`, dateModified: checked },
+        { "@type": "CollectionPage", "@id": `${HOST}${hubPath}#collection`, name: hubTitle.replace(/ \| Plibli$/, ""), url: `${HOST}${hubPath}`, dateModified: checked },
         { "@type": "ItemList", name: `Game code pages, ${label}`, numberOfItems: codes.games.length, itemListElement: codes.games.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: `${g.name} codes`, url: `${HOST}${codesPath(g)}` })) },
         faqLd(hubFaqs),
       ],
@@ -186,8 +186,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
 
     for (const game of codes.games) {
       const path = codesPath(game);
-      const title = `${game.name} Codes ${label}: Active Redeem Codes | Streetdate`;
-      const shortTitle = title.length > 75 ? `${game.short} Codes ${label}: Active Redeem Codes | Streetdate` : title;
+      const title = `${game.name} Codes ${label}: Active Redeem Codes | Plibli`;
+      const shortTitle = title.length > 75 ? `${game.short} Codes ${label}: Active Redeem Codes | Plibli` : title;
       const description = `${game.name} codes ${label}: ${game.codes.length} active redeem codes for ${game.currency}, checked ${dayLabel(checked)} on two trackers. Rewards and how to redeem.`;
       const faqs = [
         { q: `What are the active ${game.name} codes right now?`, a: `As of ${dayLabel(checked)}: ${game.codes.map((c) => c.code).join(", ")}.` },
@@ -202,14 +202,14 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         current: "codes",
         title: shortTitle,
         description,
-        keywords: `${game.name.toLowerCase()} codes, ${game.name.toLowerCase()} codes ${label.toLowerCase()}, ${game.name.toLowerCase()} redeem codes, ${game.name.toLowerCase()} active codes, free ${game.currency.toLowerCase()}, Streetdate`,
+        keywords: `${game.name.toLowerCase()} codes, ${game.name.toLowerCase()} codes ${label.toLowerCase()}, ${game.name.toLowerCase()} redeem codes, ${game.name.toLowerCase()} active codes, free ${game.currency.toLowerCase()}, Plibli`,
         h1: `${game.name} codes (${label})`,
         crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }, { href: path, label: game.name }],
         intro: [
           `${game.codes.length} ${game.name} codes listed as active on ${dayLabel(checked)}. ${codes.rule}`,
         ],
         extraLd: [
-          articleLd({ path, headline: shortTitle.replace(/ \| Streetdate$/, ""), description, checked }),
+          articleLd({ path, headline: shortTitle.replace(/ \| Plibli$/, ""), description, checked }),
           { "@type": "ItemList", name: `${game.name} codes, ${label}`, numberOfItems: game.codes.length, itemListElement: game.codes.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.code, description: c.reward })) },
           faqLd(faqs),
         ],

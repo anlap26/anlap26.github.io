@@ -42,7 +42,7 @@ const CONFIDENCE = new Set(["confirmed", "scheduled", "window", "tba"]);
 const PRECISION = new Set(["day", "month", "year", "none"]);
 const KIND = new Set(["release", "port", "early-access", "expansion", "full-release"]);
 
-// Hand-written Streetdate pages outside the generated folders (survive rebuilds).
+// Hand-written Plibli pages outside the generated folders (survive rebuilds).
 export const MANUAL_PAGES = [
   { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
   { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
@@ -453,7 +453,7 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <a class="skip" href="#content">Skip to content</a>
 <header class="top">
   <div class="shell bar">
-    <a class="brand" href="/games/"><span class="logo">STREET<b>DATE</b></span></a>
+    <a class="brand" href="/games/"><span class="logo">PLI<b>BLI</b></span></a>
     <nav class="nav" aria-label="Games">${links}</nav>
     <form class="find" action="/games/all/" method="get" role="search">
       <label class="sr" for="site-q">Search games</label>
@@ -468,7 +468,7 @@ ${body}
 <footer class="foot">
   <div class="shell foot-grid">
     <div>
-      <p class="brand-name">STREETDATE</p>
+      <p class="brand-name">PLIBLI</p>
       <p>Notable video game release dates, checked against public announcements. Last updated ${UPDATED}.</p>
     </div>
     <nav aria-label="Footer">
@@ -488,7 +488,7 @@ ${body}
       <a href="/scores/">Live sports scores</a>
       <a href="/">Calculators</a>
     </nav>
-    <p class="disclosure">Streetdate is not affiliated with Sony, Microsoft, Nintendo, or the studios named on these pages. Some Amazon.de links use affiliate tag cynews24-21. If you buy through them, Streetdate may earn a commission. Amazon sets the price. This site does not list wagers. Cover art on these pages is generated pattern art, not publisher key art.</p>
+    <p class="disclosure">Plibli is not affiliated with Sony, Microsoft, Nintendo, or the studios named on these pages. Some Amazon.de links use affiliate tag cynews24-21. If you buy through them, Plibli may earn a commission. Amazon sets the price. This site does not list wagers. Cover art on these pages is generated pattern art, not publisher key art.</p>
   </div>
 </footer>
 <script>
@@ -650,23 +650,20 @@ function relatedHtml(games) {
 }
 
 function baseCrumbs() {
-  return [
-    { href: "/", label: "Home" },
-    { href: "/games/", label: "Streetdate" },
-  ];
+  return [{ href: "/games/", label: "Plibli" }];
 }
 
 function deriveKeywords(spec) {
   if (spec.keywords) return spec.keywords;
-  const base = spec.title.replace(/\s*\|\s*Streetdate$/, "").replace(/^Streetdate:\s*/, "");
+  const base = spec.title.replace(/\s*\|\s*Plibli$/, "").replace(/^Plibli:\s*/, "");
   const asked = base.match(/^When does (.+?) come out\?/i);
   if (asked) {
     const name = asked[1];
-    return [`${name} release date`, `when does ${name} come out`, `${name} release time`, `is ${name} out`, "Streetdate"].join(", ");
+    return [`${name} release date`, `when does ${name} come out`, `${name} release time`, `is ${name} out`, "Plibli"].join(", ");
   }
   const lower = base.toLowerCase().replace(/\s*[:?].*$/, "");
   const variant = /release/.test(lower) ? lower.replace(/release (schedule|date and platforms)/, "release dates") : `${lower} release dates`;
-  return [...new Set([lower, variant, "upcoming games", "video game release dates", "game release calendar", "Streetdate"])].join(", ");
+  return [...new Set([lower, variant, "upcoming games", "video game release dates", "game release calendar", "Plibli"])].join(", ");
 }
 
 function page(spec) {
@@ -691,7 +688,7 @@ function page(spec) {
       "@type": "WebSite",
       "@id": `${HOST}/games/#website`,
       url: `${HOST}/games/`,
-      name: "Streetdate",
+      name: "Plibli",
       description: "Notable video game release dates for PlayStation 5, Xbox Series X|S, Switch 2, PC and mobile.",
       inLanguage: "en",
     });
@@ -760,7 +757,7 @@ function pcDecemberHub({ list, platformMonths, asOf }) {
   const out = list.filter((game) => hubOut(game, asOf));
   const coming = list.filter((game) => !hubOut(game, asOf));
   const pcOnly = list.filter((game) => (game.lead.platforms || game.platforms).every((id) => id === "pc"));
-  const title = "New PC Games December 2026: Every Release Date | Streetdate";
+  const title = "New PC Games December 2026: Every Release Date | Plibli";
   const description = `New PC games December 2026: every release date for ${list.length} PC releases, from ${names[0]} to ${names[names.length - 1]}.`;
   const rows = list.map((game) => {
     const plats = game.lead.platforms || game.platforms;
@@ -786,7 +783,7 @@ function pcDecemberHub({ list, platformMonths, asOf }) {
     current: "pc",
     title,
     description,
-    keywords: `new pc games december 2026, pc games releasing in december 2026, pc games december 2026, new pc games december 2026 release dates, upcoming pc games december 2026, pc release dates december 2026, ${names.slice(0, 4).map((n) => `${n} release date`).join(", ")}, Streetdate`,
+    keywords: `new pc games december 2026, pc games releasing in december 2026, pc games december 2026, new pc games december 2026 release dates, upcoming pc games december 2026, pc release dates december 2026, ${names.slice(0, 4).map((n) => `${n} release date`).join(", ")}, Plibli`,
     h1: "New PC games December 2026: every release date",
     crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: "/games/platforms/pc/", label: "PC" }, { href: path, label }],
     intro: [
@@ -794,7 +791,7 @@ function pcDecemberHub({ list, platformMonths, asOf }) {
       "Most December PC launches are multiplatform, so the table shows which consoles get each game on the same day. Each game links to its own page with sources. Confirmed means a publisher page or a cited public release list names the day.",
     ],
     extraLd: [
-      { "@type": "CollectionPage", "@id": `${abs(path)}#collection`, name: title.replace(/ \| Streetdate$/, ""), url: abs(path), dateModified: asOf, inLanguage: "en" },
+      { "@type": "CollectionPage", "@id": `${abs(path)}#collection`, name: title.replace(/ \| Plibli$/, ""), url: abs(path), dateModified: asOf, inLanguage: "en" },
       itemListLd("New PC games December 2026", list),
       faqLd(faqs),
     ],
@@ -808,7 +805,7 @@ function pcDecemberHub({ list, platformMonths, asOf }) {
 
 function januaryHub({ list, platformMonths, asOf, months, monthTabsHtml, pager }) {
   const path = monthPath("2027-01");
-  const title = "January 2027 Game Releases: PC, PS5, Switch 2, Xbox | Streetdate";
+  const title = "January 2027 Game Releases: PC, PS5, Switch 2, Xbox | Plibli";
   const names = list.map((game) => game.name);
   const description = trimMeta(`January 2027 game releases on PC, PS5, Switch 2 and Xbox: ${names.join(", ")}. Dates and platforms.`);
   const platsOf = (game) => game.lead.platforms || game.platforms;
@@ -827,14 +824,14 @@ function januaryHub({ list, platformMonths, asOf, months, monthTabsHtml, pager }
     { q: "What PC games come out in January 2027?", a: onPc.length ? `${onPc.map((game) => `${game.name} (${game.when})`).join(", ")}.` : "No notable PC release is dated for January 2027 in this calendar." },
     { q: "When does Forza Horizon 6 come to PS5?", a: (() => { const g = list.find((game) => game.id === "forza-horizon-6"); return g ? `${g.when}${g.lead.note ? `. ${g.lead.note}` : ""}` : "See the Forza Horizon 6 page."; })() },
     { q: "Which games come out on 28 January 2027?", a: `${list.filter((game) => game.lead.date === "2027-01-28").map((game) => `${game.name} (${platformShort(platsOf(game))})`).join(", ") || "None in this calendar"}.` },
-    { q: "Can a January 2027 release date change?", a: `Yes. Publishers move dates, sometimes with little notice. Streetdate last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
+    { q: "Can a January 2027 release date change?", a: `Yes. Publishers move dates, sometimes with little notice. Plibli last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
   ];
   return {
     path,
     current: "calendar",
     title,
     description,
-    keywords: "january 2027 game releases, games releasing in january 2027, january 2027 video game releases, new games january 2027, pc games january 2027, ps5 games january 2027, switch 2 games january 2027, xbox games january 2027, " + names.map((n) => `${n} release date`).join(", ") + ", Streetdate",
+    keywords: "january 2027 game releases, games releasing in january 2027, january 2027 video game releases, new games january 2027, pc games january 2027, ps5 games january 2027, switch 2 games january 2027, xbox games january 2027, " + names.map((n) => `${n} release date`).join(", ") + ", Plibli",
     h1: "January 2027 game releases: PC, PS5, Switch 2, Xbox",
     crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: "/games/calendar/2027/", label: "2027" }, { href: path, label: "January 2027" }],
     intro: [
@@ -842,7 +839,7 @@ function januaryHub({ list, platformMonths, asOf, months, monthTabsHtml, pager }
       "The table lists every January 2027 release in date order with its platforms. Below it, each platform section links to that platform's January calendar where one exists.",
     ],
     extraLd: [
-      { "@type": "CollectionPage", "@id": `${abs(path)}#collection`, name: title.replace(/ \| Streetdate$/, ""), url: abs(path), dateModified: asOf, inLanguage: "en" },
+      { "@type": "CollectionPage", "@id": `${abs(path)}#collection`, name: title.replace(/ \| Plibli$/, ""), url: abs(path), dateModified: asOf, inLanguage: "en" },
       itemListLd("January 2027 game releases", list),
       faqLd(faqs),
     ],
@@ -871,16 +868,16 @@ function platformMonthPage({ platformId, key, list, platformMonths, asOf }) {
     return `<article class="entry"><h3><a href="${esc(game.path)}">${esc(game.name)}</a></h3><p>${esc(game.blurb)}</p><p><strong>${esc(platform.short)} release:</strong> ${esc(game.when)}, ${esc(confidenceLabel(game.lead.confidence).toLowerCase())}.${note}${elsewhere}</p></article>`;
   }).join("");
   const faqs = [
-    { q: `What ${platform.short} games come out in ${label}?`, a: `Streetdate lists ${list.length} notable ${platform.short} releases for ${label}: ${names.join(", ")}. Each has its own page with the date, status and sources.` },
+    { q: `What ${platform.short} games come out in ${label}?`, a: `Plibli lists ${list.length} notable ${platform.short} releases for ${label}: ${names.join(", ")}. Each has its own page with the date, status and sources.` },
     { q: `Which ${platform.short} releases in ${label} have a confirmed date?`, a: confirmed.length ? `${confirmed.map((game) => `${game.name} (${game.when})`).join(", ")} ${confirmed.length === 1 ? "has" : "have"} a date confirmed by a publisher page or a cited public list. The rest are scheduled or only dated to the month.` : `None is marked confirmed yet. The dates come from public release calendars that agree with each other, and a publisher can still move them.` },
-    { q: `Can a ${label} release date change?`, a: `Yes. Publishers move dates, often with a few weeks' notice. Streetdate last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
+    { q: `Can a ${label} release date change?`, a: `Yes. Publishers move dates, often with a few weeks' notice. Plibli last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
   ];
   const monthLinks = platformMonths.filter((item) => item.platformId === platformId)
     .map((item) => `<a href="${esc(platformMonthPath(platformId, item.key))}">${esc(MONTHS[Number(item.key.slice(5)) - 1])} ${esc(item.key.slice(0, 4))}</a>`).join("");
   return {
     path: platformMonthPath(platformId, key),
     current: platformId,
-    title: `${platform.short} games releasing in ${label} | Streetdate`,
+    title: `${platform.short} games releasing in ${label} | Plibli`,
     description: trimMeta(`${platform.name} games with a ${label} release date: ${names.slice(0, 4).join(", ")}. Dates, status and sources. Updated ${formatDay(asOf)}.`),
     keywords: `${platform.short} games ${label}, ${platform.short} releases ${monthName} ${year}, ${platform.name} new games ${monthName.toLowerCase()} ${year}, upcoming ${platform.short} games, ${platform.short} release dates ${year}, ${names.slice(0, 3).join(", ")} release date`,
     h1: `${platform.short} games releasing in ${label}`,
@@ -969,7 +966,7 @@ function gameFaqs(game) {
     : `A platform list for ${game.name} has not been confirmed.`;
   const delayText = game.delays?.length
     ? game.delays.join(" ")
-    : `Streetdate does not have a confirmed delay history for ${game.name}.`;
+    : `Plibli does not have a confirmed delay history for ${game.name}.`;
   const dateText = game.lead.precision === "day"
     ? `${game.name} is dated ${formatWhen(game.lead)}. That date is marked ${confidenceLabel(game.lead.confidence).toLowerCase()}.`
     : game.lead.precision === "year" || game.lead.precision === "month"
@@ -1030,10 +1027,10 @@ function monthLinks(keys) {
 }
 
 const HOME_FAQ = [
-  { q: "What games are coming out in 2026?", a: "Streetdate lists the notable 2026 releases for PS5, Xbox Series X|S, Switch 2, PC and mobile by month. Open the 2026 calendar or a month page to see each game with its date and how sure that date is." },
+  { q: "What games are coming out in 2026?", a: "Plibli lists the notable 2026 releases for PS5, Xbox Series X|S, Switch 2, PC and mobile by month. Open the 2026 calendar or a month page to see each game with its date and how sure that date is." },
   { q: "Which games already have 2027 release dates?", a: "Several 2027 games already have a fixed day, and others are announced only for a year or a season. The 2027 calendar shows both, and labels windows and TBA dates so they are not mistaken for confirmed days." },
   { q: "What new games come out this month?", a: "The This month page lists every notable release dated in the current month, and This week narrows it to the next seven days." },
-  { q: "When does FNATI (Five Nights at Treasure Island) come out?", a: "The FNATI remake has no release date. Streetdate's FNATI guide tracks what the developers have said, the delays, and where to download the official builds." },
+  { q: "When does FNATI (Five Nights at Treasure Island) come out?", a: "The FNATI remake has no release date. Plibli's FNATI guide tracks what the developers have said, the delays, and where to download the official builds." },
   { q: "How often is the release calendar updated?", a: "The dates are checked against publisher pages and public release lists. The pages were last updated on DATE." },
 ];
 function homeFaq() {
@@ -1073,23 +1070,23 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/",
     current: "home",
-    title: "Video Game Release Calendar 2026 and 2027: Dates by Platform | Streetdate",
+    title: "Video Game Release Calendar 2026 and 2027: Dates by Platform | Plibli",
     description: `Video game release calendar for 2026 and 2027: upcoming PS5, Xbox Series X|S, Switch 2, PC and mobile release dates by month, with confirmed, scheduled and TBA labels. Updated ${UPDATED}.`,
     keywords: "video game release calendar 2026, video game release calendar 2027, upcoming game release dates, new game releases this month, PS5 release dates 2026, Switch 2 release dates, Xbox release dates 2026, PC game release dates, game release schedule, FNATI release date",
     h1: "Video game release dates, with the unsure ones labelled",
     h1Class: "eyebrow",
     deferIntro: true,
-    crumbs: [...baseCrumbs().slice(0, 1), { href: "/games/", label: "Streetdate" }],
+    crumbs: baseCrumbs(),
     intro: [
-      "Streetdate is a calendar of notable games for PlayStation 5, Xbox Series X|S, Switch 2, PC and mobile. It also keeps late 2025 launches and announced 2027 and 2028 windows.",
+      "Plibli is a calendar of notable games for PlayStation 5, Xbox Series X|S, Switch 2, PC and mobile. It also keeps late 2025 launches and announced 2027 and 2028 windows.",
       "A date is confirmed only when a publisher page or a cited public list says so. Scheduled means several public calendars agree and the day can still move. Window and TBA mean no locked day.",
     ],
     extraLd: [
       faqLd([
-        { q: "What does Streetdate count as confirmed?", a: "Confirmed means a publisher page or a cited public release list names the date. Scheduled means public calendars agree but Streetdate has not opened a publisher page for that day. Window and TBA mean there is no locked day." },
+        { q: "What does Plibli count as confirmed?", a: "Confirmed means a publisher page or a cited public release list names the date. Scheduled means public calendars agree but Plibli has not opened a publisher page for that day. Window and TBA mean there is no locked day." },
         ...homeFaq(),
       ]),
-      itemListLd("Most anticipated upcoming games on Streetdate", anticipated.slice(0, 8)),
+      itemListLd("Most anticipated upcoming games on Plibli", anticipated.slice(0, 8)),
     ],
     main: (() => {
       const featured = [...games]
@@ -1155,7 +1152,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/calendar/",
     current: "calendar",
-    title: "Video game release calendar 2025–2028 | Streetdate",
+    title: "Video game release calendar 2025–2028 | Plibli",
     description: `Browse notable game releases by year and month, from late 2025 through announced 2027 and 2028 windows. Updated ${UPDATED}.`,
     h1: "Release calendar",
     crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }],
@@ -1172,7 +1169,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: `/games/calendar/${year}/`,
       current: "calendar",
-      title: `${year} video game release schedule | Streetdate`,
+      title: `${year} video game release schedule | Plibli`,
       description: trimMeta(`Notable ${year} game releases by month for PS5, Xbox, Switch 2, PC and mobile. ${yearGames.slice(0, 3).map((game) => game.name).join(", ")}.`),
       h1: `${year} game releases`,
       crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: `/games/calendar/${year}/`, label: year }],
@@ -1213,7 +1210,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: monthPath(key),
       current: "calendar",
-      title: `${label} game releases | Streetdate`,
+      title: `${label} game releases | Plibli`,
       description: trimMeta(`${label} notable releases: ${names || "dates still being added"}. Platforms, status and links to each game.`),
       h1: `${label} game releases`,
       crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: `/games/calendar/${year}/`, label: year }, { href: monthPath(key), label }],
@@ -1231,7 +1228,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/this-week/",
     current: "week",
-    title: `Games releasing this week (${formatSpan(week.start, week.end)}) | Streetdate`,
+    title: `Games releasing this week (${formatSpan(week.start, week.end)}) | Plibli`,
     description: trimMeta(`Notable games dated ${formatDay(week.start)} to ${formatDay(week.end)}. ${thisWeek.map((game) => game.name).join(", ") || "No flagship falls in this week."}`),
     h1: `Releasing this week, ${formatDay(week.start)} to ${formatDay(week.end)}`,
     crumbs: [...baseCrumbs(), { href: "/games/this-week/", label: "This week" }],
@@ -1249,7 +1246,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/this-month/",
     current: "month",
-    title: `Games releasing in ${monthLabel} | Streetdate`,
+    title: `Games releasing in ${monthLabel} | Plibli`,
     description: trimMeta(`What is releasing in ${monthLabel}: ${thisMonth.slice(0, 4).map((game) => game.name).join(", ")}. Updated ${UPDATED}.`),
     h1: `Releasing in ${monthLabel}`,
     crumbs: [...baseCrumbs(), { href: "/games/this-month/", label: "This month" }],
@@ -1261,7 +1258,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/platforms/",
     current: "platforms",
-    title: "Game releases by platform | Streetdate",
+    title: "Game releases by platform | Plibli",
     description: `PS5, Xbox Series X|S, Switch 2, Switch, PC and mobile release lists, with dates and TBA windows. Updated ${UPDATED}.`,
     h1: "Releases by platform",
     crumbs: [...baseCrumbs(), { href: "/games/platforms/", label: "Platforms" }],
@@ -1281,7 +1278,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: `/games/platforms/${id}/`,
       current: id,
-      title: `${platform.name} release schedule | Streetdate`,
+      title: `${platform.name} release schedule | Plibli`,
       description: trimMeta(`${platform.name} notable releases for 2025–2028, including ${list.slice(0, 3).map((game) => game.name).join(", ")}.`),
       h1: `${platform.name} release schedule`,
       crumbs: [...baseCrumbs(), { href: "/games/platforms/", label: "Platforms" }, { href: `/games/platforms/${id}/`, label: platform.short }],
@@ -1294,7 +1291,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/genres/",
     current: "genres",
-    title: "Game releases by genre | Streetdate",
+    title: "Game releases by genre | Plibli",
     description: `Horror, RPG, racing, sports, shooter and other notable releases sorted by genre. Updated ${UPDATED}.`,
     h1: "Releases by genre",
     crumbs: [...baseCrumbs(), { href: "/games/genres/", label: "Genres" }],
@@ -1308,20 +1305,20 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: `/games/genres/${id}/`,
       current: "genres",
-      title: `${genre.name} game release dates | Streetdate`,
+      title: `${genre.name} game release dates | Plibli`,
       description: trimMeta(`${genre.blurb} Includes ${list.slice(0, 3).map((game) => game.name).join(", ") || "titles as they are dated"}.`),
       h1: `${genre.name} releases`,
       crumbs: [...baseCrumbs(), { href: "/games/genres/", label: "Genres" }, { href: `/games/genres/${id}/`, label: genre.name }],
       intro: [genre.blurb],
       extraLd: [itemListLd(`${genre.name} releases`, list)],
-      main: gameList(list, `No notable ${genre.name.toLowerCase()} game is in the catalogue yet.`, asOf) + (id === "horror" ? `<section><h2>Five Nights at Treasure Island</h2><p>FNATI is a free fan game, so it is not listed among the dated commercial horror releases above. Streetdate keeps a separate guide on the remake status, characters and official downloads.</p><nav class="related">${FNATI_GUIDES.map((guide) => `<a href="${esc(guide.path)}">${esc(guide.label)}</a>`).join("")}</nav></section>` : ""),
+      main: gameList(list, `No notable ${genre.name.toLowerCase()} game is in the catalogue yet.`, asOf) + (id === "horror" ? `<section><h2>Five Nights at Treasure Island</h2><p>FNATI is a free fan game, so it is not listed among the dated commercial horror releases above. Plibli keeps a separate guide on the remake status, characters and official downloads.</p><nav class="related">${FNATI_GUIDES.map((guide) => `<a href="${esc(guide.path)}">${esc(guide.label)}</a>`).join("")}</nav></section>` : ""),
     }));
   }
 
   pages.push(page({
     path: "/games/most-anticipated/",
     current: "anticipated",
-    title: "Most Anticipated Games 2027: Upcoming Release Dates | Streetdate",
+    title: "Most Anticipated Games 2027: Upcoming Release Dates | Plibli",
     description: trimMeta(`Most anticipated games of 2027 and beyond, with release dates checked against publishers: ${anticipated.slice(0, 4).map((game) => queryLabel(game)).join(", ")} and more.`),
     h1: "Most anticipated games",
     crumbs: [...baseCrumbs(), { href: "/games/most-anticipated/", label: "Most anticipated" }],
@@ -1335,19 +1332,19 @@ export function buildGamesSite(data, { today, extras } = {}) {
 
   const siteFaqs = [
     { q: "What do confirmed, scheduled, window and TBA mean?", a: "Confirmed means a publisher page or a cited public list names the day. Scheduled means public release calendars agree and the day can still move. Window means a year or season has been stated without a day. TBA means no public date." },
-    { q: "Does this list every game coming out?", a: "No. Streetdate tracks notable releases people search for. It is not a complete Steam or eShop dump." },
-    { q: "Which time zone are the dates in?", a: "Dates are calendar dates from the publisher or public list, not a worldwide unlock hour. Streetdate does not invent a midnight time." },
-    { q: "Is Streetdate an official publisher site?", a: "No. Streetdate is independent of Sony, Microsoft, Nintendo and the studios named here." },
+    { q: "Does this list every game coming out?", a: "No. Plibli tracks notable releases people search for. It is not a complete Steam or eShop dump." },
+    { q: "Which time zone are the dates in?", a: "Dates are calendar dates from the publisher or public list, not a worldwide unlock hour. Plibli does not invent a midnight time." },
+    { q: "Is Plibli an official publisher site?", a: "No. Plibli is independent of Sony, Microsoft, Nintendo and the studios named here." },
     { q: "Do you list wagers?", a: "No. There are no sportsbook links or wagering offers on these pages." },
-    { q: "Why are there Amazon links?", a: "Some pages link to an Amazon.de search for a game or console using affiliate tag cynews24-21. A purchase can earn Streetdate a commission. Amazon sets the price." },
+    { q: "Why are there Amazon links?", a: "Some pages link to an Amazon.de search for a game or console using affiliate tag cynews24-21. A purchase can earn Plibli a commission. Amazon sets the price." },
     { q: "When was the calendar last updated?", a: `${UPDATED}. Change the dates in games/data/releases.json and rebuild the pages when a publisher moves a game.` },
     { q: "Is GTA 6 on PC?", a: "Grand Theft Auto VI launched on 19 November 2026 for PlayStation 5 and Xbox Series X|S. Rockstar has not announced a PC date, so the PC version stays TBA." },
   ];
   pages.push(page({
     path: "/games/faq/",
     current: "faq",
-    title: "Video game release date FAQ | Streetdate",
-    description: "How Streetdate labels confirmed, scheduled and TBA dates, plus answers on time zones, PC versions and affiliate links.",
+    title: "Video game release date FAQ | Plibli",
+    description: "How Plibli labels confirmed, scheduled and TBA dates, plus answers on time zones, PC versions and affiliate links.",
     h1: "Release date FAQ",
     crumbs: [...baseCrumbs(), { href: "/games/faq/", label: "FAQ" }],
     intro: ["Short answers to the questions that sit under a release calendar. Each game also has its own date page."],
@@ -1359,8 +1356,8 @@ export function buildGamesSite(data, { today, extras } = {}) {
   pages.push(page({
     path: "/games/all/",
     current: "home",
-    title: "All notable game release dates | Streetdate",
-    description: "Every notable game on the Streetdate calendar, from late 2025 through announced 2027 and 2028 windows. Search by name.",
+    title: "All notable game release dates | Plibli",
+    description: "Every notable game on the Plibli calendar, from late 2025 through announced 2027 and 2028 windows. Search by name.",
     h1: "All notable games",
     crumbs: [...baseCrumbs(), { href: "/games/all/", label: "All games" }],
     intro: ["Search filters this list in the browser. Without JavaScript, the full list is still here."],
@@ -1383,7 +1380,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: game.path,
       current: "calendar",
-      title: trimMeta(`${game.name} release date and platforms | Streetdate`, 72),
+      title: trimMeta(`${game.name} release date and platforms | Plibli`, 72),
       description: trimMeta(`${game.name} is ${game.when} (${confidenceLabel(game.lead.confidence).toLowerCase()}) on ${game.platforms.length ? platformShort(game.platforms) : "unannounced platforms"}.${aka} Updated ${UPDATED}.`),
       h1: `${game.name} release date`,
       crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: game.path, label: game.name }],
@@ -1422,7 +1419,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: game.questionPath,
       current: "faq",
-      title: trimMeta(`When does ${queryName} come out? ${compactWhen} | Streetdate`, 72),
+      title: trimMeta(`When does ${queryName} come out? ${compactWhen} | Plibli`, 72),
       description: trimMeta(`When does ${game.name} come out? ${faqs[0].a} Updated ${UPDATED}.`),
       h1: `When does ${game.name} come out?`,
       crumbs: [...baseCrumbs(), { href: "/games/faq/", label: "FAQ" }, { href: game.questionPath, label: `${game.name} release date` }],

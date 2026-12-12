@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-10",
   "asOf": "2026-12-10",
-  "note": "Source data for the Streetdate calendar. Edit this file, then run node scripts/build-games.mjs. confirmed = publisher page or cited public list. scheduled = public calendars agree and the day can still move. window = year only. tba = no public date.",
+  "note": "Source data for the Plibli calendar. Edit this file, then run node scripts/build-games.mjs. confirmed = publisher page or cited public list. scheduled = public calendars agree and the day can still move. window = year only. tba = no public date.",
   "games": [
     {
       "id": "gta-6",
@@ -969,7 +969,7 @@
         "rpg"
       ],
       "anticipation": 52,
-      "blurb": "Kingdom Hearts IV is due in late 2027, according to a Square Enix press release from D23 on 15 August 2026 that also showed a world based on Disney and Pixar's Coco. No day has been announced, so Streetdate lists it as a 2027 window, not a date.",
+      "blurb": "Kingdom Hearts IV is due in late 2027, according to a Square Enix press release from D23 on 15 August 2026 that also showed a world based on Disney and Pixar's Coco. No day has been announced, so Plibli lists it as a 2027 window, not a date.",
       "sources": [
         {
           "name": "Square Enix press release: Kingdom Hearts IV releasing in late 2027",
