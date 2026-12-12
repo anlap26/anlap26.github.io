@@ -619,10 +619,10 @@ const PAVA_RUN_CARD = `<li class="cover orbit-card">
 
 // Homepage promo card for our third free browser game, the dragon maze (shown right after Pava Run).
 const DRAGON_MAZE_CARD = `<li class="cover orbit-card">
-    <a class="cover-link" href="/games/play/dragon-maze/" aria-label="Eira and the Lost Dragon: dragon maze game, play free">
+    <a class="cover-link" href="/games/play/dragon-maze/" aria-label="Anna and the Lost Dragon: dragon maze game, play free">
       <span class="chip orbit-free">Free</span>
-      <img class="art" src="/games/art/dragon-maze.webp" alt="Eira and the Lost Dragon key art: a white-haired warrior before towering sandstone ruins with a giant stone face, a baby dragon and dragon eggs" width="1232" height="706" loading="lazy">
-      <span class="cover-name">Eira and the Lost Dragon</span>
+      <img class="art" src="/games/art/dragon-maze.webp" alt="Anna and the Lost Dragon key art: a white-haired warrior before towering sandstone ruins with a giant stone face, a baby dragon and dragon eggs" width="1232" height="706" loading="lazy">
+      <span class="cover-name">Anna and the Lost Dragon</span>
     </a>
     <div class="cover-meta"><span class="pill">Browser</span><span class="pill">3D maze</span><a class="cta slim" href="/games/play/dragon-maze/">Play free</a></div>
   </li>`;

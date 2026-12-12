@@ -1,8 +1,8 @@
-Eira and the Lost Dragon (https://plibli.com/play/dragon-maze/) - credits and licences
+Anna and the Lost Dragon (https://plibli.com/play/dragon-maze/) - credits and licences
 
 Game design, code, level generator and sounds: Plibli.
 3D engine: three.js r187, MIT licence, (c) 2010-2026 three.js authors, https://threejs.org/ (bundled in dragon-maze.js).
-Character (Eira), baby dragon Ember, the great dragon, dragon eggs, ruins textures, stone face, props, backdrop and the intro film:
+Character (Anna), baby dragon Ember, the great dragon, dragon eggs, ruins textures, stone face, props, backdrop and the intro film:
   original artwork created for this game with AI image and video generation tools; no third-party characters, logos or likenesses.
 Sound effects and ambient music: synthesised live in the browser with the Web Audio API (no audio files, no third-party samples).
 Intro film audio: generated together with the intro video.

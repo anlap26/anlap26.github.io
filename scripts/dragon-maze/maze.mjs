@@ -1,6 +1,13 @@
-// Eira and the Lost Dragon: seeded maze levels (pure logic, shared by the game and the tests).
+// Anna and the Lost Dragon: seeded maze levels (pure logic, shared by the game and the tests).
 export const DIRS = [[0, -1], [1, 0], [0, 1], [-1, 0]]; // N E S W as [dx, dz]
 export const OPP = [2, 3, 0, 1];
+
+// Movement constants shared by the game and the tests.
+export const PHYS = { SPEED: 5.4, GRAV: 22, JUMPV: 9, HR: 0.42, COLUMN_TOP: 0.78, GAPW: 1.8, CS: 4 };
+export function jumpStats() {
+  const { SPEED, GRAV, JUMPV } = PHYS, air = (2 * JUMPV) / GRAV;
+  return { air, height: (JUMPV * JUMPV) / (2 * GRAV), dist: SPEED * air };
+}
 
 export function rng(seed) {
   let a = seed >>> 0;
@@ -16,14 +23,14 @@ export function rng(seed) {
 export const LEVELS = [
   { name: "Gate of Faces", w: 4, h: 5, eggs: 3, tiers: 1, braid: 0, f: { column: 1 }, gates: [] },
   { name: "Hall of Stairs", w: 5, h: 6, eggs: 3, tiers: 2, braid: 0.05, f: { column: 1, gap: 1 }, gates: [] },
-  { name: "The Rune Gate", w: 6, h: 6, eggs: 4, tiers: 2, braid: 0.08, f: { column: 1, gap: 1, spikes: 2 }, gates: ["key"] },
-  { name: "Pendulum Halls", w: 6, h: 7, eggs: 4, tiers: 2, braid: 0.1, f: { column: 1, gap: 1, spikes: 1, pend: 2 }, gates: ["key"] },
-  { name: "Fire Cloister", w: 7, h: 7, eggs: 5, tiers: 3, braid: 0.1, f: { column: 1, gap: 2, spikes: 1, pend: 1, fire: 2 }, gates: ["plate"] },
-  { name: "Rolling Stones", w: 7, h: 8, eggs: 5, tiers: 3, braid: 0.1, f: { column: 1, gap: 1, spikes: 1, pend: 1, fire: 1, boulder: 1 }, gates: ["key"] },
-  { name: "Blue Dome Terraces", w: 8, h: 8, eggs: 6, tiers: 3, braid: 0.12, f: { column: 2, gap: 2, spikes: 1, pend: 1, fire: 1, boulder: 1 }, gates: ["plate", "key"] },
-  { name: "The Weeping Face", w: 8, h: 9, eggs: 6, tiers: 4, braid: 0.12, f: { column: 2, gap: 2, spikes: 2, pend: 2, fire: 1, boulder: 1 }, gates: ["key", "plate"] },
-  { name: "Lantern Heights", w: 9, h: 9, eggs: 7, tiers: 4, braid: 0.14, f: { column: 2, gap: 2, spikes: 2, pend: 2, fire: 2, boulder: 2 }, gates: ["plate", "key"] },
-  { name: "Throne of the Dragon", w: 10, h: 10, eggs: 8, tiers: 4, braid: 0.15, f: { column: 2, gap: 3, spikes: 2, pend: 2, fire: 2, boulder: 2 }, gates: ["key", "plate", "key"] },
+  { name: "The Rune Gate", w: 6, h: 6, eggs: 4, tiers: 2, braid: 0.08, f: { column: 1, fall: 1, gap: 1, spikes: 2 }, gates: ["key"] },
+  { name: "Pendulum Halls", w: 6, h: 7, eggs: 4, tiers: 2, braid: 0.1, f: { column: 1, fall: 1, gap: 1, spikes: 1, pend: 2 }, gates: ["key"] },
+  { name: "Fire Cloister", w: 7, h: 7, eggs: 5, tiers: 3, braid: 0.1, f: { column: 1, fall: 1, gap: 2, spikes: 1, pend: 1, fire: 2 }, gates: ["plate"] },
+  { name: "Rolling Stones", w: 7, h: 8, eggs: 5, tiers: 3, braid: 0.1, f: { column: 1, fall: 1, gap: 1, spikes: 1, pend: 1, fire: 1, boulder: 1 }, gates: ["key"] },
+  { name: "Blue Dome Terraces", w: 8, h: 8, eggs: 6, tiers: 3, braid: 0.12, f: { column: 2, fall: 2, gap: 2, spikes: 1, pend: 1, fire: 1, boulder: 1 }, gates: ["plate", "key"] },
+  { name: "The Weeping Face", w: 8, h: 9, eggs: 6, tiers: 4, braid: 0.12, f: { column: 2, fall: 2, gap: 2, spikes: 2, pend: 2, fire: 1, boulder: 1 }, gates: ["key", "plate"] },
+  { name: "Lantern Heights", w: 9, h: 9, eggs: 7, tiers: 4, braid: 0.14, f: { column: 2, fall: 2, gap: 2, spikes: 2, pend: 2, fire: 2, boulder: 2 }, gates: ["plate", "key"] },
+  { name: "Throne of the Dragon", w: 10, h: 10, eggs: 8, tiers: 4, braid: 0.15, f: { column: 2, fall: 3, gap: 3, spikes: 2, pend: 2, fire: 2, boulder: 2 }, gates: ["key", "plate", "key"] },
 ];
 
 function buildOnce(li, seedBase) {
@@ -178,7 +185,7 @@ function buildOnce(li, seedBase) {
     boulders.push(best);
   }
   const kinds = [];
-  for (const k of ["column", "gap", "spikes", "pend", "fire"]) for (let i = 0; i < (cfg.f[k] || 0); i++) kinds.push(k);
+  for (const k of ["column", "fall", "gap", "spikes", "pend", "fire"]) for (let i = 0; i < (cfg.f[k] || 0); i++) kinds.push(k);
   // prefer hazards on the main path so they matter
   const onPath = new Set(path);
   for (const kind of kinds) {
