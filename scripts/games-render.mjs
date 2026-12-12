@@ -50,7 +50,7 @@ export const MANUAL_PAGES = [
 ];
 
 export const FNATI_GUIDES = [
-  { path: "/games/fnati/", label: "FNATI release date 2026", blurb: "Remake status, delays and what Radiance Team has confirmed." },
+  { path: "/games/fnati/", lastmod: "2026-12-12", label: "FNATI 2026 release date", blurb: "Remake status, delays and what Radiance Team has confirmed." },
   { path: "/games/fnati/remake/", label: "FNATI remake: what's new", blurb: "Remake versus the 2020 original, trailer and team." },
   { path: "/games/fnati/characters/", label: "Characters and mechanics", blurb: "How to beat Photo-Negative Mickey, Oswald and The Face." },
   { path: "/games/fnati/endings-secrets/", label: "Walkthrough, ending and secrets", blurb: "Nights 1–6, Pirate Caverns, vault code and a checklist." },

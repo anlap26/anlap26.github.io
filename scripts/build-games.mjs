@@ -37,7 +37,7 @@ for (const page of pages) {
 }
 
 const lastmod = today > data.asOf ? today : data.asOf;
-const fnatiBlock = FNATI_GUIDES.map((guide) => `  <url><loc>https://anlap26.github.io${guide.path}</loc><lastmod>2026-12-04</lastmod></url>`).join("\n");
+const fnatiBlock = FNATI_GUIDES.map((guide) => `  <url><loc>https://anlap26.github.io${guide.path}</loc><lastmod>${guide.lastmod || "2026-12-04"}</lastmod></url>`).join("\n");
 const manualBlock = MANUAL_PAGES.map((entry) => `  <url><loc>https://anlap26.github.io${entry.path}</loc><lastmod>${entry.lastmod}</lastmod></url>`).join("\n");
 const sitemap = gamesSitemap(pages.map((page) => page.path), lastmod).replace("</urlset>", `${fnatiBlock}\n${manualBlock}\n</urlset>`);
 await writeFile(path.join(root, "games/sitemap.xml"), sitemap);
