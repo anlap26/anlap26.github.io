@@ -49,11 +49,11 @@ test("the jump always travels far and high enough for every jump obstacle", () =
 });
 
 test("every level has its falling columns and rolling boulders on free corridor cells, the maze is renamed Anna and the runner controls are documented", async () => {
-  const falls = [0, 0, 1, 1, 1, 1, 2, 2, 2, 3];
+  const falls = [2, 0, 1, 1, 1, 1, 2, 2, 2, 3];
   for (let i = 0; i < LEVELS.length; i++) {
     const L = buildLevel(i), n = L.hz.filter((h) => h.type === "fall").length;
     assert.ok(n >= Math.max(0, falls[i] - 1) && n <= falls[i], "level " + (i + 1) + " falling columns " + n);
-    assert.equal(L.boulders.length, LEVELS[i].f.boulder || 0, "level " + (i + 1) + " boulders");
+    assert.equal(L.boulders.length, i === 0 ? 1 : LEVELS[i].f.boulder || 0, "level " + (i + 1) + " boulders");
   }
   const dir = new URL("../games/play/dragon-maze/", import.meta.url);
   const html = await readFile(new URL("index.html", dir), "utf8"), js = await readFile(new URL("dragon-maze.js", dir), "utf8");
@@ -68,4 +68,14 @@ test("page scroll is not blocked by touch-action outside an active run", async (
   const html = await readFile(new URL("../games/play/dragon-maze/index.html", import.meta.url), "utf8");
   assert.ok(!/^\.dm-stage \* \{[^}]*touch-action:\s*none/m.test(html), "no blanket touch-action:none on the stage");
   assert.match(html, /\.dm-stage\.dm-playing[^{]*\{[^}]*touch-action:\s*none/);
+});
+
+test("level 1 meets a falling stone column, a falling tree and a rolling boulder, in that order along the main path", () => {
+  const L = buildLevel(0);
+  const falls = L.hz.filter((h) => h.type === "fall");
+  assert.equal(falls.length, 2);
+  assert.equal(falls[0].tree, false); assert.equal(falls[1].tree, true);
+  assert.ok(L.path.indexOf(falls[0].c) < L.path.indexOf(falls[1].c));
+  assert.ok(L.path.indexOf(falls[1].c) < Math.min(...L.boulders[0].cells.map((c) => L.path.indexOf(c))));
+  assert.ok(!L.hz.some((h) => h.type === "column"), "no static column left on level 1");
 });

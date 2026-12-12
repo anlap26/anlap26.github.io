@@ -52,7 +52,7 @@ const NEXT = String.raw`
     while (guard++ < 120) { await p.waitForTimeout(120); const s = await st(); if (!s.go) { forkSeen = true; const before = s.dir; const g = await p.evaluate(NEXT); if (g.g === 'left' || g.g === 'right') { await swipe(g.g); await p.waitForTimeout(500); const s2 = await st(); turned = s2.go && s2.dir === ((before + (g.g === 'right' ? 1 : 3)) & 3); break; } else if (g.g === 'tap') { await tap(); } else if (g.g === 'down') { await swipe('down'); } } }
     rec('swipe left/right turns at a fork', forkSeen && turned, { forkSeen, turned });
     // 3. swipe-up jump over the fallen column (no assist) and over a gap, from a running start
-    for (const [li, type] of [[0, 'column'], [1, 'gap']]) {
+    for (const [li, type] of [[2, 'column'], [1, 'gap']]) {  // level 3 column: level 1 no longer has a static column
       const prep = await p.evaluate(([li, type]) => { const d = window.__dm, S = d.S; d.start(li); S.tut = 0; d.assist(false); const L = d.L, CS = 4, h = L.hz.find((x) => x.type === type); const dir = h.axis === 0 ? 2 : 1, ctr = (c) => [((c % L.W) + 0.5) * CS, (((c / L.W) | 0) + 0.5) * CS];
         const cell = L.nb(h.c, (dir + 2) & 3), [x, z] = ctr(cell); d.teleport(x, z); S.run.dir = dir; S.run.tgt = cell; S.yaw = S.camYaw = Math.atan2(-[[0, -1], [1, 0], [0, 1], [-1, 0]][dir][0], -[[0, -1], [1, 0], [0, 1], [-1, 0]][dir][1]);
         window.__hz = { x: ctr(h.c)[0], z: ctr(h.c)[1], dir }; return window.__hz; }, [li, type]);

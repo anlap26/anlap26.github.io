@@ -7,7 +7,7 @@ const CS = 4, WT = 0.5, WH = 4.4, TIERH = 1.4, RL = 3.2, OUTH = 5.5, GAPW = 1.8,
 const { SPEED, GRAV, JUMPV } = PHYS;
 // Anna sprite sheets (16-frame run loops, 8 columns x 2 rows) cut from generated video; UPP = world units per sprite pixel
 const HSET = { back: { cw: 249, ch: 422, idle: 9, air: 12 }, back34: { cw: 296, ch: 429, idle: 9, air: 12 }, side: { cw: 334, ch: 428, idle: 8, air: 12 }, front34: { cw: 293, ch: 449, idle: 2, air: 8 } };
-const UPP = 2.0 / 435, FALLT = 6.5, FOGC = 0xc9ad8a, SCARE_LV = new Set([2, 4, 6, 7, 9]);
+const UPP = 2.0 / 435, FALLT = 6.5, FOGC = 0xc9ad8a, SCARE_LV = new Set([0, 2, 4, 6, 7, 9]);
 const SHEET = { eggs: { n: 3 }, dragon: { n: 3, cw: 411, h: 256 }, props: { n: 6, cw: 300, h: 256 } };
 const SAVE_KEY = "plibli-dragon-maze-v1";
 const SHARE = "https://plibli.com/play/dragon-maze/";
@@ -177,8 +177,9 @@ function prepLevel() {
   const Rg = mulRand(L.li * 977 + 13), W = L.W;
   L.scare = -1; L.bridge = new Set();
   const bad = new Set([L.start, L.altar, L.gold, ...L.shrines, ...L.eggs, ...L.hz.map((h) => h.c), ...L.gates.flatMap((g) => [g.c, g.n, g.item]), ...L.boulders.flatMap((b) => b.cells)]);
-  if (SCARE_LV.has(L.li)) { const p = L.path; for (let k = Math.floor(p.length * 0.4); k < p.length - 2; k++) { const c = p[k]; if (L.deg(c) === 2 && !L.ramp[c] && !bad.has(c)) { L.scare = c; break; } } }
+  if (SCARE_LV.has(L.li)) { if (L.li === 0) { if (L.deg(9) === 2) L.scare = 9; } else { const p = L.path; for (let k = Math.floor(p.length * 0.4); k < p.length - 2; k++) { const c = p[k]; if (L.deg(c) === 2 && !L.ramp[c] && !bad.has(c)) { L.scare = c; break; } } } }
   bad.add(L.scare);
+  if (L.li === 0) { L.bridge.add(12); return; }
   const straight = (c) => { if (bad.has(c) || L.ramp[c] || L.deg(c) !== 2) return -1; for (const [a, b, ax] of [[0, 2, 0], [1, 3, 1]]) if (L.isOpen(c, a) && L.isOpen(c, b) && L.tier[L.nb(c, a)] === L.tier[c] && L.tier[L.nb(c, b)] === L.tier[c]) return ax; return -1; };
   const want = [0, 0, 1, 1, 2, 2, 2, 3, 3, 3][L.li] || 0, order = [...Array(L.N).keys()].sort(() => Rg() - 0.5);
   let made = 0;
@@ -485,7 +486,7 @@ function buildWorld3D() {
       const glow = new THREE.Mesh(new THREE.PlaneGeometry(hz.axis === 0 ? CS : GAPW, hz.axis === 0 ? GAPW : CS), new THREE.MeshBasicMaterial({ color: 0x1a0d05, transparent: true, opacity: 0.6, depthWrite: false })); glow.rotation.x = -Math.PI / 2; glow.position.set(cx, h - 3.5, cz); world.add(glow);
       ents.push({ kind: "hz", hz });
     } else if (hz.type === "fall") {
-      const grp = new THREE.Group(), piv = new THREE.Group(), tree = L.li >= 4 && Math.round(hz.ph * 10) % 2 === 1;
+      const grp = new THREE.Group(), piv = new THREE.Group(), tree = hz.tree !== undefined ? hz.tree : L.li >= 4 && Math.round(hz.ph * 10) % 2 === 1;
       grp.position.set(cx, h, cz); grp.rotation.y = hz.axis === 0 ? 0 : Math.PI / 2; piv.position.set(1.55, 0.4, 0); grp.add(piv); world.add(grp);
       if (!tree) {
         const col = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.46, 3.5, 14), stoneMat); col.position.y = 1.35; col.castShadow = Q >= 2; piv.add(col);
@@ -520,7 +521,7 @@ function buildWorld3D() {
     const c0 = b.cells[0], c1 = b.cells[b.cells.length - 1], hi = (L.dist ? L.dist[c0] >= L.dist[c1] : true) ? c0 : c1, lo = hi === c0 ? c1 : c0;
     const A = ctr(hi), B = ctr(lo), len0 = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1, ux = (B[0] - A[0]) / len0, uz = (B[1] - A[1]) / len0;
     const a = [A[0] - ux * CS * 0.4, A[1] - uz * CS * 0.4], z = [B[0] + ux * CS * 0.4, B[1] + uz * CS * 0.4], len = Math.hypot(z[0] - a[0], z[1] - a[1]), vb = 4.6;
-    ents.push({ kind: "boulder", b, obj: m, a, z, h: th(c0), len, ux, uz, vb, tr: len / vb, per: len / vb + 3.4, off: (c0 % 7) * 0.9, cyc: -1, rolling: false, x: a[0], zz: a[1] });
+    ents.push({ kind: "boulder", b, obj: m, a, z, h: th(c0), len, ux, uz, vb, tr: len / vb, per: len / vb + 3.4, off: b.off !== undefined ? b.off : (c0 % 7) * 0.9, cyc: -1, rolling: false, x: a[0], zz: a[1] });
   }
   bigDragon = null;
   if (L.li === LEVELS.length - 1) {

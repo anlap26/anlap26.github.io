@@ -200,6 +200,17 @@ function buildOnce(li, seedBase) {
   return { li, name: cfg.name, W, H, N, open, tier, ramp, start, altar, path, dist, gates, stage, eggs, gold, shrines, hz, boulders, par: par2, nb, isOpen, deg };
 }
 
+// Level 1 showcase: fixed hazards in the order a normal run meets them (engine-independent, unlike the random sort above).
+// Route of a normal run: ... 11, 15 (5.6 s), 19, 18 (7.1 s), 17, 16, 12 (9.3 s), 8, 4, 8, 9 (12.2 s) ...
+function showcaseLevel1(L) {
+  L.hz = [
+    { c: 15, type: "fall", axis: 0, ph: 2.5, tree: false },  // falling stone column, ~5.6 s
+    { c: 18, type: "fall", axis: 1, ph: 0.5, tree: true },   // falling tree, ~7.1 s
+  ];
+  L.boulders = [{ cells: [16, 17], axis: 1, off: 4.6 }];  // off: rolls toward Anna while she runs the bottom corridor (~7.3-8.6 s)               // rolling boulder on the bottom corridor, ~7.8 s
+  return L;
+}
+
 // Deterministic: tries seeds until the level has all its gates, hazards and a long enough main path.
 export function buildLevel(li) {
   const cfg = LEVELS[li];
@@ -212,6 +223,7 @@ export function buildLevel(li) {
     if (score > bs) { bs = score; best = L; best.seed = s; }
     if (score >= 100 + 60 + 40 + 50 + 55) break;
   }
+  if (li === 0 && best) showcaseLevel1(best);
   return best;
 }
 
