@@ -44,11 +44,12 @@
 </style>
 <script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
-<body>
+<body class="play">
 <a class="skip" href="#content">Skip to content</a>
 <header class="top">
   <div class="shell bar">
     <a class="brand" href="/games/"><span class="logo">PLI<b>BLI</b></span></a>
+    <button class="find-toggle" type="button" aria-label="Search" aria-expanded="false">&#x1F50D;</button>
     <nav class="nav" aria-label="Games"><a href="/games/calendar/">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/free-games-this-week/">Free Games</a><a href="/games/codes/">Codes</a><a href="/games/play/orbit-gap/" aria-current="page">Play</a><a href="/games/fnati/">FNATI</a></nav>
     <form class="find" action="/games/all/" method="get" role="search">
       <label class="sr" for="site-q">Search games</label>
@@ -301,5 +302,6 @@
   requestAnimationFrame(loop);
 })();
 </script>
+<script>(function(){var b=document.querySelector(".find-toggle"),f=document.querySelector(".find");if(b&&f)b.addEventListener("click",function(){var o=f.classList.toggle("open");b.setAttribute("aria-expanded",o);if(o){var i=f.querySelector("input");if(i)i.focus();}});})();</script>
 </body>
 </html>

@@ -457,3 +457,17 @@ th { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.06em; text-trans
 
 /* Long related links wrapped on phones instead of widening the page (made phones zoom out). */
 @media (max-width: 640px) { .related a, .chips a { white-space: normal; border-radius: 14px; } }
+
+/* Play pages on phones: compact, non-sticky header (one scrollable nav row, search behind a button). */
+.find-toggle { display: none; }
+@media (max-width: 768px) {
+  body.play .top { position: static; }
+  body.play .bar { gap: 0.3rem 0.6rem; padding: 0.45rem 0; }
+  body.play .find-toggle { display: inline-flex; margin-left: auto; background: #1b1e2e; color: #fff; padding: 0.35rem 0.7rem; cursor: pointer; }
+  body.play .nav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  body.play .nav::-webkit-scrollbar { display: none; }
+  body.play .nav a { flex: 0 0 auto; white-space: nowrap; padding: 0.3rem 0.55rem; }
+  body.play .find { display: none; order: 4; flex: 1 1 100%; max-width: none; margin-left: 0; }
+  body.play .find.open { display: flex; }
+}
+
