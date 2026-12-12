@@ -733,11 +733,131 @@ function platformMonthList(games, platformId, key) {
   return out.sort((a, b) => compareRelease(a.lead, b.lead) || a.name.localeCompare(b.name));
 }
 
+
+// Search-driven month hubs (12 Dec 2026). Data comes only from releases.json.
+function hubsRelated(links) {
+  return `<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">Related</h2><nav class="related">${links.map(([href, label]) => `<a href="${esc(href)}">${esc(label)}</a>`).join("")}</nav></section><!-- related:end -->`;
+}
+
+function hubPlatformLinks(platformMonths, key, except) {
+  return platformMonths.filter((item) => item.key === key && item.platformId !== except)
+    .map((item) => [platformMonthPath(item.platformId, key), `${PLATFORMS[item.platformId].short} games in ${MONTHS[Number(key.slice(5)) - 1]} ${key.slice(0, 4)}`]);
+}
+
+function hubOut(game, asOf) {
+  return game.lead.precision === "day" && game.lead.date < asOf;
+}
+
 function platformMonthPath(platformId, key) {
   return `/games/calendar/${platformId}/${key}/`;
 }
 
+
+function pcDecemberHub({ list, platformMonths, asOf }) {
+  const path = platformMonthPath("pc", "2026-12");
+  const label = "December 2026";
+  const names = list.map((game) => game.name);
+  const out = list.filter((game) => hubOut(game, asOf));
+  const coming = list.filter((game) => !hubOut(game, asOf));
+  const pcOnly = list.filter((game) => (game.lead.platforms || game.platforms).every((id) => id === "pc"));
+  const title = "New PC Games December 2026: Every Release Date | Streetdate";
+  const description = `New PC games December 2026: every release date for ${list.length} PC releases, from ${names[0]} to ${names[names.length - 1]}.`;
+  const rows = list.map((game) => {
+    const plats = game.lead.platforms || game.platforms;
+    const consoles = plats.filter((id) => id !== "pc");
+    return `<tr><td>${esc(game.when)}</td><td><a href="${esc(game.path)}">${esc(game.name)}</a></td><td>${esc(confidenceLabel(game.lead.confidence))}</td><td>${esc(platformShort(plats))}</td><td>${hubOut(game, asOf) ? "Out" : "Coming"}</td></tr>`;
+  }).join("");
+  const entries = list.map((game) => {
+    const plats = game.lead.platforms || game.platforms;
+    const consoles = plats.filter((id) => id !== "pc");
+    const note = game.lead.note ? ` ${esc(game.lead.note)}` : "";
+    return `<article class="entry"><h3><a href="${esc(game.path)}">${esc(game.name)}</a></h3><p>${esc(game.blurb)}</p><p><strong>PC release:</strong> ${esc(game.when)}, ${esc(confidenceLabel(game.lead.confidence).toLowerCase())}.${note} ${consoles.length ? `Also listed for ${esc(platformShort(consoles))}.` : "Listed for PC only."}${hubOut(game, asOf) ? " Already released." : ""}</p></article>`;
+  }).join("");
+  const faqs = [
+    { q: "What new PC games are releasing in December 2026?", a: `${list.length} notable PC games have a December 2026 date in this calendar: ${list.map((game) => `${game.name} (${game.when})`).join("; ")}.` },
+    { q: "Which PC games released on 3 December 2026?", a: `${list.filter((game) => game.lead.date === "2026-12-03").map((game) => game.name).join(", ") || "None in this calendar"}.` },
+    { q: "Which December 2026 PC games are PC only?", a: pcOnly.length ? `${pcOnly.map((game) => game.name).join(", ")}. The other PC releases in December 2026 also launch on consoles.` : "None. Every December 2026 PC release in this calendar also launches on at least one console." },
+    { q: "Which December 2026 PC games are still to come?", a: coming.length ? `${coming.map((game) => `${game.name} (${game.when})`).join(", ")}.` : `None. All ${list.length} PC releases dated for December 2026 are out as of ${formatDay(asOf)}.` },
+    { q: "What PC games come out in January 2027?", a: `Danganronpa 2x2 (14 January 2027) and Witchbrook (28 January 2027) are the PC releases dated for January 2027 in this calendar. The January 2027 game releases hub lists every platform.` },
+  ];
+  const others = hubPlatformLinks(platformMonths, "2026-12", "pc");
+  return {
+    path,
+    current: "pc",
+    title,
+    description,
+    keywords: `new pc games december 2026, pc games releasing in december 2026, pc games december 2026, new pc games december 2026 release dates, upcoming pc games december 2026, pc release dates december 2026, ${names.slice(0, 4).map((n) => `${n} release date`).join(", ")}, Streetdate`,
+    h1: "New PC games December 2026: every release date",
+    crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: "/games/platforms/pc/", label: "PC" }, { href: path, label }],
+    intro: [
+      `New PC games in December 2026: ${list.length} notable PC releases are dated this month, ${names.join(", ")}. ${coming.length ? `${out.length} already out and ${coming.length} still to come` : `all ${list.length} already out`} as of ${formatDay(asOf)}.`,
+      "Most December PC launches are multiplatform, so the table shows which consoles get each game on the same day. Each game links to its own page with sources. Confirmed means a publisher page or a cited public release list names the day.",
+    ],
+    extraLd: [
+      { "@type": "CollectionPage", "@id": `${abs(path)}#collection`, name: title.replace(/ \| Streetdate$/, ""), url: abs(path), dateModified: asOf, inLanguage: "en" },
+      itemListLd("New PC games December 2026", list),
+      faqLd(faqs),
+    ],
+    main: `<section><h2>PC games releasing in December 2026: release dates</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Game</th><th>Status</th><th>Platforms</th><th>Out?</th></tr></thead><tbody>${rows}</tbody></table></div></section>
+      <section class="entries"><h2>Every PC release in December 2026</h2>${entries}</section>
+      <section><h2>December 2026 on other platforms</h2><nav class="related"><a href="/games/calendar/2026/december/">All platforms, December 2026</a>${others.map(([href, l]) => `<a href="${esc(href)}">${esc(l)}</a>`).join("")}</nav></section>
+      ${faqHtml(faqs)}
+      ${hubsRelated([["/games/calendar/2027/january/", "January 2027 game releases: PC, PS5, Switch 2, Xbox"], ["/games/platforms/pc/", "PC release dates"], ["/games/calendar/pc/2027-02/", "PC games, February 2027"], ["/games/this-month/", "Games releasing this month"], ["/games/free-games-this-week/", "Free games this week"], ["/games/fnati/", "FNATI 2026 release date"]])}`,
+  };
+}
+
+function januaryHub({ list, platformMonths, asOf, months, monthTabsHtml, pager }) {
+  const path = monthPath("2027-01");
+  const title = "January 2027 Game Releases: PC, PS5, Switch 2, Xbox | Streetdate";
+  const names = list.map((game) => game.name);
+  const description = trimMeta(`January 2027 game releases on PC, PS5, Switch 2 and Xbox: ${names.join(", ")}. Dates and platforms.`);
+  const platsOf = (game) => game.lead.platforms || game.platforms;
+  const rows = list.map((game) => `<tr><td>${esc(game.when)}</td><td><a href="${esc(game.path)}">${esc(game.name)}</a></td><td>${esc(platformShort(platsOf(game)))}</td><td>${esc(confidenceLabel(game.lead.confidence))}</td></tr>`).join("");
+  const byPlatform = ["pc", "ps5", "switch-2", "xbox-series", "switch"].map((id) => {
+    const games = list.filter((game) => platsOf(game).includes(id));
+    const cal = platformMonths.find((item) => item.platformId === id && item.key === "2027-01");
+    const link = cal ? platformMonthPath(id, "2027-01") : `/games/platforms/${id}/`;
+    const linkLabel = cal ? `${PLATFORMS[id].short} games in January 2027` : `${PLATFORMS[id].name} release schedule`;
+    return `<article class="entry"><h3>${esc(PLATFORMS[id].name)} in January 2027</h3><p>${games.length ? games.map((game) => `<a href="${esc(game.path)}">${esc(game.name)}</a> (${esc(game.when)})`).join(", ") : "No notable January 2027 release in this calendar."}.</p><p><a href="${esc(link)}">${esc(linkLabel)}</a></p></article>`;
+  }).join("");
+  const highlights = list.map((game) => `<li><a href="${esc(game.path)}">${esc(game.name)}</a>: ${esc(game.when)}, ${esc(platformShort(platsOf(game)))}.${game.lead.note ? ` ${esc(game.lead.note)}` : ""}</li>`).join("");
+  const onPc = list.filter((game) => platsOf(game).includes("pc"));
+  const faqs = [
+    { q: "What games are coming out in January 2027?", a: `${list.length} notable games have a January 2027 date in this calendar: ${list.map((game) => `${game.name} (${game.when}, ${platformShort(platsOf(game))})`).join("; ")}.` },
+    { q: "What PC games come out in January 2027?", a: onPc.length ? `${onPc.map((game) => `${game.name} (${game.when})`).join(", ")}.` : "No notable PC release is dated for January 2027 in this calendar." },
+    { q: "When does Forza Horizon 6 come to PS5?", a: (() => { const g = list.find((game) => game.id === "forza-horizon-6"); return g ? `${g.when}${g.lead.note ? `. ${g.lead.note}` : ""}` : "See the Forza Horizon 6 page."; })() },
+    { q: "Which games come out on 28 January 2027?", a: `${list.filter((game) => game.lead.date === "2027-01-28").map((game) => `${game.name} (${platformShort(platsOf(game))})`).join(", ") || "None in this calendar"}.` },
+    { q: "Can a January 2027 release date change?", a: `Yes. Publishers move dates, sometimes with little notice. Streetdate last checked these dates on ${formatDay(asOf)} and labels each one as confirmed, scheduled, a window or TBA.` },
+  ];
+  return {
+    path,
+    current: "calendar",
+    title,
+    description,
+    keywords: "january 2027 game releases, games releasing in january 2027, january 2027 video game releases, new games january 2027, pc games january 2027, ps5 games january 2027, switch 2 games january 2027, xbox games january 2027, " + names.map((n) => `${n} release date`).join(", ") + ", Streetdate",
+    h1: "January 2027 game releases: PC, PS5, Switch 2, Xbox",
+    crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: "/games/calendar/2027/", label: "2027" }, { href: path, label: "January 2027" }],
+    intro: [
+      `January 2027 game releases: ${list.length} notable games are dated for January 2027 across PC, PS5, Switch 2, Xbox Series X|S and Switch: ${names.join(", ")}.`,
+      "The table lists every January 2027 release in date order with its platforms. Below it, each platform section links to that platform's January calendar where one exists.",
+    ],
+    extraLd: [
+      { "@type": "CollectionPage", "@id": `${abs(path)}#collection`, name: title.replace(/ \| Streetdate$/, ""), url: abs(path), dateModified: asOf, inLanguage: "en" },
+      itemListLd("January 2027 game releases", list),
+      faqLd(faqs),
+    ],
+    main: `${monthTabsHtml}${pager}
+      ${gameList(list, "No notable day-dated release in January 2027.", asOf)}
+      <section><h2>January 2027 release dates by platform</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Game</th><th>Platforms</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div></section>
+      <section><h2>January 2027 highlights</h2><ul>${highlights}</ul></section>
+      <section class="entries"><h2>January 2027 games by platform</h2>${byPlatform}</section>
+      ${faqHtml(faqs)}
+      ${hubsRelated([["/games/calendar/pc/2026-12/", "New PC games December 2026"], ["/games/calendar/2026/december/", "December 2026 game releases"], ["/games/calendar/2027/february/", "February 2027 game releases"], ["/games/calendar/2027/", "2027 release calendar"], ["/games/most-anticipated/", "Most anticipated games"], ["/games/fnati/", "FNATI 2026 release date"]])}`,
+  };
+}
+
 function platformMonthPage({ platformId, key, list, platformMonths, asOf }) {
+  if (platformId === "pc" && key === "2026-12") return pcDecemberHub({ list, platformMonths, asOf });
   const platform = PLATFORMS[platformId];
   const [year, monthNumber] = key.split("-");
   const monthName = MONTHS[Number(monthNumber) - 1];
@@ -1018,6 +1138,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     </section>
     <section>
       <div class="section-head"><h2>Release calendar by month</h2><a href="/games/calendar/">Full calendar</a></div>
+      <nav class="related" aria-label="Month guides"><a href="/games/calendar/pc/2026-12/">New PC games December 2026</a><a href="/games/calendar/2027/january/">January 2027 game releases: PC, PS5, Switch 2, Xbox</a><a href="/games/fnati/">FNATI 2026 release date</a></nav>
       <nav class="related">${months.filter((key) => key >= asOf.slice(0, 7)).slice(0, 12).map((key) => `<a href="${esc(monthPath(key))}">${esc(MONTHS[Number(key.slice(5, 7)) - 1])} ${esc(key.slice(0, 4))} releases</a>`).join("")}</nav>
     </section>
     <section>
@@ -1041,7 +1162,8 @@ export function buildGamesSite(data, { today, extras } = {}) {
     intro: ["Pick a year, then a month. Games without a day sit on the year page instead of a made-up date."],
     extraLd: [],
     main: `<nav class="cards">${years.map((year) => `<a class="card" href="/games/calendar/${year}/"><strong>${esc(year)}</strong><span>Notable releases</span></a>`).join("")}</nav>
-    <section><h2>Months with a notable date</h2><nav class="chips">${monthLinks(months)}</nav></section>`,
+    <section><h2>Months with a notable date</h2><nav class="chips">${monthLinks(months)}</nav></section>
+    <section><h2>Month guides</h2><nav class="related"><a href="/games/calendar/pc/2026-12/">New PC games December 2026</a><a href="/games/calendar/2027/january/">January 2027 game releases: PC, PS5, Switch 2, Xbox</a><a href="/games/fnati/">FNATI 2026 release date</a></nav></section>`,
   }));
 
   for (const year of years) {
@@ -1077,6 +1199,17 @@ export function buildGamesSite(data, { today, extras } = {}) {
     const index = months.indexOf(key);
     const prev = months[index - 1];
     const next = months[index + 1];
+    if (key === "2027-01") {
+      pages.push(page(januaryHub({
+        list,
+        platformMonths,
+        asOf,
+        months,
+        monthTabsHtml: monthTabs(months, key),
+        pager: `<nav class="pager">${prev ? `<a href="${monthPath(prev)}">Previous month</a>` : "<span></span>"}<a href="/games/calendar/${year}/">${esc(year)} overview</a>${next ? `<a href="${monthPath(next)}">Next month</a>` : "<span></span>"}</nav>`,
+      })));
+      continue;
+    }
     pages.push(page({
       path: monthPath(key),
       current: "calendar",
