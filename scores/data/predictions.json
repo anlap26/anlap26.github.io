@@ -7989,10 +7989,14 @@
       "awayPoints": 39,
       "awayPlayed": 20,
       "explanation": "Model form-table-v1 calls an away win for Middlesbrough. Preston North End: 14 points from 20 matches. 20 goals for and 34 against. Recent form, most recent first: LDDWD. Strength 0.8. Middlesbrough: 39 points from 20 matches. 37 goals for and 23 against. Recent form, most recent first: WDLWW. Strength 2.08. Edge after a fixed +0.25 home adjustment is -1.03. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "3",
+        "code": "A"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T14:50:34.872Z",
+      "review": "What matched: the pre-match call was a away win, and the match finished 1–3, a away win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "elc:401880093",
@@ -8017,10 +8021,14 @@
       "awayPoints": 17,
       "awayPlayed": 20,
       "explanation": "Model form-table-v1 calls a home win for Queens Park Rangers. Queens Park Rangers: 29 points from 20 matches. 27 goals for and 22 against. Recent form, most recent first: LLDDW. Strength 1.31. Watford: 17 points from 20 matches. 17 goals for and 33 against. Recent form, most recent first: DLDLL. Strength 0.55. Edge after a fixed +0.25 home adjustment is 1.01. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "2",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-12T14:50:34.872Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–2, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "elc:401880091",
@@ -8045,10 +8053,14 @@
       "awayPoints": 39,
       "awayPlayed": 20,
       "explanation": "Model form-table-v1 calls a draw. Stoke City: 38 points from 20 matches. 28 goals for and 22 against. Recent form, most recent first: LWLWW. Strength 1.9. West Bromwich Albion: 39 points from 20 matches. 32 goals for and 19 against. Recent form, most recent first: DWWWD. Strength 2.15. Edge after a fixed +0.25 home adjustment is 0.01. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": false,
+      "settledAt": "2026-12-12T14:50:34.872Z",
+      "review": "What matched: the scoreline is 1–0, which is a home win. Where it was wrong: the pre-match call was a draw, and that outcome did not happen. Why: form-table-v1 only compared the pre-match table and form numbers stored with the call, plus a fixed +0.25 home adjustment. It is not rewritten after the result."
     },
     {
       "id": "laliga:401882771",

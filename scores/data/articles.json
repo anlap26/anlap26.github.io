@@ -360,6 +360,18 @@
           "value": "1"
         },
         {
+          "label": "Championship first",
+          "value": "Middlesbrough 42"
+        },
+        {
+          "label": "Championship second",
+          "value": "Wolverhampton Wanderers 41"
+        },
+        {
+          "label": "Championship gap",
+          "value": "1"
+        },
+        {
           "label": "Liga MX first",
           "value": "Guadalajara 33"
         },
@@ -408,18 +420,6 @@
           "value": "1"
         },
         {
-          "label": "Championship first",
-          "value": "Wolverhampton Wanderers 41"
-        },
-        {
-          "label": "Championship second",
-          "value": "Middlesbrough 39"
-        },
-        {
-          "label": "Championship gap",
-          "value": "2"
-        },
-        {
           "label": "Premiership first",
           "value": "Rangers 42"
         },
@@ -435,7 +435,7 @@
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the UEFA Conference League: AS Monaco on 13, Sint-Truidense on 13.",
-        "UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Wolverhampton Wanderers 41, Middlesbrough 39, gap 2. Premiership: Rangers 42, Celtic 40, gap 2.",
+        "UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Bundesliga: Borussia Dortmund 27, Bayern Munich 26, gap 1. Championship: Middlesbrough 42, Wolverhampton Wanderers 41, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Super Lig: Galatasaray 35, Trabzonspor 34, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Premiership: Rangers 42, Celtic 40, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
