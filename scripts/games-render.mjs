@@ -974,8 +974,11 @@ function videoGameLd(game) {
     node.trailer = {
       "@type": "VideoObject",
       name: game.trailerTitle || `${game.name} trailer`,
+      description: game.trailerDescription || `${game.trailerTitle || `${game.name} trailer`}, the official video for ${game.name}.`,
       url: game.trailer,
+      embedUrl: id ? `https://www.youtube.com/embed/${id}` : undefined,
       thumbnailUrl: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : undefined,
+      uploadDate: game.trailerUploadDate,
     };
   }
   return node;
