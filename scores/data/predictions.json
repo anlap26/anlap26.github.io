@@ -9781,10 +9781,14 @@
       "awayPoints": 54,
       "awayPlayed": 34,
       "explanation": "Model form-table-v1 calls a home win for Vancouver Whitecaps. Vancouver Whitecaps: 64 points from 34 matches. 74 goals for and 34 against. Recent form, most recent first: WWWWW. Strength 2.51. St. Louis CITY SC: 54 points from 34 matches. 59 goals for and 48 against. Recent form, most recent first: WWLWW. Strength 1.96. Edge after a fixed +0.25 home adjustment is 0.79. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "0",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-13T04:57:57.989Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–0, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "jleague:401877507",
