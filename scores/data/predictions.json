@@ -10037,10 +10037,14 @@
       "awayPoints": 15,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a home win for Kocaelispor. Kocaelispor: 24 points from 14 matches. 18 goals for and 13 against. Recent form, most recent first: DWDWD. Strength 1.8. Genclerbirligi: 15 points from 14 matches. 14 goals for and 24 against. Recent form, most recent first: DLWLW. Strength 1.1. Edge after a fixed +0.25 home adjustment is 0.96. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-13T13:31:46.735Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "eredivisie:401875514",
@@ -10065,10 +10069,14 @@
       "awayPoints": 11,
       "awayPlayed": 15,
       "explanation": "Model form-table-v1 calls a home win for PSV Eindhoven. PSV Eindhoven: 35 points from 15 matches. 50 goals for and 17 against. Recent form, most recent first: DWWLW. Strength 2.53. Telstar: 11 points from 15 matches. 20 goals for and 30 against. Recent form, most recent first: DLLDW. Strength 0.74. Edge after a fixed +0.25 home adjustment is 2.04. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "4",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-13T13:31:46.735Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 4–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "seriea:401875007",
@@ -10093,10 +10101,14 @@
       "awayPoints": 33,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a home win for Lazio. Lazio: 36 points from 14 matches. 32 goals for and 12 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 2.79. AS Roma: 33 points from 14 matches. 40 goals for and 12 against. No separate recent-form string was available, so season points per game was used for the form part of the blend as well. Strength 2.66. Edge after a fixed +0.25 home adjustment is 0.38. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "2",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-13T13:31:46.735Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 2–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "belgian:401878919",

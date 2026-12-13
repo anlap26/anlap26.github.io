@@ -396,18 +396,6 @@
           "value": "1"
         },
         {
-          "label": "Eredivisie first",
-          "value": "PSV Eindhoven 35"
-        },
-        {
-          "label": "Eredivisie second",
-          "value": "Heerenveen 33"
-        },
-        {
-          "label": "Eredivisie gap",
-          "value": "2"
-        },
-        {
           "label": "Premiership first",
           "value": "Rangers 42"
         },
@@ -430,12 +418,24 @@
         {
           "label": "Premier League gap",
           "value": "3"
+        },
+        {
+          "label": "Primeira Liga first",
+          "value": "FC Porto 37"
+        },
+        {
+          "label": "Primeira Liga second",
+          "value": "Benfica 34"
+        },
+        {
+          "label": "Primeira Liga gap",
+          "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the Championship: Middlesbrough on 42, Wolverhampton Wanderers on 42.",
-        "Championship: Middlesbrough 42, Wolverhampton Wanderers 42, gap 0. UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Eredivisie: PSV Eindhoven 35, Heerenveen 33, gap 2. Premiership: Rangers 42, Celtic 40, gap 2. Premier League: Arsenal 31, Manchester City 28, gap 3.",
+        "Championship: Middlesbrough 42, Wolverhampton Wanderers 42, gap 0. UEFA Conference League: AS Monaco 13, Sint-Truidense 13, gap 0. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Premiership: Rangers 42, Celtic 40, gap 2. Premier League: Arsenal 31, Manchester City 28, gap 3. Primeira Liga: FC Porto 37, Benfica 34, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
