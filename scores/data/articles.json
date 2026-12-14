@@ -105,11 +105,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "454"
+          "value": "457"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "148.0"
+          "value": "149.0"
         },
         {
           "label": "Goals per match",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 454 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 148.0 matches and 3.07 goals per match.",
+        "Added together, those clubs have 457 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 149.0 matches and 3.07 goals per match.",
         "Internazionale have the most goals for on that table, 43. Como have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -293,7 +293,7 @@
         },
         {
           "label": "Serie A goals",
-          "value": "454"
+          "value": "457"
         },
         {
           "label": "La Liga goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 409 goals. Serie A 3.07 goals per match from 454 goals. La Liga 3.06 goals per match from 493 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 417 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 409 goals. Serie A 3.07 goals per match from 457 goals. La Liga 3.06 goals per match from 493 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 417 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -593,309 +593,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "slug": "preview-hull-city-tottenham-401879205",
-      "title": "Hull City vs Tottenham Hotspur pre-match comparison",
-      "firstPublished": "2026-12-14",
-      "generatedOn": "2026-12-14",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Hull City vs Tottenham Hotspur"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 14 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Hull City position",
-          "value": "11"
-        },
-        {
-          "label": "Hull City points",
-          "value": "21"
-        },
-        {
-          "label": "Hull City played",
-          "value": "14"
-        },
-        {
-          "label": "Hull City goals for",
-          "value": "19"
-        },
-        {
-          "label": "Hull City goals against",
-          "value": "14"
-        },
-        {
-          "label": "Tottenham Hotspur position",
-          "value": "12"
-        },
-        {
-          "label": "Tottenham Hotspur points",
-          "value": "20"
-        },
-        {
-          "label": "Tottenham Hotspur played",
-          "value": "14"
-        },
-        {
-          "label": "Tottenham Hotspur goals for",
-          "value": "16"
-        },
-        {
-          "label": "Tottenham Hotspur goals against",
-          "value": "13"
-        },
-        {
-          "label": "Stadium",
-          "value": "The MKM Stadium"
-        },
-        {
-          "label": "Hull City form",
-          "value": "WDWWL"
-        },
-        {
-          "label": "Tottenham Hotspur form",
-          "value": "DDWWLWWW"
-        }
-      ],
-      "paragraphs": [
-        "Hull City against Tottenham Hotspur is on the Premier League scoreboard for Mon 14 Dec at 22:00 Europe/Nicosia, at The MKM Stadium.",
-        "Hull City are 11th in the fetched table, with 21 points from 14 matches, 19 goals for and 14 against.",
-        "Tottenham Hotspur are 12th, with 20 points from 14 matches, 16 goals for and 13 against.",
-        "Fetched recent results for Hull City, most recent first: WDWWL.",
-        "Fetched recent results for Tottenham Hotspur, most recent first: DDWWLWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "hull-city",
-          "name": "Hull City"
-        },
-        {
-          "slug": "tottenham",
-          "name": "Tottenham Hotspur"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879205",
-          "leagueId": "epl",
-          "label": "Hull City vs Tottenham Hotspur"
-        }
-      ]
-    },
-    {
-      "slug": "preview-espanyol-celta-vigo-401882772",
-      "title": "Espanyol vs Celta Vigo pre-match comparison",
-      "firstPublished": "2026-12-14",
-      "generatedOn": "2026-12-14",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Espanyol vs Celta Vigo"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 14 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Espanyol position",
-          "value": "14"
-        },
-        {
-          "label": "Espanyol points",
-          "value": "17"
-        },
-        {
-          "label": "Espanyol played",
-          "value": "15"
-        },
-        {
-          "label": "Espanyol goals for",
-          "value": "16"
-        },
-        {
-          "label": "Espanyol goals against",
-          "value": "16"
-        },
-        {
-          "label": "Celta Vigo position",
-          "value": "16"
-        },
-        {
-          "label": "Celta Vigo points",
-          "value": "13"
-        },
-        {
-          "label": "Celta Vigo played",
-          "value": "15"
-        },
-        {
-          "label": "Celta Vigo goals for",
-          "value": "13"
-        },
-        {
-          "label": "Celta Vigo goals against",
-          "value": "18"
-        },
-        {
-          "label": "Stadium",
-          "value": "RCDE Stadium"
-        },
-        {
-          "label": "Espanyol form",
-          "value": "DDWDW"
-        },
-        {
-          "label": "Celta Vigo form",
-          "value": "DLLLL"
-        }
-      ],
-      "paragraphs": [
-        "Espanyol against Celta Vigo is on the La Liga scoreboard for Mon 14 Dec at 22:00 Europe/Nicosia, at RCDE Stadium.",
-        "Espanyol are 14th in the fetched table, with 17 points from 15 matches, 16 goals for and 16 against.",
-        "Celta Vigo are 16th, with 13 points from 15 matches, 13 goals for and 18 against.",
-        "Fetched recent results for Espanyol, most recent first: DDWDW.",
-        "Fetched recent results for Celta Vigo, most recent first: DLLLL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "espanyol",
-          "name": "Espanyol"
-        },
-        {
-          "slug": "celta-vigo",
-          "name": "Celta Vigo"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882772",
-          "leagueId": "laliga",
-          "label": "Espanyol vs Celta Vigo"
-        }
-      ]
-    },
-    {
-      "slug": "preview-atalanta-genoa-401875032",
-      "title": "Atalanta vs Genoa pre-match comparison",
-      "firstPublished": "2026-12-14",
-      "generatedOn": "2026-12-14",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Atalanta vs Genoa"
-        },
-        {
-          "label": "Competition",
-          "value": "Serie A"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 14 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:30 Europe/Nicosia"
-        },
-        {
-          "label": "Atalanta position",
-          "value": "10"
-        },
-        {
-          "label": "Atalanta points",
-          "value": "19"
-        },
-        {
-          "label": "Atalanta played",
-          "value": "14"
-        },
-        {
-          "label": "Atalanta goals for",
-          "value": "25"
-        },
-        {
-          "label": "Atalanta goals against",
-          "value": "27"
-        },
-        {
-          "label": "Genoa position",
-          "value": "11"
-        },
-        {
-          "label": "Genoa points",
-          "value": "17"
-        },
-        {
-          "label": "Genoa played",
-          "value": "14"
-        },
-        {
-          "label": "Genoa goals for",
-          "value": "15"
-        },
-        {
-          "label": "Genoa goals against",
-          "value": "22"
-        },
-        {
-          "label": "Stadium",
-          "value": "New Balance Arena"
-        },
-        {
-          "label": "Atalanta form",
-          "value": "WDWWD"
-        },
-        {
-          "label": "Genoa form",
-          "value": "DLLWL"
-        }
-      ],
-      "paragraphs": [
-        "Atalanta against Genoa is on the Serie A scoreboard for Mon 14 Dec at 19:30 Europe/Nicosia, at New Balance Arena.",
-        "Atalanta are 10th in the fetched table, with 19 points from 14 matches, 25 goals for and 27 against.",
-        "Genoa are 11th, with 17 points from 14 matches, 15 goals for and 22 against.",
-        "Fetched recent results for Atalanta, most recent first: WDWWD.",
-        "Fetched recent results for Genoa, most recent first: DLLWL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "atalanta",
-          "name": "Atalanta"
-        },
-        {
-          "slug": "genoa",
-          "name": "Genoa"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401875032",
-          "leagueId": "seriea",
-          "label": "Atalanta vs Genoa"
-        }
-      ]
     }
   ]
 }
