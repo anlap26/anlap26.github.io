@@ -597,42 +597,77 @@ function coverCard(game, asOf) {
   </li>`;
 }
 
-// Homepage promo card for our own free browser game Orbit Gap (shown in the "Coming this week" row).
-const ORBIT_GAP_CARD = `<li class="cover orbit-card">
-    <a class="cover-link" href="/games/play/orbit-gap/" aria-label="Orbit Gap: play free">
-      <span class="chip orbit-free">Free</span>
-      <img class="art" src="/games/art/orbit-gap.webp" alt="Orbit Gap key art: a glowing orb circling between rings with gaps" width="1232" height="706">
-      <span class="cover-name">Orbit Gap</span>
-    </a>
-    <div class="cover-meta"><span class="pill">Browser</span><span class="pill">One-tap</span><a class="cta slim" href="/games/play/orbit-gap/">Play free</a></div>
-  </li>`;
+// Our own free browser games, shown in the "Play free games" section near the top of the homepage.
+// This section is independent of the "Coming this week" list, so it stays even in weeks with no releases.
+const OUR_GAMES = [
+  {
+    path: "/games/play/dragon-maze/",
+    name: "Anna and the Lost Dragon",
+    art: "/games/art/dragon-maze.webp",
+    alt: "Anna and the Lost Dragon key art: a white-haired warrior before towering sandstone ruins with a giant stone face, a baby dragon and dragon eggs",
+    kind: "3D maze",
+    hook: "Run, dodge traps and find dragon eggs in ancient ruins.",
+    genre: "Adventure",
+  },
+  {
+    path: "/games/play/pava-run/",
+    name: "Pava Run",
+    art: "/games/art/pava-run.webp",
+    alt: "Pava Run Christmas edition key art: Pava the peahen in a Santa hat gliding over sea cliffs with Hen and the rooster",
+    kind: "Runner",
+    hook: "Dash, jump and glide with Pava the peahen in her Santa hat.",
+    genre: "Endless runner",
+  },
+  {
+    path: "/games/play/orbit-gap/",
+    name: "Orbit Gap",
+    art: "/games/art/orbit-gap.webp",
+    alt: "Orbit Gap key art: a glowing orb circling between rings with gaps",
+    kind: "One-tap",
+    hook: "One tap sends your orb through the gaps in spinning rings.",
+    genre: "Arcade",
+  },
+];
 
-// Homepage promo card for our second free browser game Pava Run (shown right after Orbit Gap).
-const PAVA_RUN_CARD = `<li class="cover orbit-card">
-    <a class="cover-link" href="/games/play/pava-run/" aria-label="Pava Run: play free">
+function playFreeSection() {
+  const cards = OUR_GAMES.map((g) => `<li class="cover orbit-card play-free-card">
+    <a class="cover-link" href="${g.path}" aria-label="${esc(g.name)}: play free">
       <span class="chip orbit-free">Free</span>
-      <img class="art" src="/games/art/pava-run.webp" alt="Pava Run Christmas edition key art: Pava the peahen in a Santa hat gliding over Cyprus sea cliffs with Hen and the rooster" width="1232" height="706" loading="lazy">
-      <span class="cover-name">Pava Run</span>
+      <img class="art" src="${g.art}" alt="${esc(g.alt)}" width="1232" height="706">
+      <span class="cover-name">${esc(g.name)}</span>
     </a>
-    <div class="cover-meta"><span class="pill">Browser</span><span class="pill">Runner</span><a class="cta slim" href="/games/play/pava-run/">Play free</a></div>
-  </li>`;
+    <p class="play-free-hook">${esc(g.hook)}</p>
+    <div class="cover-meta"><span class="pill">Browser</span><span class="pill">${esc(g.kind)}</span><a class="cta slim" href="${g.path}">Play free</a></div>
+  </li>`).join("");
+  return `<section class="play-free" aria-labelledby="play-free-title">
+      <header class="section-head"><h2 id="play-free-title">Play free games</h2><span>No download, plays in your browser</span></header>
+      <ol class="covers wrap play-free-grid">${cards}</ol>
+    </section>
+`;
+}
 
-// Homepage promo card for our third free browser game, the dragon maze (shown right after Pava Run).
-const DRAGON_MAZE_CARD = `<li class="cover orbit-card">
-    <a class="cover-link" href="/games/play/dragon-maze/" aria-label="Anna and the Lost Dragon: dragon maze game, play free">
-      <span class="chip orbit-free">Free</span>
-      <img class="art" src="/games/art/dragon-maze.webp" alt="Anna and the Lost Dragon key art: a white-haired warrior before towering sandstone ruins with a giant stone face, a baby dragon and dragon eggs" width="1232" height="706" loading="lazy">
-      <span class="cover-name">Anna and the Lost Dragon</span>
-    </a>
-    <div class="cover-meta"><span class="pill">Browser</span><span class="pill">3D maze</span><a class="cta slim" href="/games/play/dragon-maze/">Play free</a></div>
-  </li>`;
-
-function weekCoversWithOrbit(games, asOf) {
-  const cards = games.map((game) => coverCard(game, asOf));
-  const poe = games.findIndex((game) => game.id === "path-of-exile-2");
-  if (poe >= 0) cards.splice(poe + 1, 0, ORBIT_GAP_CARD, PAVA_RUN_CARD, DRAGON_MAZE_CARD);
-  else cards.unshift(ORBIT_GAP_CARD, PAVA_RUN_CARD, DRAGON_MAZE_CARD);
-  return cards.join("");
+function ourGamesLd() {
+  return {
+    "@type": "ItemList",
+    name: "Free browser games on Plibli",
+    numberOfItems: OUR_GAMES.length,
+    itemListElement: OUR_GAMES.map((g, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "VideoGame",
+        name: g.name,
+        url: abs(g.path),
+        image: abs(g.art),
+        description: g.hook,
+        genre: g.genre,
+        gamePlatform: "Web browser",
+        applicationCategory: "Game",
+        isAccessibleForFree: true,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock" },
+      },
+    })),
+  };
 }
 
 function gameList(games, empty, asOf) {
@@ -1111,6 +1146,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
         ...homeFaq(),
       ]),
       itemListLd("Most anticipated upcoming games on Plibli", anticipated.slice(0, 8)),
+      ourGamesLd(),
     ],
     main: (() => {
       const featured = [...games]
@@ -1118,7 +1154,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
         .sort((a, b) => (b.anticipation || 0) - (a.anticipation || 0) || compareRelease(a.lead, b.lead))[0] || anticipated[0];
       const genre = GENRES[featured.genres[0]].name.toUpperCase();
       const line = featured.blurb.split(/(?<=\.)\s/)[0];
-      return `${codesAnnounceHtml(extras?.codes, esc)}<div class="stage">
+      return `${codesAnnounceHtml(extras?.codes, esc)}${playFreeSection()}<div class="stage">
       <section class="hero">
         <div class="hero-art">${artMarkup(featured, "hero")}</div>
         <div class="hero-copy">
@@ -1139,7 +1175,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
       <section class="week">
         <header class="section-head"><h2>Coming this week</h2><span data-week-span>${esc(formatSpan(week.start, week.end))}</span></header>
         ${monthTabs(months, month)}
-        ${thisWeek.length ? `<ol class="covers" data-week-list>${weekCoversWithOrbit(thisWeek, asOf)}</ol><p class="empty" data-week-empty hidden>No notable release falls in this week. <a href="/games/calendar/">Open the calendar</a>.</p>` : `<p class="empty">No notable release falls in this week.</p>`}
+        ${thisWeek.length ? `<ol class="covers" data-week-list>${thisWeek.map((game) => coverCard(game, asOf)).join("")}</ol><p class="empty" data-week-empty hidden>No notable release falls in this week. <a href="/games/calendar/">Open the calendar</a>.</p>` : `<p class="empty">No notable release falls in this week.</p>`}
         <p class="more"><a href="/games/this-week/">View full week</a></p>
         <!-- launch-guides:start --><nav class="related" aria-label="Launch guides"><a href="/games/free-games-this-week/">Free games this week: Epic, PS Plus, Game Pass, Prime</a><a href="/games/codes/">Game codes: Genshin, Star Rail, ZZZ, Blox Fruits</a><a href="/games/path-of-exile-2-release-time/">Path of Exile 2 1.0 release time: unlock in your time zone</a><a href="/games/game-awards-2026/">The Game Awards 2026 announcements, release dates and winners</a></nav><!-- launch-guides:end -->
       </section>

@@ -471,3 +471,23 @@ th { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.06em; text-trans
   body.play .find.open { display: flex; }
 }
 
+
+/* "Play free games" section on the homepage: our own browser games (Anna and the Lost Dragon, Pava Run, Orbit Gap). */
+.play-free { margin: 0.4rem 0 1.2rem; }
+.play-free .section-head span { color: var(--muted); font-size: 0.9rem; }
+.covers.wrap.play-free-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.play-free-card .cover-name { min-height: 0; }
+.play-free-hook { margin: 0.3rem 0 0.55rem; color: var(--muted); font-size: 0.9rem; line-height: 1.35; }
+.play-free-card .art { object-fit: cover; }
+.play-free-card .cover-meta .cta { margin-left: auto; }
+@media (min-width: 701px) { .play-free-card .cover-meta .cta { flex-basis: 100%; text-align: center; } }
+@media (max-width: 700px) {
+  .covers.wrap.play-free-grid { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
+  .play-free-card { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 0.7rem; align-items: start; }
+  .play-free-card .cover-link { display: contents; }
+  .play-free-card .art { grid-column: 1; grid-row: 1 / span 3; height: 100%; min-height: 5.4rem; align-self: stretch; }
+  .play-free-card .chip { top: 0.8rem; left: 0.8rem; }
+  .play-free-card .cover-name { grid-column: 2; margin-top: 0; }
+  .play-free-card .play-free-hook { grid-column: 2; margin: 0.15rem 0 0.4rem; font-size: 0.85rem; }
+  .play-free-card .cover-meta { grid-column: 2; }
+}
