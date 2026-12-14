@@ -1,32 +1,26 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "announce": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "games": [
       {
         "id": "genshin-impact",
         "codes": [
-          "GS73XANLRT"
+          "GS73XANALH"
         ]
       },
       {
         "id": "honkai-star-rail",
         "codes": [
           {
-            "code": "4A5DU8BBHXT3",
-            "expires": "13 Dec"
+            "code": "2026HYFXOXO",
+            "expires": "17 Dec"
           },
           {
-            "code": "7SLDDQTSZESF",
-            "expires": "13 Dec"
-          },
-          {
-            "code": "HT4DV8SBYFTB",
-            "expires": "13 Dec"
-          },
-          "7B4VU9SSYEVT"
-        ],
-        "note": "3 expire 13 Dec"
+            "code": "REDVELVETFR1",
+            "expires": "17 Dec"
+          }
+        ]
       }
     ]
   },
@@ -55,6 +49,11 @@
         }
       ],
       "codes": [
+        {
+          "code": "GS73XANALH",
+          "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
+          "note": "Newest (14 December). Listed by HoyoBuild and KodeGG. Same reward group as GS73XANLRT, GS73XIABBB and GS73XOQOTQ: only one of the four can be redeemed per account."
+        },
         {
           "code": "GS73XANLRT",
           "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
@@ -131,19 +130,14 @@
       ],
       "codes": [
         {
-          "code": "4A5DU8BBHXT3",
-          "reward": "100 Stellar Jade, 4 Refined Aether",
-          "note": "Version 4.8 special program code: valid for about two days only (expires 13 December 2026, 5:00 PM). Listed by Gachafeed and HoyoBuild."
+          "code": "2026HYFXOXO",
+          "reward": "60 Stellar Jade",
+          "note": "Added 11 December; expires in about 3 days (around 17 December). Listed by Gachafeed and KodeGG."
         },
         {
-          "code": "7SLDDQTSZESF",
-          "reward": "100 Stellar Jade, 5 Traveler's Guide",
-          "note": "Version 4.8 special program code: valid for about two days only (expires 13 December 2026, 5:00 PM). Listed by Gachafeed and HoyoBuild."
-        },
-        {
-          "code": "HT4DV8SBYFTB",
-          "reward": "100 Stellar Jade, 50,000 Credits",
-          "note": "Version 4.8 special program code: valid for about two days only (expires 13 December 2026, 5:00 PM). Listed by Gachafeed and HoyoBuild."
+          "code": "REDVELVETFR1",
+          "reward": "60 Stellar Jade",
+          "note": "Added 11 December; expires in about 3 days (around 17 December). Listed by Gachafeed and KodeGG."
         },
         {
           "code": "7B4VU9SSYEVT",
@@ -178,6 +172,9 @@
         }
       ],
       "expired": [
+        "4A5DU8BBHXT3",
+        "7SLDDQTSZESF",
+        "HT4DV8SBYFTB",
         "AHABLESSYOU",
         "NEVERGONNAMAKE",
         "NEVERGONNAGIVE"
