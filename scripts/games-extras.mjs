@@ -60,14 +60,21 @@ function faqHtml(faqs, esc) {
   return `<section class="faq"><h2>Questions</h2>${faqs.map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}</section>`;
 }
 
-// "New codes" announcement. Driven by codes.json "announce": { date, games: [{ id, codes: [...], note }] }.
-// Wrapped in codes-announce markers so it can be replaced on later days; omitted when there is nothing new.
+// Codes announcement strip (home page and /codes/ hub). Driven by codes.json "announce": { date, games: [{ id, codes: [...], note }] }.
+// The headline shows the latest check date (codes.json "checked", updated by the daily codes check), so the strip
+// never looks stale on days without new codes; the day the announced codes were added is shown separately.
+// Wrapped in codes-announce markers so it can be replaced on later days; omitted when there is nothing to show.
 export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
   const a = codes?.announce;
   if (!a || !a.games?.length) return "";
   const byId = new Map(codes.games.map((g) => [g.id, g]));
   const d = Number(a.date.slice(8, 10));
   const mon = MONTHS[Number(a.date.slice(5, 7)) - 1].slice(0, 3);
+  const checkedYmd = typeof codes.checked === "string" && /^\d{4}-\d{2}-\d{2}/.test(codes.checked) ? codes.checked : a.date;
+  const isNewToday = a.date.slice(0, 10) === checkedYmd.slice(0, 10);
+  const head = isNewToday
+    ? `<span class="codes-announce-tag">New</span> <strong>New codes · checked ${esc(dayLabel(checkedYmd))}:</strong>`
+    : `<span class="codes-announce-tag">Active</span> <strong>Active codes — checked ${esc(dayLabel(checkedYmd))}:</strong>`;
   const items = a.games.filter((x) => byId.has(x.id) && x.codes?.length);
   if (!items.length) return "";
   const summary = items.map((x) => `<a href="${esc(codesPath(byId.get(x.id)))}">${esc(byId.get(x.id).name)} +${x.codes.length}</a>${x.note ? ` <span class="codes-announce-note">(${esc(x.note)})</span>` : ""}`).join(", ");
@@ -78,9 +85,10 @@ export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
       const exp = typeof c === "string" ? "" : c.expires;
       return `<code>${esc(code)}</code>${exp ? `<small>expires ${esc(exp)}</small>` : ""}`;
     }).join(" ");
-    return `<li><a class="codes-announce-game" href="${esc(codesPath(g))}">${esc(g.name)}</a> <span class="codes-announce-codes">${list}</span></li>`;
+    const added = isNewToday ? "" : `<small class="codes-announce-added">added ${d} ${mon}</small> `;
+    return `<li><a class="codes-announce-game" href="${esc(codesPath(g))}">${esc(g.name)}</a> <span class="codes-announce-codes">${added}${list}</span></li>`;
   }).join("");
-  return `<!-- codes-announce:start -->\n<aside class="codes-announce" aria-label="New game codes"><p class="codes-announce-head"><span class="codes-announce-tag">New</span> <strong>${hub ? "New today" : "New codes"} · ${d} ${mon}:</strong> ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n<!-- codes-announce:end -->\n`;
+  return `<!-- codes-announce:start -->\n<aside class="codes-announce" aria-label="Active game codes"><p class="codes-announce-head">${head} ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n<!-- codes-announce:end -->\n`;
 }
 
 export function codesPath(game) {
