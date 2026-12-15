@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-14",
+  "generatedOn": "2026-12-15",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "League",
@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "417"
+          "value": "419"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "149.0"
+          "value": "150.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.80"
+          "value": "2.79"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 417 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 149.0 matches and 2.80 goals per match.",
+        "Added together, those clubs have 419 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 150.0 matches and 2.79 goals per match.",
         "Chelsea have the most goals for on that table, 30. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "League",
@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "493"
+          "value": "495"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "161.0"
+          "value": "162.0"
         },
         {
           "label": "Goals per match",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 493 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 161.0 matches and 3.06 goals per match.",
+        "Added together, those clubs have 495 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 162.0 matches and 3.06 goals per match.",
         "Barcelona have the most goals for on that table, 68. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "League",
@@ -105,11 +105,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "457"
+          "value": "460"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "149.0"
+          "value": "150.0"
         },
         {
           "label": "Goals per match",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 457 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 149.0 matches and 3.07 goals per match.",
+        "Added together, those clubs have 460 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 150.0 matches and 3.07 goals per match.",
         "Internazionale have the most goals for on that table, 43. Como have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -293,7 +293,7 @@
         },
         {
           "label": "Serie A goals",
-          "value": "457"
+          "value": "460"
         },
         {
           "label": "La Liga goals per match",
@@ -301,7 +301,7 @@
         },
         {
           "label": "La Liga goals",
-          "value": "493"
+          "value": "495"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.80"
+          "value": "2.79"
         },
         {
           "label": "Premier League goals",
-          "value": "417"
+          "value": "419"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 409 goals. Serie A 3.07 goals per match from 457 goals. La Liga 3.06 goals per match from 493 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 417 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 409 goals. Serie A 3.07 goals per match from 460 goals. La Liga 3.06 goals per match from 495 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 419 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "Championship first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-14",
+      "generatedOn": "2026-12-15",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -476,10 +476,6 @@
           "value": "2 wins"
         },
         {
-          "label": "Tottenham Hotspur",
-          "value": "2 draws"
-        },
-        {
           "label": "AC Milan",
           "value": "1 draws"
         },
@@ -501,7 +497,7 @@
         },
         {
           "label": "Juventus",
-          "value": "1 wins"
+          "value": "1 defeats"
         },
         {
           "label": "Liverpool",
@@ -514,12 +510,16 @@
         {
           "label": "Real Madrid",
           "value": "1 wins"
+        },
+        {
+          "label": "Tottenham Hotspur",
+          "value": "1 defeats"
         }
       ],
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 7 wins. Apoel Nicosia: 4 defeats. Borussia Dortmund: 2 wins. Internazionale: 2 draws. Manchester City: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 draws. AC Milan: 1 draws. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 defeats. Chelsea: 1 draws. Juventus: 1 wins. Liverpool: 1 draws. Manchester United: 1 defeats. Real Madrid: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 7 wins. Apoel Nicosia: 4 defeats. Borussia Dortmund: 2 wins. Internazionale: 2 draws. Manchester City: 2 draws. Omonia Nicosia: 2 wins. AC Milan: 1 draws. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 defeats. Chelsea: 1 draws. Juventus: 1 defeats. Liverpool: 1 draws. Manchester United: 1 defeats. Real Madrid: 1 wins. Tottenham Hotspur: 1 defeats.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -550,10 +550,6 @@
         {
           "slug": "omonoia",
           "name": "Omonia Nicosia"
-        },
-        {
-          "slug": "tottenham",
-          "name": "Tottenham Hotspur"
         },
         {
           "slug": "ac-milan",
@@ -590,9 +586,316 @@
         {
           "slug": "real-madrid",
           "name": "Real Madrid"
+        },
+        {
+          "slug": "tottenham",
+          "name": "Tottenham Hotspur"
         }
       ],
       "events": []
+    },
+    {
+      "slug": "preview-gamba-osaka-kashiwa-reysol-401877526",
+      "title": "Gamba Osaka vs Kashiwa Reysol pre-match comparison",
+      "firstPublished": "2026-12-15",
+      "generatedOn": "2026-12-15",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Gamba Osaka vs Kashiwa Reysol"
+        },
+        {
+          "label": "Competition",
+          "value": "J.League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 16 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "12:00 Europe/Nicosia"
+        },
+        {
+          "label": "Gamba Osaka position",
+          "value": "16"
+        },
+        {
+          "label": "Gamba Osaka points",
+          "value": "19"
+        },
+        {
+          "label": "Gamba Osaka played",
+          "value": "18"
+        },
+        {
+          "label": "Gamba Osaka goals for",
+          "value": "19"
+        },
+        {
+          "label": "Gamba Osaka goals against",
+          "value": "26"
+        },
+        {
+          "label": "Kashiwa Reysol position",
+          "value": "2"
+        },
+        {
+          "label": "Kashiwa Reysol points",
+          "value": "38"
+        },
+        {
+          "label": "Kashiwa Reysol played",
+          "value": "18"
+        },
+        {
+          "label": "Kashiwa Reysol goals for",
+          "value": "35"
+        },
+        {
+          "label": "Kashiwa Reysol goals against",
+          "value": "22"
+        },
+        {
+          "label": "Stadium",
+          "value": "Suita City Football Stadium"
+        },
+        {
+          "label": "Gamba Osaka form",
+          "value": "WDLWW"
+        },
+        {
+          "label": "Kashiwa Reysol form",
+          "value": "DWWWW"
+        }
+      ],
+      "paragraphs": [
+        "Gamba Osaka against Kashiwa Reysol is on the J.League scoreboard for Wed 16 Dec at 12:00 Europe/Nicosia, at Suita City Football Stadium.",
+        "Gamba Osaka are 16th in the fetched table, with 19 points from 18 matches, 19 goals for and 26 against.",
+        "Kashiwa Reysol are 2nd, with 38 points from 18 matches, 35 goals for and 22 against.",
+        "Fetched recent results for Gamba Osaka, most recent first: WDLWW.",
+        "Fetched recent results for Kashiwa Reysol, most recent first: DWWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "gamba-osaka",
+          "name": "Gamba Osaka"
+        },
+        {
+          "slug": "kashiwa-reysol",
+          "name": "Kashiwa Reysol"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401877526",
+          "leagueId": "jleague",
+          "label": "Gamba Osaka vs Kashiwa Reysol"
+        }
+      ]
+    },
+    {
+      "slug": "preview-kashima-antlers-machida-zelvia-401877544",
+      "title": "Kashima Antlers vs Machida Zelvia pre-match comparison",
+      "firstPublished": "2026-12-15",
+      "generatedOn": "2026-12-15",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Kashima Antlers vs Machida Zelvia"
+        },
+        {
+          "label": "Competition",
+          "value": "J.League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 16 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "12:00 Europe/Nicosia"
+        },
+        {
+          "label": "Kashima Antlers position",
+          "value": "9"
+        },
+        {
+          "label": "Kashima Antlers points",
+          "value": "25"
+        },
+        {
+          "label": "Kashima Antlers played",
+          "value": "18"
+        },
+        {
+          "label": "Kashima Antlers goals for",
+          "value": "34"
+        },
+        {
+          "label": "Kashima Antlers goals against",
+          "value": "32"
+        },
+        {
+          "label": "Machida Zelvia position",
+          "value": "3"
+        },
+        {
+          "label": "Machida Zelvia points",
+          "value": "37"
+        },
+        {
+          "label": "Machida Zelvia played",
+          "value": "18"
+        },
+        {
+          "label": "Machida Zelvia goals for",
+          "value": "37"
+        },
+        {
+          "label": "Machida Zelvia goals against",
+          "value": "13"
+        },
+        {
+          "label": "Stadium",
+          "value": "Kashima Soccer Stadium"
+        },
+        {
+          "label": "Kashima Antlers form",
+          "value": "LLDDW"
+        },
+        {
+          "label": "Machida Zelvia form",
+          "value": "WDWWL"
+        }
+      ],
+      "paragraphs": [
+        "Kashima Antlers against Machida Zelvia is on the J.League scoreboard for Wed 16 Dec at 12:00 Europe/Nicosia, at Kashima Soccer Stadium.",
+        "Kashima Antlers are 9th in the fetched table, with 25 points from 18 matches, 34 goals for and 32 against.",
+        "Machida Zelvia are 3rd, with 37 points from 18 matches, 37 goals for and 13 against.",
+        "Fetched recent results for Kashima Antlers, most recent first: LLDDW.",
+        "Fetched recent results for Machida Zelvia, most recent first: WDWWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "kashima-antlers",
+          "name": "Kashima Antlers"
+        },
+        {
+          "slug": "machida-zelvia",
+          "name": "Machida Zelvia"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401877544",
+          "leagueId": "jleague",
+          "label": "Kashima Antlers vs Machida Zelvia"
+        }
+      ]
+    },
+    {
+      "slug": "preview-atromitos-aek-athens-401896749",
+      "title": "Atromitos vs AEK Athens pre-match comparison",
+      "firstPublished": "2026-12-15",
+      "generatedOn": "2026-12-15",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Atromitos vs AEK Athens"
+        },
+        {
+          "label": "Competition",
+          "value": "Super League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 16 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:00 Europe/Nicosia"
+        },
+        {
+          "label": "Atromitos position",
+          "value": "13"
+        },
+        {
+          "label": "Atromitos points",
+          "value": "7"
+        },
+        {
+          "label": "Atromitos played",
+          "value": "13"
+        },
+        {
+          "label": "Atromitos goals for",
+          "value": "12"
+        },
+        {
+          "label": "Atromitos goals against",
+          "value": "21"
+        },
+        {
+          "label": "AEK Athens position",
+          "value": "3"
+        },
+        {
+          "label": "AEK Athens points",
+          "value": "29"
+        },
+        {
+          "label": "AEK Athens played",
+          "value": "12"
+        },
+        {
+          "label": "AEK Athens goals for",
+          "value": "31"
+        },
+        {
+          "label": "AEK Athens goals against",
+          "value": "8"
+        },
+        {
+          "label": "Stadium",
+          "value": "Peristeri Stadium"
+        },
+        {
+          "label": "Atromitos form",
+          "value": "LLLDD"
+        },
+        {
+          "label": "AEK Athens form",
+          "value": "WDWLW"
+        }
+      ],
+      "paragraphs": [
+        "Atromitos against AEK Athens is on the Super League scoreboard for Wed 16 Dec at 19:00 Europe/Nicosia, at Peristeri Stadium.",
+        "Atromitos are 13th in the fetched table, with 7 points from 13 matches, 12 goals for and 21 against.",
+        "AEK Athens are 3rd, with 29 points from 12 matches, 31 goals for and 8 against.",
+        "Fetched recent results for Atromitos, most recent first: LLLDD.",
+        "Fetched recent results for AEK Athens, most recent first: WDWLW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "atromitos",
+          "name": "Atromitos"
+        },
+        {
+          "slug": "aek-athens",
+          "name": "AEK Athens"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401896749",
+          "leagueId": "greek",
+          "label": "Atromitos vs AEK Athens"
+        }
+      ]
     }
   ]
 }
