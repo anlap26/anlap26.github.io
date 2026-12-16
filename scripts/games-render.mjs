@@ -48,6 +48,7 @@ export const MANUAL_PAGES = [
   { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
   { path: "/games/play/orbit-gap/", lastmod: "2026-12-12" },
   { path: "/games/play/pava-run/", lastmod: "2026-12-12" },
+  { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
   { path: "/games/play/dragon-maze/", lastmod: "2026-12-12" },
 ];
 
@@ -617,6 +618,15 @@ const OUR_GAMES = [
     kind: "Runner",
     hook: "Dash, jump and glide with Pava the peahen in her Santa hat.",
     genre: "Endless runner",
+  },
+  {
+    path: "/games/play/pavas-ice-rush/",
+    name: "Pava's Ice Rush",
+    art: "/games/art/pavas-ice-rush.webp",
+    alt: "Pava's Ice Rush key art: Pava the peahen in a Santa hat and red scarf skating a frozen river through a snowy pine forest",
+    kind: "Skating",
+    hook: "Skate a frozen river, jump snowmen and chase the stars.",
+    genre: "Sports",
   },
   {
     path: "/games/play/orbit-gap/",

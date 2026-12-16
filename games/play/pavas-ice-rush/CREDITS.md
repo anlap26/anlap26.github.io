@@ -1,0 +1,23 @@
+# Pava's Ice Rush — asset credits
+
+The peahen is Pava, an original model of a real bird. Replace the two GLB files in this folder when the rig is updated; names stay `pava_rigged_lod0.meshopt.glb` and `pava_rigged_lod1.meshopt.glb`.
+
+## Environment (CC0)
+
+- **Snowy Forest** 1K HDR, by Adrian Kubasa. Poly Haven, CC0. https://polyhaven.com/a/snowy_forest
+  Used as the sky and image-based lighting. File: `assets/env/snowy_forest_1k.hdr`.
+
+## Textures (CC0)
+
+All from ambientCG (CC0), resized to WebP. The ice colour was brightened so the frozen river reads on a phone; the other maps are unmodified.
+
+- **Ice003** colour, roughness, and OpenGL normal. https://ambientcg.com/view?id=Ice003
+- **Snow001** colour, roughness, and OpenGL normal. https://ambientcg.com/view?id=Snow001
+- **Rock035** colour, roughness, and OpenGL normal. https://ambientcg.com/view?id=Rock035
+- **Bark001** colour, roughness, and OpenGL normal. https://ambientcg.com/view?id=Bark001
+
+## Code and audio
+
+- three.js r187, MIT License. https://github.com/mrdoob/three.js
+- Meshopt decoder (bundled with three.js), MIT License. https://github.com/zeux/meshoptimizer
+- Skate, jump, star, and crash sounds are synthesised in the browser. No sampled audio.
