@@ -4,8 +4,10 @@ The peahen is Pava, an original model of a real bird. Replace the two GLB files 
 
 ## Environment (CC0)
 
-- **Snowy Forest** 1K HDR, by Adrian Kubasa. Poly Haven, CC0. https://polyhaven.com/a/snowy_forest
-  Used as the sky and image-based lighting. File: `assets/env/snowy_forest_1k.hdr`.
+- **Snowy Forest Path 01** 1K HDR, by Oliksiy Yakovlyev. Poly Haven, CC0. https://polyhaven.com/a/snowy_forest_path_01
+  Used as the sky and image-based lighting. File: `assets/env/snowy_forest_path_01_1k.hdr`.
+- **Pine Tree 01** twig colour and alpha, by Rob Tuytel and Rico Cilliers. Poly Haven, CC0. https://polyhaven.com/a/pine_tree_01
+  Cropped to one sprig and frosted with snow. File: `assets/tex/pine-sprig.webp`.
 
 ## Textures (CC0)
 
