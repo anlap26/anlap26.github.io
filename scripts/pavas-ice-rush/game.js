@@ -998,20 +998,27 @@ function prepareModel(gltf) {
     // Other clips keep root Y (the floor fix lives there). Never call skeleton.pose().
     gltf.userData.clips[name] = lockRoot(src, name !== "Jump");
   }
+  // v2 is two SkinnedMeshes on one skeleton: the body, and PavaExtras (feet and tail cards).
+  let skinned = 0;
   gltf.scene.traverse((obj) => {
     if (!obj.isMesh) return;
+    if (obj.isSkinnedMesh) skinned += 1;
     obj.frustumCulled = false;
-    obj.castShadow = true;
+    obj.castShadow = Q >= 2;
     obj.receiveShadow = true;
     const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
     for (const m of mats) {
       if (!m) continue;
       m.envMapIntensity = 0.85;
       if (m.map) m.map.colorSpace = THREE.SRGBColorSpace;
+      // Feather cards and the new feet live on the second material and must stay double-sided.
+      if (m.name === "PavaExtras") m.side = THREE.DoubleSide;
     }
   });
+  if (skinned < 2) throw new Error("Pava rig should load as two skinned meshes, got " + skinned);
   gltf.scene.scale.setScalar(CHARACTER_SCALE);
   gltf.userData.ready = true;
+  gltf.userData.skinned = skinned;
 }
 
 async function useModel(lodKey) {
@@ -1059,6 +1066,11 @@ function applyQuality(fromUser) {
   const set = qualitySettings();
   renderer.shadowMap.enabled = set.shadows;
   sun.castShadow = set.shadows;
+  if (modelRoot) {
+    modelRoot.traverse((obj) => {
+      if (obj.isMesh) obj.castShadow = set.shadows;
+    });
+  }
   scene.fog.density = set.fog;
   if (ridgeMat) ridgeMat.uniforms.fogDensity.value = set.fog;
   if (snowPoints) allocWeather();
@@ -1466,6 +1478,10 @@ function placeHero(dt, time) {
   } else if (SHOT === "jump" && mode === "pose") {
     desired.set(px + f.rx * 6.4, 1.2, pz + f.rz * 6.4);
     lookDesired.set(px, y + 0.85, pz);
+  } else if (SHOT === "close") {
+    // Low three-quarter in front of her, so the new feet sit on the ice in frame.
+    desired.set(f.x + Math.sin(f.h) * 3.45 + f.rx * 1.7, 1.05, f.z - Math.cos(f.h) * 3.45 + f.rz * 1.7);
+    lookDesired.set(px, 0.55, pz);
   } else if (SHOT === "beauty") {
     const back = frameAt(Math.max(0, s - 11));
     const ahead = frameAt(s + 22);
@@ -1770,6 +1786,16 @@ function loop() {
 
 function setupShot() {
   if (!SHOT) return;
+  if (SHOT === "close") {
+    beginRun();
+    s = 36;
+    speed = 13;
+    lat = 0.15;
+    windowKey = "";
+    syncWorld();
+    setTimeout(() => { window.__shotReady = true; }, 600);
+    return;
+  }
   if (SHOT === "beauty") {
     document.documentElement.classList.add("shot-card", "shot-beauty");
     mode = "pose";
@@ -1995,6 +2021,24 @@ async function boot() {
       get stars() { return stars; },
       get y() { return y; },
       get quality() { return Q; },
+      meshes() {
+        const names = [];
+        if (modelRoot) modelRoot.traverse((obj) => { if (obj.isSkinnedMesh) names.push(obj.name + ":" + (obj.material && obj.material.name)); });
+        return names;
+      },
+      feet() {
+        const out = [];
+        if (!modelRoot) return out;
+        modelRoot.updateMatrixWorld(true);
+        const p = new THREE.Vector3();
+        modelRoot.traverse((obj) => {
+          if (obj.isBone && /foot/i.test(obj.name)) {
+            obj.getWorldPosition(p);
+            out.push([obj.name, p.x.toFixed(2), p.y.toFixed(2), p.z.toFixed(2)]);
+          }
+        });
+        return out;
+      },
       play() { beginRun(); },
       jump() { requestJump(); },
       steer(v) { touchSteer = clamp(v, -1, 1); },
