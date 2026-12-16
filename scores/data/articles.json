@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-15",
+  "generatedOn": "2026-12-16",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "Championship first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-15",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-gamba-osaka-kashiwa-reysol-401877526",
-      "title": "Gamba Osaka vs Kashiwa Reysol pre-match comparison",
-      "firstPublished": "2026-12-15",
-      "generatedOn": "2026-12-15",
+      "slug": "preview-ajax-amsterdam-getafe-401915731",
+      "title": "Ajax Amsterdam vs Getafe pre-match comparison",
+      "firstPublished": "2026-12-16",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "Match",
-          "value": "Gamba Osaka vs Kashiwa Reysol"
+          "value": "Ajax Amsterdam vs Getafe"
         },
         {
           "label": "Competition",
-          "value": "J.League"
+          "value": "UEFA Conference League"
         },
         {
           "label": "Date",
-          "value": "Wed 16 Dec"
+          "value": "Thu 17 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "12:00 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Gamba Osaka position",
-          "value": "16"
+          "label": "Ajax Amsterdam position",
+          "value": "10"
         },
         {
-          "label": "Gamba Osaka points",
-          "value": "19"
-        },
-        {
-          "label": "Gamba Osaka played",
-          "value": "18"
-        },
-        {
-          "label": "Gamba Osaka goals for",
-          "value": "19"
-        },
-        {
-          "label": "Gamba Osaka goals against",
-          "value": "26"
-        },
-        {
-          "label": "Kashiwa Reysol position",
-          "value": "2"
-        },
-        {
-          "label": "Kashiwa Reysol points",
-          "value": "38"
-        },
-        {
-          "label": "Kashiwa Reysol played",
-          "value": "18"
-        },
-        {
-          "label": "Kashiwa Reysol goals for",
-          "value": "35"
-        },
-        {
-          "label": "Kashiwa Reysol goals against",
-          "value": "22"
-        },
-        {
-          "label": "Stadium",
-          "value": "Suita City Football Stadium"
-        },
-        {
-          "label": "Gamba Osaka form",
-          "value": "WDLWW"
-        },
-        {
-          "label": "Kashiwa Reysol form",
-          "value": "DWWWW"
-        }
-      ],
-      "paragraphs": [
-        "Gamba Osaka against Kashiwa Reysol is on the J.League scoreboard for Wed 16 Dec at 12:00 Europe/Nicosia, at Suita City Football Stadium.",
-        "Gamba Osaka are 16th in the fetched table, with 19 points from 18 matches, 19 goals for and 26 against.",
-        "Kashiwa Reysol are 2nd, with 38 points from 18 matches, 35 goals for and 22 against.",
-        "Fetched recent results for Gamba Osaka, most recent first: WDLWW.",
-        "Fetched recent results for Kashiwa Reysol, most recent first: DWWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "gamba-osaka",
-          "name": "Gamba Osaka"
-        },
-        {
-          "slug": "kashiwa-reysol",
-          "name": "Kashiwa Reysol"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401877526",
-          "leagueId": "jleague",
-          "label": "Gamba Osaka vs Kashiwa Reysol"
-        }
-      ]
-    },
-    {
-      "slug": "preview-kashima-antlers-machida-zelvia-401877544",
-      "title": "Kashima Antlers vs Machida Zelvia pre-match comparison",
-      "firstPublished": "2026-12-15",
-      "generatedOn": "2026-12-15",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Kashima Antlers vs Machida Zelvia"
-        },
-        {
-          "label": "Competition",
-          "value": "J.League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 16 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "12:00 Europe/Nicosia"
-        },
-        {
-          "label": "Kashima Antlers position",
+          "label": "Ajax Amsterdam points",
           "value": "9"
         },
         {
-          "label": "Kashima Antlers points",
-          "value": "25"
+          "label": "Ajax Amsterdam played",
+          "value": "5"
         },
         {
-          "label": "Kashima Antlers played",
-          "value": "18"
-        },
-        {
-          "label": "Kashima Antlers goals for",
-          "value": "34"
-        },
-        {
-          "label": "Kashima Antlers goals against",
-          "value": "32"
-        },
-        {
-          "label": "Machida Zelvia position",
-          "value": "3"
-        },
-        {
-          "label": "Machida Zelvia points",
-          "value": "37"
-        },
-        {
-          "label": "Machida Zelvia played",
-          "value": "18"
-        },
-        {
-          "label": "Machida Zelvia goals for",
-          "value": "37"
-        },
-        {
-          "label": "Machida Zelvia goals against",
+          "label": "Ajax Amsterdam goals for",
           "value": "13"
         },
         {
+          "label": "Ajax Amsterdam goals against",
+          "value": "5"
+        },
+        {
+          "label": "Getafe position",
+          "value": "25"
+        },
+        {
+          "label": "Getafe points",
+          "value": "4"
+        },
+        {
+          "label": "Getafe played",
+          "value": "5"
+        },
+        {
+          "label": "Getafe goals for",
+          "value": "7"
+        },
+        {
+          "label": "Getafe goals against",
+          "value": "9"
+        },
+        {
           "label": "Stadium",
-          "value": "Kashima Soccer Stadium"
+          "value": "Johan Cruijff Arena"
         },
         {
-          "label": "Kashima Antlers form",
-          "value": "LLDDW"
+          "label": "Ajax Amsterdam form",
+          "value": "WLWWD"
         },
         {
-          "label": "Machida Zelvia form",
-          "value": "WDWWL"
+          "label": "Getafe form",
+          "value": "LWLLD"
         }
       ],
       "paragraphs": [
-        "Kashima Antlers against Machida Zelvia is on the J.League scoreboard for Wed 16 Dec at 12:00 Europe/Nicosia, at Kashima Soccer Stadium.",
-        "Kashima Antlers are 9th in the fetched table, with 25 points from 18 matches, 34 goals for and 32 against.",
-        "Machida Zelvia are 3rd, with 37 points from 18 matches, 37 goals for and 13 against.",
-        "Fetched recent results for Kashima Antlers, most recent first: LLDDW.",
-        "Fetched recent results for Machida Zelvia, most recent first: WDWWL.",
+        "Ajax Amsterdam against Getafe is on the UEFA Conference League scoreboard for Thu 17 Dec at 22:00 Europe/Nicosia, at Johan Cruijff Arena.",
+        "Ajax Amsterdam are 10th in the fetched table, with 9 points from 5 matches, 13 goals for and 5 against.",
+        "Getafe are 25th, with 4 points from 5 matches, 7 goals for and 9 against.",
+        "Fetched recent results for Ajax Amsterdam, most recent first: WLWWD.",
+        "Fetched recent results for Getafe, most recent first: LWLLD.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "kashima-antlers",
-          "name": "Kashima Antlers"
+          "slug": "ajax-amsterdam",
+          "name": "Ajax Amsterdam"
         },
         {
-          "slug": "machida-zelvia",
-          "name": "Machida Zelvia"
+          "slug": "getafe",
+          "name": "Getafe"
         }
       ],
       "events": [
         {
-          "eventId": "401877544",
-          "leagueId": "jleague",
-          "label": "Kashima Antlers vs Machida Zelvia"
+          "eventId": "401915731",
+          "leagueId": "uecl",
+          "label": "Ajax Amsterdam vs Getafe"
         }
       ]
     },
     {
-      "slug": "preview-atromitos-aek-athens-401896749",
-      "title": "Atromitos vs AEK Athens pre-match comparison",
-      "firstPublished": "2026-12-15",
-      "generatedOn": "2026-12-15",
+      "slug": "preview-as-monaco-lincoln-red-imps-401915627",
+      "title": "AS Monaco vs Lincoln Red Imps pre-match comparison",
+      "firstPublished": "2026-12-16",
+      "generatedOn": "2026-12-16",
       "facts": [
         {
           "label": "Match",
-          "value": "Atromitos vs AEK Athens"
+          "value": "AS Monaco vs Lincoln Red Imps"
         },
         {
           "label": "Competition",
-          "value": "Super League"
+          "value": "UEFA Conference League"
         },
         {
           "label": "Date",
-          "value": "Wed 16 Dec"
+          "value": "Thu 17 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "19:00 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Atromitos position",
+          "label": "AS Monaco position",
+          "value": "1"
+        },
+        {
+          "label": "AS Monaco points",
           "value": "13"
         },
         {
-          "label": "Atromitos points",
-          "value": "7"
+          "label": "AS Monaco played",
+          "value": "5"
         },
         {
-          "label": "Atromitos played",
-          "value": "13"
-        },
-        {
-          "label": "Atromitos goals for",
+          "label": "AS Monaco goals for",
           "value": "12"
         },
         {
-          "label": "Atromitos goals against",
-          "value": "21"
+          "label": "AS Monaco goals against",
+          "value": "5"
         },
         {
-          "label": "AEK Athens position",
+          "label": "Lincoln Red Imps position",
+          "value": "34"
+        },
+        {
+          "label": "Lincoln Red Imps points",
           "value": "3"
         },
         {
-          "label": "AEK Athens points",
-          "value": "29"
+          "label": "Lincoln Red Imps played",
+          "value": "5"
         },
         {
-          "label": "AEK Athens played",
+          "label": "Lincoln Red Imps goals for",
+          "value": "4"
+        },
+        {
+          "label": "Lincoln Red Imps goals against",
           "value": "12"
         },
         {
-          "label": "AEK Athens goals for",
-          "value": "31"
-        },
-        {
-          "label": "AEK Athens goals against",
-          "value": "8"
-        },
-        {
           "label": "Stadium",
-          "value": "Peristeri Stadium"
+          "value": "Stade Louis II"
         },
         {
-          "label": "Atromitos form",
-          "value": "LLLDD"
+          "label": "AS Monaco form",
+          "value": "LDWWW"
         },
         {
-          "label": "AEK Athens form",
-          "value": "WDWLW"
+          "label": "Lincoln Red Imps form",
+          "value": "LLWLL"
         }
       ],
       "paragraphs": [
-        "Atromitos against AEK Athens is on the Super League scoreboard for Wed 16 Dec at 19:00 Europe/Nicosia, at Peristeri Stadium.",
-        "Atromitos are 13th in the fetched table, with 7 points from 13 matches, 12 goals for and 21 against.",
-        "AEK Athens are 3rd, with 29 points from 12 matches, 31 goals for and 8 against.",
-        "Fetched recent results for Atromitos, most recent first: LLLDD.",
-        "Fetched recent results for AEK Athens, most recent first: WDWLW.",
+        "AS Monaco against Lincoln Red Imps is on the UEFA Conference League scoreboard for Thu 17 Dec at 22:00 Europe/Nicosia, at Stade Louis II.",
+        "AS Monaco are 1st in the fetched table, with 13 points from 5 matches, 12 goals for and 5 against.",
+        "Lincoln Red Imps are 34th, with 3 points from 5 matches, 4 goals for and 12 against.",
+        "Fetched recent results for AS Monaco, most recent first: LDWWW.",
+        "Fetched recent results for Lincoln Red Imps, most recent first: LLWLL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "atromitos",
-          "name": "Atromitos"
+          "slug": "as-monaco",
+          "name": "AS Monaco"
         },
         {
-          "slug": "aek-athens",
-          "name": "AEK Athens"
+          "slug": "lincoln-red-imps",
+          "name": "Lincoln Red Imps"
         }
       ],
       "events": [
         {
-          "eventId": "401896749",
-          "leagueId": "greek",
-          "label": "Atromitos vs AEK Athens"
+          "eventId": "401915627",
+          "leagueId": "uecl",
+          "label": "AS Monaco vs Lincoln Red Imps"
+        }
+      ]
+    },
+    {
+      "slug": "preview-atalanta-mjallby-aif-401915626",
+      "title": "Atalanta vs Mjällby AIF pre-match comparison",
+      "firstPublished": "2026-12-16",
+      "generatedOn": "2026-12-16",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Atalanta vs Mjällby AIF"
+        },
+        {
+          "label": "Competition",
+          "value": "UEFA Conference League"
+        },
+        {
+          "label": "Date",
+          "value": "Thu 17 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Atalanta position",
+          "value": "6"
+        },
+        {
+          "label": "Atalanta points",
+          "value": "10"
+        },
+        {
+          "label": "Atalanta played",
+          "value": "5"
+        },
+        {
+          "label": "Atalanta goals for",
+          "value": "13"
+        },
+        {
+          "label": "Atalanta goals against",
+          "value": "7"
+        },
+        {
+          "label": "Mjällby AIF position",
+          "value": "20"
+        },
+        {
+          "label": "Mjällby AIF points",
+          "value": "7"
+        },
+        {
+          "label": "Mjällby AIF played",
+          "value": "5"
+        },
+        {
+          "label": "Mjällby AIF goals for",
+          "value": "5"
+        },
+        {
+          "label": "Mjällby AIF goals against",
+          "value": "3"
+        },
+        {
+          "label": "Stadium",
+          "value": "New Balance Arena"
+        },
+        {
+          "label": "Atalanta form",
+          "value": "WWDWW"
+        },
+        {
+          "label": "Mjällby AIF form",
+          "value": "LLLDD"
+        }
+      ],
+      "paragraphs": [
+        "Atalanta against Mjällby AIF is on the UEFA Conference League scoreboard for Thu 17 Dec at 22:00 Europe/Nicosia, at New Balance Arena.",
+        "Atalanta are 6th in the fetched table, with 10 points from 5 matches, 13 goals for and 7 against.",
+        "Mjällby AIF are 20th, with 7 points from 5 matches, 5 goals for and 3 against.",
+        "Fetched recent results for Atalanta, most recent first: WWDWW.",
+        "Fetched recent results for Mjällby AIF, most recent first: LLLDD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "atalanta",
+          "name": "Atalanta"
+        },
+        {
+          "slug": "mjallby-aif",
+          "name": "Mjällby AIF"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401915626",
+          "leagueId": "uecl",
+          "label": "Atalanta vs Mjällby AIF"
         }
       ]
     }

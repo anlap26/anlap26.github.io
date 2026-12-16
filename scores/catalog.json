@@ -178,32 +178,32 @@
       "path": "/scores/football/players/hugo-ekitike-304901/"
     },
     {
-      "id": "253989",
-      "name": "Erling Haaland",
+      "id": "298008",
+      "name": "Rayan Cherki",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/erling-haaland-253989/"
+      "path": "/scores/football/players/rayan-cherki-298008/"
     },
     {
-      "id": "268641",
-      "name": "Iliman Ndiaye",
+      "id": "325564",
+      "name": "Rico Lewis",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/iliman-ndiaye-268641/"
+      "path": "/scores/football/players/rico-lewis-325564/"
     },
     {
-      "id": "273292",
-      "name": "Antoine Semenyo",
+      "id": "328464",
+      "name": "Nico O'Reilly",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/antoine-semenyo-273292/"
+      "path": "/scores/football/players/nico-o-reilly-328464/"
     },
     {
-      "id": "283672",
-      "name": "Jérémy Doku",
+      "id": "272512",
+      "name": "Rayan Aït-Nouri",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/jeremy-doku-283672/"
+      "path": "/scores/football/players/rayan-ait-nouri-272512/"
     },
     {
       "id": "230945",
@@ -262,32 +262,32 @@
       "path": "/scores/football/players/emmanuel-emegha-304871/"
     },
     {
-      "id": "231198",
-      "name": "Tosin Adarabioyo",
+      "id": "156799",
+      "name": "Richarlison",
       "club": "Tottenham Hotspur",
       "clubId": "367",
-      "path": "/scores/football/players/tosin-adarabioyo-231198/"
+      "path": "/scores/football/players/richarlison-156799/"
     },
     {
-      "id": "104943",
-      "name": "Andy Robertson",
+      "id": "194115",
+      "name": "Dominic Solanke",
       "club": "Tottenham Hotspur",
       "clubId": "367",
-      "path": "/scores/football/players/andy-robertson-104943/"
+      "path": "/scores/football/players/dominic-solanke-194115/"
     },
     {
-      "id": "395939",
-      "name": "Luca Williams-Barnett",
+      "id": "303745",
+      "name": "Omar Marmoush",
       "club": "Tottenham Hotspur",
       "clubId": "367",
-      "path": "/scores/football/players/luca-williams-barnett-395939/"
+      "path": "/scores/football/players/omar-marmoush-303745/"
     },
     {
-      "id": "328050",
-      "name": "Archie Gray",
+      "id": "304470",
+      "name": "Sávio",
       "club": "Tottenham Hotspur",
       "clubId": "367",
-      "path": "/scores/football/players/archie-gray-328050/"
+      "path": "/scores/football/players/savio-304470/"
     },
     {
       "id": "231388",
@@ -486,32 +486,32 @@
       "path": "/scores/football/players/omari-hutchinson-322771/"
     },
     {
-      "id": "298349",
-      "name": "Nick Woltemade",
+      "id": "76017",
+      "name": "Nico González",
       "club": "Juventus",
       "clubId": "111",
-      "path": "/scores/football/players/nick-woltemade-298349/"
+      "path": "/scores/football/players/nico-gonzalez-76017/"
     },
     {
-      "id": "256715",
-      "name": "Weston McKennie",
+      "id": "179359",
+      "name": "Arkadiusz Milik",
       "club": "Juventus",
       "clubId": "111",
-      "path": "/scores/football/players/weston-mckennie-256715/"
+      "path": "/scores/football/players/arkadiusz-milik-179359/"
     },
     {
-      "id": "391034",
-      "name": "Kerim Alajbegovic",
+      "id": "206153",
+      "name": "Jérémie Boga",
       "club": "Juventus",
       "clubId": "111",
-      "path": "/scores/football/players/kerim-alajbegovic-391034/"
+      "path": "/scores/football/players/jeremie-boga-206153/"
     },
     {
-      "id": "312659",
-      "name": "Francisco Conceição",
+      "id": "252971",
+      "name": "Randal Kolo Muani",
       "club": "Juventus",
       "clubId": "111",
-      "path": "/scores/football/players/francisco-conceicao-312659/"
+      "path": "/scores/football/players/randal-kolo-muani-252971/"
     },
     {
       "id": "229744",
@@ -600,10 +600,112 @@
   ],
   "matches": [
     {
-      "eventId": "401879205",
-      "leagueId": "epl",
-      "label": "Hull City vs Tottenham Hotspur",
-      "path": "/scores/football/matches/hull-city-vs-tottenham-hotspur-401879205/"
+      "eventId": "401915731",
+      "leagueId": "uecl",
+      "label": "Ajax Amsterdam vs Getafe",
+      "path": "/scores/football/matches/ajax-amsterdam-vs-getafe-401915731/"
+    },
+    {
+      "eventId": "401915627",
+      "leagueId": "uecl",
+      "label": "AS Monaco vs Lincoln Red Imps",
+      "path": "/scores/football/matches/as-monaco-vs-lincoln-red-imps-401915627/"
+    },
+    {
+      "eventId": "401915626",
+      "leagueId": "uecl",
+      "label": "Atalanta vs Mjällby AIF",
+      "path": "/scores/football/matches/atalanta-vs-mjallby-aif-401915626/"
+    },
+    {
+      "eventId": "401915623",
+      "leagueId": "uecl",
+      "label": "Borac Banja Luka vs Riga FC",
+      "path": "/scores/football/matches/borac-banja-luka-vs-riga-fc-401915623/"
+    },
+    {
+      "eventId": "401915614",
+      "leagueId": "uecl",
+      "label": "Braga vs Egnatia",
+      "path": "/scores/football/matches/braga-vs-egnatia-401915614/"
+    },
+    {
+      "eventId": "401915615",
+      "leagueId": "uecl",
+      "label": "CSKA Sofia vs FC Thun",
+      "path": "/scores/football/matches/cska-sofia-vs-fc-thun-401915615/"
+    },
+    {
+      "eventId": "401915625",
+      "leagueId": "uecl",
+      "label": "FC Lugano vs Sint-Truidense",
+      "path": "/scores/football/matches/fc-lugano-vs-sint-truidense-401915625/"
+    },
+    {
+      "eventId": "401915730",
+      "leagueId": "uecl",
+      "label": "FC Midtjylland vs Hajduk Split",
+      "path": "/scores/football/matches/fc-midtjylland-vs-hajduk-split-401915730/"
+    },
+    {
+      "eventId": "401915729",
+      "leagueId": "uecl",
+      "label": "FC Nordsjælland vs KuPS Kuopio",
+      "path": "/scores/football/matches/fc-nordsj-lland-vs-kups-kuopio-401915729/"
+    },
+    {
+      "eventId": "401915624",
+      "leagueId": "uecl",
+      "label": "FC Twente vs Kairat Almaty",
+      "path": "/scores/football/matches/fc-twente-vs-kairat-almaty-401915624/"
+    },
+    {
+      "eventId": "401915619",
+      "leagueId": "uecl",
+      "label": "Inter D'Escaldes vs AGF",
+      "path": "/scores/football/matches/inter-d-escaldes-vs-agf-401915619/"
+    },
+    {
+      "eventId": "401915621",
+      "leagueId": "uecl",
+      "label": "Jablonec vs Iberia 1999",
+      "path": "/scores/football/matches/jablonec-vs-iberia-1999-401915621/"
+    },
+    {
+      "eventId": "401915618",
+      "leagueId": "uecl",
+      "label": "KAA Gent vs SK Brann",
+      "path": "/scores/football/matches/kaa-gent-vs-sk-brann-401915618/"
+    },
+    {
+      "eventId": "401915620",
+      "leagueId": "uecl",
+      "label": "Kauno Zalgiris vs SC Freiburg",
+      "path": "/scores/football/matches/kauno-zalgiris-vs-sc-freiburg-401915620/"
+    },
+    {
+      "eventId": "401915617",
+      "leagueId": "uecl",
+      "label": "Pafos vs Heart of Midlothian",
+      "path": "/scores/football/matches/pafos-vs-heart-of-midlothian-401915617/"
+    },
+    {
+      "eventId": "401915616",
+      "leagueId": "uecl",
+      "label": "Panathinaikos vs Brighton & Hove Albion",
+      "path": "/scores/football/matches/panathinaikos-vs-brighton-hove-albion-401915616/"
+    },
+    {
+      "eventId": "401915622",
+      "leagueId": "uecl",
+      "label": "Red Star Belgrade vs Trabzonspor",
+      "path": "/scores/football/matches/red-star-belgrade-vs-trabzonspor-401915622/"
+    },
+    {
+      "eventId": "401915613",
+      "leagueId": "uecl",
+      "label": "Universitatea Craiova vs F.C. København",
+      "path": "/scores/football/matches/universitatea-craiova-vs-f-c-k-benhavn-401915613/"
     },
     {
       "eventId": "401932185",
@@ -624,52 +726,16 @@
       "path": "/scores/football/matches/liverpool-vs-afc-bournemouth-401932187/"
     },
     {
-      "eventId": "401882772",
-      "leagueId": "laliga",
-      "label": "Espanyol vs Celta Vigo",
-      "path": "/scores/football/matches/espanyol-vs-celta-vigo-401882772/"
-    },
-    {
-      "eventId": "401875032",
-      "leagueId": "seriea",
-      "label": "Atalanta vs Genoa",
-      "path": "/scores/football/matches/atalanta-vs-genoa-401875032/"
-    },
-    {
-      "eventId": "401874783",
-      "leagueId": "seriea",
-      "label": "Juventus vs Monza",
-      "path": "/scores/football/matches/juventus-vs-monza-401874783/"
-    },
-    {
-      "eventId": "401896711",
-      "leagueId": "greek",
-      "label": "Kifisia vs OFI Crete",
-      "path": "/scores/football/matches/kifisia-vs-ofi-crete-401896711/"
+      "eventId": "401932186",
+      "leagueId": "eflcup",
+      "label": "Fleetwood Town vs Everton",
+      "path": "/scores/football/matches/fleetwood-town-vs-everton-401932186/"
     },
     {
       "eventId": "401896749",
       "leagueId": "greek",
       "label": "Atromitos vs AEK Athens",
       "path": "/scores/football/matches/atromitos-vs-aek-athens-401896749/"
-    },
-    {
-      "eventId": "401885368",
-      "leagueId": "primeira",
-      "label": "Benfica vs Braga",
-      "path": "/scores/football/matches/benfica-vs-braga-401885368/"
-    },
-    {
-      "eventId": "401888228",
-      "leagueId": "superlig",
-      "label": "Gaziantep FK vs Besiktas",
-      "path": "/scores/football/matches/gaziantep-fk-vs-besiktas-401888228/"
-    },
-    {
-      "eventId": "401938872",
-      "leagueId": "ligamx",
-      "label": "Guadalajara vs Cruz Azul",
-      "path": "/scores/football/matches/guadalajara-vs-cruz-azul-401938872/"
     },
     {
       "eventId": "401877526",
@@ -889,39 +955,39 @@
       ]
     },
     {
-      "slug": "preview-gamba-osaka-kashiwa-reysol-401877526",
-      "title": "Gamba Osaka vs Kashiwa Reysol pre-match comparison",
-      "path": "/scores/football/analysis/preview-gamba-osaka-kashiwa-reysol-401877526/",
+      "slug": "preview-ajax-amsterdam-getafe-401915731",
+      "title": "Ajax Amsterdam vs Getafe pre-match comparison",
+      "path": "/scores/football/analysis/preview-ajax-amsterdam-getafe-401915731/",
       "eventIds": [
-        "401877526"
+        "401915731"
       ],
       "clubSlugs": [
-        "gamba-osaka",
-        "kashiwa-reysol"
+        "ajax-amsterdam",
+        "getafe"
       ]
     },
     {
-      "slug": "preview-kashima-antlers-machida-zelvia-401877544",
-      "title": "Kashima Antlers vs Machida Zelvia pre-match comparison",
-      "path": "/scores/football/analysis/preview-kashima-antlers-machida-zelvia-401877544/",
+      "slug": "preview-as-monaco-lincoln-red-imps-401915627",
+      "title": "AS Monaco vs Lincoln Red Imps pre-match comparison",
+      "path": "/scores/football/analysis/preview-as-monaco-lincoln-red-imps-401915627/",
       "eventIds": [
-        "401877544"
+        "401915627"
       ],
       "clubSlugs": [
-        "kashima-antlers",
-        "machida-zelvia"
+        "as-monaco",
+        "lincoln-red-imps"
       ]
     },
     {
-      "slug": "preview-atromitos-aek-athens-401896749",
-      "title": "Atromitos vs AEK Athens pre-match comparison",
-      "path": "/scores/football/analysis/preview-atromitos-aek-athens-401896749/",
+      "slug": "preview-atalanta-mjallby-aif-401915626",
+      "title": "Atalanta vs Mjällby AIF pre-match comparison",
+      "path": "/scores/football/analysis/preview-atalanta-mjallby-aif-401915626/",
       "eventIds": [
-        "401896749"
+        "401915626"
       ],
       "clubSlugs": [
-        "atromitos",
-        "aek-athens"
+        "atalanta",
+        "mjallby-aif"
       ]
     }
   ],
@@ -3145,6 +3211,114 @@
       "leagueId": "greek",
       "label": "Atromitos vs AEK Athens",
       "path": "/scores/football/predictions/atromitos-vs-aek-athens-401896749/"
+    },
+    {
+      "eventId": "401915731",
+      "leagueId": "uecl",
+      "label": "Ajax Amsterdam vs Getafe",
+      "path": "/scores/football/predictions/ajax-amsterdam-vs-getafe-401915731/"
+    },
+    {
+      "eventId": "401915627",
+      "leagueId": "uecl",
+      "label": "AS Monaco vs Lincoln Red Imps",
+      "path": "/scores/football/predictions/as-monaco-vs-lincoln-red-imps-401915627/"
+    },
+    {
+      "eventId": "401915626",
+      "leagueId": "uecl",
+      "label": "Atalanta vs Mjällby AIF",
+      "path": "/scores/football/predictions/atalanta-vs-mjallby-aif-401915626/"
+    },
+    {
+      "eventId": "401915623",
+      "leagueId": "uecl",
+      "label": "Borac Banja Luka vs Riga FC",
+      "path": "/scores/football/predictions/borac-banja-luka-vs-riga-fc-401915623/"
+    },
+    {
+      "eventId": "401915614",
+      "leagueId": "uecl",
+      "label": "Braga vs Egnatia",
+      "path": "/scores/football/predictions/braga-vs-egnatia-401915614/"
+    },
+    {
+      "eventId": "401915615",
+      "leagueId": "uecl",
+      "label": "CSKA Sofia vs FC Thun",
+      "path": "/scores/football/predictions/cska-sofia-vs-fc-thun-401915615/"
+    },
+    {
+      "eventId": "401915625",
+      "leagueId": "uecl",
+      "label": "FC Lugano vs Sint-Truidense",
+      "path": "/scores/football/predictions/fc-lugano-vs-sint-truidense-401915625/"
+    },
+    {
+      "eventId": "401915730",
+      "leagueId": "uecl",
+      "label": "FC Midtjylland vs Hajduk Split",
+      "path": "/scores/football/predictions/fc-midtjylland-vs-hajduk-split-401915730/"
+    },
+    {
+      "eventId": "401915729",
+      "leagueId": "uecl",
+      "label": "FC Nordsjælland vs KuPS Kuopio",
+      "path": "/scores/football/predictions/fc-nordsj-lland-vs-kups-kuopio-401915729/"
+    },
+    {
+      "eventId": "401915624",
+      "leagueId": "uecl",
+      "label": "FC Twente vs Kairat Almaty",
+      "path": "/scores/football/predictions/fc-twente-vs-kairat-almaty-401915624/"
+    },
+    {
+      "eventId": "401915619",
+      "leagueId": "uecl",
+      "label": "Inter D'Escaldes vs AGF",
+      "path": "/scores/football/predictions/inter-d-escaldes-vs-agf-401915619/"
+    },
+    {
+      "eventId": "401915621",
+      "leagueId": "uecl",
+      "label": "Jablonec vs Iberia 1999",
+      "path": "/scores/football/predictions/jablonec-vs-iberia-1999-401915621/"
+    },
+    {
+      "eventId": "401915618",
+      "leagueId": "uecl",
+      "label": "KAA Gent vs SK Brann",
+      "path": "/scores/football/predictions/kaa-gent-vs-sk-brann-401915618/"
+    },
+    {
+      "eventId": "401915620",
+      "leagueId": "uecl",
+      "label": "Kauno Zalgiris vs SC Freiburg",
+      "path": "/scores/football/predictions/kauno-zalgiris-vs-sc-freiburg-401915620/"
+    },
+    {
+      "eventId": "401915617",
+      "leagueId": "uecl",
+      "label": "Pafos vs Heart of Midlothian",
+      "path": "/scores/football/predictions/pafos-vs-heart-of-midlothian-401915617/"
+    },
+    {
+      "eventId": "401915616",
+      "leagueId": "uecl",
+      "label": "Panathinaikos vs Brighton & Hove Albion",
+      "path": "/scores/football/predictions/panathinaikos-vs-brighton-hove-albion-401915616/"
+    },
+    {
+      "eventId": "401915622",
+      "leagueId": "uecl",
+      "label": "Red Star Belgrade vs Trabzonspor",
+      "path": "/scores/football/predictions/red-star-belgrade-vs-trabzonspor-401915622/"
+    },
+    {
+      "eventId": "401915613",
+      "leagueId": "uecl",
+      "label": "Universitatea Craiova vs F.C. København",
+      "path": "/scores/football/predictions/universitatea-craiova-vs-f-c-k-benhavn-401915613/"
     }
   ]
 }
