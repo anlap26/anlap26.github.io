@@ -1,25 +1,13 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "announce": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "games": [
       {
         "id": "genshin-impact",
         "codes": [
-          "GS73XANALH"
-        ]
-      },
-      {
-        "id": "honkai-star-rail",
-        "codes": [
-          {
-            "code": "2026HYFXOXO",
-            "expires": "17 Dec"
-          },
-          {
-            "code": "REDVELVETFR1",
-            "expires": "17 Dec"
-          }
+          "AMONGSNEZHNAYA",
+          "TSARITSASCALLTOARMS"
         ]
       }
     ]
@@ -49,6 +37,16 @@
         }
       ],
       "codes": [
+        {
+          "code": "AMONGSNEZHNAYA",
+          "reward": "Mora, Hero's Wit, Rimecurrant Ice Cream, Mint Jelly (amounts not stated by trackers)",
+          "note": "Newest (16 December). Posted by the official Genshin Impact X account; listed as active by Gachafeed, KodeGG, GNET and Game8."
+        },
+        {
+          "code": "TSARITSASCALLTOARMS",
+          "reward": "40 Primogems, 3 Hero's Wit, 20,000 Mora",
+          "note": "Newest (16 December). Code of the official \"Tsaritsa's Call to Arms\" event, valid until 15 January 2027, 23:59 (UTC+8) per HoYoverse. Listed as active by Gachafeed, KodeGG, GNET and Game8."
+        },
         {
           "code": "GS73XANALH",
           "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
