@@ -339,7 +339,7 @@ const renderer = new THREE.WebGLRenderer({
 });
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 0.58;
+renderer.toneMappingExposure = 0.48;
 renderer.shadowMap.enabled = Q >= 2;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.setClearColor(0xc5d6e6, 1);
@@ -353,7 +353,7 @@ scene.add(camera);
 
 const hemi = new THREE.HemisphereLight(0xc5d8f2, 0x6a7884, 0.62);
 scene.add(hemi);
-const sun = new THREE.DirectionalLight(0xffd2a2, 1.15);
+const sun = new THREE.DirectionalLight(0xffd2a2, 0.85);
 sun.position.set(40, 11, -16);
 const rim = new THREE.DirectionalLight(0xffc48a, 0.7);
 rim.position.set(-26, 6, 20);
@@ -428,9 +428,9 @@ let jumpQueued = false;
 
 function qualitySettings() {
   // Low is the phone path: no shadows, no reflection, no bloom, fewer trees.
-  if (Q <= 0) return { near: 3, far: 6, ahead: 110, snow: 140, fog: 0.02, dpr: 1, shadows: false, lod: "lod1", reflect: false, bloom: false };
-  if (Q === 1) return { near: 5, far: 11, ahead: 160, snow: 260, fog: 0.015, dpr: 1.2, shadows: false, lod: "lod1", reflect: false, bloom: false };
-  return { near: 8, far: 16, ahead: 200, snow: 420, fog: 0.011, dpr: 1.5, shadows: true, lod: "lod0", reflect: true, bloom: true };
+  if (Q <= 0) return { near: 3, far: 6, ahead: 130, snow: 140, fog: 0.012, dpr: 1, shadows: false, lod: "lod1", reflect: false, bloom: false };
+  if (Q === 1) return { near: 5, far: 11, ahead: 180, snow: 260, fog: 0.008, dpr: 1.2, shadows: false, lod: "lod1", reflect: false, bloom: false };
+  return { near: 8, far: 16, ahead: 220, snow: 420, fog: 0.0055, dpr: 1.5, shadows: true, lod: "lod0", reflect: true, bloom: true };
 }
 
 function qLabel() {
@@ -482,11 +482,11 @@ async function loadMaps() {
   pmrem.compileEquirectangularShader();
   scene.environment = pmrem.fromEquirectangular(maps.hdri).texture;
   scene.background = maps.hdri;
-  scene.backgroundBlurriness = 0.18;
-  scene.backgroundIntensity = 0.9;
-  scene.environmentIntensity = 0.55;
-  scene.backgroundRotation.y = 0.55;
-  scene.environmentRotation.y = 0.55;
+  scene.backgroundBlurriness = 0.42;
+  scene.backgroundIntensity = 0.52;
+  scene.environmentIntensity = 0.28;
+  scene.backgroundRotation.y = 3.6;
+  scene.environmentRotation.y = 3.6;
   pmrem.dispose();
 }
 
@@ -594,7 +594,7 @@ function buildProps() {
 
   const shape = new THREE.Shape();
   for (let i = 0; i < 10; i++) {
-    const rad = i % 2 === 0 ? 0.22 : 0.09;
+    const rad = i % 2 === 0 ? 0.36 : 0.14;
     const a = -Math.PI / 2 + i * Math.PI / 5;
     const x = Math.cos(a) * rad;
     const yv = Math.sin(a) * rad;
@@ -602,9 +602,17 @@ function buildProps() {
     else shape.lineTo(x, yv);
   }
   shape.closePath();
-  const star = new THREE.ExtrudeGeometry(shape, { depth: 0.08, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 1 });
-  star.center();
-  star.rotateX(Math.PI / 2);
+  const starA = new THREE.ExtrudeGeometry(shape, { depth: 0.1, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 1 });
+  starA.center();
+  const starB = starA.clone();
+  starB.rotateY(Math.PI / 2);
+  const star = mergeGeometries([starA, starB]);
+  const glowMap = glowDisc();
+  const glowA = new THREE.PlaneGeometry(0.85, 0.85);
+  const glowB = glowA.clone();
+  glowB.rotateY(Math.PI / 2);
+  const starGlowGeo = mergeGeometries([glowA, glowB]);
+  starGlowGeo.userData.map = glowMap;
 
   const foliageMat = new THREE.MeshStandardMaterial({
     map: maps.pine,
@@ -625,11 +633,20 @@ function buildProps() {
     roughness: 0.9,
   });
   const starMat = new THREE.MeshStandardMaterial({
-    color: 0xffd76a,
-    emissive: 0xffb703,
-    emissiveIntensity: 0.85,
-    roughness: 0.32,
-    metalness: 0.45,
+    color: 0xffe7a0,
+    emissive: 0xffc14a,
+    emissiveIntensity: 0.55,
+    roughness: 0.28,
+    metalness: 0.35,
+  });
+  const starGlowMat = new THREE.MeshBasicMaterial({
+    map: starGlowGeo.userData.map,
+    transparent: true,
+    depthWrite: false,
+    blending: THREE.AdditiveBlending,
+    side: THREE.DoubleSide,
+    toneMapped: false,
+    opacity: 0.85,
   });
   const reedA = new THREE.PlaneGeometry(0.45, 1.05);
   reedA.translate(0, 0.52, 0);
@@ -645,7 +662,8 @@ function buildProps() {
   snowmanTrim = new THREE.InstancedMesh(trimGeo, trimMat, 36);
   reedMesh = new THREE.InstancedMesh(reedGeo, reedMat, 280);
   starMesh = new THREE.InstancedMesh(star, starMat, 60);
-  for (const m of [treesMesh, farMesh, trunkMesh, rockMesh, snowmanMesh, snowmanTrim, reedMesh, starMesh]) {
+  starGlow = new THREE.InstancedMesh(starGlowGeo, starGlowMat, 60);
+  for (const m of [treesMesh, farMesh, trunkMesh, rockMesh, snowmanMesh, snowmanTrim, reedMesh, starMesh, starGlow]) {
     m.frustumCulled = false;
     m.count = 0;
     scene.add(m);
@@ -660,25 +678,30 @@ function buildProps() {
   }));
   scene.add(snowPoints);
   sprayPoints = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({
-    color: 0xf4fbff, size: 0.16, map: dot, transparent: true, depthWrite: false, opacity: 0.7, sizeAttenuation: true,
+    color: 0xe7f3fb, size: 0.055, map: dot, transparent: true, depthWrite: false, opacity: 0.45, sizeAttenuation: true,
   }));
   scene.add(sprayPoints);
   allocWeather();
 
   trailGeo = new THREE.BufferGeometry();
-  trailPos = new Float32Array(TN * 2 * 3);
-  trailAlpha = new Float32Array(TN * 2);
+  trailPos = new Float32Array(TN * 4 * 3);
+  trailAlpha = new Float32Array(TN * 4);
   trailGeo.setAttribute("position", new THREE.BufferAttribute(trailPos, 3));
   trailGeo.setAttribute("aAlpha", new THREE.BufferAttribute(trailAlpha, 1));
   const trailIdx = [];
-  for (let i = 0; i < TN - 1; i++) trailIdx.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2);
+  for (let i = 0; i < TN - 1; i++) {
+    const a = i * 4;
+    const b = (i + 1) * 4;
+    trailIdx.push(a, a + 1, b, a + 1, b + 1, b);
+    trailIdx.push(a + 2, a + 3, b + 2, a + 3, b + 3, b + 2);
+  }
   trailGeo.setIndex(trailIdx);
   trailMesh = new THREE.Mesh(trailGeo, new THREE.ShaderMaterial({
     transparent: true,
     depthWrite: false,
     toneMapped: false,
     vertexShader: "attribute float aAlpha; varying float vA; void main(){ vA = aAlpha; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
-    fragmentShader: "varying float vA; void main(){ gl_FragColor = vec4(0.78, 0.9, 1.0, vA * 0.5); }",
+    fragmentShader: "varying float vA; void main(){ gl_FragColor = vec4(0.62, 0.74, 0.84, vA * 0.42); }",
   }));
   trailMesh.frustumCulled = false;
   trailMesh.renderOrder = 2;
@@ -706,6 +729,7 @@ function buildProps() {
 
 let farMesh = null;
 let snowmanTrim = null;
+let starGlow = null;
 let reedMesh = null;
 let lens = null;
 let ridge = null;
@@ -746,7 +770,23 @@ function fbm(x, z) {
   return a / sum;
 }
 function snowBump(x, z) {
-  return Math.sin(x * 0.33 + z * 0.17) * 0.28 + Math.sin(x * 0.91 - z * 0.42) * 0.12 + Math.sin(x * 2.1 + z * 1.6) * 0.05;
+  return Math.sin(x * 0.33 + z * 0.17) * 0.42 + Math.sin(x * 0.91 - z * 0.42) * 0.18 + Math.sin(x * 2.1 + z * 1.6) * 0.08;
+}
+
+function glowDisc() {
+  const c = document.createElement("canvas");
+  c.width = c.height = 128;
+  const g = c.getContext("2d");
+  const grd = g.createRadialGradient(64, 64, 0, 64, 64, 62);
+  grd.addColorStop(0, "rgba(255,236,180,0.95)");
+  grd.addColorStop(0.28, "rgba(255,196,70,0.45)");
+  grd.addColorStop(0.62, "rgba(255,170,40,0.12)");
+  grd.addColorStop(1, "rgba(255,160,30,0)");
+  g.fillStyle = grd;
+  g.fillRect(0, 0, 128, 128);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
 }
 
 function tuneIce(mat) {
@@ -770,8 +810,9 @@ function tuneIce(mat) {
         vec2 suv = gl_FragCoord.xy / reflSize;
         vec3 refl = texture2D(reflMap, vec2(suv.x, 1.0 - suv.y)).rgb;
         float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.0);
-        refl = min(refl, vec3(0.45));
-        gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.22);
+        refl = min(refl, vec3(0.32));
+        gl_FragColor.rgb = min(gl_FragColor.rgb, vec3(0.62));
+        gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.1);
       }`);
   };
   mat.customProgramCacheKey = () => "ice-v2";
@@ -784,7 +825,7 @@ function setupEffects() {
   reflCam = new THREE.PerspectiveCamera(52, 1, 0.08, 420);
   composer = new EffectComposer(renderer);
   composer.addPass(new RenderPass(scene, camera));
-  composer.addPass(new UnrealBloomPass(new THREE.Vector2(256, 256), 0.07, 0.35, 0.96));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(256, 256), 0.018, 0.2, 0.99));
   resize();
 }
 
@@ -801,12 +842,12 @@ function rebuildRidges(s0, s1) {
       const f = frameAt(d);
       for (let j = 0; j < across; j++) {
         const t = j / (across - 1);
-        const dist = halfWidth(d) + 36 + t * 110;
+        const dist = halfWidth(d) + 24 + t * 72;
         const x = f.x + f.rx * sign * dist;
         const z = f.z + f.rz * sign * dist;
         const n = fbm(x, z);
-        const rise = smoothstep(0.12, 1.0, t);
-        const h = rise * rise * (6 + n * 24) + snowBump(x, z) * 0.35;
+        const rise = smoothstep(0.08, 0.92, t);
+        const h = rise * rise * (18 + n * 46) + snowBump(x, z) * 0.2;
         pos.push(x, h, z);
         uv.push(x * 0.02, z * 0.02);
       }
@@ -866,8 +907,8 @@ function rebuildRidges(s0, s1) {
           float ndl = clamp(dot(normalize(vN), sunDir), 0.0, 1.0);
           col *= 0.42 + ndl * 0.85;
           float dist = length(cameraPosition - vW);
-          float fog = 1.0 - exp(-fogDensity * fogDensity * dist * dist);
-          gl_FragColor = vec4(mix(col, fogColor, clamp(fog, 0.0, 1.0)), 1.0);
+          float fog = clamp(1.0 - exp(-dist * 0.0026), 0.0, 0.55);
+          gl_FragColor = vec4(mix(col, fogColor, fog), 1.0);
         }
       `,
     });
@@ -1076,22 +1117,30 @@ function buildTerrain(s0, s1) {
     const lift = 0.08 * Math.sin(d * 0.05);
     iceEdge.push(ice.vert(f.x - f.rx * hw, 0.045 + lift, f.z - f.rz * hw, d * 0.16, 0, 0, 1, 0));
     iceEdge.push(ice.vert(f.x + f.rx * hw, 0.045 + lift, f.z + f.rz * hw, d * 0.16, 2.2, 0, 1, 0));
-    lipL.push(snow.vert(f.x - f.rx * hw, 0.05 + lift, f.z - f.rz * hw, d * 0.07, 0, 0, 1, 0));
-    lipR.push(snow.vert(f.x + f.rx * hw, 0.05 + lift, f.z + f.rz * hw, d * 0.07, 0, 0, 1, 0));
+    const lx = f.x - f.rx * hw;
+    const lz = f.z - f.rz * hw;
+    const rxp = f.x + f.rx * hw;
+    const rzp = f.z + f.rz * hw;
+    lipL.push(snow.vert(lx, 0.05 + lift, lz, lx * 0.32, lz * 0.32, 0, 1, 0));
+    lipR.push(snow.vert(rxp, 0.05 + lift, rzp, rxp * 0.32, rzp * 0.32, 0, 1, 0));
     const bands = [0.15, 2.4, 7.5];
     const heights = [0.22, 0.85, 0.28];
     for (let b = 0; b < 3; b++) {
       const lat = hw + bands[b];
-      const bumpL = snowBump(f.x - f.rx * lat, f.z - f.rz * lat);
-      const bumpR = snowBump(f.x + f.rx * lat, f.z + f.rz * lat);
-      bankL[b].push(snow.vert(f.x - f.rx * lat, heights[b] + lift + bumpL, f.z - f.rz * lat, d * 0.08, b * 0.55, -f.rx, 1.4, -f.rz));
-      bankR[b].push(snow.vert(f.x + f.rx * lat, heights[b] + lift + bumpR, f.z + f.rz * lat, d * 0.08, b * 0.55, f.rx, 1.4, f.rz));
+      const xl = f.x - f.rx * lat;
+      const zl = f.z - f.rz * lat;
+      const xr = f.x + f.rx * lat;
+      const zr = f.z + f.rz * lat;
+      bankL[b].push(snow.vert(xl, heights[b] + lift + snowBump(xl, zl), zl, xl * 0.32, zl * 0.32, -f.rx, 1.4, -f.rz));
+      bankR[b].push(snow.vert(xr, heights[b] + lift + snowBump(xr, zr), zr, xr * 0.32, zr * 0.32, f.rx, 1.4, f.rz));
     }
     const far = hw + 34;
-    const flatBumpL = snowBump(f.x - f.rx * far, f.z - f.rz * far) * 0.35;
-    const flatBumpR = snowBump(f.x + f.rx * far, f.z + f.rz * far) * 0.35;
-    flatL.push(snow.vert(f.x - f.rx * far, 0.08 + lift + flatBumpL, f.z - f.rz * far, d * 0.04, 6, 0, 1, 0));
-    flatR.push(snow.vert(f.x + f.rx * far, 0.08 + lift + flatBumpR, f.z + f.rz * far, d * 0.04, 6, 0, 1, 0));
+    const xfl = f.x - f.rx * far;
+    const zfl = f.z - f.rz * far;
+    const xfr = f.x + f.rx * far;
+    const zfr = f.z + f.rz * far;
+    flatL.push(snow.vert(xfl, 0.08 + lift + snowBump(xfl, zfl) * 0.35, zfl, xfl * 0.32, zfl * 0.32, 0, 1, 0));
+    flatR.push(snow.vert(xfr, 0.08 + lift + snowBump(xfr, zfr) * 0.35, zfr, xfr * 0.32, zfr * 0.32, 0, 1, 0));
   }
   for (let i = 0; i < cols - 1; i++) {
     ice.quad(iceEdge[i * 2], iceEdge[i * 2 + 1], iceEdge[(i + 1) * 2 + 1], iceEdge[(i + 1) * 2]);
@@ -1124,21 +1173,22 @@ function syncWorld() {
   const built = buildTerrain(Math.max(0, s - 18), s + set.ahead);
   if (!terrain) {
     const iceMat = makeStandard("iceColor", "iceRough", "iceNormal", {
-      color: 0xd5e7f2,
-      metalness: 0.08,
-      roughness: 0.55,
-      envMapIntensity: 1.15,
+      color: 0xc5d8e6,
+      metalness: 0.02,
+      roughness: 0.82,
+      envMapIntensity: 0.22,
     });
-    iceMat.normalScale.set(0.85, 0.85);
+    iceMat.normalScale.set(0.7, 0.7);
     tuneIce(iceMat);
     const snowMat = makeStandard("snowColor", "snowRough", "snowNormal", {
-      color: 0xffffff,
-      roughness: 0.92,
-      envMapIntensity: 0.35,
+      color: 0xb7c6d2,
+      roughness: 0.84,
+      envMapIntensity: 0.18,
     });
+    snowMat.normalScale.set(2.4, 2.4);
     snowMat.emissiveMap = maps.sparkle;
-    snowMat.emissive = new THREE.Color(0xd5e4ff);
-    snowMat.emissiveIntensity = 0.22;
+    snowMat.emissive = new THREE.Color(0xc5d4e4);
+    snowMat.emissiveIntensity = 0.05;
     maps.sparkle.repeat.set(14, 14);
     iceMat.side = THREE.DoubleSide;
     snowMat.side = THREE.DoubleSide;
@@ -1254,13 +1304,18 @@ function updateActors(time) {
     const f = frameAt(st.s);
     const bob = Math.sin(time * 2.4 + i) * 0.08;
     dummy.position.set(f.x + f.rx * st.lat, got ? -20 : st.y + bob, f.z + f.rz * st.lat);
-    dummy.rotation.set(0, time * 1.6 + i, 0);
-    const sc = got ? 0.001 : 1;
+    dummy.rotation.set(time * 0.7, time * 1.8 + i, time * 0.25);
+    const sc = got ? 0.001 : 0.85;
     dummy.scale.setScalar(sc);
     dummy.updateMatrix();
     starMesh.setMatrixAt(i, dummy.matrix);
+    dummy.scale.setScalar(sc * 1.15);
+    dummy.updateMatrix();
+    starGlow.setMatrixAt(i, dummy.matrix);
   }
   starMesh.instanceMatrix.needsUpdate = true;
+  starGlow.count = starN;
+  starGlow.instanceMatrix.needsUpdate = true;
 }
 
 function steerInput() {
@@ -1460,7 +1515,7 @@ function placeHero(dt, time) {
   if (qualitySettings().shadows) sun.target.updateMatrixWorld();
   if (lens) {
     const kick = mode === "play" ? smoothstep(14, 26, speed) : 0;
-    lens.material.opacity = kick * (Q >= 2 ? 0.22 : 0.1);
+    lens.material.opacity = kick * 0.05;
   }
 }
 
@@ -1487,12 +1542,12 @@ function emitSpray() {
   if (slot < 0) slot = (Math.random() * sprayLife.length) | 0;
   const side = Math.random() < 0.5 ? -0.16 : 0.16;
   sprayPos[slot * 3] = f.x + f.rx * (lat + side);
-  sprayPos[slot * 3 + 1] = 0.12;
+  sprayPos[slot * 3 + 1] = 0.04;
   sprayPos[slot * 3 + 2] = f.z + f.rz * (lat + side);
-  sprayVel[slot * 3] = f.rx * side * 2.5 - Math.sin(f.h) * speed * 0.15;
-  sprayVel[slot * 3 + 1] = 0.8 + Math.random();
-  sprayVel[slot * 3 + 2] = f.rz * side * 2.5 + Math.cos(f.h) * speed * 0.15;
-  sprayLife[slot] = 0.28 + Math.random() * 0.15;
+  sprayVel[slot * 3] = f.rx * side * 1.4 - Math.sin(f.h) * speed * 0.05;
+  sprayVel[slot * 3 + 1] = 0.25 + Math.random() * 0.35;
+  sprayVel[slot * 3 + 2] = f.rz * side * 1.4 + Math.cos(f.h) * speed * 0.05;
+  sprayLife[slot] = 0.16 + Math.random() * 0.1;
 }
 
 function updateSpray(dt) {
@@ -1513,7 +1568,7 @@ function updateSpray(dt) {
 
 function updateTrail(dt) {
   trailDist += speed * dt;
-  const spacing = 0.85;
+  const spacing = 0.55;
   if (mode === "play" && trailDist > spacing) {
     trailDist = 0;
     const f = frameAt(s);
@@ -1525,30 +1580,36 @@ function updateTrail(dt) {
     p.a = grounded ? 1 : 0;
     trailCursor = (trailCursor + 1) % TN;
   }
-  for (let i = 0; i < TN; i++) trail[i].a = Math.max(0, trail[i].a - dt * 0.55);
-  const width = 0.2;
+  for (let i = 0; i < TN; i++) trail[i].a = Math.max(0, trail[i].a - dt * 0.85);
+  const gap = 0.1;
+  const half = 0.012;
   for (let i = 0; i < TN; i++) {
     const p = trail[(trailCursor + i) % TN];
     const fade = i / (TN - 1);
     const a = p.a * fade;
-    trailPos[i * 6] = p.x - p.rx * width;
-    trailPos[i * 6 + 1] = 0.055;
-    trailPos[i * 6 + 2] = p.z - p.rz * width;
-    trailPos[i * 6 + 3] = p.x + p.rx * width;
-    trailPos[i * 6 + 4] = 0.055;
-    trailPos[i * 6 + 5] = p.z + p.rz * width;
-    trailAlpha[i * 2] = a;
-    trailAlpha[i * 2 + 1] = a;
+    const yv = 0.05;
+    const base = i * 12;
+    const pairs = [[-gap - half, -gap + half], [gap - half, gap + half]];
+    pairs.forEach((pair, k) => {
+      trailPos[base + k * 6] = p.x + p.rx * pair[0];
+      trailPos[base + k * 6 + 1] = yv;
+      trailPos[base + k * 6 + 2] = p.z + p.rz * pair[0];
+      trailPos[base + k * 6 + 3] = p.x + p.rx * pair[1];
+      trailPos[base + k * 6 + 4] = yv;
+      trailPos[base + k * 6 + 5] = p.z + p.rz * pair[1];
+      trailAlpha[i * 4 + k * 2] = a;
+      trailAlpha[i * 4 + k * 2 + 1] = a;
+    });
   }
   trailGeo.attributes.position.needsUpdate = true;
   trailGeo.attributes.aAlpha.needsUpdate = true;
 }
 
 function updateSpeedLines() {
-  const boost = mode === "play" ? smoothstep(18, 28, speed) : 0;
+  const boost = mode === "play" ? smoothstep(23, 32, speed) : 0;
   for (const line of speedLines) {
-    line.material.opacity = boost * 0.22;
-    line.visible = boost > 0.05;
+    line.material.opacity = boost * 0.055;
+    line.visible = boost > 0.35;
   }
 }
 
@@ -1562,11 +1623,11 @@ function makeSpeedLines() {
     blending: THREE.AdditiveBlending,
     toneMapped: false,
   });
-  for (let i = 0; i < 16; i++) {
-    const mesh = new THREE.Mesh(new THREE.BoxGeometry(0.008, 0.008, 0.42), mat);
+  for (let i = 0; i < 8; i++) {
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(0.0012, 0.0012, 0.55), mat);
     const side = i % 2 === 0 ? -1 : 1;
-    const edge = 0.58 + (i % 4) * 0.05;
-    mesh.position.set(side * edge, ((i % 8) - 3.5) * 0.09, -1.05);
+    const edge = 0.78 + (i % 4) * 0.04;
+    mesh.position.set(side * edge, ((i % 4) - 1.5) * 0.16, -1.35);
     camera.add(mesh);
     speedLines.push(mesh);
   }
@@ -1645,7 +1706,7 @@ function simulate(dt) {
     popText("+" + picked * 50);
   }
   if (grounded && speed > 8) {
-    sprayAcc += dt * (3 + speed * 0.25 + Math.abs(latV) * 0.3);
+    sprayAcc += dt * (8 + speed * 0.35 + Math.abs(latV) * 0.4);
     while (sprayAcc > 1) {
       sprayAcc -= 1;
       emitSpray();
