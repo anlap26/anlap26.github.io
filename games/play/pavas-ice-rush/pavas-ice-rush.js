@@ -38866,7 +38866,7 @@ void main() {
   scene.add(camera);
   var hemi = new HemisphereLight(15201019, 10135218, 1.25);
   scene.add(hemi);
-  var sun = new DirectionalLight(16774111, 0.78);
+  var sun = new DirectionalLight(16774111, 0.55);
   sun.position.set(40, 11, -16);
   var rim = new DirectionalLight(14017780, 0.38);
   rim.position.set(-26, 6, 20);
@@ -38927,6 +38927,7 @@ void main() {
   var lookDesired = new Vector3();
   var heroPt = new Vector3();
   var drawSize = new Vector2();
+  var reflSky = new Color(10400964);
   var clock = new Clock();
   var fpsFrames = 0;
   var fpsTime = 0;
@@ -39330,31 +39331,40 @@ void main() {
       shader.fragmentShader = "uniform sampler2D reflMap;\nuniform sampler2D bubbleMap;\nuniform float useRefl;\nuniform vec2 screenSize;\n" + shader.fragmentShader;
       shader.fragmentShader = shader.fragmentShader.replace("#include <map_fragment>", `#include <map_fragment>
       float across = abs(vMapUv.y - 1.1);
-      float center = smoothstep(0.95, 0.18, across);
-      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.70, 0.75, 0.80), 0.48);
-      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.58, 0.66, 0.74), center * 0.28);
-      vec3 bubbles = texture2D(bubbleMap, vMapUv * 3.2).rgb;
-      diffuseColor.rgb += (bubbles - 0.45) * 0.08;
-      float dust = smoothstep(0.34, 0.58, texture2D(bubbleMap, vMapUv * vec2(0.14, 0.7)).g);
-      dust = max(dust, smoothstep(0.4, 0.66, texture2D(bubbleMap, vMapUv * vec2(0.36, 0.22) + 0.37).r));
-      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.96, 0.97, 0.98), dust * 0.95);`);
+      float center = smoothstep(0.9, 0.12, across);
+      vec3 shore = vec3(0.62, 0.74, 0.78);
+      vec3 deep = vec3(0.05, 0.22, 0.26);
+      diffuseColor.rgb = mix(shore, diffuseColor.rgb, 0.28);
+      diffuseColor.rgb = mix(diffuseColor.rgb, deep, center * 0.78);
+      vec3 bubbles = texture2D(bubbleMap, vMapUv * 2.8).rgb;
+      float bubble = smoothstep(0.52, 0.82, bubbles.b);
+      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.55, 0.75, 0.78), bubble * (0.18 + center * 0.28));
+      float crack = smoothstep(0.58, 0.88, texture2D(bubbleMap, vMapUv * 4.4).r);
+      diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(0.35, 0.55, 0.58), crack * 0.55);
+      float dustN = texture2D(bubbleMap, vMapUv * vec2(0.16, 0.55)).g;
+      float dust = smoothstep(0.74, 0.9, dustN);
+      dust *= smoothstep(0.15, 0.55, across);
+      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.94, 0.96, 0.97), dust * 0.72);`);
       shader.fragmentShader = shader.fragmentShader.replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
-      float crack = texture2D(bubbleMap, vMapUv * 4.6).r;
-      roughnessFactor = mix(0.9, 0.98, roughnessFactor);
-      roughnessFactor = mix(roughnessFactor, 0.84, smoothstep(0.62, 0.9, crack) * 0.35);
-      float dustR = smoothstep(0.62, 0.9, texture2D(bubbleMap, vMapUv * vec2(0.18, 0.85)).g);
-      roughnessFactor = mix(roughnessFactor, 0.98, dustR);`);
+      float acrossR = abs(vMapUv.y - 1.1);
+      float crackR = smoothstep(0.58, 0.88, texture2D(bubbleMap, vMapUv * 4.4).r);
+      float dustR = smoothstep(0.74, 0.9, texture2D(bubbleMap, vMapUv * vec2(0.16, 0.55)).g);
+      dustR *= smoothstep(0.15, 0.55, acrossR);
+      roughnessFactor = mix(0.58, 0.72, roughnessFactor);
+      roughnessFactor = mix(roughnessFactor, 0.55, crackR * 0.45);
+      roughnessFactor = mix(roughnessFactor, 0.92, dustR);`);
       shader.fragmentShader = shader.fragmentShader.replace("#include <opaque_fragment>", `#include <opaque_fragment>
       if (useRefl > 0.5) {
         vec2 suv = clamp(gl_FragCoord.xy / screenSize, vec2(0.002), vec2(0.998));
         vec3 refl = texture2D(reflMap, vec2(suv.x, 1.0 - suv.y)).rgb;
-        float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.4);
+        float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.1);
         float bright = max(refl.r, max(refl.g, refl.b));
-        if (bright > 0.48) refl *= 0.04;
-        gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.2 + 0.035);
+        if (bright > 0.32) refl *= 0.03;
+        refl = min(refl, vec3(0.28));
+        gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.28 + 0.04);
       }`);
     };
-    mat.customProgramCacheKey = () => "ice-v7";
+    mat.customProgramCacheKey = () => "ice-v10";
     if (reflTarget) iceUniforms.reflMap.value = reflTarget.texture;
   }
   var GradeShader = {
@@ -39550,6 +39560,28 @@ void main() {
   function featherMaterial(src, meshName) {
     if (!src) return src;
     if (src.userData && src.userData.feather) return src;
+    const extra = /extra|feather|card/i.test(src.name || "") || /extra|feather|card/i.test(meshName);
+    if (extra) {
+      const mat = new MeshStandardMaterial();
+      MeshStandardMaterial.prototype.copy.call(mat, src);
+      mat.name = src.name || "";
+      mat.map = src.map || null;
+      mat.normalMap = src.normalMap || null;
+      if (src.normalScale) mat.normalScale.copy(src.normalScale);
+      mat.roughnessMap = src.roughnessMap || null;
+      mat.metalnessMap = null;
+      mat.metalness = 0;
+      mat.roughness = 0.72;
+      mat.side = DoubleSide;
+      mat.transparent = false;
+      mat.alphaTest = 0.5;
+      mat.depthWrite = true;
+      mat.envMapIntensity = 0.4;
+      if (mat.map) mat.map.colorSpace = SRGBColorSpace;
+      if (mat.normalMap) mat.normalMap.colorSpace = NoColorSpace;
+      mat.userData.feather = true;
+      return mat;
+    }
     const phys = new MeshPhysicalMaterial();
     MeshStandardMaterial.prototype.copy.call(phys, src);
     phys.name = src.name || "";
@@ -39558,19 +39590,12 @@ void main() {
     phys.roughnessMap = src.roughnessMap || null;
     phys.metalnessMap = src.metalnessMap || null;
     phys.map = src.map || null;
-    phys.sheen = 0.45;
-    phys.sheenRoughness = 0.62;
-    phys.sheenColor = new Color(14015974);
-    phys.envMapIntensity = Math.max(src.envMapIntensity || 0, 0.9);
+    phys.sheen = 0.08;
+    phys.sheenRoughness = 0.86;
+    phys.sheenColor = new Color(15985892);
+    phys.envMapIntensity = 0.5;
     if (phys.map) phys.map.colorSpace = SRGBColorSpace;
     if (phys.normalMap) phys.normalMap.colorSpace = NoColorSpace;
-    const extra = /extra|feather|card/i.test(phys.name) || /extra|feather|card/i.test(meshName);
-    if (extra) {
-      phys.side = DoubleSide;
-      phys.transparent = false;
-      phys.alphaTest = 0.5;
-      phys.depthWrite = true;
-    }
     phys.userData.feather = true;
     return phys;
   }
@@ -39727,8 +39752,8 @@ void main() {
       const f = frameAt(d);
       const hw = halfWidth(d);
       const lift = 0.08 * Math.sin(d * 0.05);
-      iceEdge.push(ice.vert(f.x - f.rx * hw, 0.045 + lift, f.z - f.rz * hw, d * 0.16, 0, 0, 1, 0));
-      iceEdge.push(ice.vert(f.x + f.rx * hw, 0.045 + lift, f.z + f.rz * hw, d * 0.16, 2.2, 0, 1, 0));
+      iceEdge.push(ice.vert(f.x - f.rx * hw, 6e-3 + lift * 0.15, f.z - f.rz * hw, d * 0.16, 0, 0, 1, 0));
+      iceEdge.push(ice.vert(f.x + f.rx * hw, 6e-3 + lift * 0.15, f.z + f.rz * hw, d * 0.16, 2.2, 0, 1, 0));
       const lx = f.x - f.rx * hw;
       const lz = f.z - f.rz * hw;
       const rxp = f.x + f.rx * hw;
@@ -39783,12 +39808,15 @@ void main() {
     const built = buildTerrain(Math.max(0, s - 18), s + set.ahead);
     if (!terrain) {
       const iceMat = makeStandard("iceColor", "iceRough", "iceNormal", {
-        color: 14016230,
+        color: 12965336,
         metalness: 0,
-        roughness: 0.84,
-        envMapIntensity: 0.12
+        roughness: 0.62,
+        envMapIntensity: 0
       });
-      iceMat.normalScale.set(0.7, 0.7);
+      iceMat.normalScale.set(0.45, 0.45);
+      iceMat.polygonOffset = true;
+      iceMat.polygonOffsetFactor = 1;
+      iceMat.polygonOffsetUnits = 1;
       tuneIce(iceMat);
       const snowMat = makeStandard("snowColor", "snowRough", "snowNormal", {
         color: 16251130,
@@ -40068,9 +40096,10 @@ void main() {
     const pitch = mode === "play" && !grounded ? -0.18 : speed * 3e-3;
     holder.rotation.set(pitch, f.h, lean);
     if (blob) {
-      blob.position.set(px, 0.05, pz);
+      blob.position.set(px - Math.sin(f.h) * 0.18, 0.01, pz + Math.cos(f.h) * 0.18);
+      blob.scale.setScalar(0.5);
       blob.visible = grounded && y < 0.2;
-      blob.material.opacity = grounded ? 0.16 : 0;
+      blob.material.opacity = grounded ? 0.22 : 0;
     }
     const port = portrait();
     if (mode === "menu" || mode === "boot") {
@@ -40081,8 +40110,14 @@ void main() {
       desired.set(px + f.rx * 4.4, y + 0.7, pz + f.rz * 4.4);
       lookDesired.set(px, y + 0.85, pz);
     } else if (SHOT === "close") {
-      desired.set(f.x + Math.sin(f.h) * 5.1 + f.rx * 0.55, 1.42, f.z - Math.cos(f.h) * 5.1 + f.rz * 0.55);
-      lookDesired.set(px, 0.92, pz);
+      const front = 3.35;
+      const side = 2.55;
+      desired.set(
+        f.x + Math.sin(f.h) * front + f.rx * side,
+        1.05,
+        f.z - Math.cos(f.h) * front + f.rz * side
+      );
+      lookDesired.set(px, 0.72, pz);
     } else if (SHOT === "beauty") {
       const back = frameAt(Math.max(0, s - 11));
       const ahead = frameAt(s + 22);
@@ -40123,7 +40158,7 @@ void main() {
     camera.lookAt(lookAt);
     const baseFov = port ? 50 : 42;
     const speedFov = mode === "play" || mode === "pose" ? Math.min(6, Math.max(0, speed - 12) * 0.22) : 0;
-    const targetFov = SHOT === "close" ? 48 : baseFov + speedFov;
+    const targetFov = SHOT === "close" ? 40 : baseFov + speedFov;
     camera.fov = lerp2(camera.fov, targetFov, 1 - Math.exp(-dt * 2.2));
     camera.updateProjectionMatrix();
     if (mountains) {
@@ -40369,7 +40404,7 @@ void main() {
     if (gradePass) gradePass.uniforms.time.value = time;
     if (set.reflect && reflTarget && terrain) {
       terrain.visible = false;
-      const wy = 0.045;
+      const wy = 6e-3;
       reflCam.fov = camera.fov;
       reflCam.aspect = camera.aspect;
       reflCam.position.set(camera.position.x, wy - (camera.position.y - wy), camera.position.z);
@@ -40377,9 +40412,12 @@ void main() {
       reflCam.lookAt(lookAt.x, wy - (lookAt.y - wy), lookAt.z);
       reflCam.updateProjectionMatrix();
       const prev = renderer.getRenderTarget();
+      const prevBg = scene.background;
+      scene.background = reflSky;
       renderer.setRenderTarget(reflTarget);
       renderer.render(scene, reflCam);
       renderer.setRenderTarget(prev);
+      scene.background = prevBg;
       terrain.visible = true;
       reflCam.up.set(0, 1, 0);
       if (iceUniforms) iceUniforms.useRefl.value = 1;
@@ -40410,14 +40448,20 @@ void main() {
     if (!SHOT) return;
     if (SHOT === "close") {
       beginRun();
-      s = 36;
-      speed = 13;
-      lat = 0.15;
+      mode = "pose";
+      s = 40;
+      speed = 0;
+      lat = 0;
+      y = 0;
+      vy = 0;
+      grounded = true;
+      playClip("Idle", { fade: 0 });
+      if (actions.Idle) actions.Idle.time = 0.42;
       windowKey = "";
       syncWorld();
       setTimeout(() => {
         window.__shotReady = true;
-      }, 600);
+      }, 900);
       return;
     }
     if (SHOT === "beauty") {
