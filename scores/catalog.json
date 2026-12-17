@@ -750,16 +750,16 @@
       "path": "/scores/football/matches/bayern-munich-vs-werder-bremen-401884700/"
     },
     {
-      "eventId": "401899484",
-      "leagueId": "serieb",
-      "label": "Hellas Verona vs Cremonese",
-      "path": "/scores/football/matches/hellas-verona-vs-cremonese-401899484/"
-    },
-    {
       "eventId": "401875503",
       "leagueId": "eredivisie",
       "label": "Telstar vs Willem II",
       "path": "/scores/football/matches/telstar-vs-willem-ii-401875503/"
+    },
+    {
+      "eventId": "401899484",
+      "leagueId": "serieb",
+      "label": "Hellas Verona vs Cremonese",
+      "path": "/scores/football/matches/hellas-verona-vs-cremonese-401899484/"
     },
     {
       "eventId": "401888363",
@@ -774,16 +774,16 @@
       "path": "/scores/football/matches/kasimpasa-vs-fenerbahce-401888219/"
     },
     {
-      "eventId": "401896749",
-      "leagueId": "greek",
-      "label": "Atromitos vs AEK Athens",
-      "path": "/scores/football/matches/atromitos-vs-aek-athens-401896749/"
-    },
-    {
       "eventId": "401878914",
       "leagueId": "belgian",
       "label": "Antwerp vs OH Leuven",
       "path": "/scores/football/matches/antwerp-vs-oh-leuven-401878914/"
+    },
+    {
+      "eventId": "401896749",
+      "leagueId": "greek",
+      "label": "Atromitos vs AEK Athens",
+      "path": "/scores/football/matches/atromitos-vs-aek-athens-401896749/"
     },
     {
       "eventId": "401877526",
