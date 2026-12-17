@@ -32,6 +32,18 @@ function monthYear(ymd) {
   return `${MONTHS[m - 1]} ${y}`;
 }
 
+// Week shown in the free-games title: the check date through seven days later, e.g. "Dec 17–24, 2026".
+function weekRange(ymd) {
+  const [y, m, d] = ymd.slice(0, 10).split("-").map(Number);
+  const start = new Date(Date.UTC(y, m - 1, d));
+  const end = new Date(Date.UTC(y, m - 1, d + 7));
+  const sm = MONTHS[start.getUTCMonth()].slice(0, 3);
+  const em = MONTHS[end.getUTCMonth()].slice(0, 3);
+  if (start.getUTCFullYear() !== end.getUTCFullYear()) return `${sm} ${start.getUTCDate()}, ${start.getUTCFullYear()} – ${em} ${end.getUTCDate()}, ${end.getUTCFullYear()}`;
+  if (sm !== em) return `${sm} ${start.getUTCDate()} – ${em} ${end.getUTCDate()}, ${end.getUTCFullYear()}`;
+  return `${sm} ${start.getUTCDate()}–${end.getUTCDate()}, ${end.getUTCFullYear()}`;
+}
+
 function relatedBlock(links, esc) {
   return `<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">Related</h2><nav class="related">${links.map(([href, label]) => `<a href="${esc(href)}">${esc(label)}</a>`).join("")}</nav></section><!-- related:end -->`;
 }
@@ -131,15 +143,17 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       { q: "When do the PS Plus December 2026 games end?", a: "PlayStation's blog says Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker can be added from Tuesday 1 December 2026 until Monday 4 January 2027." },
       { q: "How often is this page checked?", a: `Every offer here was checked on ${dayLabel(checked)} against the service's own page or announcement. Offers whose end time has passed are hidden automatically.` },
     ];
-    const title = `Free Games This Week – Epic, PS Plus, Game Pass (${shortMonth} ${checked.slice(0, 4)}) | Plibli`;
-    const description = `Free games this week (${shortMonth} ${checked.slice(0, 4)}): Epic Games Store giveaway, Prime Gaming PC claims, PS Plus and Game Pass additions, each with source and check date.`;
+    const week = weekRange(checked);
+    // No " | Plibli" suffix: the build rejects titles over 75 characters.
+    const title = `Free games this week (${week}): Epic, Prime, PS Plus, Game Pass`;
+    const description = `Free games this week (${week}): Epic Games Store giveaway, Prime Gaming PC claims, PS Plus and Game Pass additions, each with source and check date.`;
     pages.push(page({
       path,
       current: "free",
       title,
       description,
       keywords: `free games this week, free epic games this week, epic games free game, ps plus december 2026, ps plus monthly games, game pass december 2026, prime gaming december 2026, free pc games ${label.toLowerCase()}, Plibli`,
-      h1: `Free games this week (${label})`,
+      h1: `Free games this week (${week})`,
       crumbs: [...baseCrumbs(), { href: path, label: "Free games this week" }],
       intro: [
         `Real offers only, checked on ${dayLabel(checked)}: the Epic Games Store giveaway, Prime Gaming PC claims, PlayStation Plus and Xbox Game Pass. Each line links to where it was confirmed.`,

@@ -94,10 +94,10 @@ test("week block follows the build date and anticipated list drops released game
 
 test("free games and codes pages have schema, sources and related links", () => {
   const free = pages.get("/games/free-games-this-week/").html;
-  assert.match(free, /<title>Free Games This Week/);
+  assert.match(free, /<title>Free games this week \(/);
   assert.match(free, /"@type":"Article"/);
   assert.match(free, /"@type":"FAQPage"/);
-  assert.match(free, /Skull and Bones/);
+  assert.match(free, /Epic Games Store/);
   assert.match(free, /blog\.playstation\.com/);
   assert.match(free, /news\.xbox\.com/);
   assert.match(free, /related:start/);

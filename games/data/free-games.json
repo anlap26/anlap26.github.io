@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "note": "Only offers seen on the service's own page or announcement, or Epic's public free-games feed. Times are converted to Cyprus time (Asia/Nicosia, UTC+2). Refresh weekly; expired offers are also hidden by the page script.",
   "services": [
     {
@@ -10,28 +10,32 @@
       "link": "https://store.epicgames.com/en-US/free-games",
       "offers": [
         {
-          "title": "Skull and Bones Deluxe Edition",
+          "title": "My Time at Sandrock",
           "platforms": "PC (Epic Games Store)",
-          "starts": "2026-12-10T16:00:00Z",
-          "ends": "2026-12-17T16:00:00Z",
-          "detail": "First mystery game of Epic's 2026 holiday giveaway.",
+          "starts": "2026-12-17T16:00:00Z",
+          "ends": "2026-12-18T16:00:00Z",
+          "detail": "Second mystery game of Epic's 2026 holiday giveaway, free for 24 hours only. From 17 December Epic reveals a new mystery game every day.",
           "sources": [
             {
               "name": "Epic Games Store: free games",
               "url": "https://store.epicgames.com/en-US/free-games"
             },
             {
+              "name": "Epic Games Store free-games feed",
+              "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US"
+            },
+            {
               "name": "Comicbook.com",
-              "url": "https://comicbook.com/gaming/deals/epic-games-store-launcher-free-holiday-egs-skull-bones/"
+              "url": "https://comicbook.com/gaming/deals/epic-games-store-launcher-egs-free-game-pc-holiday-december-17/"
             }
           ]
         },
         {
-          "title": "Mystery Game 2 (Holiday Sale 2026)",
+          "title": "Mystery Game 3 (Holiday Sale 2026)",
           "platforms": "PC (Epic Games Store)",
-          "starts": "2026-12-17T16:00:00Z",
-          "ends": "2026-12-18T16:00:00Z",
-          "detail": "Epic's feed lists the next mystery slot for one day. The title is revealed when it unlocks.",
+          "starts": "2026-12-18T16:00:00Z",
+          "ends": "2026-12-19T16:00:00Z",
+          "detail": "Epic's feed lists the next daily mystery slot for 24 hours. The title is revealed when it unlocks.",
           "upcoming": true,
           "sources": [
             {
@@ -39,8 +43,8 @@
               "url": "https://store.epicgames.com/en-US/free-games"
             },
             {
-              "name": "FreeGG",
-              "url": "https://freegg.gg/free-epic-games-this-week/"
+              "name": "Epic Games Store free-games feed",
+              "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US"
             }
           ]
         }
@@ -57,7 +61,7 @@
           "title": "ABRISS – Build to Destroy",
           "platforms": "PC (Epic Games Store code)",
           "starts": "2026-12-10",
-          "detail": "Arrives 10 December.",
+          "detail": "Arrived 10 December.",
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
@@ -93,8 +97,7 @@
           "title": "The Coma 2B: Catacomb",
           "platforms": "PC (Epic Games Store code)",
           "starts": "2026-12-17",
-          "detail": "Coming 17 December.",
-          "upcoming": true,
+          "detail": "Arrived 17 December.",
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
@@ -196,8 +199,7 @@
           "title": "Astro Bot, Dynasty Warriors: Origins, Mass Effect Legendary Edition",
           "platforms": "PS5 / PS4 (Extra/Premium)",
           "starts": "2026-12-15",
-          "detail": "Game Catalog, from 15 December worldwide.",
-          "upcoming": true,
+          "detail": "Game Catalog, available worldwide since 15 December.",
           "sources": [
             {
               "name": "PlayStation Blog",
@@ -213,8 +215,7 @@
           "title": "LEGO Party!, Marvel Cosmic Invasion, Tales of the Shire",
           "platforms": "PS5 / PS4 (Extra/Premium)",
           "starts": "2026-12-15",
-          "detail": "Game Catalog. Sony lists 22 December for the US, UK and Japan and 15 December for other regions.",
-          "upcoming": true,
+          "detail": "Game Catalog. Available since 15 December in most regions; Sony lists 22 December for the US, UK and Japan.",
           "sources": [
             {
               "name": "Gematsu",
@@ -226,8 +227,7 @@
           "title": "Ratchet & Clank (PS2), Tetris Forever",
           "platforms": "PS5 / PS4 (Premium)",
           "starts": "2026-12-15",
-          "detail": "Classics Catalog, Premium tier.",
-          "upcoming": true,
+          "detail": "Classics Catalog, Premium tier, available since 15 December.",
           "sources": [
             {
               "name": "Gematsu",
@@ -308,8 +308,7 @@
           "title": "Doki Doki Literature Club Plus!, Luna Abyss",
           "platforms": "Xbox Series X|S, PC, Cloud",
           "starts": "2026-12-15",
-          "detail": "Coming 15 December.",
-          "upcoming": true,
+          "detail": "Joined 15 December. Luna Abyss was already in Premium and joined Ultimate and PC Game Pass.",
           "sources": [
             {
               "name": "Xbox Wire",
@@ -321,8 +320,31 @@
           "title": "Echo Generation 2",
           "platforms": "Xbox Series X|S, PC, Cloud",
           "starts": "2026-12-17",
-          "detail": "Coming 17 December.",
-          "upcoming": true,
+          "detail": "Joined 17 December. It was already in Premium and joined Ultimate and PC Game Pass.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+            }
+          ]
+        },
+        {
+          "title": "ARC Raiders",
+          "platforms": "Xbox Series X|S, PC (Ultimate, Premium, PC Game Pass)",
+          "starts": "2026-12-03",
+          "detail": "Joined 3 December.",
+          "sources": [
+            {
+              "name": "Xbox Wire",
+              "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/"
+            }
+          ]
+        },
+        {
+          "title": "Bethesda expansions: Starfield: Shattered Space, DOOM Eternal: The Ancient Gods, Prey: Mooncrash and more",
+          "platforms": "Console and/or PC (tiers vary)",
+          "starts": "2026-12-17",
+          "detail": "Six Bethesda add-ons joined Game Pass on 17 December for Bethesda's 40th anniversary, including Wolfenstein II: The Freedom Chronicles, The Evil Within Season Pass and RAGE: The Scorchers.",
           "sources": [
             {
               "name": "Xbox Wire",
@@ -331,7 +353,7 @@
           ]
         }
       ],
-      "leaving": "Leaving 15 December: A Game About Digging A Hole, Clone Drone in the Danger Zone, For The King II, Lost Records: Bloom & Rage, Monster Sanctuary, Symphonia."
+      "leaving": "Leaving 31 December: Arkheron (Game Preview), Brews & Bastards, Final Fantasy, House Flipper, Legend of Mana, Nickelodeon All-Star Brawl 2, Trials of Mana, Visions of Mana."
     }
   ]
 }
