@@ -28513,14 +28513,14 @@ void main() {
 
   // scripts/pava-on-ice/game.js
   var ANIMS = {
-    skate: { file: "sprites/pava_skate.webp", frames: 16, cols: 8, rows: 2, fps: 12 },
-    skate_back: { file: "sprites/pava_skate_back.webp", frames: 5, cols: 5, rows: 1, fps: 12, ping: true },
+    skate: { file: "sprites/pava_skate.webp", frames: 8, cols: 4, rows: 2, fps: 12 },
+    skate_back: { file: "sprites/pava_skate_back.webp", frames: 5, cols: 5, rows: 1, fps: 10, ping: true },
     jump: { file: "sprites/pava_jump.webp", frames: 4, cols: 4, rows: 1, fps: 10, once: true },
     fall: { file: "sprites/pava_fall.webp", frames: 4, cols: 4, rows: 1, fps: 10, once: true },
     idle: { file: "sprites/pava_idle.webp", frames: 5, cols: 5, rows: 1, fps: 6 }
   };
-  var FW = 414;
-  var FH = 512;
+  var FW = 360;
+  var FH = 480;
   var SAVE = "plibli-pava-on-ice";
   var LEVELS = [
     { name: "Frozen pond", need: 6, length: 78, speed: 7.2, men: 3, cracks: 2, trees: 0.15 },
@@ -28603,6 +28603,33 @@ void main() {
   shadow.rotation.x = -Math.PI / 2;
   shadow.position.y = 0.02;
   scene.add(shadow);
+  var sprayBits = [];
+  var sparkBits = [];
+  var bitGeo = new SphereGeometry(0.06, 5, 4);
+  for (let i = 0; i < 16; i++) {
+    const m = new Mesh(bitGeo, new MeshBasicMaterial({ color: 16777215, transparent: true, depthWrite: false }));
+    m.visible = false;
+    scene.add(m);
+    sprayBits.push({ m, life: 0, vx: 0, vy: 0, vz: 0 });
+  }
+  for (let i = 0; i < 8; i++) {
+    const m = new Mesh(bitGeo, new MeshBasicMaterial({ color: 16769162, transparent: true, depthWrite: false }));
+    m.visible = false;
+    scene.add(m);
+    sparkBits.push(m);
+  }
+  var spark = 0;
+  var sparkAt = new Vector3();
+  function puff() {
+    const b = sprayBits.find((s) => s.life <= 0);
+    if (!b) return;
+    b.life = 0.32;
+    b.m.visible = true;
+    b.m.position.set(px + (Math.random() - 0.5) * 0.25, 0.06, pz + 0.4);
+    b.vx = (Math.random() - 0.5) * 1.4;
+    b.vy = 0.5 + Math.random() * 0.8;
+    b.vz = 1.2;
+  }
   var tex = {};
   var loader = new TextureLoader();
   var base = location.pathname.replace(/[^/]*$/, "");
@@ -29007,6 +29034,8 @@ void main() {
         it.mesh.visible = false;
         got += 1;
         spin = 0.45;
+        spark = 0.42;
+        sparkAt.set(it.x, 0.9, it.z);
         setAnim("skate_back");
         updateHud();
         blip(740, 0.07);
@@ -29035,6 +29064,32 @@ void main() {
     camera.position.lerp(new Vector3(px * 0.35, 4.8 + py * 0.15, camZ), 1 - Math.exp(-dt * 4));
     camera.lookAt(px * 0.2, 1.15, pz - 7);
     hero.quaternion.copy(camera.quaternion);
+    hero.rotateZ(-steer * 0.28);
+    const stretch = py > 0 ? vy > 0 ? 1.1 : 0.9 : 1 + Math.sin(pz * 1.3) * 0.035;
+    hero.scale.set(1 + Math.abs(steer) * 0.06, stretch, 1);
+    if (py <= 0 && Math.random() < 0.55) puff();
+    for (const b of sprayBits) {
+      if (b.life <= 0) continue;
+      b.life -= dt;
+      b.m.position.x += b.vx * dt;
+      b.m.position.y += b.vy * dt;
+      b.m.position.z += b.vz * dt;
+      b.vy -= dt * 3;
+      b.m.material.opacity = Math.max(0, b.life * 2);
+      if (b.life <= 0) b.m.visible = false;
+    }
+    sparkBits.forEach((m, i) => {
+      if (spark <= 0) {
+        m.visible = false;
+        return;
+      }
+      const a2 = i / sparkBits.length * Math.PI * 2 + spark * 9;
+      const r = (0.5 - spark) * 1.6;
+      m.visible = true;
+      m.position.set(sparkAt.x + Math.cos(a2) * r, sparkAt.y + Math.sin(spark * 14 + i) * 0.25, sparkAt.z + Math.sin(a2) * r);
+      m.material.opacity = Math.min(1, spark * 2.2);
+    });
+    if (spark > 0) spark -= dt;
     ice.position.z = pz - 40;
   }
   var jumpQueued = false;
