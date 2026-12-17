@@ -49,6 +49,7 @@ export const MANUAL_PAGES = [
   { path: "/games/play/orbit-gap/", lastmod: "2026-12-12" },
   { path: "/games/play/pava-run/", lastmod: "2026-12-12" },
   { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
+  { path: "/games/play/pava-on-ice/", lastmod: "2026-12-17" },
   { path: "/games/play/dragon-maze/", lastmod: "2026-12-12" },
 ];
 
@@ -626,6 +627,15 @@ const OUR_GAMES = [
     alt: "Pava's Ice Rush key art: Pava the peahen in a Santa hat and red scarf skating a frozen river through a snowy pine forest",
     kind: "Skating",
     hook: "Skate a frozen river, jump snowmen and collect glass ornaments.",
+    genre: "Sports",
+  },
+  {
+    path: "/games/play/pava-on-ice/",
+    name: "Pava on Ice",
+    art: "/games/art/pava-on-ice.webp",
+    alt: "Pava on Ice key art: Pava the peahen in a Santa hat skating on winter ice toward Christmas ornaments",
+    kind: "Skating",
+    hook: "Five cozy ice levels. Collect ornaments, jump snowmen, avoid cracks.",
     genre: "Sports",
   },
   {
