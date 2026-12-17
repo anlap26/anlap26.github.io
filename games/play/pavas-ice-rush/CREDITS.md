@@ -1,6 +1,6 @@
 # Pava's Ice Rush — asset credits
 
-The peahen is Pava, an original model of a real bird. Replace the two GLB files in this folder when the rig is updated; names stay `pava_rigged_lod0.meshopt.glb` and `pava_rigged_lod1.meshopt.glb`.
+The peahen is Pava, an original model of a real bird. Replace the two GLB files in this folder when the rig is updated; names stay `pava_rigged_lod0.meshopt.glb` and `pava_rigged_lod1.meshopt.glb`. v3 adds a baked normal map on both materials. The game keeps that map. PavaExtras is an alpha cutout (alphaTest 0.5) and double-sided.
 
 ## Environment (CC0)
 

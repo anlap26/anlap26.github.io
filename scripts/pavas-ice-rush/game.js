@@ -352,23 +352,23 @@ const renderer = new THREE.WebGLRenderer({
 });
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.AgXToneMapping;
-renderer.toneMappingExposure = 0.72;
+renderer.toneMappingExposure = 1.02;
 renderer.shadowMap.enabled = Q >= 2;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-renderer.setClearColor(0xc5d6e6, 1);
+renderer.setClearColor(0xd7e4f0, 1);
 
-const FOG = 0xc5d6e6;
+const FOG = 0xd7e4f0;
 const scene = new THREE.Scene();
 scene.fog = new THREE.FogExp2(FOG, 0.014);
 scene.background = new THREE.Color(FOG);
 const camera = new THREE.PerspectiveCamera(46, 1, 0.05, 480);
 scene.add(camera);
 
-const hemi = new THREE.HemisphereLight(0xc5d8f2, 0x6a7884, 0.62);
+const hemi = new THREE.HemisphereLight(0xe7f2fb, 0x9aa6b2, 1.25);
 scene.add(hemi);
-const sun = new THREE.DirectionalLight(0xffd2a2, 0.48);
+const sun = new THREE.DirectionalLight(0xfff3df, 0.78);
 sun.position.set(40, 11, -16);
-const rim = new THREE.DirectionalLight(0xffc48a, 0.7);
+const rim = new THREE.DirectionalLight(0xd5e4f4, 0.38);
 rim.position.set(-26, 6, 20);
 scene.add(rim);
 scene.add(rim.target);
@@ -444,9 +444,9 @@ let jumpQueued = false;
 
 function qualitySettings() {
   // Low is the phone path: no shadows, no reflection, no bloom, fewer trees.
-  if (Q <= 0) return { near: 3, far: 6, ahead: 130, snow: 180, fog: 0.011, dpr: 1, shadows: false, lod: "lod1", reflect: false, bloom: false };
-  if (Q === 1) return { near: 6, far: 12, ahead: 180, snow: 340, fog: 0.0075, dpr: 1.15, shadows: false, lod: "lod1", reflect: false, bloom: false };
-  return { near: 10, far: 20, ahead: 240, snow: 640, fog: 0.0046, dpr: 1.5, shadows: true, lod: "lod0", reflect: true, bloom: true };
+  if (Q <= 0) return { near: 3, far: 6, ahead: 130, snow: 180, fog: 0.008, dpr: 1, shadows: false, lod: "lod1", reflect: false, bloom: false };
+  if (Q === 1) return { near: 6, far: 12, ahead: 180, snow: 340, fog: 0.0055, dpr: 1.15, shadows: false, lod: "lod1", reflect: false, bloom: false };
+  return { near: 10, far: 20, ahead: 240, snow: 640, fog: 0.0034, dpr: 1.5, shadows: true, lod: "lod0", reflect: true, bloom: true };
 }
 
 function qLabel() {
@@ -504,9 +504,9 @@ async function loadMaps() {
   pmrem.compileEquirectangularShader();
   scene.environment = pmrem.fromEquirectangular(maps.hdri).texture;
   scene.background = maps.hdri;
-  scene.backgroundBlurriness = 0.42;
-  scene.backgroundIntensity = 0.52;
-  scene.environmentIntensity = 0.28;
+  scene.backgroundBlurriness = 0.38;
+  scene.backgroundIntensity = 0.82;
+  scene.environmentIntensity = 0.78;
   scene.backgroundRotation.y = 3.6;
   scene.environmentRotation.y = 3.6;
   pmrem.dispose();
@@ -754,7 +754,7 @@ function buildProps() {
   camera.add(lens);
 
   const blobGeo = new THREE.CircleGeometry(0.72, 20);
-  blob = new THREE.Mesh(blobGeo, new THREE.MeshBasicMaterial({ color: 0x152028, transparent: true, opacity: 0.3, depthWrite: false }));
+  blob = new THREE.Mesh(blobGeo, new THREE.MeshBasicMaterial({ color: 0x243038, transparent: true, opacity: 0.16, depthWrite: false }));
   blob.rotation.x = -Math.PI / 2;
   blob.renderOrder = 1;
   scene.add(blob);
@@ -841,12 +841,14 @@ function tuneIce(mat) {
     shader.fragmentShader = "uniform sampler2D reflMap;\nuniform sampler2D bubbleMap;\nuniform float useRefl;\nuniform vec2 screenSize;\n" + shader.fragmentShader;
     shader.fragmentShader = shader.fragmentShader.replace("#include <map_fragment>", `#include <map_fragment>
       float across = abs(vMapUv.y - 1.1);
-      float center = smoothstep(0.95, 0.12, across);
-      diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(0.42, 0.58, 0.7), center * 0.72);
+      float center = smoothstep(0.95, 0.18, across);
+      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.70, 0.75, 0.80), 0.48);
+      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.58, 0.66, 0.74), center * 0.28);
       vec3 bubbles = texture2D(bubbleMap, vMapUv * 3.2).rgb;
-      diffuseColor.rgb += (bubbles - 0.5) * 0.16;
-      float dust = smoothstep(0.62, 0.9, texture2D(bubbleMap, vMapUv * vec2(0.18, 0.85)).g);
-      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.86, 0.9, 0.94), dust * 0.55);`);
+      diffuseColor.rgb += (bubbles - 0.45) * 0.08;
+      float dust = smoothstep(0.34, 0.58, texture2D(bubbleMap, vMapUv * vec2(0.14, 0.7)).g);
+      dust = max(dust, smoothstep(0.4, 0.66, texture2D(bubbleMap, vMapUv * vec2(0.36, 0.22) + 0.37).r));
+      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.96, 0.97, 0.98), dust * 0.95);`);
     shader.fragmentShader = shader.fragmentShader.replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
       float crack = texture2D(bubbleMap, vMapUv * 4.6).r;
       roughnessFactor = mix(0.9, 0.98, roughnessFactor);
@@ -863,7 +865,7 @@ function tuneIce(mat) {
         gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.2 + 0.035);
       }`);
   };
-  mat.customProgramCacheKey = () => "ice-v4";
+  mat.customProgramCacheKey = () => "ice-v7";
   if (reflTarget) iceUniforms.reflMap.value = reflTarget.texture;
 }
 
@@ -879,10 +881,8 @@ const GradeShader = {
     varying vec2 vUv;
     void main() {
       vec3 c = texture2D(tDiffuse, vUv).rgb;
-      c.r *= 0.97;
-      c.b = min(c.b * 1.05 + 0.008, 1.0);
-      float vig = smoothstep(0.92, 0.32, length(vUv - 0.5));
-      c *= mix(0.8, 1.0, vig);
+      float vig = smoothstep(0.95, 0.4, length(vUv - 0.5));
+      c *= mix(0.94, 1.0, vig);
       float grain = fract(sin(dot(vUv * vec2(1280.0, 720.0) + time, vec2(12.9898, 78.233))) * 43758.5453);
       c += (grain - 0.5) * 0.03;
       gl_FragColor = vec4(c, 1.0);
@@ -899,7 +899,7 @@ function setupEffects() {
   if (Q >= 2) {
     try {
       gtaoPass = new GTAOPass(scene, camera, 512, 512);
-      gtaoPass.blendIntensity = 0.55;
+      gtaoPass.blendIntensity = 0.28;
       composer.addPass(gtaoPass);
     } catch (err) {
       gtaoPass = null;
@@ -1074,16 +1074,23 @@ function featherMaterial(src, meshName) {
   // copy() on MeshPhysicalMaterial reads sheen fields a Standard material does not have.
   THREE.MeshStandardMaterial.prototype.copy.call(phys, src);
   phys.name = src.name || "";
-  phys.sheen = 1;
-  phys.sheenRoughness = 0.46;
-  phys.sheenColor = new THREE.Color(0xd7e0ea);
-  phys.envMapIntensity = 0.6;
+  // Sheen sits on top of the authored maps. Do not replace the baked normal.
+  phys.normalMap = src.normalMap || null;
+  if (src.normalScale) phys.normalScale.copy(src.normalScale);
+  phys.roughnessMap = src.roughnessMap || null;
+  phys.metalnessMap = src.metalnessMap || null;
+  phys.map = src.map || null;
+  phys.sheen = 0.45;
+  phys.sheenRoughness = 0.62;
+  phys.sheenColor = new THREE.Color(0xd5dde6);
+  phys.envMapIntensity = Math.max(src.envMapIntensity || 0, 0.9);
   if (phys.map) phys.map.colorSpace = THREE.SRGBColorSpace;
+  if (phys.normalMap) phys.normalMap.colorSpace = THREE.NoColorSpace;
   const extra = /extra|feather|card/i.test(phys.name) || /extra|feather|card/i.test(meshName);
   if (extra) {
     phys.side = THREE.DoubleSide;
-    phys.transparent = true;
-    phys.alphaTest = 0.28;
+    phys.transparent = false;
+    phys.alphaTest = 0.5;
     phys.depthWrite = true;
   }
   phys.userData.feather = true;
@@ -1311,22 +1318,22 @@ function syncWorld() {
   const built = buildTerrain(Math.max(0, s - 18), s + set.ahead);
   if (!terrain) {
     const iceMat = makeStandard("iceColor", "iceRough", "iceNormal", {
-      color: 0xc5d8e6,
-      metalness: 0,
-      roughness: 0.96,
-      envMapIntensity: 0.05,
+      color: 0xd5dee6,
+      metalness: 0.0,
+      roughness: 0.84,
+      envMapIntensity: 0.12,
     });
     iceMat.normalScale.set(0.7, 0.7);
     tuneIce(iceMat);
     const snowMat = makeStandard("snowColor", "snowRough", "snowNormal", {
-      color: 0xb7c6d2,
-      roughness: 0.84,
-      envMapIntensity: 0.18,
+      color: 0xf7f8fa,
+      roughness: 0.86,
+      envMapIntensity: 0.12,
     });
     snowMat.normalScale.set(2.4, 2.4);
     snowMat.emissiveMap = maps.sparkle;
-    snowMat.emissive = new THREE.Color(0xc5d4e4);
-    snowMat.emissiveIntensity = 0.05;
+    snowMat.emissive = new THREE.Color(0xf7fbff);
+    snowMat.emissiveIntensity = 0.04;
     maps.sparkle.repeat.set(14, 14);
     iceMat.side = THREE.DoubleSide;
     snowMat.side = THREE.DoubleSide;
@@ -1614,7 +1621,7 @@ function placeHero(dt, time) {
   if (blob) {
     blob.position.set(px, 0.05, pz);
     blob.visible = grounded && y < 0.2;
-    blob.material.opacity = grounded ? 0.28 : 0;
+    blob.material.opacity = grounded ? 0.16 : 0;
   }
 
   const port = portrait();
@@ -1623,12 +1630,12 @@ function placeHero(dt, time) {
     desired.set(f.x + Math.sin(ang) * 4.6, 2.35, f.z + Math.cos(ang) * 4.6);
     lookDesired.set(px, 1.05, pz);
   } else if (SHOT === "jump" && mode === "pose") {
-    desired.set(px + f.rx * 6.4, 1.2, pz + f.rz * 6.4);
+    desired.set(px + f.rx * 4.4, y + 0.7, pz + f.rz * 4.4);
     lookDesired.set(px, y + 0.85, pz);
   } else if (SHOT === "close") {
     // Whole bird, hat included. Close, but far enough that the head stays in frame.
-    desired.set(f.x + Math.sin(f.h) * 4.8 + f.rx * 1.2, 1.72, f.z - Math.cos(f.h) * 4.8 + f.rz * 1.2);
-    lookDesired.set(px, 1.05, pz);
+    desired.set(f.x + Math.sin(f.h) * 5.1 + f.rx * 0.55, 1.42, f.z - Math.cos(f.h) * 5.1 + f.rz * 0.55);
+    lookDesired.set(px, 0.92, pz);
   } else if (SHOT === "beauty") {
     const back = frameAt(Math.max(0, s - 11));
     const ahead = frameAt(s + 22);
@@ -1639,17 +1646,17 @@ function placeHero(dt, time) {
     desired.set(f.x + Math.sin(f.h) * 3.15 + f.rx * 1.35, 1.15, f.z - Math.cos(f.h) * 3.15 + f.rz * 1.35);
     lookDesired.set(px, 1.05, pz);
   } else {
-    const backDist = port ? 5.8 : 6.5;
+    const backDist = port ? 3.35 : 3.85;
     const back = frameAt(Math.max(0, s - backDist));
-    const aim = frameAt(s + 2.4);
+    const aim = frameAt(s + 1.2);
     const fallen = mode === "fall" || mode === "over";
-    const side = fallen ? 1.6 : 0;
+    const side = fallen ? 1.4 : 0;
     desired.set(
-      back.x + back.rx * (lat * 0.22 + side),
-      (fallen ? 2.2 : port ? 2.65 : 2.28) + y * 0.1,
-      back.z + back.rz * (lat * 0.22 + side),
+      back.x + back.rx * (lat * 0.12 + side),
+      (fallen ? 1.7 : port ? 1.72 : 1.48) + y * 0.08,
+      back.z + back.rz * (lat * 0.12 + side),
     );
-    lookDesired.set(aim.x * 0.28 + px * 0.72, y + 0.98, aim.z * 0.28 + pz * 0.72);
+    lookDesired.set(aim.x * 0.12 + px * 0.88, y + 0.95, aim.z * 0.12 + pz * 0.88);
   }
   const k = camInit ? 1 - Math.exp(-dt * (mode === "play" ? 2.5 : 1.8)) : 1;
   camPos.lerp(desired, k);
@@ -1663,12 +1670,12 @@ function placeHero(dt, time) {
   );
   heroPt.set(px, y + 0.95, pz);
   const camDist = camera.position.distanceTo(heroPt);
-  if (camDist < 3.1 && camDist > 0.001) {
-    camera.position.sub(heroPt).multiplyScalar(3.1 / camDist).add(heroPt);
+  if (camDist < 2.35 && camDist > 0.001) {
+    camera.position.sub(heroPt).multiplyScalar(2.35 / camDist).add(heroPt);
   }
-  if (camera.position.y < 0.7) camera.position.y = 0.7;
+  if (camera.position.y < 0.42) camera.position.y = 0.42;
   camera.lookAt(lookAt);
-  const baseFov = port ? 54 : 46;
+  const baseFov = port ? 50 : 42;
   const speedFov = (mode === "play" || mode === "pose") ? Math.min(6, Math.max(0, speed - 12) * 0.22) : 0;
   const targetFov = SHOT === "close" ? 48 : baseFov + speedFov;
   camera.fov = lerp(camera.fov, targetFov, 1 - Math.exp(-dt * 2.2));
@@ -2208,7 +2215,18 @@ async function boot() {
       get quality() { return Q; },
       meshes() {
         const names = [];
-        if (modelRoot) modelRoot.traverse((obj) => { if (obj.isSkinnedMesh) names.push(obj.name + ":" + (obj.material && obj.material.name)); });
+        if (modelRoot) modelRoot.traverse((obj) => {
+          if (!obj.isSkinnedMesh) return;
+          const m = obj.material;
+          names.push([
+            obj.name,
+            m && m.name,
+            m && m.alphaTest,
+            m && m.side,
+            !!(m && m.normalMap),
+            m && m.sheen,
+          ].join(":"));
+        });
         return names;
       },
       feet() {
