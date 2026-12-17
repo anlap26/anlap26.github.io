@@ -600,12 +600,6 @@
   ],
   "matches": [
     {
-      "eventId": "401880078",
-      "leagueId": "elc",
-      "label": "West Bromwich Albion vs Sheffield United",
-      "path": "/scores/football/matches/west-bromwich-albion-vs-sheffield-united-401880078/"
-    },
-    {
       "eventId": "401915731",
       "leagueId": "uecl",
       "label": "Ajax Amsterdam vs Getafe",
@@ -714,6 +708,24 @@
       "path": "/scores/football/matches/universitatea-craiova-vs-f-c-k-benhavn-401915613/"
     },
     {
+      "eventId": "401880078",
+      "leagueId": "elc",
+      "label": "West Bromwich Albion vs Sheffield United",
+      "path": "/scores/football/matches/west-bromwich-albion-vs-sheffield-united-401880078/"
+    },
+    {
+      "eventId": "401875016",
+      "leagueId": "seriea",
+      "label": "Frosinone vs Lazio",
+      "path": "/scores/football/matches/frosinone-vs-lazio-401875016/"
+    },
+    {
+      "eventId": "401874996",
+      "leagueId": "seriea",
+      "label": "Lecce vs Internazionale",
+      "path": "/scores/football/matches/lecce-vs-internazionale-401874996/"
+    },
+    {
       "eventId": "401932163",
       "leagueId": "eflcup",
       "label": "Crystal Palace vs Sunderland",
@@ -730,18 +742,6 @@
       "leagueId": "eflcup",
       "label": "Fleetwood Town vs Everton",
       "path": "/scores/football/matches/fleetwood-town-vs-everton-401932186/"
-    },
-    {
-      "eventId": "401875016",
-      "leagueId": "seriea",
-      "label": "Frosinone vs Lazio",
-      "path": "/scores/football/matches/frosinone-vs-lazio-401875016/"
-    },
-    {
-      "eventId": "401874996",
-      "leagueId": "seriea",
-      "label": "Lecce vs Internazionale",
-      "path": "/scores/football/matches/lecce-vs-internazionale-401874996/"
     },
     {
       "eventId": "401884700",
@@ -774,16 +774,16 @@
       "path": "/scores/football/matches/kasimpasa-vs-fenerbahce-401888219/"
     },
     {
-      "eventId": "401878914",
-      "leagueId": "belgian",
-      "label": "Antwerp vs OH Leuven",
-      "path": "/scores/football/matches/antwerp-vs-oh-leuven-401878914/"
-    },
-    {
       "eventId": "401896749",
       "leagueId": "greek",
       "label": "Atromitos vs AEK Athens",
       "path": "/scores/football/matches/atromitos-vs-aek-athens-401896749/"
+    },
+    {
+      "eventId": "401878914",
+      "leagueId": "belgian",
+      "label": "Antwerp vs OH Leuven",
+      "path": "/scores/football/matches/antwerp-vs-oh-leuven-401878914/"
     },
     {
       "eventId": "401877526",
