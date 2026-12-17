@@ -150,60 +150,60 @@
       "path": "/scores/football/players/noni-madueke-293236/"
     },
     {
-      "id": "234306",
-      "name": "Federico Chiesa",
+      "id": "397545",
+      "name": "Víctor Muñoz",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/federico-chiesa-234306/"
+      "path": "/scores/football/players/victor-munoz-397545/"
     },
     {
-      "id": "235662",
-      "name": "Alexander Isak",
+      "id": "326230",
+      "name": "James McConnell",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/alexander-isak-235662/"
+      "path": "/scores/football/players/james-mcconnell-326230/"
     },
     {
-      "id": "249524",
-      "name": "Cody Gakpo",
+      "id": "249299",
+      "name": "Alexis Mac Allister",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/cody-gakpo-249524/"
+      "path": "/scores/football/players/alexis-mac-allister-249299/"
     },
     {
-      "id": "304901",
-      "name": "Hugo Ekitike",
+      "id": "356075",
+      "name": "Trey Nyoni",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/hugo-ekitike-304901/"
+      "path": "/scores/football/players/trey-nyoni-356075/"
     },
     {
-      "id": "298008",
-      "name": "Rayan Cherki",
+      "id": "253989",
+      "name": "Erling Haaland",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/rayan-cherki-298008/"
+      "path": "/scores/football/players/erling-haaland-253989/"
     },
     {
-      "id": "325564",
-      "name": "Rico Lewis",
+      "id": "268641",
+      "name": "Iliman Ndiaye",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/rico-lewis-325564/"
+      "path": "/scores/football/players/iliman-ndiaye-268641/"
     },
     {
-      "id": "328464",
-      "name": "Nico O'Reilly",
+      "id": "273292",
+      "name": "Antoine Semenyo",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/nico-o-reilly-328464/"
+      "path": "/scores/football/players/antoine-semenyo-273292/"
     },
     {
-      "id": "272512",
-      "name": "Rayan Aït-Nouri",
+      "id": "283672",
+      "name": "Jérémy Doku",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/rayan-ait-nouri-272512/"
+      "path": "/scores/football/players/jeremy-doku-283672/"
     },
     {
       "id": "230945",
@@ -708,10 +708,10 @@
       "path": "/scores/football/matches/universitatea-craiova-vs-f-c-k-benhavn-401915613/"
     },
     {
-      "eventId": "401932185",
-      "leagueId": "eflcup",
-      "label": "Manchester City vs Bradford City",
-      "path": "/scores/football/matches/manchester-city-vs-bradford-city-401932185/"
+      "eventId": "401880078",
+      "leagueId": "elc",
+      "label": "West Bromwich Albion vs Sheffield United",
+      "path": "/scores/football/matches/west-bromwich-albion-vs-sheffield-united-401880078/"
     },
     {
       "eventId": "401932163",
@@ -732,10 +732,58 @@
       "path": "/scores/football/matches/fleetwood-town-vs-everton-401932186/"
     },
     {
+      "eventId": "401884700",
+      "leagueId": "bundesliga",
+      "label": "Bayern Munich vs Werder Bremen",
+      "path": "/scores/football/matches/bayern-munich-vs-werder-bremen-401884700/"
+    },
+    {
+      "eventId": "401875016",
+      "leagueId": "seriea",
+      "label": "Frosinone vs Lazio",
+      "path": "/scores/football/matches/frosinone-vs-lazio-401875016/"
+    },
+    {
+      "eventId": "401874996",
+      "leagueId": "seriea",
+      "label": "Lecce vs Internazionale",
+      "path": "/scores/football/matches/lecce-vs-internazionale-401874996/"
+    },
+    {
+      "eventId": "401875503",
+      "leagueId": "eredivisie",
+      "label": "Telstar vs Willem II",
+      "path": "/scores/football/matches/telstar-vs-willem-ii-401875503/"
+    },
+    {
+      "eventId": "401899484",
+      "leagueId": "serieb",
+      "label": "Hellas Verona vs Cremonese",
+      "path": "/scores/football/matches/hellas-verona-vs-cremonese-401899484/"
+    },
+    {
       "eventId": "401896749",
       "leagueId": "greek",
       "label": "Atromitos vs AEK Athens",
       "path": "/scores/football/matches/atromitos-vs-aek-athens-401896749/"
+    },
+    {
+      "eventId": "401888363",
+      "leagueId": "superlig",
+      "label": "Amed SFK vs Goztepe",
+      "path": "/scores/football/matches/amed-sfk-vs-goztepe-401888363/"
+    },
+    {
+      "eventId": "401888219",
+      "leagueId": "superlig",
+      "label": "Kasimpasa vs Fenerbahce",
+      "path": "/scores/football/matches/kasimpasa-vs-fenerbahce-401888219/"
+    },
+    {
+      "eventId": "401878914",
+      "leagueId": "belgian",
+      "label": "Antwerp vs OH Leuven",
+      "path": "/scores/football/matches/antwerp-vs-oh-leuven-401878914/"
     },
     {
       "eventId": "401877526",
@@ -955,39 +1003,39 @@
       ]
     },
     {
-      "slug": "preview-ajax-amsterdam-getafe-401915731",
-      "title": "Ajax Amsterdam vs Getafe pre-match comparison",
-      "path": "/scores/football/analysis/preview-ajax-amsterdam-getafe-401915731/",
+      "slug": "preview-frosinone-lazio-401875016",
+      "title": "Frosinone vs Lazio pre-match comparison",
+      "path": "/scores/football/analysis/preview-frosinone-lazio-401875016/",
       "eventIds": [
-        "401915731"
+        "401875016"
       ],
       "clubSlugs": [
-        "ajax-amsterdam",
-        "getafe"
+        "frosinone",
+        "lazio"
       ]
     },
     {
-      "slug": "preview-as-monaco-lincoln-red-imps-401915627",
-      "title": "AS Monaco vs Lincoln Red Imps pre-match comparison",
-      "path": "/scores/football/analysis/preview-as-monaco-lincoln-red-imps-401915627/",
+      "slug": "preview-lecce-inter-401874996",
+      "title": "Lecce vs Internazionale pre-match comparison",
+      "path": "/scores/football/analysis/preview-lecce-inter-401874996/",
       "eventIds": [
-        "401915627"
+        "401874996"
       ],
       "clubSlugs": [
-        "as-monaco",
-        "lincoln-red-imps"
+        "lecce",
+        "inter"
       ]
     },
     {
-      "slug": "preview-atalanta-mjallby-aif-401915626",
-      "title": "Atalanta vs Mjällby AIF pre-match comparison",
-      "path": "/scores/football/analysis/preview-atalanta-mjallby-aif-401915626/",
+      "slug": "preview-bayern-munich-werder-bremen-401884700",
+      "title": "Bayern Munich vs Werder Bremen pre-match comparison",
+      "path": "/scores/football/analysis/preview-bayern-munich-werder-bremen-401884700/",
       "eventIds": [
-        "401915626"
+        "401884700"
       ],
       "clubSlugs": [
-        "atalanta",
-        "mjallby-aif"
+        "bayern-munich",
+        "werder-bremen"
       ]
     }
   ],
@@ -3319,6 +3367,60 @@
       "leagueId": "uecl",
       "label": "Universitatea Craiova vs F.C. København",
       "path": "/scores/football/predictions/universitatea-craiova-vs-f-c-k-benhavn-401915613/"
+    },
+    {
+      "eventId": "401888363",
+      "leagueId": "superlig",
+      "label": "Amed SFK vs Goztepe",
+      "path": "/scores/football/predictions/amed-sfk-vs-goztepe-401888363/"
+    },
+    {
+      "eventId": "401888219",
+      "leagueId": "superlig",
+      "label": "Kasimpasa vs Fenerbahce",
+      "path": "/scores/football/predictions/kasimpasa-vs-fenerbahce-401888219/"
+    },
+    {
+      "eventId": "401875016",
+      "leagueId": "seriea",
+      "label": "Frosinone vs Lazio",
+      "path": "/scores/football/predictions/frosinone-vs-lazio-401875016/"
+    },
+    {
+      "eventId": "401875503",
+      "leagueId": "eredivisie",
+      "label": "Telstar vs Willem II",
+      "path": "/scores/football/predictions/telstar-vs-willem-ii-401875503/"
+    },
+    {
+      "eventId": "401884700",
+      "leagueId": "bundesliga",
+      "label": "Bayern Munich vs Werder Bremen",
+      "path": "/scores/football/predictions/bayern-munich-vs-werder-bremen-401884700/"
+    },
+    {
+      "eventId": "401899484",
+      "leagueId": "serieb",
+      "label": "Hellas Verona vs Cremonese",
+      "path": "/scores/football/predictions/hellas-verona-vs-cremonese-401899484/"
+    },
+    {
+      "eventId": "401874996",
+      "leagueId": "seriea",
+      "label": "Lecce vs Internazionale",
+      "path": "/scores/football/predictions/lecce-vs-internazionale-401874996/"
+    },
+    {
+      "eventId": "401878914",
+      "leagueId": "belgian",
+      "label": "Antwerp vs Oud-Heverlee Leuven",
+      "path": "/scores/football/predictions/antwerp-vs-oud-heverlee-leuven-401878914/"
+    },
+    {
+      "eventId": "401880078",
+      "leagueId": "elc",
+      "label": "West Bromwich Albion vs Sheffield United",
+      "path": "/scores/football/predictions/west-bromwich-albion-vs-sheffield-united-401880078/"
     }
   ]
 }

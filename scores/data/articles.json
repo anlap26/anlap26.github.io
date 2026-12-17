@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-16",
+  "generatedOn": "2026-12-17",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "Championship first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-16",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-ajax-amsterdam-getafe-401915731",
-      "title": "Ajax Amsterdam vs Getafe pre-match comparison",
-      "firstPublished": "2026-12-16",
-      "generatedOn": "2026-12-16",
+      "slug": "preview-frosinone-lazio-401875016",
+      "title": "Frosinone vs Lazio pre-match comparison",
+      "firstPublished": "2026-12-17",
+      "generatedOn": "2026-12-17",
       "facts": [
         {
           "label": "Match",
-          "value": "Ajax Amsterdam vs Getafe"
+          "value": "Frosinone vs Lazio"
         },
         {
           "label": "Competition",
-          "value": "UEFA Conference League"
+          "value": "Serie A"
         },
         {
           "label": "Date",
-          "value": "Thu 17 Dec"
+          "value": "Fri 18 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
+          "value": "19:30 Europe/Nicosia"
         },
         {
-          "label": "Ajax Amsterdam position",
-          "value": "10"
-        },
-        {
-          "label": "Ajax Amsterdam points",
-          "value": "9"
-        },
-        {
-          "label": "Ajax Amsterdam played",
-          "value": "5"
-        },
-        {
-          "label": "Ajax Amsterdam goals for",
-          "value": "13"
-        },
-        {
-          "label": "Ajax Amsterdam goals against",
-          "value": "5"
-        },
-        {
-          "label": "Getafe position",
-          "value": "25"
-        },
-        {
-          "label": "Getafe points",
-          "value": "4"
-        },
-        {
-          "label": "Getafe played",
-          "value": "5"
-        },
-        {
-          "label": "Getafe goals for",
-          "value": "7"
-        },
-        {
-          "label": "Getafe goals against",
-          "value": "9"
-        },
-        {
-          "label": "Stadium",
-          "value": "Johan Cruijff Arena"
-        },
-        {
-          "label": "Ajax Amsterdam form",
-          "value": "WLWWD"
-        },
-        {
-          "label": "Getafe form",
-          "value": "LWLLD"
-        }
-      ],
-      "paragraphs": [
-        "Ajax Amsterdam against Getafe is on the UEFA Conference League scoreboard for Thu 17 Dec at 22:00 Europe/Nicosia, at Johan Cruijff Arena.",
-        "Ajax Amsterdam are 10th in the fetched table, with 9 points from 5 matches, 13 goals for and 5 against.",
-        "Getafe are 25th, with 4 points from 5 matches, 7 goals for and 9 against.",
-        "Fetched recent results for Ajax Amsterdam, most recent first: WLWWD.",
-        "Fetched recent results for Getafe, most recent first: LWLLD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "ajax-amsterdam",
-          "name": "Ajax Amsterdam"
-        },
-        {
-          "slug": "getafe",
-          "name": "Getafe"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915731",
-          "leagueId": "uecl",
-          "label": "Ajax Amsterdam vs Getafe"
-        }
-      ]
-    },
-    {
-      "slug": "preview-as-monaco-lincoln-red-imps-401915627",
-      "title": "AS Monaco vs Lincoln Red Imps pre-match comparison",
-      "firstPublished": "2026-12-16",
-      "generatedOn": "2026-12-16",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "AS Monaco vs Lincoln Red Imps"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Conference League"
-        },
-        {
-          "label": "Date",
-          "value": "Thu 17 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "AS Monaco position",
-          "value": "1"
-        },
-        {
-          "label": "AS Monaco points",
-          "value": "13"
-        },
-        {
-          "label": "AS Monaco played",
-          "value": "5"
-        },
-        {
-          "label": "AS Monaco goals for",
-          "value": "12"
-        },
-        {
-          "label": "AS Monaco goals against",
-          "value": "5"
-        },
-        {
-          "label": "Lincoln Red Imps position",
-          "value": "34"
-        },
-        {
-          "label": "Lincoln Red Imps points",
-          "value": "3"
-        },
-        {
-          "label": "Lincoln Red Imps played",
-          "value": "5"
-        },
-        {
-          "label": "Lincoln Red Imps goals for",
-          "value": "4"
-        },
-        {
-          "label": "Lincoln Red Imps goals against",
-          "value": "12"
-        },
-        {
-          "label": "Stadium",
-          "value": "Stade Louis II"
-        },
-        {
-          "label": "AS Monaco form",
-          "value": "LDWWW"
-        },
-        {
-          "label": "Lincoln Red Imps form",
-          "value": "LLWLL"
-        }
-      ],
-      "paragraphs": [
-        "AS Monaco against Lincoln Red Imps is on the UEFA Conference League scoreboard for Thu 17 Dec at 22:00 Europe/Nicosia, at Stade Louis II.",
-        "AS Monaco are 1st in the fetched table, with 13 points from 5 matches, 12 goals for and 5 against.",
-        "Lincoln Red Imps are 34th, with 3 points from 5 matches, 4 goals for and 12 against.",
-        "Fetched recent results for AS Monaco, most recent first: LDWWW.",
-        "Fetched recent results for Lincoln Red Imps, most recent first: LLWLL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "as-monaco",
-          "name": "AS Monaco"
-        },
-        {
-          "slug": "lincoln-red-imps",
-          "name": "Lincoln Red Imps"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401915627",
-          "leagueId": "uecl",
-          "label": "AS Monaco vs Lincoln Red Imps"
-        }
-      ]
-    },
-    {
-      "slug": "preview-atalanta-mjallby-aif-401915626",
-      "title": "Atalanta vs Mjällby AIF pre-match comparison",
-      "firstPublished": "2026-12-16",
-      "generatedOn": "2026-12-16",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Atalanta vs Mjällby AIF"
-        },
-        {
-          "label": "Competition",
-          "value": "UEFA Conference League"
-        },
-        {
-          "label": "Date",
-          "value": "Thu 17 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Atalanta position",
+          "label": "Frosinone position",
           "value": "6"
         },
         {
-          "label": "Atalanta points",
-          "value": "10"
+          "label": "Frosinone points",
+          "value": "27"
         },
         {
-          "label": "Atalanta played",
-          "value": "5"
+          "label": "Frosinone played",
+          "value": "15"
         },
         {
-          "label": "Atalanta goals for",
+          "label": "Frosinone goals for",
+          "value": "35"
+        },
+        {
+          "label": "Frosinone goals against",
+          "value": "26"
+        },
+        {
+          "label": "Lazio position",
+          "value": "1"
+        },
+        {
+          "label": "Lazio points",
+          "value": "39"
+        },
+        {
+          "label": "Lazio played",
+          "value": "15"
+        },
+        {
+          "label": "Lazio goals for",
+          "value": "34"
+        },
+        {
+          "label": "Lazio goals against",
           "value": "13"
         },
         {
-          "label": "Atalanta goals against",
-          "value": "7"
-        },
-        {
-          "label": "Mjällby AIF position",
-          "value": "20"
-        },
-        {
-          "label": "Mjällby AIF points",
-          "value": "7"
-        },
-        {
-          "label": "Mjällby AIF played",
-          "value": "5"
-        },
-        {
-          "label": "Mjällby AIF goals for",
-          "value": "5"
-        },
-        {
-          "label": "Mjällby AIF goals against",
-          "value": "3"
-        },
-        {
           "label": "Stadium",
-          "value": "New Balance Arena"
+          "value": "Stadio Benito Stirpe"
         },
         {
-          "label": "Atalanta form",
-          "value": "WWDWW"
+          "label": "Frosinone form",
+          "value": "WDWLL"
         },
         {
-          "label": "Mjällby AIF form",
-          "value": "LLLDD"
+          "label": "Lazio form",
+          "value": "WDWWD"
         }
       ],
       "paragraphs": [
-        "Atalanta against Mjällby AIF is on the UEFA Conference League scoreboard for Thu 17 Dec at 22:00 Europe/Nicosia, at New Balance Arena.",
-        "Atalanta are 6th in the fetched table, with 10 points from 5 matches, 13 goals for and 7 against.",
-        "Mjällby AIF are 20th, with 7 points from 5 matches, 5 goals for and 3 against.",
-        "Fetched recent results for Atalanta, most recent first: WWDWW.",
-        "Fetched recent results for Mjällby AIF, most recent first: LLLDD.",
+        "Frosinone against Lazio is on the Serie A scoreboard for Fri 18 Dec at 19:30 Europe/Nicosia, at Stadio Benito Stirpe.",
+        "Frosinone are 6th in the fetched table, with 27 points from 15 matches, 35 goals for and 26 against.",
+        "Lazio are 1st, with 39 points from 15 matches, 34 goals for and 13 against.",
+        "Fetched recent results for Frosinone, most recent first: WDWLL.",
+        "Fetched recent results for Lazio, most recent first: WDWWD.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "atalanta",
-          "name": "Atalanta"
+          "slug": "frosinone",
+          "name": "Frosinone"
         },
         {
-          "slug": "mjallby-aif",
-          "name": "Mjällby AIF"
+          "slug": "lazio",
+          "name": "Lazio"
         }
       ],
       "events": [
         {
-          "eventId": "401915626",
-          "leagueId": "uecl",
-          "label": "Atalanta vs Mjällby AIF"
+          "eventId": "401875016",
+          "leagueId": "seriea",
+          "label": "Frosinone vs Lazio"
+        }
+      ]
+    },
+    {
+      "slug": "preview-lecce-inter-401874996",
+      "title": "Lecce vs Internazionale pre-match comparison",
+      "firstPublished": "2026-12-17",
+      "generatedOn": "2026-12-17",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Lecce vs Internazionale"
+        },
+        {
+          "label": "Competition",
+          "value": "Serie A"
+        },
+        {
+          "label": "Date",
+          "value": "Fri 18 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:45 Europe/Nicosia"
+        },
+        {
+          "label": "Lecce position",
+          "value": "15"
+        },
+        {
+          "label": "Lecce points",
+          "value": "13"
+        },
+        {
+          "label": "Lecce played",
+          "value": "15"
+        },
+        {
+          "label": "Lecce goals for",
+          "value": "14"
+        },
+        {
+          "label": "Lecce goals against",
+          "value": "28"
+        },
+        {
+          "label": "Internazionale position",
+          "value": "2"
+        },
+        {
+          "label": "Internazionale points",
+          "value": "34"
+        },
+        {
+          "label": "Internazionale played",
+          "value": "15"
+        },
+        {
+          "label": "Internazionale goals for",
+          "value": "43"
+        },
+        {
+          "label": "Internazionale goals against",
+          "value": "24"
+        },
+        {
+          "label": "Stadium",
+          "value": "Via Del Mare"
+        },
+        {
+          "label": "Lecce form",
+          "value": "LWLLD"
+        },
+        {
+          "label": "Internazionale form",
+          "value": "DDWDWLWW"
+        }
+      ],
+      "paragraphs": [
+        "Lecce against Internazionale is on the Serie A scoreboard for Fri 18 Dec at 21:45 Europe/Nicosia, at Via Del Mare.",
+        "Lecce are 15th in the fetched table, with 13 points from 15 matches, 14 goals for and 28 against.",
+        "Internazionale are 2nd, with 34 points from 15 matches, 43 goals for and 24 against.",
+        "Fetched recent results for Lecce, most recent first: LWLLD.",
+        "Fetched recent results for Internazionale, most recent first: DDWDWLWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "lecce",
+          "name": "Lecce"
+        },
+        {
+          "slug": "inter",
+          "name": "Internazionale"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401874996",
+          "leagueId": "seriea",
+          "label": "Lecce vs Internazionale"
+        }
+      ]
+    },
+    {
+      "slug": "preview-bayern-munich-werder-bremen-401884700",
+      "title": "Bayern Munich vs Werder Bremen pre-match comparison",
+      "firstPublished": "2026-12-17",
+      "generatedOn": "2026-12-17",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Bayern Munich vs Werder Bremen"
+        },
+        {
+          "label": "Competition",
+          "value": "Bundesliga"
+        },
+        {
+          "label": "Date",
+          "value": "Fri 18 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:30 Europe/Nicosia"
+        },
+        {
+          "label": "Bayern Munich position",
+          "value": "4"
+        },
+        {
+          "label": "Bayern Munich points",
+          "value": "26"
+        },
+        {
+          "label": "Bayern Munich played",
+          "value": "13"
+        },
+        {
+          "label": "Bayern Munich goals for",
+          "value": "32"
+        },
+        {
+          "label": "Bayern Munich goals against",
+          "value": "13"
+        },
+        {
+          "label": "Werder Bremen position",
+          "value": "7"
+        },
+        {
+          "label": "Werder Bremen points",
+          "value": "19"
+        },
+        {
+          "label": "Werder Bremen played",
+          "value": "13"
+        },
+        {
+          "label": "Werder Bremen goals for",
+          "value": "25"
+        },
+        {
+          "label": "Werder Bremen goals against",
+          "value": "23"
+        },
+        {
+          "label": "Stadium",
+          "value": "Allianz Arena"
+        },
+        {
+          "label": "Bayern Munich form",
+          "value": "LWDDWDWW"
+        },
+        {
+          "label": "Werder Bremen form",
+          "value": "LLDWL"
+        }
+      ],
+      "paragraphs": [
+        "Bayern Munich against Werder Bremen is on the Bundesliga scoreboard for Fri 18 Dec at 21:30 Europe/Nicosia, at Allianz Arena.",
+        "Bayern Munich are 4th in the fetched table, with 26 points from 13 matches, 32 goals for and 13 against.",
+        "Werder Bremen are 7th, with 19 points from 13 matches, 25 goals for and 23 against.",
+        "Fetched recent results for Bayern Munich, most recent first: LWDDWDWW.",
+        "Fetched recent results for Werder Bremen, most recent first: LLDWL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "bayern-munich",
+          "name": "Bayern Munich"
+        },
+        {
+          "slug": "werder-bremen",
+          "name": "Werder Bremen"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401884700",
+          "leagueId": "bundesliga",
+          "label": "Bayern Munich vs Werder Bremen"
         }
       ]
     }
