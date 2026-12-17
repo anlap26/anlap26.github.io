@@ -116,6 +116,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
     ["/games/this-week/", "Games releasing this week"],
     ["/games/most-anticipated/", "Most anticipated games"],
     ["/games/calendar/", "Video game release calendar"],
+    ["/games/play/dragon-maze/", "Dragon Maze: free browser maze game"],
+    ["/games/play/pava-run/", "Pava Run: free browser runner game"],
   ];
 
   if (free) {

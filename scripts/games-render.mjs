@@ -47,19 +47,19 @@ export const MANUAL_PAGES = [
   { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
   { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
   { path: "/games/play/orbit-gap/", lastmod: "2026-12-12" },
-  { path: "/games/play/pava-run/", lastmod: "2026-12-12" },
+  { path: "/games/play/pava-run/", lastmod: "2026-12-17" },
   { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
   { path: "/games/play/pava-on-ice/", lastmod: "2026-12-17" },
-  { path: "/games/play/dragon-maze/", lastmod: "2026-12-12" },
+  { path: "/games/play/dragon-maze/", lastmod: "2026-12-17" },
 ];
 
 export const FNATI_GUIDES = [
   { path: "/games/fnati/", lastmod: "2026-12-12", label: "FNATI 2026 release date", blurb: "Remake status, delays and what Radiance Team has confirmed." },
-  { path: "/games/fnati/remake/", label: "FNATI remake: what's new", blurb: "Remake versus the 2020 original, trailer and team." },
+  { path: "/games/fnati/remake/", lastmod: "2026-12-17", label: "FNATI remake: what's new", blurb: "Remake versus the 2020 original, trailer and team." },
   { path: "/games/fnati/characters/", label: "Characters and mechanics", blurb: "How to beat Photo-Negative Mickey, Oswald and The Face." },
   { path: "/games/fnati/endings-secrets/", label: "Walkthrough, ending and secrets", blurb: "Nights 1–6, Pirate Caverns, vault code and a checklist." },
   { path: "/games/fnati/download-pc-android/", label: "Download on PC and Android", blurb: "Official Game Jolt links, requirements and launch errors." },
-  { path: "/games/fnati/story-lore/", label: "Story and lore", blurb: "Discovery Island, Abandoned by Disney and Oblitus Casa." },
+  { path: "/games/fnati/story-lore/", lastmod: "2026-12-17", label: "Story and lore", blurb: "Discovery Island, Abandoned by Disney and Oblitus Casa." },
   { path: "/games/fnaf-name-generator/", label: "FNaF name generator", blurb: "Animatronic, pizzeria and gamer-tag names for your OC." },
 ];
 
@@ -499,6 +499,8 @@ ${body}
       <a href="/games/platforms/switch/">Switch</a>
       <a href="/games/platforms/mobile/">Mobile</a>
       <a href="/games/fnati/">FNATI release date</a>
+      <a href="/games/play/dragon-maze/">Play Dragon Maze</a>
+      <a href="/games/play/pava-run/">Play Pava Run</a>
       <a href="/games/faq/">Release date FAQ</a>
       <a href="/games/all/">All games</a>
       <a href="/games/privacy/">Privacy</a>

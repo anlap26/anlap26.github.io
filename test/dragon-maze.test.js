@@ -26,7 +26,7 @@ test("levels are deterministic", () => {
 test("dragon maze page has SEO title, schema, FAQ, related links and its assets", async () => {
   const dir = new URL("../games/play/dragon-maze/", import.meta.url);
   const html = await readFile(new URL("index.html", dir), "utf8");
-  assert.match(html, /<title>Dragon Maze Game: /);
+  assert.match(html, /<title>Dragon Maze – Free Browser Maze Game/);
   assert.match(html, /"@type":\["VideoGame","WebApplication"\]/);
   assert.match(html, /"@type":"FAQPage"/);
   assert.match(html, /href="\/games\/play\/pava-run\/"/);
