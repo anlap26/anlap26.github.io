@@ -290,6 +290,20 @@ function viewGame(game, asOf) {
   };
 }
 
+// Query-first title: put the exact day in the title when the date is known to the day,
+// so the snippet answers "<game> release date" before the click (GSC: pos ~10, 0% CTR).
+function gameTitle(game) {
+  const name = game.name;
+  const day = game.lead?.precision === "day" && game.when
+    ? String(game.when).replace(/^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+/, "")
+    : "";
+  const options = day
+    ? [`${name} release date: ${day} | Plibli`, `${name} release date: ${day}`]
+    : [];
+  options.push(`${name} release date and platforms | Plibli`, `${name} release date | Plibli`, `${name} release date`);
+  return options.find((t) => t.length <= 72) || trimMeta(`${name} release date`, 72);
+}
+
 function trimMeta(text, max = 158) {
   const clean = text.replace(/\s+/g, " ").trim();
   if (clean.length <= max) return clean;
@@ -1460,8 +1474,8 @@ export function buildGamesSite(data, { today, extras } = {}) {
     pages.push(page({
       path: game.path,
       current: "calendar",
-      title: trimMeta(`${game.name} release date and platforms | Plibli`, 72),
-      description: trimMeta(`${game.name} is ${game.when} (${confidenceLabel(game.lead.confidence).toLowerCase()}) on ${game.platforms.length ? platformShort(game.platforms) : "unannounced platforms"}.${aka} Updated ${UPDATED}.`),
+      title: gameTitle(game),
+      description: trimMeta(`${game.name} release date: ${game.when} (${confidenceLabel(game.lead.confidence).toLowerCase()}) on ${game.platforms.length ? platformShort(game.platforms) : "unannounced platforms"}.${aka} Updated ${UPDATED}.`),
       h1: `${game.name} release date`,
       crumbs: [...baseCrumbs(), { href: "/games/calendar/", label: "Calendar" }, { href: game.path, label: game.name }],
       intro: [game.blurb],
