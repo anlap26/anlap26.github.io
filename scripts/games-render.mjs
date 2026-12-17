@@ -625,7 +625,7 @@ const OUR_GAMES = [
     art: "/games/art/pavas-ice-rush.webp",
     alt: "Pava's Ice Rush key art: Pava the peahen in a Santa hat and red scarf skating a frozen river through a snowy pine forest",
     kind: "Skating",
-    hook: "Skate a frozen river, jump snowmen and chase the stars.",
+    hook: "Skate a frozen river, jump snowmen and collect glass ornaments.",
     genre: "Sports",
   },
   {

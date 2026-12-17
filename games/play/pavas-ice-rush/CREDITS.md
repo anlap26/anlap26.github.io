@@ -8,6 +8,8 @@ The peahen is Pava, an original model of a real bird. Replace the two GLB files 
   Used as the sky and image-based lighting. File: `assets/env/snowy_forest_path_01_1k.hdr`.
 - **Pine Tree 01** twig colour and alpha, by Rob Tuytel and Rico Cilliers. Poly Haven, CC0. https://polyhaven.com/a/pine_tree_01
   Cropped to one sprig and frosted with snow. File: `assets/tex/pine-sprig.webp`.
+  The full Pine Tree 01 and Fir Tree 01 scans are also CC0, but the 1K glTF for Fir Tree 01 is about 7 million triangles and a 478 MB buffer. That cannot run as an instanced forest in a browser, so the trees use these needle photos on crossed cards instead of the raw scan.
+- Fallen logs use the same **Bark001** texture as the trunks. Rocks, reeds and snow banks use the ambientCG maps below. No extra downloads.
 
 ## Textures (CC0)
 

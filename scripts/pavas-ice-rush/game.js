@@ -12,6 +12,8 @@ import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+import { ShaderPass } from "three/addons/postprocessing/ShaderPass.js";
+import { GTAOPass } from "three/addons/postprocessing/GTAOPass.js";
 
 const PAVA_MODELS = {
   lod0: "assets/pava_rigged_lod0.meshopt.glb",
@@ -47,6 +49,7 @@ const MUTE_KEY = "plibli-pavas-ice-rush-mute";
 const Q_KEY = "plibli-pavas-ice-rush-q";
 const CHUNK = 42;
 const CHARACTER_SCALE = 2.05;
+const ORNAMENT_TINTS = [0xc43b3b, 0xd4a017, 0x1f8a4c, 0x3a7ec9, 0xe8eef2, 0x8e1e2b];
 const GRAV = 16.5;
 const JUMP_V = 7.55;
 
@@ -244,6 +247,7 @@ function chunkContent(i, set) {
   const far = [];
   const rocks = [];
   const reeds = [];
+  const logs = [];
   const snowmen = [];
   const stars = [];
   for (const side of [-1, 1]) {
@@ -290,6 +294,15 @@ function chunkContent(i, set) {
         sc: 0.55 + rand() * 0.7,
       });
     }
+    if (rand() < 0.85) {
+      const s = s0 + rand() * CHUNK;
+      logs.push({
+        s,
+        lat: side * (halfWidth(s) + 0.35 + rand() * 1.6),
+        rot: rand() * 0.5,
+        sc: 0.75 + rand() * 0.7,
+      });
+    }
   }
   if (i >= 1) {
     const s = s0 + CHUNK * 0.58;
@@ -326,7 +339,7 @@ function chunkContent(i, set) {
       });
     }
   }
-  return { near, far, rocks, reeds, snowmen, stars };
+  return { near, far, rocks, reeds, logs, snowmen, stars };
 }
 
 // ---------- scene ----------
@@ -338,8 +351,8 @@ const renderer = new THREE.WebGLRenderer({
   failIfMajorPerformanceCaveat: false,
 });
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 0.48;
+renderer.toneMapping = THREE.AgXToneMapping;
+renderer.toneMappingExposure = 0.72;
 renderer.shadowMap.enabled = Q >= 2;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.setClearColor(0xc5d6e6, 1);
@@ -348,25 +361,26 @@ const FOG = 0xc5d6e6;
 const scene = new THREE.Scene();
 scene.fog = new THREE.FogExp2(FOG, 0.014);
 scene.background = new THREE.Color(FOG);
-const camera = new THREE.PerspectiveCamera(62, 1, 0.08, 480);
+const camera = new THREE.PerspectiveCamera(46, 1, 0.05, 480);
 scene.add(camera);
 
 const hemi = new THREE.HemisphereLight(0xc5d8f2, 0x6a7884, 0.62);
 scene.add(hemi);
-const sun = new THREE.DirectionalLight(0xffd2a2, 0.85);
+const sun = new THREE.DirectionalLight(0xffd2a2, 0.48);
 sun.position.set(40, 11, -16);
 const rim = new THREE.DirectionalLight(0xffc48a, 0.7);
 rim.position.set(-26, 6, 20);
 scene.add(rim);
 scene.add(rim.target);
 sun.castShadow = Q >= 2;
-sun.shadow.mapSize.set(1024, 1024);
-sun.shadow.camera.near = 1;
-sun.shadow.camera.far = 80;
-sun.shadow.camera.left = -16;
-sun.shadow.camera.right = 16;
-sun.shadow.camera.top = 16;
-sun.shadow.camera.bottom = -16;
+sun.shadow.mapSize.set(Q >= 2 ? 2048 : 1024, Q >= 2 ? 2048 : 1024);
+sun.shadow.radius = Q >= 2 ? 3 : 1;
+sun.shadow.camera.near = 0.5;
+sun.shadow.camera.far = 48;
+sun.shadow.camera.left = -12;
+sun.shadow.camera.right = 12;
+sun.shadow.camera.top = 12;
+sun.shadow.camera.bottom = -12;
 sun.shadow.bias = -0.0004;
 sun.shadow.normalBias = 0.04;
 scene.add(sun);
@@ -411,10 +425,12 @@ let shake = 0;
 let fallT = 0;
 let newRecord = false;
 let camInit = false;
-const camPos = new THREE.Vector3(0, 2.2, 6);
+const camPos = new THREE.Vector3(0, 2.4, 8);
 const lookAt = new THREE.Vector3();
 const desired = new THREE.Vector3();
 const lookDesired = new THREE.Vector3();
+const heroPt = new THREE.Vector3();
+const drawSize = new THREE.Vector2();
 const clock = new THREE.Clock();
 let fpsFrames = 0;
 let fpsTime = 0;
@@ -428,9 +444,9 @@ let jumpQueued = false;
 
 function qualitySettings() {
   // Low is the phone path: no shadows, no reflection, no bloom, fewer trees.
-  if (Q <= 0) return { near: 3, far: 6, ahead: 130, snow: 140, fog: 0.012, dpr: 1, shadows: false, lod: "lod1", reflect: false, bloom: false };
-  if (Q === 1) return { near: 5, far: 11, ahead: 180, snow: 260, fog: 0.008, dpr: 1.2, shadows: false, lod: "lod1", reflect: false, bloom: false };
-  return { near: 8, far: 16, ahead: 220, snow: 420, fog: 0.0055, dpr: 1.5, shadows: true, lod: "lod0", reflect: true, bloom: true };
+  if (Q <= 0) return { near: 3, far: 6, ahead: 130, snow: 180, fog: 0.011, dpr: 1, shadows: false, lod: "lod1", reflect: false, bloom: false };
+  if (Q === 1) return { near: 6, far: 12, ahead: 180, snow: 340, fog: 0.0075, dpr: 1.15, shadows: false, lod: "lod1", reflect: false, bloom: false };
+  return { near: 10, far: 20, ahead: 240, snow: 640, fog: 0.0046, dpr: 1.5, shadows: true, lod: "lod0", reflect: true, bloom: true };
 }
 
 function qLabel() {
@@ -449,6 +465,12 @@ function resize() {
     composer.setPixelRatio(dpr);
     composer.setSize(w, h);
   }
+  if (reflTarget) {
+    const rw = Q >= 2 ? Math.min(768, Math.max(320, w)) : 256;
+    const rh = Q >= 2 ? Math.min(432, Math.max(180, h)) : 144;
+    reflTarget.setSize(rw, rh);
+  }
+  if (gtaoPass) gtaoPass.setSize(w * dpr, h * dpr);
 }
 
 function portrait() {
@@ -592,23 +614,14 @@ function buildProps() {
   const trimGeo = mergeGeometries(trim, false);
   trimGeo.computeVertexNormals();
 
-  const shape = new THREE.Shape();
-  for (let i = 0; i < 10; i++) {
-    const rad = i % 2 === 0 ? 0.36 : 0.14;
-    const a = -Math.PI / 2 + i * Math.PI / 5;
-    const x = Math.cos(a) * rad;
-    const yv = Math.sin(a) * rad;
-    if (i === 0) shape.moveTo(x, yv);
-    else shape.lineTo(x, yv);
-  }
-  shape.closePath();
-  const starA = new THREE.ExtrudeGeometry(shape, { depth: 0.1, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.012, bevelSegments: 1 });
-  starA.center();
-  const starB = starA.clone();
-  starB.rotateY(Math.PI / 2);
-  const star = mergeGeometries([starA, starB]);
+  const bauble = new THREE.SphereGeometry(0.2, Q >= 2 ? 28 : 14, Q >= 2 ? 20 : 10);
+  const cap = new THREE.CylinderGeometry(0.045, 0.062, 0.07, 8);
+  cap.translate(0, 0.2, 0);
+  const hook = new THREE.TorusGeometry(0.045, 0.012, 6, 10, Math.PI);
+  hook.translate(0, 0.26, 0);
+  const capGeo = mergeGeometries([cap, hook]);
   const glowMap = glowDisc();
-  const glowA = new THREE.PlaneGeometry(0.85, 0.85);
+  const glowA = new THREE.PlaneGeometry(0.62, 0.62);
   const glowB = glowA.clone();
   glowB.rotateY(Math.PI / 2);
   const starGlowGeo = mergeGeometries([glowA, glowB]);
@@ -632,12 +645,23 @@ function buildProps() {
     side: THREE.DoubleSide,
     roughness: 0.9,
   });
-  const starMat = new THREE.MeshStandardMaterial({
-    color: 0xffe7a0,
-    emissive: 0xffc14a,
-    emissiveIntensity: 0.55,
+  baubleMat = new THREE.MeshPhysicalMaterial({
+    color: 0xffffff,
+    metalness: Q >= 2 ? 0.04 : 0.62,
+    roughness: Q >= 2 ? 0.06 : 0.22,
+    transmission: Q >= 2 ? 0.86 : 0,
+    thickness: 0.4,
+    ior: 1.52,
+    envMapIntensity: 1.15,
+    transparent: Q >= 2,
+    emissive: new THREE.Color(0xfff1d2),
+    emissiveIntensity: 0.08,
+  });
+  const capMat = new THREE.MeshStandardMaterial({
+    color: 0xc6a15a,
+    metalness: 1,
     roughness: 0.28,
-    metalness: 0.35,
+    envMapIntensity: 0.8,
   });
   const starGlowMat = new THREE.MeshBasicMaterial({
     map: starGlowGeo.userData.map,
@@ -646,7 +670,7 @@ function buildProps() {
     blending: THREE.AdditiveBlending,
     side: THREE.DoubleSide,
     toneMapped: false,
-    opacity: 0.85,
+    opacity: 0.45,
   });
   const reedA = new THREE.PlaneGeometry(0.45, 1.05);
   reedA.translate(0, 0.52, 0);
@@ -654,16 +678,21 @@ function buildProps() {
   reedB.rotateY(0.9);
   const reedGeo = mergeGeometries([reedA, reedB]);
 
-  treesMesh = new THREE.InstancedMesh(foliage, foliageMat, 220);
-  farMesh = new THREE.InstancedMesh(farFoliage, foliageMat, 480);
-  trunkMesh = new THREE.InstancedMesh(trunk, trunkMat, 220);
+  const logGeo = new THREE.CylinderGeometry(0.11, 0.16, 2.2, 6);
+  logGeo.rotateZ(Math.PI / 2);
+  logGeo.translate(0, 0.14, 0);
+  treesMesh = new THREE.InstancedMesh(foliage, foliageMat, 280);
+  farMesh = new THREE.InstancedMesh(farFoliage, foliageMat, 560);
+  trunkMesh = new THREE.InstancedMesh(trunk, trunkMat, 280);
   rockMesh = new THREE.InstancedMesh(rock, rockMat, 200);
+  logMesh = new THREE.InstancedMesh(logGeo, trunkMat, 80);
   snowmanMesh = new THREE.InstancedMesh(body, snowmanMat, 36);
   snowmanTrim = new THREE.InstancedMesh(trimGeo, trimMat, 36);
   reedMesh = new THREE.InstancedMesh(reedGeo, reedMat, 280);
-  starMesh = new THREE.InstancedMesh(star, starMat, 60);
+  starMesh = new THREE.InstancedMesh(bauble, baubleMat, 60);
+  capMesh = new THREE.InstancedMesh(capGeo, capMat, 60);
   starGlow = new THREE.InstancedMesh(starGlowGeo, starGlowMat, 60);
-  for (const m of [treesMesh, farMesh, trunkMesh, rockMesh, snowmanMesh, snowmanTrim, reedMesh, starMesh, starGlow]) {
+  for (const m of [treesMesh, farMesh, trunkMesh, rockMesh, logMesh, snowmanMesh, snowmanTrim, reedMesh, starMesh, capMesh, starGlow]) {
     m.frustumCulled = false;
     m.count = 0;
     scene.add(m);
@@ -674,9 +703,13 @@ function buildProps() {
 
   const dot = softDot();
   snowPoints = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({
-    color: 0xffffff, size: 0.09, map: dot, transparent: true, depthWrite: false, opacity: 0.9, sizeAttenuation: true,
+    color: 0xf7fbff, size: 0.038, map: dot, transparent: true, depthWrite: false, opacity: 0.72, sizeAttenuation: true,
   }));
   scene.add(snowPoints);
+  driftPoints = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({
+    color: 0xf4f8ff, size: 0.11, map: dot, transparent: true, depthWrite: false, opacity: 0.28, sizeAttenuation: true,
+  }));
+  scene.add(driftPoints);
   sprayPoints = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({
     color: 0xe7f3fb, size: 0.055, map: dot, transparent: true, depthWrite: false, opacity: 0.45, sizeAttenuation: true,
   }));
@@ -720,7 +753,7 @@ function buildProps() {
   lens.renderOrder = 10;
   camera.add(lens);
 
-  const blobGeo = new THREE.CircleGeometry(0.42, 18);
+  const blobGeo = new THREE.CircleGeometry(0.72, 20);
   blob = new THREE.Mesh(blobGeo, new THREE.MeshBasicMaterial({ color: 0x152028, transparent: true, opacity: 0.3, depthWrite: false }));
   blob.rotation.x = -Math.PI / 2;
   blob.renderOrder = 1;
@@ -730,7 +763,14 @@ function buildProps() {
 let farMesh = null;
 let snowmanTrim = null;
 let starGlow = null;
+let capMesh = null;
+let logMesh = null;
+let baubleMat = null;
 let reedMesh = null;
+let gtaoPass = null;
+let gradePass = null;
+let driftPoints = null;
+let driftPos = null;
 let lens = null;
 let ridge = null;
 let ridgeMat = null;
@@ -770,7 +810,7 @@ function fbm(x, z) {
   return a / sum;
 }
 function snowBump(x, z) {
-  return Math.sin(x * 0.33 + z * 0.17) * 0.42 + Math.sin(x * 0.91 - z * 0.42) * 0.18 + Math.sin(x * 2.1 + z * 1.6) * 0.08;
+  return Math.sin(x * 0.33 + z * 0.17) * 0.7 + Math.sin(x * 0.91 - z * 0.42) * 0.32 + Math.sin(x * 2.1 + z * 1.6) * 0.14;
 }
 
 function glowDisc() {
@@ -794,38 +834,80 @@ function tuneIce(mat) {
     reflMap: { value: null },
     bubbleMap: { value: maps.bubbles },
     useRefl: { value: 0 },
-    reflSize: { value: new THREE.Vector2(384, 192) },
+    screenSize: { value: new THREE.Vector2(1280, 720) },
   };
   mat.onBeforeCompile = (shader) => {
     Object.assign(shader.uniforms, iceUniforms);
-    shader.fragmentShader = "uniform sampler2D reflMap;\nuniform sampler2D bubbleMap;\nuniform float useRefl;\nuniform vec2 reflSize;\n" + shader.fragmentShader;
+    shader.fragmentShader = "uniform sampler2D reflMap;\nuniform sampler2D bubbleMap;\nuniform float useRefl;\nuniform vec2 screenSize;\n" + shader.fragmentShader;
     shader.fragmentShader = shader.fragmentShader.replace("#include <map_fragment>", `#include <map_fragment>
       float across = abs(vMapUv.y - 1.1);
       float center = smoothstep(0.95, 0.12, across);
       diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(0.42, 0.58, 0.7), center * 0.72);
-      vec3 bubbles = texture2D(bubbleMap, vMapUv * 2.4).rgb;
-      diffuseColor.rgb += (bubbles - 0.5) * 0.12;`);
+      vec3 bubbles = texture2D(bubbleMap, vMapUv * 3.2).rgb;
+      diffuseColor.rgb += (bubbles - 0.5) * 0.16;
+      float dust = smoothstep(0.62, 0.9, texture2D(bubbleMap, vMapUv * vec2(0.18, 0.85)).g);
+      diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.86, 0.9, 0.94), dust * 0.55);`);
+    shader.fragmentShader = shader.fragmentShader.replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
+      float crack = texture2D(bubbleMap, vMapUv * 4.6).r;
+      roughnessFactor = mix(0.9, 0.98, roughnessFactor);
+      roughnessFactor = mix(roughnessFactor, 0.84, smoothstep(0.62, 0.9, crack) * 0.35);
+      float dustR = smoothstep(0.62, 0.9, texture2D(bubbleMap, vMapUv * vec2(0.18, 0.85)).g);
+      roughnessFactor = mix(roughnessFactor, 0.98, dustR);`);
     shader.fragmentShader = shader.fragmentShader.replace("#include <opaque_fragment>", `#include <opaque_fragment>
       if (useRefl > 0.5) {
-        vec2 suv = gl_FragCoord.xy / reflSize;
+        vec2 suv = clamp(gl_FragCoord.xy / screenSize, vec2(0.002), vec2(0.998));
         vec3 refl = texture2D(reflMap, vec2(suv.x, 1.0 - suv.y)).rgb;
-        float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.0);
-        refl = min(refl, vec3(0.32));
-        gl_FragColor.rgb = min(gl_FragColor.rgb, vec3(0.62));
-        gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.1);
+        float fres = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 2.4);
+        float bright = max(refl.r, max(refl.g, refl.b));
+        if (bright > 0.48) refl *= 0.04;
+        gl_FragColor.rgb = mix(gl_FragColor.rgb, refl, fres * 0.2 + 0.035);
       }`);
   };
-  mat.customProgramCacheKey = () => "ice-v2";
+  mat.customProgramCacheKey = () => "ice-v4";
   if (reflTarget) iceUniforms.reflMap.value = reflTarget.texture;
 }
 
+const GradeShader = {
+  uniforms: {
+    tDiffuse: { value: null },
+    time: { value: 0 },
+  },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+  fragmentShader: `
+    uniform sampler2D tDiffuse;
+    uniform float time;
+    varying vec2 vUv;
+    void main() {
+      vec3 c = texture2D(tDiffuse, vUv).rgb;
+      c.r *= 0.97;
+      c.b = min(c.b * 1.05 + 0.008, 1.0);
+      float vig = smoothstep(0.92, 0.32, length(vUv - 0.5));
+      c *= mix(0.8, 1.0, vig);
+      float grain = fract(sin(dot(vUv * vec2(1280.0, 720.0) + time, vec2(12.9898, 78.233))) * 43758.5453);
+      c += (grain - 0.5) * 0.03;
+      gl_FragColor = vec4(c, 1.0);
+    }
+  `,
+};
+
 function setupEffects() {
-  reflTarget = new THREE.WebGLRenderTarget(384, 192);
+  reflTarget = new THREE.WebGLRenderTarget(640, 360);
   reflTarget.texture.colorSpace = THREE.SRGBColorSpace;
-  reflCam = new THREE.PerspectiveCamera(52, 1, 0.08, 420);
+  reflCam = new THREE.PerspectiveCamera(46, 1, 0.05, 420);
   composer = new EffectComposer(renderer);
   composer.addPass(new RenderPass(scene, camera));
-  composer.addPass(new UnrealBloomPass(new THREE.Vector2(256, 256), 0.018, 0.2, 0.99));
+  if (Q >= 2) {
+    try {
+      gtaoPass = new GTAOPass(scene, camera, 512, 512);
+      gtaoPass.blendIntensity = 0.55;
+      composer.addPass(gtaoPass);
+    } catch (err) {
+      gtaoPass = null;
+    }
+  }
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(256, 256), 0.012, 0.16, 0.94));
+  gradePass = new ShaderPass(GradeShader);
+  composer.addPass(gradePass);
   resize();
 }
 
@@ -960,6 +1042,10 @@ function allocWeather() {
   snowPos = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) resetFlake(i, true);
   snowPoints.geometry.setAttribute("position", new THREE.BufferAttribute(snowPos, 3));
+  const dn = Math.max(24, Math.floor(n * 0.28));
+  driftPos = new Float32Array(dn * 3);
+  for (let i = 0; i < dn; i++) resetDrift(i);
+  if (driftPoints) driftPoints.geometry.setAttribute("position", new THREE.BufferAttribute(driftPos, 3));
   const sn = 70;
   sprayPos = new Float32Array(sn * 3);
   sprayLife = new Float32Array(sn);
@@ -968,10 +1054,40 @@ function allocWeather() {
 }
 
 function resetFlake(i, first) {
-  const box = 18;
-  snowPos[i * 3] = (Math.random() - 0.5) * box;
-  snowPos[i * 3 + 1] = first ? Math.random() * 12 : 8 + Math.random() * 4;
-  snowPos[i * 3 + 2] = (Math.random() - 0.5) * box;
+  const box = 22;
+  const layer = i % 3;
+  snowPos[i * 3] = (Math.random() - 0.5) * box * (0.55 + layer * 0.28);
+  snowPos[i * 3 + 1] = first ? Math.random() * (6 + layer * 3) : 7 + layer * 2 + Math.random() * 3;
+  snowPos[i * 3 + 2] = (Math.random() - 0.5) * box * (0.55 + layer * 0.28);
+}
+
+function resetDrift(i) {
+  driftPos[i * 3] = (Math.random() - 0.5) * 16;
+  driftPos[i * 3 + 1] = 0.08 + Math.random() * 0.55;
+  driftPos[i * 3 + 2] = (Math.random() - 0.5) * 16;
+}
+
+function featherMaterial(src, meshName) {
+  if (!src) return src;
+  if (src.userData && src.userData.feather) return src;
+  const phys = new THREE.MeshPhysicalMaterial();
+  // copy() on MeshPhysicalMaterial reads sheen fields a Standard material does not have.
+  THREE.MeshStandardMaterial.prototype.copy.call(phys, src);
+  phys.name = src.name || "";
+  phys.sheen = 1;
+  phys.sheenRoughness = 0.46;
+  phys.sheenColor = new THREE.Color(0xd7e0ea);
+  phys.envMapIntensity = 0.6;
+  if (phys.map) phys.map.colorSpace = THREE.SRGBColorSpace;
+  const extra = /extra|feather|card/i.test(phys.name) || /extra|feather|card/i.test(meshName);
+  if (extra) {
+    phys.side = THREE.DoubleSide;
+    phys.transparent = true;
+    phys.alphaTest = 0.28;
+    phys.depthWrite = true;
+  }
+  phys.userData.feather = true;
+  return phys;
 }
 
 function lockRoot(clip, keepY) {
@@ -998,7 +1114,8 @@ function prepareModel(gltf) {
     // Other clips keep root Y (the floor fix lives there). Never call skeleton.pose().
     gltf.userData.clips[name] = lockRoot(src, name !== "Jump");
   }
-  // v2 is two SkinnedMeshes on one skeleton: the body, and PavaExtras (feet and tail cards).
+  // Any number of skinned meshes share one skeleton. Feather cards (PavaExtras) stay double-sided.
+  // New GLBs can replace the files in PAVA_MODELS without changing this loader.
   let skinned = 0;
   gltf.scene.traverse((obj) => {
     if (!obj.isMesh) return;
@@ -1006,16 +1123,11 @@ function prepareModel(gltf) {
     obj.frustumCulled = false;
     obj.castShadow = Q >= 2;
     obj.receiveShadow = true;
-    const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
-    for (const m of mats) {
-      if (!m) continue;
-      m.envMapIntensity = 0.85;
-      if (m.map) m.map.colorSpace = THREE.SRGBColorSpace;
-      // Feather cards and the new feet live on the second material and must stay double-sided.
-      if (m.name === "PavaExtras") m.side = THREE.DoubleSide;
-    }
+    const list = Array.isArray(obj.material) ? obj.material : [obj.material];
+    const next = list.map((m) => featherMaterial(m, obj.name || ""));
+    obj.material = Array.isArray(obj.material) ? next : next[0];
   });
-  if (skinned < 2) throw new Error("Pava rig should load as two skinned meshes, got " + skinned);
+  if (skinned < 1) throw new Error("Pava rig has no skinned mesh");
   gltf.scene.scale.setScalar(CHARACTER_SCALE);
   gltf.userData.ready = true;
   gltf.userData.skinned = skinned;
@@ -1073,6 +1185,20 @@ function applyQuality(fromUser) {
   }
   scene.fog.density = set.fog;
   if (ridgeMat) ridgeMat.uniforms.fogDensity.value = set.fog;
+  const shadowSize = Q >= 2 ? 2048 : 1024;
+  sun.shadow.mapSize.set(shadowSize, shadowSize);
+  sun.shadow.radius = Q >= 2 ? 3 : 1;
+  if (sun.shadow.map) {
+    sun.shadow.map.dispose();
+    sun.shadow.map = null;
+  }
+  if (baubleMat) {
+    baubleMat.transmission = Q >= 2 ? 0.86 : 0;
+    baubleMat.metalness = Q >= 2 ? 0.04 : 0.62;
+    baubleMat.roughness = Q >= 2 ? 0.06 : 0.22;
+    baubleMat.transparent = Q >= 2;
+    baubleMat.needsUpdate = true;
+  }
   if (snowPoints) allocWeather();
   windowKey = "";
   const btn = $("ir-q");
@@ -1186,9 +1312,9 @@ function syncWorld() {
   if (!terrain) {
     const iceMat = makeStandard("iceColor", "iceRough", "iceNormal", {
       color: 0xc5d8e6,
-      metalness: 0.02,
-      roughness: 0.82,
-      envMapIntensity: 0.22,
+      metalness: 0,
+      roughness: 0.96,
+      envMapIntensity: 0.05,
     });
     iceMat.normalScale.set(0.7, 0.7);
     tuneIce(iceMat);
@@ -1219,6 +1345,7 @@ function syncWorld() {
   const farTrees = [];
   const rocks = [];
   const reeds = [];
+  const logs = [];
   const snowmen = [];
   const starList = [];
   for (let i = a; i <= b; i++) {
@@ -1227,10 +1354,11 @@ function syncWorld() {
     farTrees.push(...chunk.far);
     rocks.push(...chunk.rocks);
     reeds.push(...chunk.reeds);
+    logs.push(...chunk.logs);
     snowmen.push(...chunk.snowmen);
     starList.push(...chunk.stars);
   }
-  entities = { near, far: farTrees, rocks, reeds, snowmen, stars: starList };
+  entities = { near, far: farTrees, rocks, reeds, logs, snowmen, stars: starList };
   placeStatic();
   rebuildRidges(Math.max(0, s - 18), s + set.ahead);
 }
@@ -1286,6 +1414,19 @@ function placeStatic() {
     reedMesh.setMatrixAt(i, dummy.matrix);
   }
   reedMesh.instanceMatrix.needsUpdate = true;
+
+  const logN = Math.min((entities.logs || []).length, logMesh.instanceMatrix.count);
+  logMesh.count = logN;
+  for (let i = 0; i < logN; i++) {
+    const r = entities.logs[i];
+    const f = frameAt(r.s);
+    dummy.position.set(f.x + f.rx * r.lat, 0.02, f.z + f.rz * r.lat);
+    dummy.rotation.set(0, f.h + r.rot, 0);
+    dummy.scale.set(r.sc, r.sc * 0.85, r.sc);
+    dummy.updateMatrix();
+    logMesh.setMatrixAt(i, dummy.matrix);
+  }
+  logMesh.instanceMatrix.needsUpdate = true;
   snowmanMesh.castShadow = qualitySettings().shadows;
 }
 
@@ -1314,18 +1455,24 @@ function updateActors(time) {
     const st = list[i];
     const got = collected.has(st.id);
     const f = frameAt(st.s);
-    const bob = Math.sin(time * 2.4 + i) * 0.08;
+    const bob = Math.sin(time * 1.6 + i) * 0.06;
     dummy.position.set(f.x + f.rx * st.lat, got ? -20 : st.y + bob, f.z + f.rz * st.lat);
-    dummy.rotation.set(time * 0.7, time * 1.8 + i, time * 0.25);
-    const sc = got ? 0.001 : 0.85;
+    dummy.rotation.set(0, time * 0.45 + i, 0);
+    const sc = got ? 0.001 : 1;
     dummy.scale.setScalar(sc);
     dummy.updateMatrix();
     starMesh.setMatrixAt(i, dummy.matrix);
-    dummy.scale.setScalar(sc * 1.15);
+    capMesh.setMatrixAt(i, dummy.matrix);
+    tint.set(ORNAMENT_TINTS[i % ORNAMENT_TINTS.length]);
+    starMesh.setColorAt(i, tint);
+    dummy.scale.setScalar(sc * 1.35);
     dummy.updateMatrix();
     starGlow.setMatrixAt(i, dummy.matrix);
   }
   starMesh.instanceMatrix.needsUpdate = true;
+  if (starMesh.instanceColor) starMesh.instanceColor.needsUpdate = true;
+  capMesh.count = starN;
+  capMesh.instanceMatrix.needsUpdate = true;
   starGlow.count = starN;
   starGlow.instanceMatrix.needsUpdate = true;
 }
@@ -1479,9 +1626,9 @@ function placeHero(dt, time) {
     desired.set(px + f.rx * 6.4, 1.2, pz + f.rz * 6.4);
     lookDesired.set(px, y + 0.85, pz);
   } else if (SHOT === "close") {
-    // Low three-quarter in front of her, so the new feet sit on the ice in frame.
-    desired.set(f.x + Math.sin(f.h) * 3.45 + f.rx * 1.7, 1.05, f.z - Math.cos(f.h) * 3.45 + f.rz * 1.7);
-    lookDesired.set(px, 0.55, pz);
+    // Whole bird, hat included. Close, but far enough that the head stays in frame.
+    desired.set(f.x + Math.sin(f.h) * 4.8 + f.rx * 1.2, 1.72, f.z - Math.cos(f.h) * 4.8 + f.rz * 1.2);
+    lookDesired.set(px, 1.05, pz);
   } else if (SHOT === "beauty") {
     const back = frameAt(Math.max(0, s - 11));
     const ahead = frameAt(s + 22);
@@ -1492,32 +1639,39 @@ function placeHero(dt, time) {
     desired.set(f.x + Math.sin(f.h) * 3.15 + f.rx * 1.35, 1.15, f.z - Math.cos(f.h) * 3.15 + f.rz * 1.35);
     lookDesired.set(px, 1.05, pz);
   } else {
-    const backDist = port ? 3.35 : 4.15;
-    const aheadDist = port ? 3.1 : 4.4;
+    const backDist = port ? 5.8 : 6.5;
     const back = frameAt(Math.max(0, s - backDist));
-    const ahead = frameAt(s + aheadDist);
+    const aim = frameAt(s + 2.4);
     const fallen = mode === "fall" || mode === "over";
-    const side = fallen ? 1.5 : 0;
+    const side = fallen ? 1.6 : 0;
     desired.set(
-      back.x + back.rx * (lat * 0.72 + side),
-      (fallen ? 1.7 : port ? 1.85 : 1.55) + y * 0.2,
-      back.z + back.rz * (lat * 0.72 + side),
+      back.x + back.rx * (lat * 0.22 + side),
+      (fallen ? 2.2 : port ? 2.65 : 2.28) + y * 0.1,
+      back.z + back.rz * (lat * 0.22 + side),
     );
-    lookDesired.set(ahead.x + ahead.rx * lat * 0.2, 0.85 + y * 0.12, ahead.z + ahead.rz * lat * 0.2);
+    lookDesired.set(aim.x * 0.28 + px * 0.72, y + 0.98, aim.z * 0.28 + pz * 0.72);
   }
-  const k = camInit ? 1 - Math.exp(-dt * (mode === "play" ? 5.5 : 2.2)) : 1;
+  const k = camInit ? 1 - Math.exp(-dt * (mode === "play" ? 2.5 : 1.8)) : 1;
   camPos.lerp(desired, k);
   lookAt.lerp(lookDesired, k);
   camInit = true;
-  const sh = shake * 0.18 + (mode === "play" ? speed * 0.0009 : 0);
+  const sh = shake * 0.12 + (mode === "play" ? speed * 0.00045 : 0);
   camera.position.set(
     camPos.x + Math.sin(time * 31) * sh,
     camPos.y + Math.cos(time * 23) * sh * 0.55,
     camPos.z + Math.sin(time * 17) * sh,
   );
+  heroPt.set(px, y + 0.95, pz);
+  const camDist = camera.position.distanceTo(heroPt);
+  if (camDist < 3.1 && camDist > 0.001) {
+    camera.position.sub(heroPt).multiplyScalar(3.1 / camDist).add(heroPt);
+  }
+  if (camera.position.y < 0.7) camera.position.y = 0.7;
   camera.lookAt(lookAt);
-  const targetFov = (port ? 64 : 52) + ((mode === "play" || mode === "pose") ? Math.max(0, speed - 14) * 0.42 : 0);
-  camera.fov = lerp(camera.fov, targetFov, 1 - Math.exp(-dt * 3));
+  const baseFov = port ? 54 : 46;
+  const speedFov = (mode === "play" || mode === "pose") ? Math.min(6, Math.max(0, speed - 12) * 0.22) : 0;
+  const targetFov = SHOT === "close" ? 48 : baseFov + speedFov;
+  camera.fov = lerp(camera.fov, targetFov, 1 - Math.exp(-dt * 2.2));
   camera.updateProjectionMatrix();
 
   if (mountains) {
@@ -1539,16 +1693,32 @@ function updateSnow(dt, speedNow) {
   if (!snowPos) return;
   const n = snowPos.length / 3;
   for (let i = 0; i < n; i++) {
-    snowPos[i * 3 + 1] -= dt * (2.2 + speedNow * 0.04);
-    snowPos[i * 3 + 2] += dt * speedNow * 0.55;
-    if (snowPos[i * 3 + 1] < -2 || snowPos[i * 3 + 2] > 10) resetFlake(i, false);
+    const layer = i % 3;
+    const fall = 0.7 + layer * 0.55;
+    snowPos[i * 3] += dt * (0.15 + layer * 0.12);
+    snowPos[i * 3 + 1] -= dt * (fall + speedNow * 0.02);
+    snowPos[i * 3 + 2] += dt * speedNow * (0.22 + layer * 0.12);
+    if (snowPos[i * 3 + 1] < -1.5 || snowPos[i * 3 + 2] > 12) resetFlake(i, false);
   }
   snowPoints.geometry.attributes.position.needsUpdate = true;
   snowPoints.position.copy(camera.position);
-  // Flakes live in a box recentered on the camera, so subtract the camera offset by parenting-like placement.
-  // Positions are camera-local; the object sits on the camera without inheriting rotation.
-  snowPoints.position.copy(camera.position);
   snowPoints.quaternion.identity();
+  if (driftPos && driftPoints) {
+    const dn = driftPos.length / 3;
+    for (let i = 0; i < dn; i++) {
+      driftPos[i * 3] += dt * 2.4;
+      driftPos[i * 3 + 2] += dt * (0.6 + speedNow * 0.25);
+      driftPos[i * 3 + 1] = 0.12 + Math.sin(timeSeed(i) + driftPos[i * 3] * 0.4) * 0.08;
+      if (driftPos[i * 3] > 9 || driftPos[i * 3 + 2] > 9) resetDrift(i);
+    }
+    driftPoints.geometry.attributes.position.needsUpdate = true;
+    driftPoints.position.copy(camera.position);
+    driftPoints.quaternion.identity();
+  }
+}
+
+function timeSeed(i) {
+  return i * 1.7;
 }
 
 function emitSpray() {
@@ -1743,6 +1913,9 @@ function frame(dt, time) {
   if (mode === "play" || mode === "fall" || mode === "pose") updateHud();
   Snd.skate(speed, latV);
   const set = qualitySettings();
+  renderer.getDrawingBufferSize(drawSize);
+  if (iceUniforms) iceUniforms.screenSize.value.copy(drawSize);
+  if (gradePass) gradePass.uniforms.time.value = time;
   if (set.reflect && reflTarget && terrain) {
     terrain.visible = false;
     const wy = 0.045;
@@ -1851,6 +2024,18 @@ function setupShot() {
     windowKey = "";
     syncWorld();
     setTimeout(() => { window.__shotReady = true; }, 350);
+    return;
+  }
+  if (SHOT === "ornament") {
+    beginRun();
+    const chunk = chunkContent(2, qualitySettings());
+    const st = chunk.stars[2] || chunk.stars[0];
+    s = st.s - 2.4;
+    lat = st.lat;
+    speed = 15;
+    windowKey = "";
+    syncWorld();
+    setTimeout(() => { window.__shotReady = true; }, 700);
     return;
   }
   if (SHOT === "over") {
