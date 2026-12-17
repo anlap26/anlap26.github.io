@@ -1,0 +1,93 @@
+{
+  "frameWidth": 414,
+  "frameHeight": 512,
+  "footBaselinePxFromBottom": 6,
+  "anchorXPx": 210,
+  "source": "pava_newyear_skating_en.mp4 (540x960, 24fps)",
+  "animations": {
+    "skate": {
+      "file": "pava_skate.webp",
+      "frames": 16,
+      "columns": 8,
+      "rows": 2,
+      "fps": 12,
+      "facing": "front (skating toward camera), gliding with small sway",
+      "sourceFrames": [
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50
+      ]
+    },
+    "skate_back": {
+      "file": "pava_skate_back.webp",
+      "frames": 5,
+      "columns": 5,
+      "rows": 1,
+      "fps": 12,
+      "facing": "back (away from camera); part of a spin, play ping-pong",
+      "sourceFrames": [
+        108,
+        110,
+        112,
+        114,
+        118
+      ]
+    },
+    "jump": {
+      "file": "pava_jump.webp",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 10,
+      "facing": "front-3/4, wings opening",
+      "sourceFrames": [
+        63,
+        66,
+        69,
+        72
+      ]
+    },
+    "fall": {
+      "file": "pava_fall.webp",
+      "frames": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 10,
+      "facing": "side/3-4, leaning forward low",
+      "sourceFrames": [
+        75,
+        78,
+        81,
+        84
+      ]
+    },
+    "idle": {
+      "file": "pava_idle.webp",
+      "frames": 5,
+      "columns": 5,
+      "rows": 1,
+      "fps": 6,
+      "facing": "front, wing flap (also usable as celebrate)",
+      "sourceFrames": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ]
+    }
+  }
+}
