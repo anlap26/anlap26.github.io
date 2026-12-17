@@ -1,5 +1,5 @@
 Pava on Ice
 
-Pava sprites are frames of the real peahen Pava, from her own skating video. Sheets are listed in sprites/pava_sprites.json.
+Cartoon Pava is rendered from pava_lod0.glb (a stylized peacock in a Santa hat, scarf and skates) into transparent webp sprite sheets. The real peahen is the character the cartoon is based on.
 Ice, snow, trees, snowmen, ornaments and the Christmas tree are drawn in the game. No paid assets.
 three.js, MIT License. https://github.com/mrdoob/three.js
