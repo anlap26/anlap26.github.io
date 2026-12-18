@@ -855,6 +855,67 @@ a.codes-announce-game:hover { color: #fff; }
 .codes-page .code-reward em { color: #c5d2f4; font-style: normal; }
 .codes-page .cta.slim { width: auto; min-width: min(100%, 18rem); }
 
+.lootbar-banner,
+.lootbar-card {
+  margin: 1rem 0 0.15rem;
+  padding: 1rem 1.1rem 0.95rem;
+  border-radius: 1.15rem;
+  background:
+    radial-gradient(460px 180px at 0% 0%, rgba(255, 214, 90, 0.3), transparent 62%),
+    radial-gradient(380px 200px at 100% 100%, rgba(80, 220, 255, 0.22), transparent 58%),
+    linear-gradient(145deg, #2a1458 0%, #151a34 52%, #0d3a4c 100%);
+  border: 2px solid rgba(255, 214, 90, 0.7);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32), 0 0 24px rgba(255, 196, 70, 0.16);
+}
+.lootbar-card {
+  border-color: color-mix(in srgb, var(--accent, #ffd15a) 75%, white);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32), 0 0 22px var(--glow, rgba(255, 196, 70, 0.2));
+}
+.lootbar-kicker {
+  margin: 0 0 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffe38a;
+}
+.lootbar-banner h2,
+.lootbar-title {
+  margin: 0 0 0.35rem;
+  font-family: var(--display);
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-transform: none;
+  line-height: 1.15;
+  color: #fff;
+}
+.lootbar-banner p,
+.lootbar-card p { margin: 0.2rem 0; color: #e7eeff; max-width: 42rem; }
+.lootbar-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  margin-top: 0.55rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #1a1204;
+  background: linear-gradient(180deg, #fff1a8, #ffc53d);
+  box-shadow: 0 0 16px rgba(255, 198, 60, 0.5);
+}
+.lootbar-cta:hover { color: #1a1204; filter: brightness(1.06); }
+.lootbar-cta:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.lootbar-banner .lootbar-note,
+.lootbar-card .lootbar-note {
+  margin: 0.55rem 0 0;
+  max-width: none;
+  font-size: 0.82rem;
+  color: #d5def6;
+}
+
 .codes-page .faq {
   margin-top: 1.5rem;
   padding: 0.35rem 1rem 0.55rem;
@@ -892,6 +953,14 @@ a.codes-announce-game:hover { color: #fff; }
   .codes-card { grid-template-columns: 11rem minmax(0, 1fr); min-height: 14.6rem; }
   .codes-card-art { min-height: 14.6rem; }
   .codes-card strong { font-size: 1.42rem; }
+  .lootbar-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 1.25rem;
+    align-items: center;
+  }
+  .lootbar-card .lootbar-cta { grid-column: 2; grid-row: 1 / span 3; margin-top: 0; }
+  .lootbar-card .lootbar-note { grid-column: 1 / -1; }
 }
 @media (prefers-reduced-motion: reduce) {
   .codes-card { transition: none; }

@@ -144,6 +144,34 @@ test("codes pages use the colorful 3D layout and one-click copy buttons", () => 
   }
 });
 
+test("LootBar top-up uses a sponsored link and stays off Blox Fruits", () => {
+  const url = "https://www.lootbar.com/a/1mIZ3v";
+  const link = `<a class="lootbar-cta" href="${url}" target="_blank" rel="sponsored noopener noreferrer">`;
+  const note = "Affiliate link — Plibli may earn a small commission at no extra cost to you.";
+  const hub = pages.get("/games/codes/").html;
+  assert.match(hub, /class="lootbar-banner"/);
+  assert.ok(hub.indexOf("codes-grid") < hub.indexOf("lootbar-banner"));
+  assert.ok(hub.indexOf("lootbar-banner") < hub.indexOf('class="faq"'));
+  assert.match(hub, /Need more Primogems, Stellar Jade, or Polychrome\?/);
+  assert.ok(hub.includes(link));
+  assert.ok(hub.includes(note));
+  const headings = {
+    "genshin-impact": "Need more Primogems?",
+    "honkai-star-rail": "Need more Stellar Jade?",
+    "zenless-zone-zero": "Need more Polychrome?",
+  };
+  for (const [id, heading] of Object.entries(headings)) {
+    const html = pages.get(`/games/codes/${id}-codes/`).html;
+    assert.ok(html.includes(heading), id);
+    assert.ok(html.includes(link), id);
+    assert.ok(html.includes(note), id);
+    assert.match(html, /rel="sponsored noopener noreferrer"/);
+    assert.ok(html.indexOf('class="codes"') < html.indexOf("lootbar-card"));
+    assert.ok(html.indexOf("lootbar-card") < html.indexOf("How to redeem"));
+  }
+  assert.doesNotMatch(pages.get("/games/codes/blox-fruits-codes/").html, /lootbar\.com/);
+});
+
 test("codes headline follows the latest check, not the day the codes were added", () => {
   const html = codesAnnounceHtml({
     checked: "2026-12-18",

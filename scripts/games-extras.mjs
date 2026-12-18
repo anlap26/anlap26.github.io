@@ -178,6 +178,33 @@ function codesCard(game, checkedLabel, esc) {
   return `<a class="codes-card${theme ? ` codes-card-${theme.slug}` : ""}" href="${esc(codesPath(game))}">${art}<span class="codes-card-body"><strong>${esc(game.name)} codes</strong><span class="codes-reward">${esc(rewardLabel(game))}</span><span class="codes-checked">Checked ${esc(checkedLabel)}</span><span class="codes-card-cta">View codes</span></span></a>`;
 }
 
+const LOOTBAR_URL = "https://www.lootbar.com/a/1mIZ3v";
+const LOOTBAR_NOTE = "Affiliate link — Plibli may earn a small commission at no extra cost to you.";
+// HoYoverse top-ups only. Blox Fruits is left out on purpose.
+const LOOTBAR_GAMES = {
+  "genshin-impact": "Primogems",
+  "honkai-star-rail": "Stellar Jade",
+  "zenless-zone-zero": "Polychrome",
+};
+
+function lootbarCta(label, esc) {
+  return `<a class="lootbar-cta" href="${LOOTBAR_URL}" target="_blank" rel="sponsored noopener noreferrer">${esc(label)}</a>`;
+}
+
+function lootbarNote(esc) {
+  return `<p class="lootbar-note">${esc(LOOTBAR_NOTE)}</p>`;
+}
+
+function lootbarHub(esc) {
+  return `<aside class="lootbar-banner" aria-label="Top up Primogems, Stellar Jade, or Polychrome"><div class="lootbar-copy"><p class="lootbar-kicker">Top up</p><h2>Need more Primogems, Stellar Jade, or Polychrome?</h2><p>Top up Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero on LootBar.</p>${lootbarCta("Top up on LootBar", esc)}${lootbarNote(esc)}</div></aside>`;
+}
+
+function lootbarGame(game, esc) {
+  const currency = LOOTBAR_GAMES[game.id];
+  if (!currency) return "";
+  return `<aside class="lootbar-card" aria-label="Top up ${esc(currency)}"><p class="lootbar-kicker">Top up</p><p class="lootbar-title">Need more ${esc(currency)}?</p><p>Top up ${esc(currency)} for ${esc(game.name)} on LootBar.</p>${lootbarCta(`Top up ${currency}`, esc)}${lootbarNote(esc)}</aside>`;
+}
+
 // Codes announcement strip (home page and /codes/ hub). Driven by codes.json "announce": { date, games: [{ id, codes: [...], note }] }.
 // The headline shows the latest check date (codes.json "checked", updated by the daily codes check), so the strip
 // never looks stale on days without new codes; the day the announced codes were added is shown separately.
@@ -325,7 +352,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         faqLd(hubFaqs),
       ],
       main: `<section class="codes-games" aria-labelledby="codes-games-h"><div class="section-head"><h2 id="codes-games-h">Pick a game</h2><span>${codes.games.length} games</span></div>
-      <nav class="codes-grid">${codes.games.map((g) => codesCard(g, checkedLabel, esc)).join("")}</nav></section>
+      <nav class="codes-grid">${codes.games.map((g) => codesCard(g, checkedLabel, esc)).join("")}</nav>
+      ${lootbarHub(esc)}</section>
       ${faqHtml(hubFaqs, esc)}
       ${relatedBlock([...codeLinks, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}`,
     }));
@@ -344,6 +372,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       const newCodes = new Set((ann?.codes || []).map((c) => (typeof c === "string" ? c : c.code)));
       const others = codes.games.filter((g) => g.id !== game.id).map((g) => [codesPath(g), `${g.name} codes`]);
       const theme = CODE_THEMES[game.id];
+      const topup = lootbarGame(game, esc);
       pages.push(page({
         path,
         current: "codes",
@@ -374,7 +403,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         <ul class="codes">${game.codes.map((c) => `<li${newCodes.has(c.code) ? ' class="is-new"' : ""}><div class="code-line">${codePill(c.code, "", esc)}${newCodes.has(c.code) ? ' <span class="codes-new-badge">NEW</span>' : ""}</div><span class="code-reward">${esc(c.reward)}${c.note ? ` <em>${esc(c.note)}</em>` : ""}</span></li>`).join("")}</ul>
         <p class="offer-src">Sources: ${sourceLinks(game.sources, esc)}. ${game.extraNote ? esc(game.extraNote) : ""}</p>
         </section>
-        <section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
+        ${topup ? `${topup}\n        ` : ""}<section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
         ${faqHtml(faqs, esc)}
         ${relatedBlock([[hubPath, "All game codes"], ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}
         ${codesCopyScript()}`,
