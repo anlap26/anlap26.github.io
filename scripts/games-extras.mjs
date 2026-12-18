@@ -180,12 +180,25 @@ function codesCard(game, checkedLabel, esc) {
 
 const LOOTBAR_URL = "https://www.lootbar.com/a/1mIZ3v";
 const LOOTBAR_NOTE = "Affiliate link — Plibli may earn a small commission at no extra cost to you.";
-// HoYoverse top-ups only. Blox Fruits is left out on purpose.
+// HoYoverse top-ups only. Blox Fruits uses the official Roblox Gift Card card instead.
 const LOOTBAR_GAMES = {
   "genshin-impact": "Primogems",
   "honkai-star-rail": "Stellar Jade",
   "zenless-zone-zero": "Polychrome",
 };
+
+// Same Amazon.de search as amazonSearch() in games-render.mjs: tag cynews24-21, no product ASIN.
+const AMAZON_TAG = "cynews24-21";
+const ROBLOX_GIFT_NOTE = "Affiliate link — we may earn a small commission at no extra cost to you.";
+
+function amazonSearch(query) {
+  const url = new URL("https://www.amazon.de/s");
+  url.searchParams.set("k", query);
+  url.searchParams.set("tag", AMAZON_TAG);
+  return url.toString();
+}
+
+const ROBLOX_GIFT_CARD_URL = amazonSearch("Roblox Gift Card");
 
 function lootbarCta(label, esc) {
   return `<a class="lootbar-cta" href="${LOOTBAR_URL}" target="_blank" rel="sponsored noopener noreferrer">${esc(label)}</a>`;
@@ -203,6 +216,12 @@ function lootbarGame(game, esc) {
   const currency = LOOTBAR_GAMES[game.id];
   if (!currency) return "";
   return `<aside class="lootbar-card" aria-label="Top up ${esc(currency)}"><p class="lootbar-kicker">Top up</p><p class="lootbar-title">Need more ${esc(currency)}?</p><p>Top up ${esc(currency)} for ${esc(game.name)} on LootBar.</p>${lootbarCta(`Top up ${currency}`, esc)}${lootbarNote(esc)}</aside>`;
+}
+
+// Same card classes and page position as lootbarGame(), so the Blox Fruits block keeps that look on every codes rebuild.
+function robloxGiftCard(game, esc) {
+  if (game.id !== "blox-fruits") return "";
+  return `<aside class="lootbar-card" aria-label="Official Roblox Gift Cards"><p class="lootbar-kicker">Gift cards</p><p class="lootbar-title">Need Robux for Blox Fruits gamepasses or fruit notifier?</p><p>Grab an official Roblox Gift Card on Amazon and redeem it for Robux.</p><a class="lootbar-cta" href="${esc(ROBLOX_GIFT_CARD_URL)}" target="_blank" rel="sponsored noopener noreferrer">${esc("Get Roblox Gift Cards on Amazon →")}</a><p class="lootbar-note">${esc(ROBLOX_GIFT_NOTE)}</p></aside>`;
 }
 
 // Codes announcement strip (home page and /codes/ hub). Driven by codes.json "announce": { date, games: [{ id, codes: [...], note }] }.
@@ -372,7 +391,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       const newCodes = new Set((ann?.codes || []).map((c) => (typeof c === "string" ? c : c.code)));
       const others = codes.games.filter((g) => g.id !== game.id).map((g) => [codesPath(g), `${g.name} codes`]);
       const theme = CODE_THEMES[game.id];
-      const topup = lootbarGame(game, esc);
+      const topup = lootbarGame(game, esc) || robloxGiftCard(game, esc);
       pages.push(page({
         path,
         current: "codes",
