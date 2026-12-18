@@ -84,19 +84,22 @@ p { margin: 0.45rem 0; }
   gap: 0.55rem 0.8rem;
   padding: 0.7rem 0;
 }
-.brand { text-decoration: none; color: white; }
-.logo {
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: 1.35rem;
-  letter-spacing: -0.04em;
+.brand {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  text-decoration: none;
+  color: white;
 }
-.logo b {
-  font-style: italic;
-  background: linear-gradient(90deg, var(--purple), var(--cyan));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+.logo-mark {
+  width: 52px;
+  height: 52px;
+  display: block;
+  flex: none;
+  object-fit: contain;
+}
+@media (max-width: 768px) {
+  .logo-mark { width: 44px; height: 44px; }
 }
 .nav { display: flex; flex-wrap: wrap; gap: 0.15rem; }
 .nav a {
@@ -470,6 +473,7 @@ th { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.06em; text-trans
 @media (max-width: 768px) {
   body.play .top { position: static; }
   body.play .bar { gap: 0.3rem 0.6rem; padding: 0.45rem 0; }
+  body.play .logo-mark { width: 40px; height: 40px; }
   body.play .find-toggle { display: inline-flex; margin-left: auto; background: #1b1e2e; color: #fff; padding: 0.35rem 0.7rem; cursor: pointer; }
   body.play .nav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   body.play .nav::-webkit-scrollbar { display: none; }

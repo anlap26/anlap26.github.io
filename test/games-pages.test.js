@@ -10,6 +10,18 @@ const extras = { freeGames: await readData("free-games.json"), codes: await read
 const site = buildGamesSite(data, { extras });
 const pages = new Map(site.pages.map((page) => [page.path, page]));
 
+test("header brand is the anime emblem", () => {
+  for (const path of ["/games/", "/games/codes/", "/games/games/gta-6/"]) {
+    const html = pages.get(path).html;
+    assert.match(html, /class="logo-mark"[^>]*alt="Plibli"/);
+    assert.match(html, /srcset="\/games\/logo-mark\.webp"/);
+    assert.match(html, /src="\/games\/logo-mark\.png"/);
+    assert.doesNotMatch(html, /<span class="logo">/);
+    assert.match(html, /href="\/games\/favicon\.svg"/);
+    assert.match(html, /href="\/games\/apple-touch-icon\.png"/);
+  }
+});
+
 test("plibli pages are unique, linked, and labelled", () => {
   assert.ok(site.pages.length > 80);
   const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), ...MANUAL_PAGES.map((entry) => entry.path), "/games/privacy/"]);
@@ -20,7 +32,7 @@ test("plibli pages are unique, linked, and labelled", () => {
     assert.equal(page.html.includes("undefined"), false, page.path);
     for (const match of page.html.matchAll(/href="(\/games\/[^"]+)"/g)) {
       const href = match[1].split("?")[0].split("#")[0];
-      if (href.endsWith(".css") || href.endsWith(".js") || href.endsWith(".svg") || href.endsWith(".png") || href.endsWith(".xml") || href.endsWith(".ico") || href.endsWith(".webmanifest")) continue;
+      if (href.endsWith(".css") || href.endsWith(".js") || href.endsWith(".svg") || href.endsWith(".png") || href.endsWith(".webp") || href.endsWith(".xml") || href.endsWith(".ico") || href.endsWith(".webmanifest")) continue;
       assert.ok(hrefs.has(href), `${page.path} -> ${href}`);
     }
   }
