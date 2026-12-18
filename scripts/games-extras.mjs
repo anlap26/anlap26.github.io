@@ -93,6 +93,118 @@ function faqHtml(faqs, esc) {
   return `<section class="faq"><h2>Questions</h2>${faqs.map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}</section>`;
 }
 
+const CODE_ART = "/games/art/codes";
+
+// Portrait art for the codes hub and each game page. Keyed by codes.json game id so a
+// daily codes update keeps this layout. Crop position lives in styles.css (.codes-art-*).
+const CODE_THEMES = {
+  "genshin-impact": {
+    slug: "genshin",
+    file: "genshin.webp",
+    width: 704,
+    height: 1280,
+    altCard: "Genshin Impact 3D character artwork",
+    altHero: "3D frost traveler in a cyan and gold coat waving under an aurora",
+  },
+  "honkai-star-rail": {
+    slug: "hsr",
+    file: "hsr.webp",
+    width: 704,
+    height: 1280,
+    altCard: "Honkai: Star Rail 3D character artwork",
+    altHero: "3D cosmic trailblazer in white, purple, and gold waving among stars",
+  },
+  "zenless-zone-zero": {
+    slug: "zzz",
+    file: "zzz.webp",
+    width: 704,
+    height: 1280,
+    altCard: "Zenless Zone Zero 3D character artwork",
+    altHero: "3D neon agent with magenta hair and cyan headphones giving a thumbs-up",
+  },
+  "blox-fruits": {
+    slug: "blox",
+    file: "blox.webp",
+    width: 704,
+    height: 1280,
+    altCard: "Blox Fruits 3D character artwork",
+    altHero: "3D pirate adventurer holding a glowing fruit on a bright sea",
+    reward: "2x EXP & stat resets",
+  },
+};
+
+const CHEST_ART = {
+  file: "chest-hero.webp",
+  width: 704,
+  height: 1280,
+  alt: "Glowing golden 3D treasure chest bursting with gems, stars, and coins",
+};
+
+function codePill(code, exp, esc) {
+  const safe = esc(code);
+  const expires = exp ? `<small class="code-expires">expires ${esc(exp)}</small>` : "";
+  return `<span class="code-pill"><code>${safe}</code>${expires}<button type="button" class="code-copy" data-copy="${safe}" aria-label="Copy code ${safe}"><span class="code-copy-label">Copy</span></button></span>`;
+}
+
+function codesCopyScript() {
+  return `<script>(function(){if(window.__plibliCodeCopy)return;window.__plibliCodeCopy=1;function status(){var n=document.getElementById("code-copy-status");if(n)return n;n=document.createElement("div");n.id="code-copy-status";n.className="sr";n.setAttribute("role","status");n.setAttribute("aria-live","polite");document.body.appendChild(n);return n;}function mark(btn,code){var label=btn.querySelector(".code-copy-label");btn.classList.add("is-copied");if(label)label.textContent="Copied!";btn.setAttribute("aria-label","Copied! "+code);status().textContent="Copied "+code;clearTimeout(btn._timer);btn._timer=setTimeout(function(){btn.classList.remove("is-copied");if(label)label.textContent="Copy";btn.setAttribute("aria-label","Copy code "+code);},1600);}function fallback(code){var ta=document.createElement("textarea");ta.value=code;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.left="-9999px";document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand("copy");}catch(e){ok=false;}document.body.removeChild(ta);return ok;}document.addEventListener("click",function(e){var btn=e.target&&e.target.closest?e.target.closest(".code-copy"):null;if(!btn)return;var code=btn.getAttribute("data-copy")||"";var done=function(){mark(btn,code);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done).catch(function(){if(fallback(code))done();});}else if(fallback(code))done();});})();</script>\n`;
+}
+
+function codesImg(file, alt, width, height, esc, priority) {
+  const load = priority ? ' fetchpriority="high"' : ' loading="lazy"';
+  return `<img src="${CODE_ART}/${file}" alt="${esc(alt)}" width="${width}" height="${height}"${load} decoding="async">`;
+}
+
+function codesHero({ variant, themeClass, artClass, kicker, h1, stats, image }) {
+  return `<section class="codes-hero ${variant}${themeClass ? ` ${themeClass}` : ""}">
+  <div class="codes-hero-copy">
+    <p class="codes-kicker">${kicker}</p>
+    <h1>${h1}</h1>
+    <p class="codes-hero-stats">${stats}</p>
+  </div>
+  ${image ? `<div class="codes-hero-art ${artClass}">${image}</div>` : ""}
+</section>\n`;
+}
+
+function rewardLabel(game) {
+  return CODE_THEMES[game.id]?.reward || game.currency;
+}
+
+function codesCard(game, checkedLabel, esc) {
+  const theme = CODE_THEMES[game.id];
+  const art = theme
+    ? `<span class="codes-card-art codes-art-${theme.slug}">${codesImg(theme.file, theme.altCard, theme.width, theme.height, esc, false)}<span class="codes-card-count">${game.codes.length} active</span></span>`
+    : `<span class="codes-card-art codes-card-art-empty"><span class="codes-card-count">${game.codes.length} active</span></span>`;
+  return `<a class="codes-card${theme ? ` codes-card-${theme.slug}` : ""}" href="${esc(codesPath(game))}">${art}<span class="codes-card-body"><strong>${esc(game.name)} codes</strong><span class="codes-reward">${esc(rewardLabel(game))}</span><span class="codes-checked">Checked ${esc(checkedLabel)}</span><span class="codes-card-cta">View codes</span></span></a>`;
+}
+
+const LOOTBAR_URL = "https://www.lootbar.com/a/1mIZ3v";
+const LOOTBAR_NOTE = "Affiliate link — Plibli may earn a small commission at no extra cost to you.";
+// HoYoverse top-ups only. Blox Fruits is left out on purpose.
+const LOOTBAR_GAMES = {
+  "genshin-impact": "Primogems",
+  "honkai-star-rail": "Stellar Jade",
+  "zenless-zone-zero": "Polychrome",
+};
+
+function lootbarCta(label, esc) {
+  return `<a class="lootbar-cta" href="${LOOTBAR_URL}" target="_blank" rel="sponsored noopener noreferrer">${esc(label)}</a>`;
+}
+
+function lootbarNote(esc) {
+  return `<p class="lootbar-note">${esc(LOOTBAR_NOTE)}</p>`;
+}
+
+function lootbarHub(esc) {
+  return `<aside class="lootbar-banner" aria-label="Top up Primogems, Stellar Jade, or Polychrome"><div class="lootbar-copy"><p class="lootbar-kicker">Top up</p><h2>Need more Primogems, Stellar Jade, or Polychrome?</h2><p>Top up Genshin Impact, Honkai: Star Rail, and Zenless Zone Zero on LootBar.</p>${lootbarCta("Top up on LootBar", esc)}${lootbarNote(esc)}</div></aside>`;
+}
+
+function lootbarGame(game, esc) {
+  const currency = LOOTBAR_GAMES[game.id];
+  if (!currency) return "";
+  return `<aside class="lootbar-card" aria-label="Top up ${esc(currency)}"><p class="lootbar-kicker">Top up</p><p class="lootbar-title">Need more ${esc(currency)}?</p><p>Top up ${esc(currency)} for ${esc(game.name)} on LootBar.</p>${lootbarCta(`Top up ${currency}`, esc)}${lootbarNote(esc)}</aside>`;
+}
+
 // Codes announcement strip (home page and /codes/ hub). Driven by codes.json "announce": { date, games: [{ id, codes: [...], note }] }.
 // The headline shows the latest check date (codes.json "checked", updated by the daily codes check), so the strip
 // never looks stale on days without new codes; the day the announced codes were added is shown separately.
@@ -114,15 +226,17 @@ export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
   const summary = items.map((x) => `<a href="${esc(codesPath(byId.get(x.id)))}">${esc(byId.get(x.id).name)} +${x.codes.length}</a>${x.note ? ` <span class="codes-announce-note">(${esc(x.note)})</span>` : ""}`).join(", ");
   const rows = items.map((x) => {
     const g = byId.get(x.id);
+    const theme = CODE_THEMES[g.id];
     const list = x.codes.map((c) => {
       const code = typeof c === "string" ? c : c.code;
       const exp = typeof c === "string" ? "" : c.expires;
-      return `<code>${esc(code)}</code>${exp ? `<small>expires ${esc(exp)}</small>` : ""}`;
+      return codePill(code, exp, esc);
     }).join(" ");
     const added = isNewToday ? "" : `<small class="codes-announce-added">added ${d} ${mon}</small> `;
-    return `<li><a class="codes-announce-game" href="${esc(codesPath(g))}">${esc(g.name)}</a> <span class="codes-announce-codes">${added}${list}</span></li>`;
+    return `<li><a class="codes-announce-game${theme ? ` codes-game-${theme.slug}` : ""}" href="${esc(codesPath(g))}">${esc(g.name)}</a> <span class="codes-announce-codes">${added}${list}</span></li>`;
   }).join("");
-  return `<!-- codes-announce:start -->\n<aside class="codes-announce" aria-label="Active game codes"><p class="codes-announce-head">${head} ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n${codesDateScript()}<!-- codes-announce:end -->\n`;
+  const boxClass = hub ? "codes-announce codes-spotlight" : "codes-announce";
+  return `<!-- codes-announce:start -->\n<aside class="${boxClass}" aria-label="Active game codes"><p class="codes-announce-head">${head} ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n${codesDateScript()}${codesCopyScript()}<!-- codes-announce:end -->\n`;
 }
 
 export function codesPath(game) {
@@ -211,6 +325,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       { q: "How does Plibli check codes?", a: codes.rule },
       { q: "Why did a code not work?", a: "Codes expire without warning, work once per account, can be server-specific and are often case-sensitive. Copy the code exactly and redeem it on the official page or in game." },
     ];
+    const checkedLabel = dayLabel(checked);
+    const totalActive = codes.games.reduce((sum, game) => sum + game.codes.length, 0);
     pages.push(page({
       path: hubPath,
       current: "codes",
@@ -218,6 +334,15 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       description: hubDescription,
       keywords: `game codes ${label.toLowerCase()}, redeem codes, ${codes.games.map((g) => `${g.name.toLowerCase()} codes`).join(", ")}, active codes, Plibli`,
       h1: `Game codes (${label})`,
+      headingHtml: codesHero({
+        variant: "codes-hero-hub",
+        artClass: "codes-art-chest",
+        kicker: esc("Free game codes"),
+        h1: esc(`Game codes (${label})`),
+        stats: `<span class="codes-count">${totalActive} active codes</span> <span class="codes-checked">Checked ${esc(checkedLabel)}</span>`,
+        image: codesImg(CHEST_ART.file, CHEST_ART.alt, CHEST_ART.width, CHEST_ART.height, esc, true),
+      }),
+      bodyClass: "codes-page",
       lead: codesAnnounceHtml(codes, esc, { hub: true }),
       crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }],
       intro: [`Active redeem codes for popular games, checked on ${dayLabel(checked)}. ${codes.rule}`],
@@ -226,7 +351,9 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         { "@type": "ItemList", name: `Game code pages, ${label}`, numberOfItems: codes.games.length, itemListElement: codes.games.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: `${g.name} codes`, url: `${HOST}${codesPath(g)}` })) },
         faqLd(hubFaqs),
       ],
-      main: `<nav class="cards">${codes.games.map((g) => `<a class="card" href="${esc(codesPath(g))}"><strong>${esc(g.name)} codes</strong><span>${g.codes.length} active · ${esc(g.currency)} · checked ${esc(dayLabel(checked))}</span></a>`).join("")}</nav>
+      main: `<section class="codes-games" aria-labelledby="codes-games-h"><div class="section-head"><h2 id="codes-games-h">Pick a game</h2><span>${codes.games.length} games</span></div>
+      <nav class="codes-grid">${codes.games.map((g) => codesCard(g, checkedLabel, esc)).join("")}</nav>
+      ${lootbarHub(esc)}</section>
       ${faqHtml(hubFaqs, esc)}
       ${relatedBlock([...codeLinks, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}`,
     }));
@@ -244,6 +371,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       const ann = codes.announce && codes.announce.date === checked ? codes.announce.games.find((x) => x.id === game.id) : null;
       const newCodes = new Set((ann?.codes || []).map((c) => (typeof c === "string" ? c : c.code)));
       const others = codes.games.filter((g) => g.id !== game.id).map((g) => [codesPath(g), `${g.name} codes`]);
+      const theme = CODE_THEMES[game.id];
+      const topup = lootbarGame(game, esc);
       pages.push(page({
         path,
         current: "codes",
@@ -251,6 +380,16 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         description,
         keywords: `${game.name.toLowerCase()} codes, ${game.name.toLowerCase()} codes ${label.toLowerCase()}, ${game.name.toLowerCase()} redeem codes, ${game.name.toLowerCase()} active codes, free ${game.currency.toLowerCase()}, Plibli`,
         h1: `${game.name} codes (${label})`,
+        headingHtml: codesHero({
+          variant: "codes-hero-game",
+          themeClass: theme ? `codes-theme-${theme.slug}` : "",
+          artClass: theme ? `codes-art-${theme.slug}` : "",
+          kicker: esc("Active redeem codes"),
+          h1: esc(`${game.name} codes (${label})`),
+          stats: `<span class="codes-count">${game.codes.length} active</span> <span class="codes-reward">${esc(rewardLabel(game))}</span> <span class="codes-checked">Checked ${esc(dayLabel(checked))}</span>`,
+          image: theme ? codesImg(theme.file, theme.altHero, theme.width, theme.height, esc, true) : "",
+        }),
+        bodyClass: `codes-page${theme ? ` codes-theme-${theme.slug}` : ""}`,
         crumbs: [...baseCrumbs(), { href: hubPath, label: "Codes" }, { href: path, label: game.name }],
         intro: [
           `${game.codes.length} ${game.name} codes listed as active on ${dayLabel(checked)}. ${codes.rule}`,
@@ -261,12 +400,13 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
           faqLd(faqs),
         ],
         main: `<section><div class="section-head"><h2>Active codes</h2><span>checked ${esc(dayLabel(checked))}</span></div>
-        <ul class="codes">${game.codes.map((c) => `<li${newCodes.has(c.code) ? ' class="is-new"' : ""}><code>${esc(c.code)}</code>${newCodes.has(c.code) ? ' <span class="codes-new-badge">NEW</span>' : ""}<span>${esc(c.reward)}${c.note ? ` <em>${esc(c.note)}</em>` : ""}</span></li>`).join("")}</ul>
+        <ul class="codes">${game.codes.map((c) => `<li${newCodes.has(c.code) ? ' class="is-new"' : ""}><div class="code-line">${codePill(c.code, "", esc)}${newCodes.has(c.code) ? ' <span class="codes-new-badge">NEW</span>' : ""}</div><span class="code-reward">${esc(c.reward)}${c.note ? ` <em>${esc(c.note)}</em>` : ""}</span></li>`).join("")}</ul>
         <p class="offer-src">Sources: ${sourceLinks(game.sources, esc)}. ${game.extraNote ? esc(game.extraNote) : ""}</p>
         </section>
-        <section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
+        ${topup ? `${topup}\n        ` : ""}<section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
         ${faqHtml(faqs, esc)}
-        ${relatedBlock([[hubPath, "All game codes"], ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}`,
+        ${relatedBlock([[hubPath, "All game codes"], ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}
+        ${codesCopyScript()}`,
       }));
     }
   }

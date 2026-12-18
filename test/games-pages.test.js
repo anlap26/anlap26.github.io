@@ -113,6 +113,65 @@ test("free games and codes pages have schema, sources and related links", () => 
   }
 });
 
+test("codes pages use the colorful 3D layout and one-click copy buttons", () => {
+  const hub = pages.get("/games/codes/").html;
+  assert.match(hub, /class="codes-page"/);
+  assert.match(hub, /codes-hero-hub/);
+  assert.match(hub, /codes-spotlight/);
+  assert.match(hub, /\/games\/art\/codes\/chest-hero\.webp/);
+  assert.match(hub, /alt="Glowing golden 3D treasure chest bursting with gems, stars, and coins"/);
+  assert.match(hub, /width="704" height="1280"/);
+  assert.match(hub, /class="code-copy"/);
+  assert.match(hub, /aria-label="Copy code TSARITSASCALLTOARMS"/);
+  assert.match(hub, /2x EXP &amp; stat resets/);
+  const main = (html) => html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+  assert.doesNotMatch(main(hub), /Cyprus|Limassol/);
+  const art = {
+    "genshin-impact": "genshin.webp",
+    "honkai-star-rail": "hsr.webp",
+    "zenless-zone-zero": "zzz.webp",
+    "blox-fruits": "blox.webp",
+  };
+  for (const game of extras.codes.games) {
+    assert.match(hub, new RegExp(`/games/art/codes/${art[game.id]}`));
+    const html = pages.get(`/games/codes/${game.id}-codes/`).html;
+    assert.match(html, /codes-hero-game/);
+    assert.match(html, new RegExp(`/games/art/codes/${art[game.id]}`));
+    assert.match(html, /class="code-copy"/);
+    assert.equal((html.match(/class="code-copy"/g) || []).length, game.codes.length);
+    assert.doesNotMatch(main(html), /Cyprus|Limassol/);
+    for (const code of game.codes) assert.match(html, new RegExp(`aria-label="Copy code ${code.code}"`));
+  }
+});
+
+test("LootBar top-up uses a sponsored link and stays off Blox Fruits", () => {
+  const url = "https://www.lootbar.com/a/1mIZ3v";
+  const link = `<a class="lootbar-cta" href="${url}" target="_blank" rel="sponsored noopener noreferrer">`;
+  const note = "Affiliate link — Plibli may earn a small commission at no extra cost to you.";
+  const hub = pages.get("/games/codes/").html;
+  assert.match(hub, /class="lootbar-banner"/);
+  assert.ok(hub.indexOf("codes-grid") < hub.indexOf("lootbar-banner"));
+  assert.ok(hub.indexOf("lootbar-banner") < hub.indexOf('class="faq"'));
+  assert.match(hub, /Need more Primogems, Stellar Jade, or Polychrome\?/);
+  assert.ok(hub.includes(link));
+  assert.ok(hub.includes(note));
+  const headings = {
+    "genshin-impact": "Need more Primogems?",
+    "honkai-star-rail": "Need more Stellar Jade?",
+    "zenless-zone-zero": "Need more Polychrome?",
+  };
+  for (const [id, heading] of Object.entries(headings)) {
+    const html = pages.get(`/games/codes/${id}-codes/`).html;
+    assert.ok(html.includes(heading), id);
+    assert.ok(html.includes(link), id);
+    assert.ok(html.includes(note), id);
+    assert.match(html, /rel="sponsored noopener noreferrer"/);
+    assert.ok(html.indexOf('class="codes"') < html.indexOf("lootbar-card"));
+    assert.ok(html.indexOf("lootbar-card") < html.indexOf("How to redeem"));
+  }
+  assert.doesNotMatch(pages.get("/games/codes/blox-fruits-codes/").html, /lootbar\.com/);
+});
+
 test("codes headline follows the latest check, not the day the codes were added", () => {
   const html = codesAnnounceHtml({
     checked: "2026-12-18",

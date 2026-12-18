@@ -422,7 +422,7 @@ function countdownBlock(game, asOf) {
   return `<p class="count" data-date="${esc(game.lead.date)}"><span class="count-k">Releases in</span><span class="count-n" data-days>${days}</span><span class="count-u" data-unit>${unit}</span></p>`;
 }
 
-function shell({ title, description, path, jsonld, body, current, keywords }) {
+function shell({ title, description, path, jsonld, body, current, keywords, bodyClass }) {
   const nav = [
     ["Release Calendar", "/games/calendar/", "calendar"],
     ["This Week", "/games/this-week/", "week"],
@@ -468,7 +468,7 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <link rel="stylesheet" href="/games/styles.css">
 <script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
-<body>
+<body${bodyClass ? ` class="${esc(bodyClass)}"` : ""}>
 <a class="skip" href="#content">Skip to content</a>
 <header class="top">
   <div class="shell bar">
@@ -806,9 +806,10 @@ function page(spec) {
       path: spec.path,
       current: spec.current,
       keywords,
+      bodyClass: spec.bodyClass || "",
       jsonld: { "@context": "https://schema.org", "@graph": graph },
       body: `${crumbsHtml(spec.crumbs)}
-<h1 class="${esc(spec.h1Class || "")}">${esc(spec.h1)}</h1>
+${spec.headingHtml || `<h1 class="${esc(spec.h1Class || "")}">${esc(spec.h1)}</h1>`}
 ${spec.lead ? `${spec.lead}
 ` : ""}${spec.deferIntro ? "" : spec.intro.map((paragraph) => `<p class="lede">${esc(paragraph)}</p>`).join("")}
 ${spec.main}
