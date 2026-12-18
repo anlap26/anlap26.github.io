@@ -169,7 +169,26 @@ test("LootBar top-up uses a sponsored link and stays off Blox Fruits", () => {
     assert.ok(html.indexOf('class="codes"') < html.indexOf("lootbar-card"));
     assert.ok(html.indexOf("lootbar-card") < html.indexOf("How to redeem"));
   }
-  assert.doesNotMatch(pages.get("/games/codes/blox-fruits-codes/").html, /lootbar\.com/);
+  const blox = pages.get("/games/codes/blox-fruits-codes/").html;
+  assert.doesNotMatch(blox, /lootbar\.com/);
+  assert.doesNotMatch(blox, /Cyprus|Limassol/);
+});
+
+test("Blox Fruits codes page links to official Roblox Gift Cards on Amazon", () => {
+  const html = pages.get("/games/codes/blox-fruits-codes/").html;
+  const href = "https://www.amazon.de/s?k=Roblox+Gift+Card&amp;tag=cynews24-21";
+  const link = `<a class="lootbar-cta" href="${href}" target="_blank" rel="sponsored noopener noreferrer">Get Roblox Gift Cards on Amazon →</a>`;
+  assert.match(html, /class="lootbar-card"/);
+  assert.match(html, /Need Robux for Blox Fruits gamepasses or fruit notifier\?/);
+  assert.match(html, /official Roblox Gift Card on Amazon/);
+  assert.ok(html.includes(link));
+  assert.ok(html.includes("Affiliate link — we may earn a small commission at no extra cost to you."));
+  assert.ok(html.indexOf('class="codes"') < html.indexOf("lootbar-card"));
+  assert.ok(html.indexOf("lootbar-card") < html.indexOf("How to redeem"));
+  assert.doesNotMatch(html, /\/dp\/[A-Z0-9]{10}/);
+  for (const id of ["genshin-impact", "honkai-star-rail", "zenless-zone-zero"]) {
+    assert.doesNotMatch(pages.get(`/games/codes/${id}-codes/`).html, /Roblox Gift Card/);
+  }
 });
 
 test("codes headline follows the latest check, not the day the codes were added", () => {
