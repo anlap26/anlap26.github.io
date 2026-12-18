@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-18",
+  "generatedOn": "2026-12-19",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "League",
@@ -105,19 +105,19 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "460"
+          "value": "474"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "150.0"
+          "value": "152.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.07"
+          "value": "3.12"
         },
         {
           "label": "Most goals for",
-          "value": "Internazionale 43"
+          "value": "Internazionale 48"
         },
         {
           "label": "Fewest goals against",
@@ -126,8 +126,8 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 460 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 150.0 matches and 3.07 goals per match.",
-        "Internazionale have the most goals for on that table, 43. Como have the fewest goals against, 13.",
+        "Added together, those clubs have 474 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 152.0 matches and 3.12 goals per match.",
+        "Internazionale have the most goals for on that table, 48. Como have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "League",
@@ -149,15 +149,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "409"
+          "value": "411"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "117.0"
+          "value": "118.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.50"
+          "value": "3.48"
         },
         {
           "label": "Most goals for",
@@ -170,7 +170,7 @@
       ],
       "paragraphs": [
         "This piece uses the Bundesliga table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 409 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 117.0 matches and 3.50 goals per match.",
+        "Added together, those clubs have 411 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 118.0 matches and 3.48 goals per match.",
         "RB Leipzig have the most goals for on that table, 36. Borussia Dortmund have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -281,19 +281,19 @@
         },
         {
           "label": "Bundesliga goals per match",
-          "value": "3.50"
+          "value": "3.48"
         },
         {
           "label": "Bundesliga goals",
-          "value": "409"
+          "value": "411"
         },
         {
           "label": "Serie A goals per match",
-          "value": "3.07"
+          "value": "3.12"
         },
         {
           "label": "Serie A goals",
-          "value": "460"
+          "value": "474"
         },
         {
           "label": "La Liga goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 409 goals. Serie A 3.07 goals per match from 460 goals. La Liga 3.06 goals per match from 495 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 419 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 411 goals. Serie A 3.12 goals per match from 474 goals. La Liga 3.06 goals per match from 495 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 419 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "Championship first",
@@ -346,6 +346,18 @@
         {
           "label": "Championship gap",
           "value": "0"
+        },
+        {
+          "label": "Bundesliga first",
+          "value": "Borussia Dortmund 30"
+        },
+        {
+          "label": "Bundesliga second",
+          "value": "Bayern Munich 29"
+        },
+        {
+          "label": "Bundesliga gap",
+          "value": "1"
         },
         {
           "label": "Liga MX first",
@@ -396,18 +408,6 @@
           "value": "1"
         },
         {
-          "label": "Bundesliga first",
-          "value": "Borussia Dortmund 30"
-        },
-        {
-          "label": "Bundesliga second",
-          "value": "Bayer Leverkusen 28"
-        },
-        {
-          "label": "Bundesliga gap",
-          "value": "2"
-        },
-        {
           "label": "Premiership first",
           "value": "Rangers 42"
         },
@@ -435,7 +435,7 @@
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 0 points, in the Championship: Middlesbrough on 42, Wolverhampton Wanderers on 42.",
-        "Championship: Middlesbrough 42, Wolverhampton Wanderers 42, gap 0. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Bundesliga: Borussia Dortmund 30, Bayer Leverkusen 28, gap 2. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 38, Modena 36, gap 2.",
+        "Championship: Middlesbrough 42, Wolverhampton Wanderers 42, gap 0. Bundesliga: Borussia Dortmund 30, Bayern Munich 29, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Premiership: Rangers 42, Celtic 40, gap 2. Serie B: Palermo 38, Modena 36, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -462,10 +462,6 @@
         {
           "label": "Borussia Dortmund",
           "value": "2 wins"
-        },
-        {
-          "label": "Internazionale",
-          "value": "2 draws"
         },
         {
           "label": "Manchester City",
@@ -489,11 +485,15 @@
         },
         {
           "label": "Bayern Munich",
-          "value": "1 defeats"
+          "value": "1 wins"
         },
         {
           "label": "Chelsea",
           "value": "1 draws"
+        },
+        {
+          "label": "Internazionale",
+          "value": "1 wins"
         },
         {
           "label": "Juventus",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 7 wins. Apoel Nicosia: 4 defeats. Borussia Dortmund: 2 wins. Internazionale: 2 draws. Manchester City: 2 draws. Omonia Nicosia: 2 wins. AC Milan: 1 draws. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 defeats. Chelsea: 1 draws. Juventus: 1 defeats. Liverpool: 1 draws. Manchester United: 1 defeats. Real Madrid: 1 wins. Tottenham Hotspur: 1 defeats.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 7 wins. Apoel Nicosia: 4 defeats. Borussia Dortmund: 2 wins. Manchester City: 2 draws. Omonia Nicosia: 2 wins. AC Milan: 1 draws. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 wins. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 defeats. Liverpool: 1 draws. Manchester United: 1 defeats. Real Madrid: 1 wins. Tottenham Hotspur: 1 defeats.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -538,10 +538,6 @@
         {
           "slug": "borussia-dortmund",
           "name": "Borussia Dortmund"
-        },
-        {
-          "slug": "inter",
-          "name": "Internazionale"
         },
         {
           "slug": "manchester-city",
@@ -572,6 +568,10 @@
           "name": "Chelsea"
         },
         {
+          "slug": "inter",
+          "name": "Internazionale"
+        },
+        {
           "slug": "juventus",
           "name": "Juventus"
         },
@@ -598,7 +598,7 @@
       "slug": "preview-brentford-newcastle-united-401879203",
       "title": "Brentford vs Newcastle United pre-match comparison",
       "firstPublished": "2026-12-18",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "Match",
@@ -699,7 +699,7 @@
       "slug": "preview-afc-bournemouth-coventry-city-401878740",
       "title": "AFC Bournemouth vs Coventry City pre-match comparison",
       "firstPublished": "2026-12-18",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "Match",
@@ -800,7 +800,7 @@
       "slug": "preview-leeds-united-fulham-401879201",
       "title": "Leeds United vs Fulham pre-match comparison",
       "firstPublished": "2026-12-18",
-      "generatedOn": "2026-12-18",
+      "generatedOn": "2026-12-19",
       "facts": [
         {
           "label": "Match",
