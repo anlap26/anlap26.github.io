@@ -129,6 +129,38 @@ test("codes headline follows the latest check, not the day the codes were added"
   assert.match(home, /\/games\/data\/codes\.json/);
 });
 
+test("about, contact and privacy pages are in the footer and the sitemap set", () => {
+  for (const path of ["/games/about/", "/games/contact/", "/games/privacy/"]) {
+    assert.ok(pages.has(path), path);
+    const html = pages.get(path).html;
+    assert.match(html, /Last updated 18 December 2026|last updated on 18 December 2026|updated on 18 December 2026/);
+    assert.doesNotMatch(html, /Cyprus|Limassol/);
+    assert.match(html, /href="\/games\/about\/"/);
+    assert.match(html, /href="\/games\/contact\/"/);
+    assert.match(html, /gaming stores, digital key shops, and game top-up or gift-card partners/);
+  }
+  const about = pages.get("/games/about/").html;
+  assert.match(about, /independent gaming hub/);
+  assert.match(about, /at least two independent code trackers/);
+  assert.match(about, /Editorial independence/);
+  const contact = pages.get("/games/contact/").html;
+  assert.match(contact, /https:\/\/github.com\/anlap26\/anlap26\.github\.io\/issues\/new/);
+  assert.match(contact, /Press/);
+  assert.match(contact, /sponsorship/i);
+  assert.doesNotMatch(contact, /mailto:/);
+  const privacy = pages.get("/games/privacy/").html;
+  assert.match(privacy, /GoatCounter/);
+  assert.match(privacy, /cookieless/i);
+  assert.match(privacy, /Google AdSense/);
+  assert.match(privacy, /Google-certified consent management platform/);
+  assert.match(privacy, /United Kingdom/);
+  assert.match(privacy, /Switzerland/);
+  const home = pages.get("/games/").html;
+  assert.match(home, /href="\/games\/about\/"/);
+  assert.match(home, /href="\/games\/contact\/"/);
+  assert.match(home, /game top-up or gift-card partners/);
+});
+
 test("VideoObject uploadDate always has a timezone offset", () => {
   assert.equal(withTimeZone("2026-12-12"), "2026-12-12T00:00:00Z");
   assert.equal(withTimeZone("2026-12-12T21:41:36"), "2026-12-12T21:41:36Z");

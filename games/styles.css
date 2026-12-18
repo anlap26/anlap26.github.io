@@ -354,6 +354,13 @@ th { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.06em; text-trans
 .foot nav { display: flex; flex-wrap: wrap; gap: 0.45rem 0.9rem; }
 .brand-name { font-family: var(--display); color: white; margin: 0; }
 .disclosure { font-size: 0.9rem; }
+.trust { max-width: 46rem; }
+.trust section { margin-top: 1.35rem; }
+.trust h2 { margin-bottom: 0.4rem; }
+.trust .cta { margin-top: 0.2rem; }
+.trust .facts { grid-template-columns: 1fr; }
+.trust .facts div { grid-template-columns: 1fr; gap: 0.15rem; }
+.trust .facts dt { font-weight: 650; color: var(--text); }
 
 .find-inline { margin: 0.5rem 0; max-width: none; }
 .find-inline input { background: #12141f; }

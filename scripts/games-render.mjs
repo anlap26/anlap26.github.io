@@ -10,6 +10,8 @@ export function todayIn(timeZone = TIME_ZONE, now = new Date()) {
   return `${parts.year}-${parts.month}-${parts.day}`;
 }
 const AMAZON_TAG = "cynews24-21";
+const AFFILIATE_NOTICE = "Some links are affiliate links. Amazon.de links use affiliate tag cynews24-21. Pages may also link to gaming stores, digital key shops, and game top-up or gift-card partners. If you buy through an affiliate link, Plibli may earn a commission at no extra cost to you. The merchant sets the price. This site does not list wagers. Cover art on calendar pages is generated pattern art, not publisher key art.";
+const DISCLOSURE = `Plibli is not affiliated with Sony, Microsoft, Nintendo, or the studios named on these pages. ${AFFILIATE_NOTICE}`;
 
 export const PLATFORMS = {
   ps5: { name: "PlayStation 5", short: "PS5", amazon: "PlayStation 5 console" },
@@ -505,11 +507,13 @@ ${body}
       <a href="/games/play/pava-run/">Play Pava Run</a>
       <a href="/games/faq/">Release date FAQ</a>
       <a href="/games/all/">All games</a>
+      <a href="/games/about/">About</a>
       <a href="/games/privacy/">Privacy</a>
+      <a href="/games/contact/">Contact</a>
       <a href="/scores/">Live sports scores</a>
       <a href="/">Calculators</a>
     </nav>
-    <p class="disclosure">Plibli is not affiliated with Sony, Microsoft, Nintendo, or the studios named on these pages. Some Amazon.de links use affiliate tag cynews24-21. If you buy through them, Plibli may earn a commission. Amazon sets the price. This site does not list wagers. Cover art on these pages is generated pattern art, not publisher key art.</p>
+    <p class="disclosure">${DISCLOSURE}</p>
   </div>
 </footer>
 <script>
@@ -529,7 +533,7 @@ document.querySelectorAll("[data-date]").forEach((node) => {
   else node.textContent = "Out now";
 });
 (function () {
-  // Safety filter: hide anything outside the current week / already past, in Cyprus time.
+  // Safety filter: hide anything outside the current week / already past, in the site time zone.
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var parts = {};
   try {
@@ -786,6 +790,7 @@ function page(spec) {
     },
     ...(spec.extraLd || []),
   ];
+  if (spec.dateModified) graph[0].dateModified = spec.dateModified;
   if (spec.path === "/games/") {
     graph.push({
       "@type": "WebSite",
@@ -1154,6 +1159,120 @@ function homeFaq() {
   return HOME_FAQ.map((faq) => ({ ...faq, a: faq.a.replace("DATE", UPDATED) }));
 }
 
+const ISSUE_URL = "https://github.com/anlap26/anlap26.github.io/issues/new";
+const POLICY_DATE = "18 December 2026";
+
+function trustPages() {
+  const issue = `<a href="${ISSUE_URL}" rel="noopener">open a GitHub issue</a>`;
+  return [
+    page({
+      path: "/games/about/",
+      title: "About Plibli | Release dates, codes and browser games",
+      description: "What Plibli is: an independent hub for release dates, free games, verified daily redeem codes and original free browser games.",
+      keywords: "about Plibli, Plibli editorial policy, game release dates, free games, redeem codes, browser games",
+      h1: "About Plibli",
+      dateModified: "2026-12-18",
+      crumbs: [...baseCrumbs(), { href: "/games/about/", label: "About" }],
+      intro: [
+        "Plibli is an independent gaming hub. It covers release dates, free games, verified daily redeem codes, and original free browser games.",
+        `This page was last updated on ${POLICY_DATE}. Plibli is published by Anna.`,
+      ],
+      main: `<div class="trust">
+        <section>
+          <h2>Release dates</h2>
+          <p>The <a href="/games/calendar/">release calendar</a> lists notable games for PlayStation 5, Xbox Series X|S, Nintendo Switch, Switch 2, PC and mobile. A date is marked confirmed when a publisher page or a cited public list names the day. Scheduled means public calendars agree and the day can still move. Window and TBA mean there is no locked day. Plibli does not invent a worldwide unlock hour.</p>
+        </section>
+        <section>
+          <h2>Free games</h2>
+          <p><a href="/games/free-games-this-week/">Free games this week</a> records giveaways and subscription additions only after they appear on the store's own page or announcement. Epic and Prime Gaming claims, PlayStation Plus and Xbox Game Pass are labelled for what they actually are. A subscription game is not described as a gift you keep.</p>
+        </section>
+        <section>
+          <h2>How game codes are checked</h2>
+          <p>A redeem code is listed on <a href="/games/codes/">the codes pages</a> only when at least two independent code trackers showed it as active on the check date. Plibli does not redeem-test codes. Codes that those trackers disagree on are left out. Each game page names the trackers used for that check and links to the official redemption page.</p>
+        </section>
+        <section>
+          <h2>Original browser games</h2>
+          <p>Plibli also publishes original free games that run in the browser, including <a href="/games/play/orbit-gap/">Orbit Gap</a>, <a href="/games/play/pava-run/">Pava Run</a>, <a href="/games/play/pava-frost-rush/">Pava Frost Rush</a>, <a href="/games/play/pava-on-ice/">Pava on Ice</a>, <a href="/games/play/pavas-ice-rush/">Pava's Ice Rush</a> and <a href="/games/play/dragon-maze/">Anna and the Lost Dragon</a>. They need no download and no account.</p>
+        </section>
+        <section>
+          <h2>Editorial independence</h2>
+          <p>Plibli is not affiliated with Sony, Microsoft, Nintendo, or the studios named on the calendar. Affiliate links, including Amazon and links to gaming stores, digital key shops, and game top-up or gift-card partners, do not change a release date, a code list, or a free-game offer. A sponsorship, if one is accepted, is labelled on the page it pays for. Corrections and press enquiries go through the <a href="/games/contact/">contact page</a>. The <a href="/games/privacy/">privacy policy</a> describes analytics, future advertising, and affiliate links.</p>
+        </section>
+      </div>`,
+    }),
+    page({
+      path: "/games/contact/",
+      title: "Contact Plibli | Press, studios and partnerships",
+      description: "How to reach Plibli for press, indie studios, sponsorships, partnerships, privacy questions and corrections.",
+      keywords: "contact Plibli, Plibli press, game developer contact, sponsorship, privacy corrections",
+      h1: "Contact Plibli",
+      dateModified: "2026-12-18",
+      crumbs: [...baseCrumbs(), { href: "/games/contact/", label: "Contact" }],
+      intro: [
+        "Plibli does not publish a separate inbox. Write via a GitHub issue on anlap26/anlap26.github.io and put the topic in the title.",
+        `This page was last updated on ${POLICY_DATE}.`,
+      ],
+      main: `<div class="trust">
+        <p><a class="cta" href="${ISSUE_URL}" rel="noopener">Open a GitHub issue</a></p>
+        <dl class="facts">
+          <div><dt>Press</dt><dd>Interviews, citations and reuse of a release date or code list. Name the page you are writing about.</dd></div>
+          <div><dt>Studios</dt><dd>Indie developers and publishers can send a release date for the calendar, or a sponsorship enquiry. Include the game, the platforms, the date you want listed, and a public source.</dd></div>
+          <div><dt>Partnerships</dt><dd>Gaming stores, digital key shops, and game top-up or gift-card programmes. Say who you represent and what the link would point to.</dd></div>
+          <div><dt>Privacy</dt><dd>Questions about analytics, future advertising, or a correction to this site. Read the <a href="/games/privacy/">privacy policy</a> first, then ${issue} with "Privacy" or "Correction" in the title.</dd></div>
+        </dl>
+        <section>
+          <h2>What to include</h2>
+          <p>Use a title such as Press, Studio, Sponsorship, Partnership, Privacy, or Correction. For a wrong release date or a bad code, link the Plibli page and the source that shows the correction. Plibli does not offer accounts, a mailing list, or a contact form.</p>
+          <p>Read <a href="/games/about/">about Plibli</a> for how dates and codes are checked.</p>
+        </section>
+      </div>`,
+    }),
+    page({
+      path: "/games/privacy/",
+      title: "Privacy and cookie policy | Plibli",
+      description: "How Plibli uses cookieless GoatCounter, how future ads ask for consent, and how Amazon and other affiliate links work.",
+      keywords: "Plibli privacy policy, Plibli cookie policy, GoatCounter Plibli, Plibli advertising",
+      h1: "Privacy and cookie policy",
+      dateModified: "2026-12-18",
+      crumbs: [...baseCrumbs(), { href: "/games/privacy/", label: "Privacy" }],
+      intro: [
+        "Plibli is a static site of video game release dates, free-game listings, redeem codes and browser games, published by Anna.",
+        `This policy was last updated on ${POLICY_DATE}.`,
+      ],
+      main: `<div class="trust">
+        <section>
+          <h2>Cookies</h2>
+          <p>Plibli does not set tracking cookies and does not show a cookie banner today. The pages have no accounts and no mailing list.</p>
+        </section>
+        <section>
+          <h2>Analytics</h2>
+          <p>The site uses <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a>, a cookieless visitor counter. It counts page views, referrers and country, including campaign labels such as instagram, threads or youtube. GoatCounter sets no cookies and stores nothing in your browser. It does not follow you across other sites. No other analytics product runs on these pages.</p>
+        </section>
+        <section>
+          <h2>Advertising</h2>
+          <p>Plibli does not show ads today. If advertising is turned on later, it will be Google AdSense or a gaming ad network. Before those ads load for visitors in the European Economic Area, the United Kingdom or Switzerland, Plibli will ask for consent with a Google-certified consent management platform. That tool would set its own cookies only after a choice. GoatCounter would stay cookieless either way. Advertising would not change release dates, code lists or free-game offers.</p>
+        </section>
+        <section>
+          <h2>Affiliate partnerships</h2>
+          <p>Some pages link to an Amazon.de search using affiliate tag cynews24-21. Pages may also link to gaming stores, digital key shops, and game top-up or gift-card partners. If you use an affiliate link, Plibli may earn a commission at no extra cost to you. The merchant sets the price and may set its own cookies after you leave Plibli. Plibli is not affiliated with Sony, Microsoft, Nintendo, or the studios named on these pages. There are no sportsbook links or wagering offers.</p>
+        </section>
+        <section>
+          <h2>What the pages store</h2>
+          <p>Search in the header is an ordinary form. Browser games may save a score, unlocked level or settings in local storage on your device. That data stays in the browser and is not sent to Plibli.</p>
+        </section>
+        <section>
+          <h2>Hosting</h2>
+          <p>The files are hosted on GitHub Pages. GitHub processes the request that delivers each file, under GitHub's own terms.</p>
+        </section>
+        <section>
+          <h2>Contact</h2>
+          <p>For a privacy question or a correction, use the <a href="/games/contact/">contact page</a> or ${issue} on anlap26/anlap26.github.io. See also <a href="/games/about/">about Plibli</a>.</p>
+        </section>
+      </div>`,
+    }),
+  ];
+}
+
 export function buildGamesSite(data, { today, extras } = {}) {
   validateReleaseData(data);
   // Never build an older week than today in Cyprus time.
@@ -1454,7 +1573,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
     { q: "Which time zone are the dates in?", a: "Dates are calendar dates from the publisher or public list, not a worldwide unlock hour. Plibli does not invent a midnight time." },
     { q: "Is Plibli an official publisher site?", a: "No. Plibli is independent of Sony, Microsoft, Nintendo and the studios named here." },
     { q: "Do you list wagers?", a: "No. There are no sportsbook links or wagering offers on these pages." },
-    { q: "Why are there Amazon links?", a: "Some pages link to an Amazon.de search for a game or console using affiliate tag cynews24-21. A purchase can earn Plibli a commission. Amazon sets the price." },
+    { q: "Why are there Amazon links?", a: "Some pages link to an Amazon.de search for a game or console using affiliate tag cynews24-21. Pages may also link to gaming stores, digital key shops, and game top-up or gift-card partners. A purchase through an affiliate link can earn Plibli a commission. The merchant sets the price." },
     { q: "When was the calendar last updated?", a: `${UPDATED}. Change the dates in games/data/releases.json and rebuild the pages when a publisher moves a game.` },
     { q: "Is GTA 6 on PC?", a: "Grand Theft Auto VI launched on 19 November 2026 for PlayStation 5 and Xbox Series X|S. Rockstar has not announced a PC date, so the PC version stays TBA." },
   ];
@@ -1561,6 +1680,7 @@ export function buildGamesSite(data, { today, extras } = {}) {
   }
 
   if (extras) pages.push(...buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqLd, asOf }));
+  pages.push(...trustPages());
 
   const titles = new Set();
   const descriptions = new Set();
