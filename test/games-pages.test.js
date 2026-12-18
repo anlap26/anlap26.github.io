@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
-import { buildGamesSite, esc, FNATI_GUIDES, MANUAL_PAGES } from "../scripts/games-render.mjs";
+import { codesAnnounceHtml, codesCheckedYmd } from "../scripts/games-extras.mjs";
+import { buildGamesSite, esc, FNATI_GUIDES, MANUAL_PAGES, withTimeZone } from "../scripts/games-render.mjs";
 
 const data = JSON.parse(await readFile(new URL("../games/data/releases.json", import.meta.url), "utf8"));
 const readData = async (name) => JSON.parse(await readFile(new URL(`../games/data/${name}`, import.meta.url), "utf8"));
@@ -110,4 +111,30 @@ test("free games and codes pages have schema, sources and related links", () => 
     for (const code of game.codes) assert.ok(html.includes(code.code), `${game.id} ${code.code}`);
     assert.match(html, /related:start/);
   }
+});
+
+test("codes headline follows the latest check, not the day the codes were added", () => {
+  const html = codesAnnounceHtml({
+    checked: "2026-12-18",
+    announce: { date: "2026-12-14", games: [{ id: "genshin-impact", codes: ["ABC"] }] },
+    games: [{ id: "genshin-impact", name: "Genshin Impact" }],
+  }, (value) => value);
+  assert.match(html, /Active codes — checked 18 December 2026/);
+  assert.doesNotMatch(html, /checked 14 December/);
+  assert.match(html, /added 14 Dec/);
+  assert.match(html, /\/games\/data\/codes\.json/);
+  assert.equal(codesCheckedYmd({ checked: "2026-12-14T22:30:00Z" }), "2026-12-15");
+  const home = pages.get("/games/").html;
+  assert.match(home, /checked 16 December 2026/);
+  assert.match(home, /\/games\/data\/codes\.json/);
+});
+
+test("VideoObject uploadDate always has a timezone offset", () => {
+  assert.equal(withTimeZone("2026-12-12"), "2026-12-12T00:00:00Z");
+  assert.equal(withTimeZone("2026-12-12T21:41:36"), "2026-12-12T21:41:36Z");
+  assert.equal(withTimeZone("2026-05-12T18:00:28-07:00"), "2026-05-12T18:00:28-07:00");
+  assert.equal(withTimeZone("2023-12-04T15:07:10-08:00"), "2023-12-04T15:07:10-08:00");
+  const gta = pages.get("/games/games/gta-6/").html;
+  assert.match(gta, /"uploadDate":"2023-12-04T15:07:10-08:00"/);
+  assert.match(gta, /"description":"Grand Theft Auto VI Trailer 1, the official video for Grand Theft Auto VI."/);
 });

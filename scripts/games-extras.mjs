@@ -22,6 +22,27 @@ function dayLabel(ymd) {
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
+// Calendar day for the codes headline. A date-only value is used as written.
+// A timestamp is the calendar day in the site time zone, so a check just after
+// local midnight is not labelled with the previous UTC day.
+export function codesCheckedYmd(codes) {
+  const raw = typeof codes?.checked === "string" ? codes.checked.trim() : "";
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+  if (/^\d{4}-\d{2}-\d{2}T/.test(raw)) {
+    const date = new Date(raw);
+    if (!Number.isNaN(date.getTime())) {
+      const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(date).map((p) => [p.type, p.value]));
+      return `${parts.year}-${parts.month}-${parts.day}`;
+    }
+  }
+  const announce = typeof codes?.announce?.date === "string" ? codes.announce.date : "";
+  return /^\d{4}-\d{2}-\d{2}/.test(announce) ? announce.slice(0, 10) : "";
+}
+
+function codesDateScript() {
+  return `<script>(function(){var s=document.querySelector(".codes-announce-head strong");if(!s||s.dataset.live==="1")return;s.dataset.live="1";var months=["January","February","March","April","May","June","July","August","September","October","November","December"];var zone=${JSON.stringify(TZ)};fetch("/games/data/codes.json").then(function(r){return r.ok?r.json():null}).then(function(data){if(!data||typeof data.checked!=="string")return;var raw=data.checked.trim();var ymd=/^\\d{4}-\\d{2}-\\d{2}$/.test(raw)?raw:"";if(!ymd){var d=new Date(raw);if(isNaN(d.getTime()))return;var parts={};new Intl.DateTimeFormat("en-GB",{timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d).forEach(function(p){parts[p.type]=p.value});ymd=parts.year+"-"+parts.month+"-"+parts.day;}var bits=ymd.split("-");var label=Number(bits[2])+" "+months[Number(bits[1])-1]+" "+bits[0];var announced=data.announce&&typeof data.announce.date==="string"?data.announce.date.slice(0,10):"";s.textContent=(announced===ymd?"New codes · checked ":"Active codes — checked ")+label+":";}).catch(function(){});})();</script>\n`;
+}
+
 function when(value, formatDay) {
   if (!value) return "";
   return /T/.test(value) ? cyprusTime(value) : formatDay(value.slice(0, 10));
@@ -82,8 +103,9 @@ export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
   const byId = new Map(codes.games.map((g) => [g.id, g]));
   const d = Number(a.date.slice(8, 10));
   const mon = MONTHS[Number(a.date.slice(5, 7)) - 1].slice(0, 3);
-  const checkedYmd = typeof codes.checked === "string" && /^\d{4}-\d{2}-\d{2}/.test(codes.checked) ? codes.checked : a.date;
-  const isNewToday = a.date.slice(0, 10) === checkedYmd.slice(0, 10);
+  const checkedYmd = codesCheckedYmd(codes);
+  if (!checkedYmd) return "";
+  const isNewToday = a.date.slice(0, 10) === checkedYmd;
   const head = isNewToday
     ? `<span class="codes-announce-tag">New</span> <strong>New codes · checked ${esc(dayLabel(checkedYmd))}:</strong>`
     : `<span class="codes-announce-tag">Active</span> <strong>Active codes — checked ${esc(dayLabel(checkedYmd))}:</strong>`;
@@ -100,7 +122,7 @@ export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
     const added = isNewToday ? "" : `<small class="codes-announce-added">added ${d} ${mon}</small> `;
     return `<li><a class="codes-announce-game" href="${esc(codesPath(g))}">${esc(g.name)}</a> <span class="codes-announce-codes">${added}${list}</span></li>`;
   }).join("");
-  return `<!-- codes-announce:start -->\n<aside class="codes-announce" aria-label="Active game codes"><p class="codes-announce-head">${head} ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n<!-- codes-announce:end -->\n`;
+  return `<!-- codes-announce:start -->\n<aside class="codes-announce" aria-label="Active game codes"><p class="codes-announce-head">${head} ${summary}</p><ul class="codes-announce-list">${rows}</ul>${hub ? "" : `<a class="codes-announce-all" href="/games/codes/">All game codes</a>`}</aside>\n${codesDateScript()}<!-- codes-announce:end -->\n`;
 }
 
 export function codesPath(game) {
