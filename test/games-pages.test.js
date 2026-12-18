@@ -113,6 +113,37 @@ test("free games and codes pages have schema, sources and related links", () => 
   }
 });
 
+test("codes pages use the colorful 3D layout and one-click copy buttons", () => {
+  const hub = pages.get("/games/codes/").html;
+  assert.match(hub, /class="codes-page"/);
+  assert.match(hub, /codes-hero-hub/);
+  assert.match(hub, /codes-spotlight/);
+  assert.match(hub, /\/games\/art\/codes\/chest-hero\.webp/);
+  assert.match(hub, /alt="Glowing golden 3D treasure chest bursting with gems, stars, and coins"/);
+  assert.match(hub, /width="704" height="1280"/);
+  assert.match(hub, /class="code-copy"/);
+  assert.match(hub, /aria-label="Copy code TSARITSASCALLTOARMS"/);
+  assert.match(hub, /2x EXP &amp; stat resets/);
+  const main = (html) => html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+  assert.doesNotMatch(main(hub), /Cyprus|Limassol/);
+  const art = {
+    "genshin-impact": "genshin.webp",
+    "honkai-star-rail": "hsr.webp",
+    "zenless-zone-zero": "zzz.webp",
+    "blox-fruits": "blox.webp",
+  };
+  for (const game of extras.codes.games) {
+    assert.match(hub, new RegExp(`/games/art/codes/${art[game.id]}`));
+    const html = pages.get(`/games/codes/${game.id}-codes/`).html;
+    assert.match(html, /codes-hero-game/);
+    assert.match(html, new RegExp(`/games/art/codes/${art[game.id]}`));
+    assert.match(html, /class="code-copy"/);
+    assert.equal((html.match(/class="code-copy"/g) || []).length, game.codes.length);
+    assert.doesNotMatch(main(html), /Cyprus|Limassol/);
+    for (const code of game.codes) assert.match(html, new RegExp(`aria-label="Copy code ${code.code}"`));
+  }
+});
+
 test("codes headline follows the latest check, not the day the codes were added", () => {
   const html = codesAnnounceHtml({
     checked: "2026-12-18",
