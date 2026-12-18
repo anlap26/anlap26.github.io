@@ -1,0 +1,6 @@
+Pava Frost Rush
+Procedural 3D scene, character and props drawn in the browser for this game.
+Sounds are synthesised with the Web Audio API. No external audio files.
+3D engine: three.js (MIT), https://github.com/mrdoob/three.js
+The bundled script is games/play/pava-frost-rush/pava-frost-rush.js
+Source: scripts/pava-frost-rush/game.js

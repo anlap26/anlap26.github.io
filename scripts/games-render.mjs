@@ -47,6 +47,7 @@ export const MANUAL_PAGES = [
   { path: "/games/path-of-exile-2-release-time/", lastmod: "2026-12-10" },
   { path: "/games/game-awards-2026/", lastmod: "2026-12-11" },
   { path: "/games/play/orbit-gap/", lastmod: "2026-12-12" },
+  { path: "/games/play/pava-frost-rush/", lastmod: "2026-12-18" },
   { path: "/games/play/pava-run/", lastmod: "2026-12-17" },
   { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
   { path: "/games/play/pava-on-ice/", lastmod: "2026-12-17" },
@@ -499,6 +500,7 @@ ${body}
       <a href="/games/platforms/switch/">Switch</a>
       <a href="/games/platforms/mobile/">Mobile</a>
       <a href="/games/fnati/">FNATI release date</a>
+      <a href="/games/play/pava-frost-rush/">Play Pava Frost Rush</a>
       <a href="/games/play/dragon-maze/">Play Dragon Maze</a>
       <a href="/games/play/pava-run/">Play Pava Run</a>
       <a href="/games/faq/">Release date FAQ</a>
@@ -618,6 +620,15 @@ function coverCard(game, asOf) {
 // Our own free browser games, shown in the "Play free games" section near the top of the homepage.
 // This section is independent of the "Coming this week" list, so it stays even in weeks with no releases.
 const OUR_GAMES = [
+  {
+    path: "/games/play/pava-frost-rush/",
+    name: "Pava Frost Rush",
+    art: "/games/art/pava-frost-rush.webp",
+    alt: "Pava Frost Rush key art: Pava the peahen in a Santa hat and red scarf skating a twilight frozen lake toward a glowing ornament",
+    kind: "3D skate",
+    hook: "Carve a twilight lake, chain combos and light up Aurora Fever.",
+    genre: "Sports",
+  },
   {
     path: "/games/play/dragon-maze/",
     name: "Anna and the Lost Dragon",
