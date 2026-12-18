@@ -1,13 +1,23 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "announce": {
-    "date": "2026-12-16",
+    "date": "2026-12-18",
     "games": [
       {
         "id": "genshin-impact",
         "codes": [
-          "AMONGSNEZHNAYA",
-          "TSARITSASCALLTOARMS"
+          "ULBBS93Q1I7R",
+          "GS73XDGELU",
+          "TSARITSASCALLTOARMS",
+          "AMONGSNEZHNAYA"
+        ]
+      },
+      {
+        "id": "honkai-star-rail",
+        "codes": [
+          "5S6ZHRWTDNJB",
+          "4TKSX77Y58QK",
+          "7B4VU9SSYEVT"
         ]
       }
     ]
@@ -38,8 +48,18 @@
       ],
       "codes": [
         {
+          "code": "ULBBS93Q1I7R",
+          "reward": "10,000 Mora, 10 Adventurer's Experience, 5 Fine Enhancement Ore, 5 Jueyun Chili Chicken, 5 Stir-Fried Fish Noodles",
+          "note": "Newest (16–17 December). Confirmed active by Gachafeed and KodeGG on 18 December."
+        },
+        {
+          "code": "GS73XDGELU",
+          "reward": "30,000 Mora, 3 Hero's Wit, 5 Mystic Enhancement Ore",
+          "note": "Newest (16–17 December). Confirmed active by HoyoBuild and KodeGG on 18 December. Same reward group as GS73XANALH, GS73XANLRT, GS73XIABBB and GS73XOQOTQ: only one of the five can be redeemed per account."
+        },
+        {
           "code": "AMONGSNEZHNAYA",
-          "reward": "Mora, Hero's Wit, Rimecurrant Ice Cream, Mint Jelly (amounts not stated by trackers)",
+          "reward": "20,000 Mora, 3 Hero's Wit, Rimecurrant Ice Cream, Mint Jelly",
           "note": "Newest (16 December). Posted by the official Genshin Impact X account; listed as active by Gachafeed, KodeGG, GNET and Game8."
         },
         {
@@ -128,14 +148,14 @@
       ],
       "codes": [
         {
-          "code": "2026HYFXOXO",
+          "code": "5S6ZHRWTDNJB",
           "reward": "60 Stellar Jade",
-          "note": "Added 11 December; expires in about 3 days (around 17 December). Listed by Gachafeed and KodeGG."
+          "note": "Confirmed active by Gachafeed and Pocket Tactics on 18 December."
         },
         {
-          "code": "REDVELVETFR1",
-          "reward": "60 Stellar Jade",
-          "note": "Added 11 December; expires in about 3 days (around 17 December). Listed by Gachafeed and KodeGG."
+          "code": "4TKSX77Y58QK",
+          "reward": "30 Stellar Jade, 3 Traveler's Guide, 5 Condensed Aether, 4 Lost Gold Fragment, 20,000 Credits",
+          "note": "Confirmed active by Gachafeed and Pocket Tactics on 18 December."
         },
         {
           "code": "7B4VU9SSYEVT",
@@ -170,6 +190,8 @@
         }
       ],
       "expired": [
+        "2026HYFXOXO",
+        "REDVELVETFR1",
         "4A5DU8BBHXT3",
         "7SLDDQTSZESF",
         "HT4DV8SBYFTB",
