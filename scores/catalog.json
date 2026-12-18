@@ -810,6 +810,12 @@
       "path": "/scores/football/matches/liverpool-vs-tottenham-hotspur-401879200/"
     },
     {
+      "eventId": "401932186",
+      "leagueId": "eflcup",
+      "label": "Fleetwood Town vs Everton",
+      "path": "/scores/football/matches/fleetwood-town-vs-everton-401932186/"
+    },
+    {
       "eventId": "401882758",
       "leagueId": "laliga",
       "label": "Sevilla vs Racing Santander",
@@ -834,10 +840,16 @@
       "path": "/scores/football/matches/barcelona-vs-real-sociedad-401882762/"
     },
     {
-      "eventId": "401932186",
-      "leagueId": "eflcup",
-      "label": "Fleetwood Town vs Everton",
-      "path": "/scores/football/matches/fleetwood-town-vs-everton-401932186/"
+      "eventId": "401885366",
+      "leagueId": "primeira",
+      "label": "Alverca vs Gil Vicente",
+      "path": "/scores/football/matches/alverca-vs-gil-vicente-401885366/"
+    },
+    {
+      "eventId": "401885364",
+      "leagueId": "primeira",
+      "label": "Arouca vs Casa Pia",
+      "path": "/scores/football/matches/arouca-vs-casa-pia-401885364/"
     },
     {
       "eventId": "401875016",
@@ -868,42 +880,6 @@
       "leagueId": "seriea",
       "label": "AS Roma vs Juventus",
       "path": "/scores/football/matches/as-roma-vs-juventus-401874813/"
-    },
-    {
-      "eventId": "401884700",
-      "leagueId": "bundesliga",
-      "label": "Bayern Munich vs Werder Bremen",
-      "path": "/scores/football/matches/bayern-munich-vs-werder-bremen-401884700/"
-    },
-    {
-      "eventId": "401884698",
-      "leagueId": "bundesliga",
-      "label": "Bayer Leverkusen vs Eintracht Frankfurt",
-      "path": "/scores/football/matches/bayer-leverkusen-vs-eintracht-frankfurt-401884698/"
-    },
-    {
-      "eventId": "401884696",
-      "leagueId": "bundesliga",
-      "label": "FC Augsburg vs SC Paderborn 07",
-      "path": "/scores/football/matches/fc-augsburg-vs-sc-paderborn-07-401884696/"
-    },
-    {
-      "eventId": "401884695",
-      "leagueId": "bundesliga",
-      "label": "Mainz vs FC Cologne",
-      "path": "/scores/football/matches/mainz-vs-fc-cologne-401884695/"
-    },
-    {
-      "eventId": "401884692",
-      "leagueId": "bundesliga",
-      "label": "SV Elversberg vs Hamburg SV",
-      "path": "/scores/football/matches/sv-elversberg-vs-hamburg-sv-401884692/"
-    },
-    {
-      "eventId": "401884699",
-      "leagueId": "bundesliga",
-      "label": "RB Leipzig vs Borussia Dortmund",
-      "path": "/scores/football/matches/rb-leipzig-vs-borussia-dortmund-401884699/"
     },
     {
       "eventId": "401899484",
@@ -954,6 +930,42 @@
       "path": "/scores/football/matches/ascoli-vs-modena-401899489/"
     },
     {
+      "eventId": "401884700",
+      "leagueId": "bundesliga",
+      "label": "Bayern Munich vs Werder Bremen",
+      "path": "/scores/football/matches/bayern-munich-vs-werder-bremen-401884700/"
+    },
+    {
+      "eventId": "401884698",
+      "leagueId": "bundesliga",
+      "label": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "path": "/scores/football/matches/bayer-leverkusen-vs-eintracht-frankfurt-401884698/"
+    },
+    {
+      "eventId": "401884696",
+      "leagueId": "bundesliga",
+      "label": "FC Augsburg vs SC Paderborn 07",
+      "path": "/scores/football/matches/fc-augsburg-vs-sc-paderborn-07-401884696/"
+    },
+    {
+      "eventId": "401884695",
+      "leagueId": "bundesliga",
+      "label": "Mainz vs FC Cologne",
+      "path": "/scores/football/matches/mainz-vs-fc-cologne-401884695/"
+    },
+    {
+      "eventId": "401884692",
+      "leagueId": "bundesliga",
+      "label": "SV Elversberg vs Hamburg SV",
+      "path": "/scores/football/matches/sv-elversberg-vs-hamburg-sv-401884692/"
+    },
+    {
+      "eventId": "401884699",
+      "leagueId": "bundesliga",
+      "label": "RB Leipzig vs Borussia Dortmund",
+      "path": "/scores/football/matches/rb-leipzig-vs-borussia-dortmund-401884699/"
+    },
+    {
       "eventId": "401875503",
       "leagueId": "eredivisie",
       "label": "Telstar vs Willem II",
@@ -976,60 +988,6 @@
       "leagueId": "eredivisie",
       "label": "FC Utrecht vs Heerenveen",
       "path": "/scores/football/matches/fc-utrecht-vs-heerenveen-401875510/"
-    },
-    {
-      "eventId": "401888363",
-      "leagueId": "superlig",
-      "label": "Amed SFK vs Goztepe",
-      "path": "/scores/football/matches/amed-sfk-vs-goztepe-401888363/"
-    },
-    {
-      "eventId": "401888219",
-      "leagueId": "superlig",
-      "label": "Kasimpasa vs Fenerbahce",
-      "path": "/scores/football/matches/kasimpasa-vs-fenerbahce-401888219/"
-    },
-    {
-      "eventId": "401888217",
-      "leagueId": "superlig",
-      "label": "Konyaspor vs Eyupspor",
-      "path": "/scores/football/matches/konyaspor-vs-eyupspor-401888217/"
-    },
-    {
-      "eventId": "401888218",
-      "leagueId": "superlig",
-      "label": "Istanbul Basaksehir vs Erzurum BB",
-      "path": "/scores/football/matches/istanbul-basaksehir-vs-erzurum-bb-401888218/"
-    },
-    {
-      "eventId": "401888216",
-      "leagueId": "superlig",
-      "label": "Galatasaray vs Alanyaspor",
-      "path": "/scores/football/matches/galatasaray-vs-alanyaspor-401888216/"
-    },
-    {
-      "eventId": "401878307",
-      "leagueId": "scottish",
-      "label": "Dundee United vs Kilmarnock",
-      "path": "/scores/football/matches/dundee-united-vs-kilmarnock-401878307/"
-    },
-    {
-      "eventId": "401878306",
-      "leagueId": "scottish",
-      "label": "Hibernian vs St Johnstone",
-      "path": "/scores/football/matches/hibernian-vs-st-johnstone-401878306/"
-    },
-    {
-      "eventId": "401878305",
-      "leagueId": "scottish",
-      "label": "Motherwell vs Dundee",
-      "path": "/scores/football/matches/motherwell-vs-dundee-401878305/"
-    },
-    {
-      "eventId": "401878303",
-      "leagueId": "scottish",
-      "label": "St Mirren vs Falkirk",
-      "path": "/scores/football/matches/st-mirren-vs-falkirk-401878303/"
     },
     {
       "eventId": "401878914",
@@ -1062,16 +1020,58 @@
       "path": "/scores/football/matches/royal-charleroi-sc-vs-racing-genk-401878912/"
     },
     {
-      "eventId": "401885366",
-      "leagueId": "primeira",
-      "label": "Alverca vs Gil Vicente",
-      "path": "/scores/football/matches/alverca-vs-gil-vicente-401885366/"
+      "eventId": "401878307",
+      "leagueId": "scottish",
+      "label": "Dundee United vs Kilmarnock",
+      "path": "/scores/football/matches/dundee-united-vs-kilmarnock-401878307/"
     },
     {
-      "eventId": "401885364",
-      "leagueId": "primeira",
-      "label": "Arouca vs Casa Pia",
-      "path": "/scores/football/matches/arouca-vs-casa-pia-401885364/"
+      "eventId": "401878306",
+      "leagueId": "scottish",
+      "label": "Hibernian vs St Johnstone",
+      "path": "/scores/football/matches/hibernian-vs-st-johnstone-401878306/"
+    },
+    {
+      "eventId": "401878305",
+      "leagueId": "scottish",
+      "label": "Motherwell vs Dundee",
+      "path": "/scores/football/matches/motherwell-vs-dundee-401878305/"
+    },
+    {
+      "eventId": "401878303",
+      "leagueId": "scottish",
+      "label": "St Mirren vs Falkirk",
+      "path": "/scores/football/matches/st-mirren-vs-falkirk-401878303/"
+    },
+    {
+      "eventId": "401888363",
+      "leagueId": "superlig",
+      "label": "Amed SFK vs Goztepe",
+      "path": "/scores/football/matches/amed-sfk-vs-goztepe-401888363/"
+    },
+    {
+      "eventId": "401888219",
+      "leagueId": "superlig",
+      "label": "Kasimpasa vs Fenerbahce",
+      "path": "/scores/football/matches/kasimpasa-vs-fenerbahce-401888219/"
+    },
+    {
+      "eventId": "401888217",
+      "leagueId": "superlig",
+      "label": "Konyaspor vs Eyupspor",
+      "path": "/scores/football/matches/konyaspor-vs-eyupspor-401888217/"
+    },
+    {
+      "eventId": "401888218",
+      "leagueId": "superlig",
+      "label": "Istanbul Basaksehir vs Erzurum BB",
+      "path": "/scores/football/matches/istanbul-basaksehir-vs-erzurum-bb-401888218/"
+    },
+    {
+      "eventId": "401888216",
+      "leagueId": "superlig",
+      "label": "Galatasaray vs Alanyaspor",
+      "path": "/scores/football/matches/galatasaray-vs-alanyaspor-401888216/"
     },
     {
       "eventId": "401938809",
