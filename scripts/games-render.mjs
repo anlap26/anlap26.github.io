@@ -1031,6 +1031,17 @@ function byDate(games) {
   return [...games].sort((a, b) => compareRelease(a.lead, b.lead) || a.name.localeCompare(b.name));
 }
 
+// Schema.org wants uploadDate as a datetime with a timezone. Date-only values are UTC midnight.
+export function withTimeZone(value) {
+  if (value == null || value === "") return undefined;
+  const text = String(value).trim();
+  if (/[zZ]$/.test(text) || /[+-]\d{2}:\d{2}$/.test(text)) return text;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return `${text}T00:00:00Z`;
+  if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(text)) return `${text}:00Z`;
+  if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/.test(text)) return `${text}Z`;
+  return text;
+}
+
 function videoGameLd(game) {
   const node = {
     "@type": "VideoGame",
@@ -1060,7 +1071,7 @@ function videoGameLd(game) {
       url: game.trailer,
       embedUrl: id ? `https://www.youtube.com/embed/${id}` : undefined,
       thumbnailUrl: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : undefined,
-      uploadDate: game.trailerUploadDate,
+      uploadDate: withTimeZone(game.trailerUploadDate),
     };
   }
   return node;

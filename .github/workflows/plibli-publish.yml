@@ -1,0 +1,42 @@
+name: Publish plibli.com
+
+# anlap26.github.io Pages does not serve plibli.com. The site at plibli.com is a
+# root-based copy of games/, built by anlap26/plibli (Deploy plibli.com) via
+# scripts/publish-plibli.mjs. That workflow's schedule often skips hours, so a
+# push here asks it to publish main immediately.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "games/**"
+      - "scripts/publish-plibli.mjs"
+      - "scripts/plibli-site.mjs"
+      - "scripts/plibli-site.json"
+      - "scripts/check-plibli.mjs"
+      - "scripts/games-extras.mjs"
+      - "scripts/games-render.mjs"
+      - "scripts/build-games.mjs"
+      - ".github/workflows/plibli-publish.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask anlap26/plibli to publish main
+        env:
+          TOKEN: ${{ secrets.PLIBLI_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "PLIBLI_DISPATCH_TOKEN is unset, so this push does not start the plibli.com deploy."
+            echo "Publish from anlap26/plibli with: gh workflow run deploy.yml -R anlap26/plibli"
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/anlap26/plibli/dispatches \
+            -d '{"event_type":"publish"}'
