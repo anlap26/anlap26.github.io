@@ -125,7 +125,7 @@ test("codes headline follows the latest check, not the day the codes were added"
   assert.match(html, /\/games\/data\/codes\.json/);
   assert.equal(codesCheckedYmd({ checked: "2026-12-14T22:30:00Z" }), "2026-12-15");
   const home = pages.get("/games/").html;
-  assert.match(home, /checked 16 December 2026/);
+  assert.match(home, /checked 18 December 2026/);
   assert.match(home, /\/games\/data\/codes\.json/);
 });
 
