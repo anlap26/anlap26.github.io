@@ -474,7 +474,7 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
 <a class="skip" href="#content">Skip to content</a>
 <header class="top">
   <div class="shell bar">
-    <a class="brand" href="/games/"><span class="logo">PLI<b>BLI</b></span></a>
+    <a class="brand" href="/games/"><picture><source srcset="/games/logo-mark.webp" type="image/webp"><img class="logo-mark" src="/games/logo-mark.png" alt="Plibli" width="52" height="52" decoding="async"></picture></a>
     <nav class="nav" aria-label="Games">${links}</nav>
     <form class="find" action="/games/all/" method="get" role="search">
       <label class="sr" for="site-q">Search games</label>
