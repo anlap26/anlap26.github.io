@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "419"
+          "value": "424"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "150.0"
+          "value": "151.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.79"
+          "value": "2.81"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 419 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 150.0 matches and 2.79 goals per match.",
+        "Added together, those clubs have 424 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 151.0 matches and 2.81 goals per match.",
         "Chelsea have the most goals for on that table, 30. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.79"
+          "value": "2.81"
         },
         {
           "label": "Premier League goals",
-          "value": "419"
+          "value": "424"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 411 goals. Serie A 3.12 goals per match from 474 goals. La Liga 3.06 goals per match from 495 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 419 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 411 goals. Serie A 3.12 goals per match from 474 goals. La Liga 3.06 goals per match from 495 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.81 goals per match from 424 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -595,107 +595,6 @@
       "events": []
     },
     {
-      "slug": "preview-brentford-newcastle-united-401879203",
-      "title": "Brentford vs Newcastle United pre-match comparison",
-      "firstPublished": "2026-12-18",
-      "generatedOn": "2026-12-19",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Brentford vs Newcastle United"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 19 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "14:30 Europe/Nicosia"
-        },
-        {
-          "label": "Brentford position",
-          "value": "5"
-        },
-        {
-          "label": "Brentford points",
-          "value": "25"
-        },
-        {
-          "label": "Brentford played",
-          "value": "15"
-        },
-        {
-          "label": "Brentford goals for",
-          "value": "28"
-        },
-        {
-          "label": "Brentford goals against",
-          "value": "13"
-        },
-        {
-          "label": "Newcastle United position",
-          "value": "10"
-        },
-        {
-          "label": "Newcastle United points",
-          "value": "22"
-        },
-        {
-          "label": "Newcastle United played",
-          "value": "15"
-        },
-        {
-          "label": "Newcastle United goals for",
-          "value": "21"
-        },
-        {
-          "label": "Newcastle United goals against",
-          "value": "20"
-        },
-        {
-          "label": "Stadium",
-          "value": "Gtech Community Stadium"
-        },
-        {
-          "label": "Brentford form",
-          "value": "WDDWW"
-        },
-        {
-          "label": "Newcastle United form",
-          "value": "WLWWD"
-        }
-      ],
-      "paragraphs": [
-        "Brentford against Newcastle United is on the Premier League scoreboard for Sat 19 Dec at 14:30 Europe/Nicosia, at Gtech Community Stadium.",
-        "Brentford are 5th in the fetched table, with 25 points from 15 matches, 28 goals for and 13 against.",
-        "Newcastle United are 10th, with 22 points from 15 matches, 21 goals for and 20 against.",
-        "Fetched recent results for Brentford, most recent first: WDDWW.",
-        "Fetched recent results for Newcastle United, most recent first: WLWWD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "brentford",
-          "name": "Brentford"
-        },
-        {
-          "slug": "newcastle-united",
-          "name": "Newcastle United"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879203",
-          "leagueId": "epl",
-          "label": "Brentford vs Newcastle United"
-        }
-      ]
-    },
-    {
       "slug": "preview-afc-bournemouth-coventry-city-401878740",
       "title": "AFC Bournemouth vs Coventry City pre-match comparison",
       "firstPublished": "2026-12-18",
@@ -820,7 +719,7 @@
         },
         {
           "label": "Leeds United position",
-          "value": "7"
+          "value": "8"
         },
         {
           "label": "Leeds United points",
@@ -873,7 +772,7 @@
       ],
       "paragraphs": [
         "Leeds United against Fulham is on the Premier League scoreboard for Sat 19 Dec at 17:00 Europe/Nicosia, at Elland Road.",
-        "Leeds United are 7th in the fetched table, with 24 points from 15 matches, 19 goals for and 12 against.",
+        "Leeds United are 8th in the fetched table, with 24 points from 15 matches, 19 goals for and 12 against.",
         "Fulham are 16th, with 13 points from 15 matches, 15 goals for and 20 against.",
         "Fetched recent results for Leeds United, most recent first: DWLWW.",
         "Fetched recent results for Fulham, most recent first: LDDLD.",
@@ -894,6 +793,107 @@
           "eventId": "401879201",
           "leagueId": "epl",
           "label": "Leeds United vs Fulham"
+        }
+      ]
+    },
+    {
+      "slug": "preview-manchester-city-hull-city-401879199",
+      "title": "Manchester City vs Hull City pre-match comparison",
+      "firstPublished": "2026-12-19",
+      "generatedOn": "2026-12-19",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Manchester City vs Hull City"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 19 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Manchester City position",
+          "value": "2"
+        },
+        {
+          "label": "Manchester City points",
+          "value": "28"
+        },
+        {
+          "label": "Manchester City played",
+          "value": "15"
+        },
+        {
+          "label": "Manchester City goals for",
+          "value": "30"
+        },
+        {
+          "label": "Manchester City goals against",
+          "value": "20"
+        },
+        {
+          "label": "Hull City position",
+          "value": "7"
+        },
+        {
+          "label": "Hull City points",
+          "value": "24"
+        },
+        {
+          "label": "Hull City played",
+          "value": "15"
+        },
+        {
+          "label": "Hull City goals for",
+          "value": "21"
+        },
+        {
+          "label": "Hull City goals against",
+          "value": "14"
+        },
+        {
+          "label": "Stadium",
+          "value": "Etihad Stadium"
+        },
+        {
+          "label": "Manchester City form",
+          "value": "DDWDDLLL"
+        },
+        {
+          "label": "Hull City form",
+          "value": "WWDWW"
+        }
+      ],
+      "paragraphs": [
+        "Manchester City against Hull City is on the Premier League scoreboard for Sat 19 Dec at 17:00 Europe/Nicosia, at Etihad Stadium.",
+        "Manchester City are 2nd in the fetched table, with 28 points from 15 matches, 30 goals for and 20 against.",
+        "Hull City are 7th, with 24 points from 15 matches, 21 goals for and 14 against.",
+        "Fetched recent results for Manchester City, most recent first: DDWDDLLL.",
+        "Fetched recent results for Hull City, most recent first: WWDWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "manchester-city",
+          "name": "Manchester City"
+        },
+        {
+          "slug": "hull-city",
+          "name": "Hull City"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879199",
+          "leagueId": "epl",
+          "label": "Manchester City vs Hull City"
         }
       ]
     }

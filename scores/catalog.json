@@ -178,32 +178,32 @@
       "path": "/scores/football/players/hugo-ekitike-304901/"
     },
     {
-      "id": "253989",
-      "name": "Erling Haaland",
+      "id": "217092",
+      "name": "Gianluigi Donnarumma",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/erling-haaland-253989/"
+      "path": "/scores/football/players/gianluigi-donnarumma-217092/"
     },
     {
-      "id": "268641",
-      "name": "Iliman Ndiaye",
+      "id": "362211",
+      "name": "Abdukodir Khusanov",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/iliman-ndiaye-268641/"
+      "path": "/scores/football/players/abdukodir-khusanov-362211/"
     },
     {
-      "id": "273292",
-      "name": "Antoine Semenyo",
+      "id": "299910",
+      "name": "Josko Gvardiol",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/antoine-semenyo-273292/"
+      "path": "/scores/football/players/josko-gvardiol-299910/"
     },
     {
-      "id": "283672",
-      "name": "Jérémy Doku",
+      "id": "238472",
+      "name": "Elliot Anderson",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/jeremy-doku-283672/"
+      "path": "/scores/football/players/elliot-anderson-238472/"
     },
     {
       "id": "230945",
@@ -600,114 +600,6 @@
   ],
   "matches": [
     {
-      "eventId": "401879203",
-      "leagueId": "epl",
-      "label": "Brentford vs Newcastle United",
-      "path": "/scores/football/matches/brentford-vs-newcastle-united-401879203/"
-    },
-    {
-      "eventId": "401878740",
-      "leagueId": "epl",
-      "label": "AFC Bournemouth vs Coventry City",
-      "path": "/scores/football/matches/afc-bournemouth-vs-coventry-city-401878740/"
-    },
-    {
-      "eventId": "401879201",
-      "leagueId": "epl",
-      "label": "Leeds United vs Fulham",
-      "path": "/scores/football/matches/leeds-united-vs-fulham-401879201/"
-    },
-    {
-      "eventId": "401879199",
-      "leagueId": "epl",
-      "label": "Manchester City vs Hull City",
-      "path": "/scores/football/matches/manchester-city-vs-hull-city-401879199/"
-    },
-    {
-      "eventId": "401879200",
-      "leagueId": "epl",
-      "label": "Liverpool vs Tottenham Hotspur",
-      "path": "/scores/football/matches/liverpool-vs-tottenham-hotspur-401879200/"
-    },
-    {
-      "eventId": "401878739",
-      "leagueId": "epl",
-      "label": "Brighton & Hove Albion vs Ipswich Town",
-      "path": "/scores/football/matches/brighton-hove-albion-vs-ipswich-town-401878739/"
-    },
-    {
-      "eventId": "401879198",
-      "leagueId": "epl",
-      "label": "Nottingham Forest vs Everton",
-      "path": "/scores/football/matches/nottingham-forest-vs-everton-401879198/"
-    },
-    {
-      "eventId": "401878738",
-      "leagueId": "epl",
-      "label": "Sunderland vs Crystal Palace",
-      "path": "/scores/football/matches/sunderland-vs-crystal-palace-401878738/"
-    },
-    {
-      "eventId": "401879204",
-      "leagueId": "epl",
-      "label": "Arsenal vs Manchester United",
-      "path": "/scores/football/matches/arsenal-vs-manchester-united-401879204/"
-    },
-    {
-      "eventId": "401882758",
-      "leagueId": "laliga",
-      "label": "Sevilla vs Racing Santander",
-      "path": "/scores/football/matches/sevilla-vs-racing-santander-401882758/"
-    },
-    {
-      "eventId": "401882757",
-      "leagueId": "laliga",
-      "label": "Valencia vs Espanyol",
-      "path": "/scores/football/matches/valencia-vs-espanyol-401882757/"
-    },
-    {
-      "eventId": "401882760",
-      "leagueId": "laliga",
-      "label": "Osasuna vs Villarreal",
-      "path": "/scores/football/matches/osasuna-vs-villarreal-401882760/"
-    },
-    {
-      "eventId": "401882762",
-      "leagueId": "laliga",
-      "label": "Barcelona vs Real Sociedad",
-      "path": "/scores/football/matches/barcelona-vs-real-sociedad-401882762/"
-    },
-    {
-      "eventId": "401882759",
-      "leagueId": "laliga",
-      "label": "Rayo Vallecano vs Málaga",
-      "path": "/scores/football/matches/rayo-vallecano-vs-malaga-401882759/"
-    },
-    {
-      "eventId": "401882764",
-      "leagueId": "laliga",
-      "label": "Celta Vigo vs Atlético Madrid",
-      "path": "/scores/football/matches/celta-vigo-vs-atletico-madrid-401882764/"
-    },
-    {
-      "eventId": "401882766",
-      "leagueId": "laliga",
-      "label": "Alavés vs Elche",
-      "path": "/scores/football/matches/alaves-vs-elche-401882766/"
-    },
-    {
-      "eventId": "401882761",
-      "leagueId": "laliga",
-      "label": "Getafe vs Levante",
-      "path": "/scores/football/matches/getafe-vs-levante-401882761/"
-    },
-    {
-      "eventId": "401882763",
-      "leagueId": "laliga",
-      "label": "Deportivo vs Real Madrid",
-      "path": "/scores/football/matches/deportivo-vs-real-madrid-401882763/"
-    },
-    {
       "eventId": "401880078",
       "leagueId": "elc",
       "label": "West Bromwich Albion vs Sheffield United",
@@ -780,6 +672,114 @@
       "path": "/scores/football/matches/wrexham-vs-queens-park-rangers-401880077/"
     },
     {
+      "eventId": "401879203",
+      "leagueId": "epl",
+      "label": "Brentford vs Newcastle United",
+      "path": "/scores/football/matches/brentford-vs-newcastle-united-401879203/"
+    },
+    {
+      "eventId": "401878740",
+      "leagueId": "epl",
+      "label": "AFC Bournemouth vs Coventry City",
+      "path": "/scores/football/matches/afc-bournemouth-vs-coventry-city-401878740/"
+    },
+    {
+      "eventId": "401879201",
+      "leagueId": "epl",
+      "label": "Leeds United vs Fulham",
+      "path": "/scores/football/matches/leeds-united-vs-fulham-401879201/"
+    },
+    {
+      "eventId": "401879199",
+      "leagueId": "epl",
+      "label": "Manchester City vs Hull City",
+      "path": "/scores/football/matches/manchester-city-vs-hull-city-401879199/"
+    },
+    {
+      "eventId": "401879200",
+      "leagueId": "epl",
+      "label": "Liverpool vs Tottenham Hotspur",
+      "path": "/scores/football/matches/liverpool-vs-tottenham-hotspur-401879200/"
+    },
+    {
+      "eventId": "401878739",
+      "leagueId": "epl",
+      "label": "Brighton & Hove Albion vs Ipswich Town",
+      "path": "/scores/football/matches/brighton-hove-albion-vs-ipswich-town-401878739/"
+    },
+    {
+      "eventId": "401879198",
+      "leagueId": "epl",
+      "label": "Nottingham Forest vs Everton",
+      "path": "/scores/football/matches/nottingham-forest-vs-everton-401879198/"
+    },
+    {
+      "eventId": "401878738",
+      "leagueId": "epl",
+      "label": "Sunderland vs Crystal Palace",
+      "path": "/scores/football/matches/sunderland-vs-crystal-palace-401878738/"
+    },
+    {
+      "eventId": "401879204",
+      "leagueId": "epl",
+      "label": "Arsenal vs Manchester United",
+      "path": "/scores/football/matches/arsenal-vs-manchester-united-401879204/"
+    },
+    {
+      "eventId": "401884700",
+      "leagueId": "bundesliga",
+      "label": "Bayern Munich vs Werder Bremen",
+      "path": "/scores/football/matches/bayern-munich-vs-werder-bremen-401884700/"
+    },
+    {
+      "eventId": "401884698",
+      "leagueId": "bundesliga",
+      "label": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "path": "/scores/football/matches/bayer-leverkusen-vs-eintracht-frankfurt-401884698/"
+    },
+    {
+      "eventId": "401884696",
+      "leagueId": "bundesliga",
+      "label": "FC Augsburg vs SC Paderborn 07",
+      "path": "/scores/football/matches/fc-augsburg-vs-sc-paderborn-07-401884696/"
+    },
+    {
+      "eventId": "401884695",
+      "leagueId": "bundesliga",
+      "label": "Mainz vs FC Cologne",
+      "path": "/scores/football/matches/mainz-vs-fc-cologne-401884695/"
+    },
+    {
+      "eventId": "401884692",
+      "leagueId": "bundesliga",
+      "label": "SV Elversberg vs Hamburg SV",
+      "path": "/scores/football/matches/sv-elversberg-vs-hamburg-sv-401884692/"
+    },
+    {
+      "eventId": "401884699",
+      "leagueId": "bundesliga",
+      "label": "RB Leipzig vs Borussia Dortmund",
+      "path": "/scores/football/matches/rb-leipzig-vs-borussia-dortmund-401884699/"
+    },
+    {
+      "eventId": "401884697",
+      "leagueId": "bundesliga",
+      "label": "SC Freiburg vs VfB Stuttgart",
+      "path": "/scores/football/matches/sc-freiburg-vs-vfb-stuttgart-401884697/"
+    },
+    {
+      "eventId": "401884694",
+      "leagueId": "bundesliga",
+      "label": "1. FC Union Berlin vs TSG Hoffenheim",
+      "path": "/scores/football/matches/1-fc-union-berlin-vs-tsg-hoffenheim-401884694/"
+    },
+    {
+      "eventId": "401884693",
+      "leagueId": "bundesliga",
+      "label": "Schalke 04 vs Borussia Mönchengladbach",
+      "path": "/scores/football/matches/schalke-04-vs-borussia-monchengladbach-401884693/"
+    },
+    {
       "eventId": "401875016",
       "leagueId": "seriea",
       "label": "Frosinone vs Lazio",
@@ -840,112 +840,58 @@
       "path": "/scores/football/matches/atalanta-vs-napoli-401874777/"
     },
     {
-      "eventId": "401884700",
-      "leagueId": "bundesliga",
-      "label": "Bayern Munich vs Werder Bremen",
-      "path": "/scores/football/matches/bayern-munich-vs-werder-bremen-401884700/"
+      "eventId": "401882758",
+      "leagueId": "laliga",
+      "label": "Sevilla vs Racing Santander",
+      "path": "/scores/football/matches/sevilla-vs-racing-santander-401882758/"
     },
     {
-      "eventId": "401884698",
-      "leagueId": "bundesliga",
-      "label": "Bayer Leverkusen vs Eintracht Frankfurt",
-      "path": "/scores/football/matches/bayer-leverkusen-vs-eintracht-frankfurt-401884698/"
+      "eventId": "401882757",
+      "leagueId": "laliga",
+      "label": "Valencia vs Espanyol",
+      "path": "/scores/football/matches/valencia-vs-espanyol-401882757/"
     },
     {
-      "eventId": "401884696",
-      "leagueId": "bundesliga",
-      "label": "FC Augsburg vs SC Paderborn 07",
-      "path": "/scores/football/matches/fc-augsburg-vs-sc-paderborn-07-401884696/"
+      "eventId": "401882760",
+      "leagueId": "laliga",
+      "label": "Osasuna vs Villarreal",
+      "path": "/scores/football/matches/osasuna-vs-villarreal-401882760/"
     },
     {
-      "eventId": "401884695",
-      "leagueId": "bundesliga",
-      "label": "Mainz vs FC Cologne",
-      "path": "/scores/football/matches/mainz-vs-fc-cologne-401884695/"
+      "eventId": "401882762",
+      "leagueId": "laliga",
+      "label": "Barcelona vs Real Sociedad",
+      "path": "/scores/football/matches/barcelona-vs-real-sociedad-401882762/"
     },
     {
-      "eventId": "401884692",
-      "leagueId": "bundesliga",
-      "label": "SV Elversberg vs Hamburg SV",
-      "path": "/scores/football/matches/sv-elversberg-vs-hamburg-sv-401884692/"
+      "eventId": "401882759",
+      "leagueId": "laliga",
+      "label": "Rayo Vallecano vs Málaga",
+      "path": "/scores/football/matches/rayo-vallecano-vs-malaga-401882759/"
     },
     {
-      "eventId": "401884699",
-      "leagueId": "bundesliga",
-      "label": "RB Leipzig vs Borussia Dortmund",
-      "path": "/scores/football/matches/rb-leipzig-vs-borussia-dortmund-401884699/"
+      "eventId": "401882764",
+      "leagueId": "laliga",
+      "label": "Celta Vigo vs Atlético Madrid",
+      "path": "/scores/football/matches/celta-vigo-vs-atletico-madrid-401882764/"
     },
     {
-      "eventId": "401884697",
-      "leagueId": "bundesliga",
-      "label": "SC Freiburg vs VfB Stuttgart",
-      "path": "/scores/football/matches/sc-freiburg-vs-vfb-stuttgart-401884697/"
+      "eventId": "401882766",
+      "leagueId": "laliga",
+      "label": "Alavés vs Elche",
+      "path": "/scores/football/matches/alaves-vs-elche-401882766/"
     },
     {
-      "eventId": "401884694",
-      "leagueId": "bundesliga",
-      "label": "1. FC Union Berlin vs TSG Hoffenheim",
-      "path": "/scores/football/matches/1-fc-union-berlin-vs-tsg-hoffenheim-401884694/"
+      "eventId": "401882761",
+      "leagueId": "laliga",
+      "label": "Getafe vs Levante",
+      "path": "/scores/football/matches/getafe-vs-levante-401882761/"
     },
     {
-      "eventId": "401884693",
-      "leagueId": "bundesliga",
-      "label": "Schalke 04 vs Borussia Mönchengladbach",
-      "path": "/scores/football/matches/schalke-04-vs-borussia-monchengladbach-401884693/"
-    },
-    {
-      "eventId": "401875503",
-      "leagueId": "eredivisie",
-      "label": "Telstar vs Willem II",
-      "path": "/scores/football/matches/telstar-vs-willem-ii-401875503/"
-    },
-    {
-      "eventId": "401875511",
-      "leagueId": "eredivisie",
-      "label": "Excelsior vs AZ Alkmaar",
-      "path": "/scores/football/matches/excelsior-vs-az-alkmaar-401875511/"
-    },
-    {
-      "eventId": "401875508",
-      "leagueId": "eredivisie",
-      "label": "Fortuna Sittard vs Sparta Rotterdam",
-      "path": "/scores/football/matches/fortuna-sittard-vs-sparta-rotterdam-401875508/"
-    },
-    {
-      "eventId": "401875510",
-      "leagueId": "eredivisie",
-      "label": "FC Utrecht vs Heerenveen",
-      "path": "/scores/football/matches/fc-utrecht-vs-heerenveen-401875510/"
-    },
-    {
-      "eventId": "401875506",
-      "leagueId": "eredivisie",
-      "label": "NEC Nijmegen vs ADO Den Haag",
-      "path": "/scores/football/matches/nec-nijmegen-vs-ado-den-haag-401875506/"
-    },
-    {
-      "eventId": "401875509",
-      "leagueId": "eredivisie",
-      "label": "Feyenoord Rotterdam vs FC Twente",
-      "path": "/scores/football/matches/feyenoord-rotterdam-vs-fc-twente-401875509/"
-    },
-    {
-      "eventId": "401875504",
-      "leagueId": "eredivisie",
-      "label": "SC Cambuur vs FC Groningen",
-      "path": "/scores/football/matches/sc-cambuur-vs-fc-groningen-401875504/"
-    },
-    {
-      "eventId": "401875507",
-      "leagueId": "eredivisie",
-      "label": "Go Ahead Eagles vs Ajax Amsterdam",
-      "path": "/scores/football/matches/go-ahead-eagles-vs-ajax-amsterdam-401875507/"
-    },
-    {
-      "eventId": "401875505",
-      "leagueId": "eredivisie",
-      "label": "PSV Eindhoven vs PEC Zwolle",
-      "path": "/scores/football/matches/psv-eindhoven-vs-pec-zwolle-401875505/"
+      "eventId": "401882763",
+      "leagueId": "laliga",
+      "label": "Deportivo vs Real Madrid",
+      "path": "/scores/football/matches/deportivo-vs-real-madrid-401882763/"
     },
     {
       "eventId": "401899484",
@@ -1008,6 +954,60 @@
       "path": "/scores/football/matches/palermo-vs-virtus-entella-401899480/"
     },
     {
+      "eventId": "401875503",
+      "leagueId": "eredivisie",
+      "label": "Telstar vs Willem II",
+      "path": "/scores/football/matches/telstar-vs-willem-ii-401875503/"
+    },
+    {
+      "eventId": "401875511",
+      "leagueId": "eredivisie",
+      "label": "Excelsior vs AZ Alkmaar",
+      "path": "/scores/football/matches/excelsior-vs-az-alkmaar-401875511/"
+    },
+    {
+      "eventId": "401875508",
+      "leagueId": "eredivisie",
+      "label": "Fortuna Sittard vs Sparta Rotterdam",
+      "path": "/scores/football/matches/fortuna-sittard-vs-sparta-rotterdam-401875508/"
+    },
+    {
+      "eventId": "401875510",
+      "leagueId": "eredivisie",
+      "label": "FC Utrecht vs Heerenveen",
+      "path": "/scores/football/matches/fc-utrecht-vs-heerenveen-401875510/"
+    },
+    {
+      "eventId": "401875506",
+      "leagueId": "eredivisie",
+      "label": "NEC Nijmegen vs ADO Den Haag",
+      "path": "/scores/football/matches/nec-nijmegen-vs-ado-den-haag-401875506/"
+    },
+    {
+      "eventId": "401875509",
+      "leagueId": "eredivisie",
+      "label": "Feyenoord Rotterdam vs FC Twente",
+      "path": "/scores/football/matches/feyenoord-rotterdam-vs-fc-twente-401875509/"
+    },
+    {
+      "eventId": "401875504",
+      "leagueId": "eredivisie",
+      "label": "SC Cambuur vs FC Groningen",
+      "path": "/scores/football/matches/sc-cambuur-vs-fc-groningen-401875504/"
+    },
+    {
+      "eventId": "401875507",
+      "leagueId": "eredivisie",
+      "label": "Go Ahead Eagles vs Ajax Amsterdam",
+      "path": "/scores/football/matches/go-ahead-eagles-vs-ajax-amsterdam-401875507/"
+    },
+    {
+      "eventId": "401875505",
+      "leagueId": "eredivisie",
+      "label": "PSV Eindhoven vs PEC Zwolle",
+      "path": "/scores/football/matches/psv-eindhoven-vs-pec-zwolle-401875505/"
+    },
+    {
       "eventId": "401885366",
       "leagueId": "primeira",
       "label": "Alverca vs Gil Vicente",
@@ -1036,12 +1036,6 @@
       "leagueId": "primeira",
       "label": "Santa Clara vs Vitória de Guimaraes",
       "path": "/scores/football/matches/santa-clara-vs-vitoria-de-guimaraes-401885359/"
-    },
-    {
-      "eventId": "401938809",
-      "leagueId": "mls",
-      "label": "Vancouver Whitecaps vs New England Revolution",
-      "path": "/scores/football/matches/vancouver-whitecaps-vs-new-england-revolution-401938809/"
     },
     {
       "eventId": "401888363",
@@ -1090,6 +1084,42 @@
       "leagueId": "superlig",
       "label": "Besiktas vs Caykur Rizespor",
       "path": "/scores/football/matches/besiktas-vs-caykur-rizespor-401888215/"
+    },
+    {
+      "eventId": "401878307",
+      "leagueId": "scottish",
+      "label": "Dundee United vs Kilmarnock",
+      "path": "/scores/football/matches/dundee-united-vs-kilmarnock-401878307/"
+    },
+    {
+      "eventId": "401878306",
+      "leagueId": "scottish",
+      "label": "Hibernian vs St Johnstone",
+      "path": "/scores/football/matches/hibernian-vs-st-johnstone-401878306/"
+    },
+    {
+      "eventId": "401878305",
+      "leagueId": "scottish",
+      "label": "Motherwell vs Dundee",
+      "path": "/scores/football/matches/motherwell-vs-dundee-401878305/"
+    },
+    {
+      "eventId": "401878303",
+      "leagueId": "scottish",
+      "label": "St Mirren vs Falkirk",
+      "path": "/scores/football/matches/st-mirren-vs-falkirk-401878303/"
+    },
+    {
+      "eventId": "401878308",
+      "leagueId": "scottish",
+      "label": "Aberdeen vs Celtic",
+      "path": "/scores/football/matches/aberdeen-vs-celtic-401878308/"
+    },
+    {
+      "eventId": "401878304",
+      "leagueId": "scottish",
+      "label": "Rangers vs Heart of Midlothian",
+      "path": "/scores/football/matches/rangers-vs-heart-of-midlothian-401878304/"
     },
     {
       "eventId": "401878914",
@@ -1188,40 +1218,10 @@
       "path": "/scores/football/matches/aris-vs-aek-athens-401896707/"
     },
     {
-      "eventId": "401878307",
-      "leagueId": "scottish",
-      "label": "Dundee United vs Kilmarnock",
-      "path": "/scores/football/matches/dundee-united-vs-kilmarnock-401878307/"
-    },
-    {
-      "eventId": "401878306",
-      "leagueId": "scottish",
-      "label": "Hibernian vs St Johnstone",
-      "path": "/scores/football/matches/hibernian-vs-st-johnstone-401878306/"
-    },
-    {
-      "eventId": "401878305",
-      "leagueId": "scottish",
-      "label": "Motherwell vs Dundee",
-      "path": "/scores/football/matches/motherwell-vs-dundee-401878305/"
-    },
-    {
-      "eventId": "401878303",
-      "leagueId": "scottish",
-      "label": "St Mirren vs Falkirk",
-      "path": "/scores/football/matches/st-mirren-vs-falkirk-401878303/"
-    },
-    {
-      "eventId": "401878308",
-      "leagueId": "scottish",
-      "label": "Aberdeen vs Celtic",
-      "path": "/scores/football/matches/aberdeen-vs-celtic-401878308/"
-    },
-    {
-      "eventId": "401878304",
-      "leagueId": "scottish",
-      "label": "Rangers vs Heart of Midlothian",
-      "path": "/scores/football/matches/rangers-vs-heart-of-midlothian-401878304/"
+      "eventId": "401938809",
+      "leagueId": "mls",
+      "label": "Vancouver Whitecaps vs New England Revolution",
+      "path": "/scores/football/matches/vancouver-whitecaps-vs-new-england-revolution-401938809/"
     },
     {
       "eventId": "401877501",
@@ -1489,18 +1489,6 @@
       ]
     },
     {
-      "slug": "preview-brentford-newcastle-united-401879203",
-      "title": "Brentford vs Newcastle United pre-match comparison",
-      "path": "/scores/football/analysis/preview-brentford-newcastle-united-401879203/",
-      "eventIds": [
-        "401879203"
-      ],
-      "clubSlugs": [
-        "brentford",
-        "newcastle-united"
-      ]
-    },
-    {
       "slug": "preview-afc-bournemouth-coventry-city-401878740",
       "title": "AFC Bournemouth vs Coventry City pre-match comparison",
       "path": "/scores/football/analysis/preview-afc-bournemouth-coventry-city-401878740/",
@@ -1522,6 +1510,18 @@
       "clubSlugs": [
         "leeds-united",
         "fulham"
+      ]
+    },
+    {
+      "slug": "preview-manchester-city-hull-city-401879199",
+      "title": "Manchester City vs Hull City pre-match comparison",
+      "path": "/scores/football/analysis/preview-manchester-city-hull-city-401879199/",
+      "eventIds": [
+        "401879199"
+      ],
+      "clubSlugs": [
+        "manchester-city",
+        "hull-city"
       ]
     }
   ],
