@@ -1026,102 +1026,6 @@
       "path": "/scores/football/matches/fc-famalicao-vs-fc-porto-401885362/"
     },
     {
-      "eventId": "401938809",
-      "leagueId": "mls",
-      "label": "Vancouver Whitecaps vs New England Revolution",
-      "path": "/scores/football/matches/vancouver-whitecaps-vs-new-england-revolution-401938809/"
-    },
-    {
-      "eventId": "401896706",
-      "leagueId": "greek",
-      "label": "Volos NFC vs Levadiakos",
-      "path": "/scores/football/matches/volos-nfc-vs-levadiakos-401896706/"
-    },
-    {
-      "eventId": "401896708",
-      "leagueId": "greek",
-      "label": "Asteras Tripoli vs PAOK",
-      "path": "/scores/football/matches/asteras-tripoli-vs-paok-401896708/"
-    },
-    {
-      "eventId": "401896705",
-      "leagueId": "greek",
-      "label": "Kifisia vs Atromitos",
-      "path": "/scores/football/matches/kifisia-vs-atromitos-401896705/"
-    },
-    {
-      "eventId": "401896704",
-      "leagueId": "greek",
-      "label": "Olympiacos vs Panetolikos",
-      "path": "/scores/football/matches/olympiacos-vs-panetolikos-401896704/"
-    },
-    {
-      "eventId": "401896801",
-      "leagueId": "greek",
-      "label": "Panathinaikos vs Iraklis",
-      "path": "/scores/football/matches/panathinaikos-vs-iraklis-401896801/"
-    },
-    {
-      "eventId": "401896802",
-      "leagueId": "greek",
-      "label": "OFI Crete vs Kalamata",
-      "path": "/scores/football/matches/ofi-crete-vs-kalamata-401896802/"
-    },
-    {
-      "eventId": "401896707",
-      "leagueId": "greek",
-      "label": "Aris vs AEK Athens",
-      "path": "/scores/football/matches/aris-vs-aek-athens-401896707/"
-    },
-    {
-      "eventId": "401878915",
-      "leagueId": "belgian",
-      "label": "Waasland-Beveren vs KV Mechelen",
-      "path": "/scores/football/matches/waasland-beveren-vs-kv-mechelen-401878915/"
-    },
-    {
-      "eventId": "401878913",
-      "leagueId": "belgian",
-      "label": "Cercle Brugge KSV vs Zulte-Waregem",
-      "path": "/scores/football/matches/cercle-brugge-ksv-vs-zulte-waregem-401878913/"
-    },
-    {
-      "eventId": "401878911",
-      "leagueId": "belgian",
-      "label": "Lommel SK vs RAAL La Louvière",
-      "path": "/scores/football/matches/lommel-sk-vs-raal-la-louviere-401878911/"
-    },
-    {
-      "eventId": "401878912",
-      "leagueId": "belgian",
-      "label": "Royal Charleroi SC vs Racing Genk",
-      "path": "/scores/football/matches/royal-charleroi-sc-vs-racing-genk-401878912/"
-    },
-    {
-      "eventId": "401878910",
-      "leagueId": "belgian",
-      "label": "Standard Liege vs Anderlecht",
-      "path": "/scores/football/matches/standard-liege-vs-anderlecht-401878910/"
-    },
-    {
-      "eventId": "401878909",
-      "leagueId": "belgian",
-      "label": "Sint-Truidense vs KV Kortrijk",
-      "path": "/scores/football/matches/sint-truidense-vs-kv-kortrijk-401878909/"
-    },
-    {
-      "eventId": "401878908",
-      "leagueId": "belgian",
-      "label": "Union St.-Gilloise vs Club Brugge",
-      "path": "/scores/football/matches/union-st-gilloise-vs-club-brugge-401878908/"
-    },
-    {
-      "eventId": "401878907",
-      "leagueId": "belgian",
-      "label": "KVC Westerlo vs KAA Gent",
-      "path": "/scores/football/matches/kvc-westerlo-vs-kaa-gent-401878907/"
-    },
-    {
       "eventId": "401888217",
       "leagueId": "superlig",
       "label": "Konyaspor vs Eyupspor",
@@ -1198,6 +1102,102 @@
       "leagueId": "scottish",
       "label": "Rangers vs Heart of Midlothian",
       "path": "/scores/football/matches/rangers-vs-heart-of-midlothian-401878304/"
+    },
+    {
+      "eventId": "401938809",
+      "leagueId": "mls",
+      "label": "Vancouver Whitecaps vs New England Revolution",
+      "path": "/scores/football/matches/vancouver-whitecaps-vs-new-england-revolution-401938809/"
+    },
+    {
+      "eventId": "401878915",
+      "leagueId": "belgian",
+      "label": "Waasland-Beveren vs KV Mechelen",
+      "path": "/scores/football/matches/waasland-beveren-vs-kv-mechelen-401878915/"
+    },
+    {
+      "eventId": "401878913",
+      "leagueId": "belgian",
+      "label": "Cercle Brugge KSV vs Zulte-Waregem",
+      "path": "/scores/football/matches/cercle-brugge-ksv-vs-zulte-waregem-401878913/"
+    },
+    {
+      "eventId": "401878911",
+      "leagueId": "belgian",
+      "label": "Lommel SK vs RAAL La Louvière",
+      "path": "/scores/football/matches/lommel-sk-vs-raal-la-louviere-401878911/"
+    },
+    {
+      "eventId": "401878912",
+      "leagueId": "belgian",
+      "label": "Royal Charleroi SC vs Racing Genk",
+      "path": "/scores/football/matches/royal-charleroi-sc-vs-racing-genk-401878912/"
+    },
+    {
+      "eventId": "401878910",
+      "leagueId": "belgian",
+      "label": "Standard Liege vs Anderlecht",
+      "path": "/scores/football/matches/standard-liege-vs-anderlecht-401878910/"
+    },
+    {
+      "eventId": "401878909",
+      "leagueId": "belgian",
+      "label": "Sint-Truidense vs KV Kortrijk",
+      "path": "/scores/football/matches/sint-truidense-vs-kv-kortrijk-401878909/"
+    },
+    {
+      "eventId": "401878908",
+      "leagueId": "belgian",
+      "label": "Union St.-Gilloise vs Club Brugge",
+      "path": "/scores/football/matches/union-st-gilloise-vs-club-brugge-401878908/"
+    },
+    {
+      "eventId": "401878907",
+      "leagueId": "belgian",
+      "label": "KVC Westerlo vs KAA Gent",
+      "path": "/scores/football/matches/kvc-westerlo-vs-kaa-gent-401878907/"
+    },
+    {
+      "eventId": "401896706",
+      "leagueId": "greek",
+      "label": "Volos NFC vs Levadiakos",
+      "path": "/scores/football/matches/volos-nfc-vs-levadiakos-401896706/"
+    },
+    {
+      "eventId": "401896708",
+      "leagueId": "greek",
+      "label": "Asteras Tripoli vs PAOK",
+      "path": "/scores/football/matches/asteras-tripoli-vs-paok-401896708/"
+    },
+    {
+      "eventId": "401896705",
+      "leagueId": "greek",
+      "label": "Kifisia vs Atromitos",
+      "path": "/scores/football/matches/kifisia-vs-atromitos-401896705/"
+    },
+    {
+      "eventId": "401896704",
+      "leagueId": "greek",
+      "label": "Olympiacos vs Panetolikos",
+      "path": "/scores/football/matches/olympiacos-vs-panetolikos-401896704/"
+    },
+    {
+      "eventId": "401896801",
+      "leagueId": "greek",
+      "label": "Panathinaikos vs Iraklis",
+      "path": "/scores/football/matches/panathinaikos-vs-iraklis-401896801/"
+    },
+    {
+      "eventId": "401896802",
+      "leagueId": "greek",
+      "label": "OFI Crete vs Kalamata",
+      "path": "/scores/football/matches/ofi-crete-vs-kalamata-401896802/"
+    },
+    {
+      "eventId": "401896707",
+      "leagueId": "greek",
+      "label": "Aris vs AEK Athens",
+      "path": "/scores/football/matches/aris-vs-aek-athens-401896707/"
     },
     {
       "eventId": "401877501",
