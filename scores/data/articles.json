@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "446"
+          "value": "451"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "158.0"
+          "value": "159.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.82"
+          "value": "2.84"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 446 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 158.0 matches and 2.82 goals per match.",
+        "Added together, those clubs have 451 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 159.0 matches and 2.84 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 32. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "515"
+          "value": "518"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "168.0"
+          "value": "170.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.07"
+          "value": "3.05"
         },
         {
           "label": "Most goals for",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 515 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 168.0 matches and 3.07 goals per match.",
+        "Added together, those clubs have 518 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 170.0 matches and 3.05 goals per match.",
         "Barcelona have the most goals for on that table, 71. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -105,11 +105,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "492"
+          "value": "494"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "158.0"
+          "value": "159.0"
         },
         {
           "label": "Goals per match",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 492 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 158.0 matches and 3.11 goals per match.",
+        "Added together, those clubs have 494 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 159.0 matches and 3.11 goals per match.",
         "Internazionale have the most goals for on that table, 48. Como have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -149,15 +149,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "432"
+          "value": "441"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "124.0"
+          "value": "126.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.48"
+          "value": "3.50"
         },
         {
           "label": "Most goals for",
@@ -170,7 +170,7 @@
       ],
       "paragraphs": [
         "This piece uses the Bundesliga table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 432 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 124.0 matches and 3.48 goals per match.",
+        "Added together, those clubs have 441 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 126.0 matches and 3.50 goals per match.",
         "RB Leipzig have the most goals for on that table, 38. Bayern Munich have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -281,11 +281,11 @@
         },
         {
           "label": "Bundesliga goals per match",
-          "value": "3.48"
+          "value": "3.50"
         },
         {
           "label": "Bundesliga goals",
-          "value": "432"
+          "value": "441"
         },
         {
           "label": "Serie A goals per match",
@@ -293,15 +293,15 @@
         },
         {
           "label": "Serie A goals",
-          "value": "492"
+          "value": "494"
         },
         {
           "label": "La Liga goals per match",
-          "value": "3.07"
+          "value": "3.05"
         },
         {
           "label": "La Liga goals",
-          "value": "515"
+          "value": "518"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.82"
+          "value": "2.84"
         },
         {
           "label": "Premier League goals",
-          "value": "446"
+          "value": "451"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 432 goals. Serie A 3.11 goals per match from 492 goals. La Liga 3.07 goals per match from 515 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.82 goals per match from 446 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 494 goals. La Liga 3.05 goals per match from 518 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.84 goals per match from 451 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -369,18 +369,6 @@
         },
         {
           "label": "Liga Profesional gap",
-          "value": "1"
-        },
-        {
-          "label": "Serie B first",
-          "value": "Modena 39"
-        },
-        {
-          "label": "Serie B second",
-          "value": "Palermo 38"
-        },
-        {
-          "label": "Serie B gap",
           "value": "1"
         },
         {
@@ -430,12 +418,24 @@
         {
           "label": "Premiership gap",
           "value": "2"
+        },
+        {
+          "label": "Serie B first",
+          "value": "Palermo 41"
+        },
+        {
+          "label": "Serie B second",
+          "value": "Modena 39"
+        },
+        {
+          "label": "Serie B gap",
+          "value": "2"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Serie B: Modena 39, Palermo 38, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Eredivisie: PSV Eindhoven 38, Ajax Amsterdam 36, gap 2. Premiership: Rangers 45, Celtic 43, gap 2.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Eredivisie: PSV Eindhoven 38, Ajax Amsterdam 36, gap 2. Premiership: Rangers 45, Celtic 43, gap 2. Serie B: Palermo 41, Modena 39, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -464,16 +464,20 @@
           "value": "2 draws"
         },
         {
+          "label": "Arsenal",
+          "value": "2 wins"
+        },
+        {
+          "label": "Manchester United",
+          "value": "2 defeats"
+        },
+        {
           "label": "Omonia Nicosia",
           "value": "2 wins"
         },
         {
           "label": "Tottenham Hotspur",
           "value": "2 defeats"
-        },
-        {
-          "label": "Arsenal",
-          "value": "1 wins"
         },
         {
           "label": "Atlético Madrid",
@@ -508,10 +512,6 @@
           "value": "1 wins"
         },
         {
-          "label": "Manchester United",
-          "value": "1 defeats"
-        },
-        {
           "label": "Real Madrid",
           "value": "1 wins"
         }
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 defeats. Arsenal: 1 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins. Manchester United: 1 defeats. Real Madrid: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 defeats. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins. Real Madrid: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -540,16 +540,20 @@
           "name": "AC Milan"
         },
         {
+          "slug": "arsenal",
+          "name": "Arsenal"
+        },
+        {
+          "slug": "manchester-united",
+          "name": "Manchester United"
+        },
+        {
           "slug": "omonoia",
           "name": "Omonia Nicosia"
         },
         {
           "slug": "tottenham",
           "name": "Tottenham Hotspur"
-        },
-        {
-          "slug": "arsenal",
-          "name": "Arsenal"
         },
         {
           "slug": "atletico-madrid",
@@ -582,10 +586,6 @@
         {
           "slug": "manchester-city",
           "name": "Manchester City"
-        },
-        {
-          "slug": "manchester-united",
-          "name": "Manchester United"
         },
         {
           "slug": "real-madrid",
@@ -696,107 +696,6 @@
       ]
     },
     {
-      "slug": "preview-deportivo-real-madrid-401882763",
-      "title": "Deportivo vs Real Madrid pre-match comparison",
-      "firstPublished": "2026-12-20",
-      "generatedOn": "2026-12-20",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Deportivo vs Real Madrid"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 20 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Deportivo position",
-          "value": "13"
-        },
-        {
-          "label": "Deportivo points",
-          "value": "19"
-        },
-        {
-          "label": "Deportivo played",
-          "value": "16"
-        },
-        {
-          "label": "Deportivo goals for",
-          "value": "20"
-        },
-        {
-          "label": "Deportivo goals against",
-          "value": "24"
-        },
-        {
-          "label": "Real Madrid position",
-          "value": "2"
-        },
-        {
-          "label": "Real Madrid points",
-          "value": "40"
-        },
-        {
-          "label": "Real Madrid played",
-          "value": "17"
-        },
-        {
-          "label": "Real Madrid goals for",
-          "value": "44"
-        },
-        {
-          "label": "Real Madrid goals against",
-          "value": "14"
-        },
-        {
-          "label": "Stadium",
-          "value": "Riazor"
-        },
-        {
-          "label": "Deportivo form",
-          "value": "WDWWL"
-        },
-        {
-          "label": "Real Madrid form",
-          "value": "WDWLWWWW"
-        }
-      ],
-      "paragraphs": [
-        "Deportivo against Real Madrid is on the La Liga scoreboard for Sun 20 Dec at 22:00 Europe/Nicosia, at Riazor.",
-        "Deportivo are 13th in the fetched table, with 19 points from 16 matches, 20 goals for and 24 against.",
-        "Real Madrid are 2nd, with 40 points from 17 matches, 44 goals for and 14 against.",
-        "Fetched recent results for Deportivo, most recent first: WDWWL.",
-        "Fetched recent results for Real Madrid, most recent first: WDWLWWWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "deportivo",
-          "name": "Deportivo"
-        },
-        {
-          "slug": "real-madrid",
-          "name": "Real Madrid"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882763",
-          "leagueId": "laliga",
-          "label": "Deportivo vs Real Madrid"
-        }
-      ]
-    },
-    {
       "slug": "preview-athletic-club-real-betis-401882765",
       "title": "Athletic Club vs Real Betis pre-match comparison",
       "firstPublished": "2026-12-20",
@@ -894,6 +793,107 @@
           "eventId": "401882765",
           "leagueId": "laliga",
           "label": "Athletic Club vs Real Betis"
+        }
+      ]
+    },
+    {
+      "slug": "preview-trabzonspor-kocaelispor-401888220",
+      "title": "Trabzonspor vs Kocaelispor pre-match comparison",
+      "firstPublished": "2026-12-20",
+      "generatedOn": "2026-12-20",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Trabzonspor vs Kocaelispor"
+        },
+        {
+          "label": "Competition",
+          "value": "Super Lig"
+        },
+        {
+          "label": "Date",
+          "value": "Mon 21 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:00 Europe/Nicosia"
+        },
+        {
+          "label": "Trabzonspor position",
+          "value": "3"
+        },
+        {
+          "label": "Trabzonspor points",
+          "value": "34"
+        },
+        {
+          "label": "Trabzonspor played",
+          "value": "15"
+        },
+        {
+          "label": "Trabzonspor goals for",
+          "value": "32"
+        },
+        {
+          "label": "Trabzonspor goals against",
+          "value": "11"
+        },
+        {
+          "label": "Kocaelispor position",
+          "value": "7"
+        },
+        {
+          "label": "Kocaelispor points",
+          "value": "27"
+        },
+        {
+          "label": "Kocaelispor played",
+          "value": "15"
+        },
+        {
+          "label": "Kocaelispor goals for",
+          "value": "20"
+        },
+        {
+          "label": "Kocaelispor goals against",
+          "value": "14"
+        },
+        {
+          "label": "Stadium",
+          "value": "Papara Park"
+        },
+        {
+          "label": "Trabzonspor form",
+          "value": "LLWWW"
+        },
+        {
+          "label": "Kocaelispor form",
+          "value": "WDWDW"
+        }
+      ],
+      "paragraphs": [
+        "Trabzonspor against Kocaelispor is on the Super Lig scoreboard for Mon 21 Dec at 19:00 Europe/Nicosia, at Papara Park.",
+        "Trabzonspor are 3rd in the fetched table, with 34 points from 15 matches, 32 goals for and 11 against.",
+        "Kocaelispor are 7th, with 27 points from 15 matches, 20 goals for and 14 against.",
+        "Fetched recent results for Trabzonspor, most recent first: LLWWW.",
+        "Fetched recent results for Kocaelispor, most recent first: WDWDW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "trabzonspor",
+          "name": "Trabzonspor"
+        },
+        {
+          "slug": "kocaelispor",
+          "name": "Kocaelispor"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401888220",
+          "leagueId": "superlig",
+          "label": "Trabzonspor vs Kocaelispor"
         }
       ]
     }
