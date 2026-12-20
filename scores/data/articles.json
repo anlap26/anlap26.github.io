@@ -17,19 +17,19 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "435"
+          "value": "446"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "155.0"
+          "value": "158.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.81"
+          "value": "2.82"
         },
         {
           "label": "Most goals for",
-          "value": "Manchester City 32"
+          "value": "Brighton & Hove Albion 32"
         },
         {
           "label": "Fewest goals against",
@@ -38,8 +38,8 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 435 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 155.0 matches and 2.81 goals per match.",
-        "Manchester City have the most goals for on that table, 32. Brighton & Hove Albion have the fewest goals against, 11.",
+        "Added together, those clubs have 446 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 158.0 matches and 2.82 goals per match.",
+        "Brighton & Hove Albion have the most goals for on that table, 32. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -61,15 +61,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "508"
+          "value": "515"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "166.0"
+          "value": "168.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.06"
+          "value": "3.07"
         },
         {
           "label": "Most goals for",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 508 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 166.0 matches and 3.06 goals per match.",
+        "Added together, those clubs have 515 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 168.0 matches and 3.07 goals per match.",
         "Barcelona have the most goals for on that table, 71. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -105,15 +105,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "484"
+          "value": "492"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "155.0"
+          "value": "158.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.12"
+          "value": "3.11"
         },
         {
           "label": "Most goals for",
@@ -126,7 +126,7 @@
       ],
       "paragraphs": [
         "This piece uses the Serie A table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 484 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 155.0 matches and 3.12 goals per match.",
+        "Added together, those clubs have 492 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 158.0 matches and 3.11 goals per match.",
         "Internazionale have the most goals for on that table, 48. Como have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -149,15 +149,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "429"
+          "value": "432"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "123.0"
+          "value": "124.0"
         },
         {
           "label": "Goals per match",
-          "value": "3.49"
+          "value": "3.48"
         },
         {
           "label": "Most goals for",
@@ -170,7 +170,7 @@
       ],
       "paragraphs": [
         "This piece uses the Bundesliga table from the latest Harbourline fetch. 18 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 429 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 123.0 matches and 3.49 goals per match.",
+        "Added together, those clubs have 432 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 124.0 matches and 3.48 goals per match.",
         "RB Leipzig have the most goals for on that table, 38. Bayern Munich have the fewest goals against, 13.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -281,27 +281,27 @@
         },
         {
           "label": "Bundesliga goals per match",
-          "value": "3.49"
+          "value": "3.48"
         },
         {
           "label": "Bundesliga goals",
-          "value": "429"
+          "value": "432"
         },
         {
           "label": "Serie A goals per match",
-          "value": "3.12"
+          "value": "3.11"
         },
         {
           "label": "Serie A goals",
-          "value": "484"
+          "value": "492"
         },
         {
           "label": "La Liga goals per match",
-          "value": "3.06"
+          "value": "3.07"
         },
         {
           "label": "La Liga goals",
-          "value": "508"
+          "value": "515"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.81"
+          "value": "2.82"
         },
         {
           "label": "Premier League goals",
-          "value": "435"
+          "value": "446"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.49 goals per match from 429 goals. Serie A 3.12 goals per match from 484 goals. La Liga 3.06 goals per match from 508 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.81 goals per match from 435 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.48 goals per match from 432 goals. Serie A 3.11 goals per match from 492 goals. La Liga 3.07 goals per match from 515 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.82 goals per match from 446 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -341,7 +341,7 @@
         },
         {
           "label": "Bundesliga second",
-          "value": "Borussia Dortmund 30"
+          "value": "SC Freiburg 30"
         },
         {
           "label": "Bundesliga gap",
@@ -408,34 +408,34 @@
           "value": "1"
         },
         {
+          "label": "Eredivisie first",
+          "value": "PSV Eindhoven 38"
+        },
+        {
+          "label": "Eredivisie second",
+          "value": "Ajax Amsterdam 36"
+        },
+        {
+          "label": "Eredivisie gap",
+          "value": "2"
+        },
+        {
           "label": "Premiership first",
-          "value": "Rangers 42"
+          "value": "Rangers 45"
         },
         {
           "label": "Premiership second",
-          "value": "Celtic 40"
+          "value": "Celtic 43"
         },
         {
           "label": "Premiership gap",
           "value": "2"
-        },
-        {
-          "label": "Championship first",
-          "value": "Middlesbrough 45"
-        },
-        {
-          "label": "Championship second",
-          "value": "Wolverhampton Wanderers 42"
-        },
-        {
-          "label": "Championship gap",
-          "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, Borussia Dortmund on 30.",
-        "Bundesliga: Bayer Leverkusen 31, Borussia Dortmund 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Serie B: Modena 39, Palermo 38, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Premiership: Rangers 42, Celtic 40, gap 2. Championship: Middlesbrough 45, Wolverhampton Wanderers 42, gap 3.",
+        "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. Serie B: Modena 39, Palermo 38, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Eredivisie: PSV Eindhoven 38, Ajax Amsterdam 36, gap 2. Premiership: Rangers 45, Celtic 43, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -477,7 +477,7 @@
         },
         {
           "label": "Atlético Madrid",
-          "value": "1 draws"
+          "value": "1 wins"
         },
         {
           "label": "Bayern Munich",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 defeats. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins. Manchester United: 1 defeats. Real Madrid: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 defeats. Arsenal: 1 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins. Manchester United: 1 defeats. Real Madrid: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -595,14 +595,14 @@
       "events": []
     },
     {
-      "slug": "preview-brighton-hove-albion-ipswich-town-401878739",
-      "title": "Brighton & Hove Albion vs Ipswich Town pre-match comparison",
-      "firstPublished": "2026-12-19",
+      "slug": "preview-chelsea-aston-villa-401879202",
+      "title": "Chelsea vs Aston Villa pre-match comparison",
+      "firstPublished": "2026-12-20",
       "generatedOn": "2026-12-20",
       "facts": [
         {
           "label": "Match",
-          "value": "Brighton & Hove Albion vs Ipswich Town"
+          "value": "Chelsea vs Aston Villa"
         },
         {
           "label": "Competition",
@@ -610,290 +610,290 @@
         },
         {
           "label": "Date",
-          "value": "Sun 20 Dec"
+          "value": "Mon 21 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "16:00 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Brighton & Hove Albion position",
-          "value": "4"
+          "label": "Chelsea position",
+          "value": "9"
         },
         {
-          "label": "Brighton & Hove Albion points",
-          "value": "27"
-        },
-        {
-          "label": "Brighton & Hove Albion played",
-          "value": "15"
-        },
-        {
-          "label": "Brighton & Hove Albion goals for",
-          "value": "28"
-        },
-        {
-          "label": "Brighton & Hove Albion goals against",
-          "value": "11"
-        },
-        {
-          "label": "Ipswich Town position",
-          "value": "18"
-        },
-        {
-          "label": "Ipswich Town points",
-          "value": "12"
-        },
-        {
-          "label": "Ipswich Town played",
-          "value": "15"
-        },
-        {
-          "label": "Ipswich Town goals for",
-          "value": "18"
-        },
-        {
-          "label": "Ipswich Town goals against",
-          "value": "31"
-        },
-        {
-          "label": "Stadium",
-          "value": "American Express Stadium"
-        },
-        {
-          "label": "Brighton & Hove Albion form",
-          "value": "DWDDD"
-        },
-        {
-          "label": "Ipswich Town form",
-          "value": "LLLDL"
-        }
-      ],
-      "paragraphs": [
-        "Brighton & Hove Albion against Ipswich Town is on the Premier League scoreboard for Sun 20 Dec at 16:00 Europe/Nicosia, at American Express Stadium.",
-        "Brighton & Hove Albion are 4th in the fetched table, with 27 points from 15 matches, 28 goals for and 11 against.",
-        "Ipswich Town are 18th, with 12 points from 15 matches, 18 goals for and 31 against.",
-        "Fetched recent results for Brighton & Hove Albion, most recent first: DWDDD.",
-        "Fetched recent results for Ipswich Town, most recent first: LLLDL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "brighton-hove-albion",
-          "name": "Brighton & Hove Albion"
-        },
-        {
-          "slug": "ipswich-town",
-          "name": "Ipswich Town"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878739",
-          "leagueId": "epl",
-          "label": "Brighton & Hove Albion vs Ipswich Town"
-        }
-      ]
-    },
-    {
-      "slug": "preview-nottingham-forest-everton-401879198",
-      "title": "Nottingham Forest vs Everton pre-match comparison",
-      "firstPublished": "2026-12-19",
-      "generatedOn": "2026-12-20",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Nottingham Forest vs Everton"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 20 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "16:00 Europe/Nicosia"
-        },
-        {
-          "label": "Nottingham Forest position",
-          "value": "15"
-        },
-        {
-          "label": "Nottingham Forest points",
-          "value": "15"
-        },
-        {
-          "label": "Nottingham Forest played",
-          "value": "15"
-        },
-        {
-          "label": "Nottingham Forest goals for",
-          "value": "15"
-        },
-        {
-          "label": "Nottingham Forest goals against",
-          "value": "20"
-        },
-        {
-          "label": "Everton position",
-          "value": "13"
-        },
-        {
-          "label": "Everton points",
-          "value": "18"
-        },
-        {
-          "label": "Everton played",
-          "value": "15"
-        },
-        {
-          "label": "Everton goals for",
-          "value": "17"
-        },
-        {
-          "label": "Everton goals against",
-          "value": "21"
-        },
-        {
-          "label": "Stadium",
-          "value": "The City Ground"
-        },
-        {
-          "label": "Nottingham Forest form",
-          "value": "DDDWL"
-        },
-        {
-          "label": "Everton form",
-          "value": "WLDLD"
-        }
-      ],
-      "paragraphs": [
-        "Nottingham Forest against Everton is on the Premier League scoreboard for Sun 20 Dec at 16:00 Europe/Nicosia, at The City Ground.",
-        "Nottingham Forest are 15th in the fetched table, with 15 points from 15 matches, 15 goals for and 20 against.",
-        "Everton are 13th, with 18 points from 15 matches, 17 goals for and 21 against.",
-        "Fetched recent results for Nottingham Forest, most recent first: DDDWL.",
-        "Fetched recent results for Everton, most recent first: WLDLD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "nottingham-forest",
-          "name": "Nottingham Forest"
-        },
-        {
-          "slug": "everton",
-          "name": "Everton"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879198",
-          "leagueId": "epl",
-          "label": "Nottingham Forest vs Everton"
-        }
-      ]
-    },
-    {
-      "slug": "preview-sunderland-crystal-palace-401878738",
-      "title": "Sunderland vs Crystal Palace pre-match comparison",
-      "firstPublished": "2026-12-19",
-      "generatedOn": "2026-12-20",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Sunderland vs Crystal Palace"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 20 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "16:00 Europe/Nicosia"
-        },
-        {
-          "label": "Sunderland position",
-          "value": "17"
-        },
-        {
-          "label": "Sunderland points",
-          "value": "13"
-        },
-        {
-          "label": "Sunderland played",
-          "value": "15"
-        },
-        {
-          "label": "Sunderland goals for",
-          "value": "12"
-        },
-        {
-          "label": "Sunderland goals against",
+          "label": "Chelsea points",
           "value": "23"
         },
         {
-          "label": "Crystal Palace position",
-          "value": "20"
-        },
-        {
-          "label": "Crystal Palace points",
-          "value": "11"
-        },
-        {
-          "label": "Crystal Palace played",
+          "label": "Chelsea played",
           "value": "15"
         },
         {
-          "label": "Crystal Palace goals for",
-          "value": "20"
+          "label": "Chelsea goals for",
+          "value": "30"
         },
         {
-          "label": "Crystal Palace goals against",
-          "value": "36"
+          "label": "Chelsea goals against",
+          "value": "27"
+        },
+        {
+          "label": "Aston Villa position",
+          "value": "11"
+        },
+        {
+          "label": "Aston Villa points",
+          "value": "22"
+        },
+        {
+          "label": "Aston Villa played",
+          "value": "15"
+        },
+        {
+          "label": "Aston Villa goals for",
+          "value": "27"
+        },
+        {
+          "label": "Aston Villa goals against",
+          "value": "23"
         },
         {
           "label": "Stadium",
-          "value": "Stadium of Light"
+          "value": "Stamford Bridge"
         },
         {
-          "label": "Sunderland form",
-          "value": "LDLWL"
+          "label": "Chelsea form",
+          "value": "DWWLLLWL"
         },
         {
-          "label": "Crystal Palace form",
-          "value": "WWDDL"
+          "label": "Aston Villa form",
+          "value": "WDDWD"
         }
       ],
       "paragraphs": [
-        "Sunderland against Crystal Palace is on the Premier League scoreboard for Sun 20 Dec at 16:00 Europe/Nicosia, at Stadium of Light.",
-        "Sunderland are 17th in the fetched table, with 13 points from 15 matches, 12 goals for and 23 against.",
-        "Crystal Palace are 20th, with 11 points from 15 matches, 20 goals for and 36 against.",
-        "Fetched recent results for Sunderland, most recent first: LDLWL.",
-        "Fetched recent results for Crystal Palace, most recent first: WWDDL.",
+        "Chelsea against Aston Villa is on the Premier League scoreboard for Mon 21 Dec at 22:00 Europe/Nicosia, at Stamford Bridge.",
+        "Chelsea are 9th in the fetched table, with 23 points from 15 matches, 30 goals for and 27 against.",
+        "Aston Villa are 11th, with 22 points from 15 matches, 27 goals for and 23 against.",
+        "Fetched recent results for Chelsea, most recent first: DWWLLLWL.",
+        "Fetched recent results for Aston Villa, most recent first: WDDWD.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "sunderland",
-          "name": "Sunderland"
+          "slug": "chelsea",
+          "name": "Chelsea"
         },
         {
-          "slug": "crystal-palace",
-          "name": "Crystal Palace"
+          "slug": "aston-villa",
+          "name": "Aston Villa"
         }
       ],
       "events": [
         {
-          "eventId": "401878738",
+          "eventId": "401879202",
           "leagueId": "epl",
-          "label": "Sunderland vs Crystal Palace"
+          "label": "Chelsea vs Aston Villa"
+        }
+      ]
+    },
+    {
+      "slug": "preview-deportivo-real-madrid-401882763",
+      "title": "Deportivo vs Real Madrid pre-match comparison",
+      "firstPublished": "2026-12-20",
+      "generatedOn": "2026-12-20",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Deportivo vs Real Madrid"
+        },
+        {
+          "label": "Competition",
+          "value": "La Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 20 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Deportivo position",
+          "value": "13"
+        },
+        {
+          "label": "Deportivo points",
+          "value": "19"
+        },
+        {
+          "label": "Deportivo played",
+          "value": "16"
+        },
+        {
+          "label": "Deportivo goals for",
+          "value": "20"
+        },
+        {
+          "label": "Deportivo goals against",
+          "value": "24"
+        },
+        {
+          "label": "Real Madrid position",
+          "value": "2"
+        },
+        {
+          "label": "Real Madrid points",
+          "value": "40"
+        },
+        {
+          "label": "Real Madrid played",
+          "value": "17"
+        },
+        {
+          "label": "Real Madrid goals for",
+          "value": "44"
+        },
+        {
+          "label": "Real Madrid goals against",
+          "value": "14"
+        },
+        {
+          "label": "Stadium",
+          "value": "Riazor"
+        },
+        {
+          "label": "Deportivo form",
+          "value": "WDWWL"
+        },
+        {
+          "label": "Real Madrid form",
+          "value": "WDWLWWWW"
+        }
+      ],
+      "paragraphs": [
+        "Deportivo against Real Madrid is on the La Liga scoreboard for Sun 20 Dec at 22:00 Europe/Nicosia, at Riazor.",
+        "Deportivo are 13th in the fetched table, with 19 points from 16 matches, 20 goals for and 24 against.",
+        "Real Madrid are 2nd, with 40 points from 17 matches, 44 goals for and 14 against.",
+        "Fetched recent results for Deportivo, most recent first: WDWWL.",
+        "Fetched recent results for Real Madrid, most recent first: WDWLWWWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "deportivo",
+          "name": "Deportivo"
+        },
+        {
+          "slug": "real-madrid",
+          "name": "Real Madrid"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401882763",
+          "leagueId": "laliga",
+          "label": "Deportivo vs Real Madrid"
+        }
+      ]
+    },
+    {
+      "slug": "preview-athletic-club-real-betis-401882765",
+      "title": "Athletic Club vs Real Betis pre-match comparison",
+      "firstPublished": "2026-12-20",
+      "generatedOn": "2026-12-20",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Athletic Club vs Real Betis"
+        },
+        {
+          "label": "Competition",
+          "value": "La Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Mon 21 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:00 Europe/Nicosia"
+        },
+        {
+          "label": "Athletic Club position",
+          "value": "8"
+        },
+        {
+          "label": "Athletic Club points",
+          "value": "24"
+        },
+        {
+          "label": "Athletic Club played",
+          "value": "16"
+        },
+        {
+          "label": "Athletic Club goals for",
+          "value": "26"
+        },
+        {
+          "label": "Athletic Club goals against",
+          "value": "17"
+        },
+        {
+          "label": "Real Betis position",
+          "value": "4"
+        },
+        {
+          "label": "Real Betis points",
+          "value": "31"
+        },
+        {
+          "label": "Real Betis played",
+          "value": "16"
+        },
+        {
+          "label": "Real Betis goals for",
+          "value": "28"
+        },
+        {
+          "label": "Real Betis goals against",
+          "value": "23"
+        },
+        {
+          "label": "Stadium",
+          "value": "San Mamés"
+        },
+        {
+          "label": "Athletic Club form",
+          "value": "WDWDW"
+        },
+        {
+          "label": "Real Betis form",
+          "value": "WDDWW"
+        }
+      ],
+      "paragraphs": [
+        "Athletic Club against Real Betis is on the La Liga scoreboard for Mon 21 Dec at 22:00 Europe/Nicosia, at San Mamés.",
+        "Athletic Club are 8th in the fetched table, with 24 points from 16 matches, 26 goals for and 17 against.",
+        "Real Betis are 4th, with 31 points from 16 matches, 28 goals for and 23 against.",
+        "Fetched recent results for Athletic Club, most recent first: WDWDW.",
+        "Fetched recent results for Real Betis, most recent first: WDDWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "athletic-club",
+          "name": "Athletic Club"
+        },
+        {
+          "slug": "real-betis",
+          "name": "Real Betis"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401882765",
+          "leagueId": "laliga",
+          "label": "Athletic Club vs Real Betis"
         }
       ]
     }
