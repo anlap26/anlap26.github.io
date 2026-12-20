@@ -1,0 +1,8 @@
+Anna: Shadow of the Titan (https://plibli.com/play/anna-titan/) - credits and licences
+
+Game design, code and sounds: Plibli.
+Sequel to Anna and the Lost Dragon (https://plibli.com/play/dragon-maze/).
+3D engine: three.js, MIT licence, https://threejs.org/ (bundled in anna-titan.js).
+Key art: original artwork created for this game.
+Sound effects: synthesised live in the browser with the Web Audio API.
+Fonts: Outfit, Oxanium and Cinzel from Google Fonts, SIL Open Font Licence 1.1.

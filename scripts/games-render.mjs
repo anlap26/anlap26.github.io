@@ -54,6 +54,7 @@ export const MANUAL_PAGES = [
   { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
   { path: "/games/play/pava-on-ice/", lastmod: "2026-12-17" },
   { path: "/games/play/dragon-maze/", lastmod: "2026-12-17" },
+  { path: "/games/play/anna-titan/", lastmod: "2026-12-20" },
 ];
 
 export const FNATI_GUIDES = [
@@ -504,6 +505,7 @@ ${body}
       <a href="/games/fnati/">FNATI release date</a>
       <a href="/games/play/pava-frost-rush/">Play Pava Frost Rush</a>
       <a href="/games/play/dragon-maze/">Play Dragon Maze</a>
+      <a href="/games/play/anna-titan/">Play Anna: Shadow of the Titan</a>
       <a href="/games/play/pava-run/">Play Pava Run</a>
       <a href="/games/faq/">Release date FAQ</a>
       <a href="/games/all/">All games</a>
@@ -640,6 +642,15 @@ const OUR_GAMES = [
     alt: "Anna and the Lost Dragon key art: a white-haired warrior before towering sandstone ruins with a giant stone face, a baby dragon and dragon eggs",
     kind: "3D maze",
     hook: "Run, dodge traps and find dragon eggs in ancient ruins.",
+    genre: "Adventure",
+  },
+  {
+    path: "/games/play/anna-titan/",
+    name: "Anna: Shadow of the Titan",
+    art: "/games/art/anna-titan.webp",
+    alt: "Anna: Shadow of the Titan key art: blonde Anna before the glowing Dragon Gate, a burning citadel and the winged Lava Titan",
+    kind: "3D adventure",
+    hook: "Ride to the burning citadel, hide from the Titan, then strike from dragonback.",
     genre: "Adventure",
   },
   {
@@ -1193,7 +1204,7 @@ function trustPages() {
         </section>
         <section>
           <h2>Original browser games</h2>
-          <p>Plibli also publishes original free games that run in the browser, including <a href="/games/play/orbit-gap/">Orbit Gap</a>, <a href="/games/play/pava-run/">Pava Run</a>, <a href="/games/play/pava-frost-rush/">Pava Frost Rush</a>, <a href="/games/play/pava-on-ice/">Pava on Ice</a>, <a href="/games/play/pavas-ice-rush/">Pava's Ice Rush</a> and <a href="/games/play/dragon-maze/">Anna and the Lost Dragon</a>. They need no download and no account.</p>
+          <p>Plibli also publishes original free games that run in the browser, including <a href="/games/play/orbit-gap/">Orbit Gap</a>, <a href="/games/play/pava-run/">Pava Run</a>, <a href="/games/play/pava-frost-rush/">Pava Frost Rush</a>, <a href="/games/play/pava-on-ice/">Pava on Ice</a>, <a href="/games/play/pavas-ice-rush/">Pava's Ice Rush</a>, <a href="/games/play/dragon-maze/">Anna and the Lost Dragon</a> and <a href="/games/play/anna-titan/">Anna: Shadow of the Titan</a>. They need no download and no account.</p>
         </section>
         <section>
           <h2>Editorial independence</h2>

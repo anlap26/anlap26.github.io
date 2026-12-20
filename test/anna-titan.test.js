@@ -1,0 +1,24 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile, access } from "node:fs/promises";
+
+test("Anna: Shadow of the Titan page has schema, controls, assets and no promo word free", async () => {
+  const dir = new URL("../games/play/anna-titan/", import.meta.url);
+  const html = await readFile(new URL("index.html", dir), "utf8");
+  const js = await readFile(new URL("anna-titan.js", dir), "utf8");
+  assert.match(html, /Anna: Shadow of the Titan/);
+  assert.match(html, /"@type":\["VideoGame","WebApplication"\]/);
+  assert.match(html, /user-scalable=no/);
+  assert.match(html, /touch-action:\s*none/);
+  assert.match(html, /WASD/);
+  assert.match(html, /gc\.zgo\.at\/count\.js/);
+  assert.match(html, /href="\/games\/play\/dragon-maze\/"/);
+  assert.doesNotMatch(html, /Cyprus|Limassol/);
+  const promo = html.slice(html.indexOf("<h1>"), html.indexOf("<section>"));
+  assert.doesNotMatch(promo, /\bfree\b/i);
+  assert.match(js, /Shadow of the Titan|anna-titan|Phase/);
+  for (const f of ["anna-titan.js", "og-anna-titan.jpg", "poster.jpg", "CREDITS.txt"]) {
+    await access(new URL(f, dir));
+  }
+  await access(new URL("../games/art/anna-titan.webp", import.meta.url));
+});
