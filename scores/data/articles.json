@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "505"
+          "value": "508"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "165.0"
+          "value": "166.0"
         },
         {
           "label": "Goals per match",
@@ -73,7 +73,7 @@
         },
         {
           "label": "Most goals for",
-          "value": "Barcelona 68"
+          "value": "Barcelona 71"
         },
         {
           "label": "Fewest goals against",
@@ -82,8 +82,8 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 505 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 165.0 matches and 3.06 goals per match.",
-        "Barcelona have the most goals for on that table, 68. Real Madrid have the fewest goals against, 14.",
+        "Added together, those clubs have 508 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 166.0 matches and 3.06 goals per match.",
+        "Barcelona have the most goals for on that table, 71. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -301,7 +301,7 @@
         },
         {
           "label": "La Liga goals",
-          "value": "505"
+          "value": "508"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -323,7 +323,7 @@
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.49 goals per match from 429 goals. Serie A 3.12 goals per match from 484 goals. La Liga 3.06 goals per match from 505 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.81 goals per match from 435 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.49 goals per match from 429 goals. Serie A 3.12 goals per match from 484 goals. La Liga 3.06 goals per match from 508 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.81 goals per match from 435 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -453,7 +453,7 @@
         },
         {
           "label": "Barcelona",
-          "value": "7 wins"
+          "value": "8 wins"
         },
         {
           "label": "Apoel Nicosia",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 7 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 defeats. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins. Manchester United: 1 defeats. Real Madrid: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Omonia Nicosia: 2 wins. Tottenham Hotspur: 2 defeats. Arsenal: 1 wins. Atlético Madrid: 1 draws. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins. Manchester United: 1 defeats. Real Madrid: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
