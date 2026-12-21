@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-21",
+  "generatedOn": "2026-12-22",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "League",
@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "451"
+          "value": "453"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "159.0"
+          "value": "160.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.84"
+          "value": "2.83"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 451 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 159.0 matches and 2.84 goals per match.",
+        "Added together, those clubs have 453 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 160.0 matches and 2.83 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 32. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "League",
@@ -61,11 +61,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "521"
+          "value": "524"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "171.0"
+          "value": "172.0"
         },
         {
           "label": "Goals per match",
@@ -82,7 +82,7 @@
       ],
       "paragraphs": [
         "This piece uses the La Liga table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 521 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 171.0 matches and 3.05 goals per match.",
+        "Added together, those clubs have 524 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 172.0 matches and 3.05 goals per match.",
         "Barcelona have the most goals for on that table, 71. Real Madrid have the fewest goals against, 14.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -301,7 +301,7 @@
         },
         {
           "label": "La Liga goals",
-          "value": "521"
+          "value": "524"
         },
         {
           "label": "Ligue 1 goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.84"
+          "value": "2.83"
         },
         {
           "label": "Premier League goals",
-          "value": "451"
+          "value": "453"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 521 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.84 goals per match from 451 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.83 goals per match from 453 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-21",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -497,7 +497,7 @@
         },
         {
           "label": "Chelsea",
-          "value": "1 draws"
+          "value": "1 defeats"
         },
         {
           "label": "Internazionale",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Tottenham Hotspur: 2 defeats. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 draws. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Tottenham Hotspur: 2 defeats. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 defeats. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 wins. Manchester City: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-chelsea-aston-villa-401879202",
-      "title": "Chelsea vs Aston Villa pre-match comparison",
-      "firstPublished": "2026-12-20",
-      "generatedOn": "2026-12-21",
+      "slug": "preview-braga-academico-de-viseu-401885363",
+      "title": "Braga vs Académico de Viseu pre-match comparison",
+      "firstPublished": "2026-12-22",
+      "generatedOn": "2026-12-22",
       "facts": [
         {
           "label": "Match",
-          "value": "Chelsea vs Aston Villa"
+          "value": "Braga vs Académico de Viseu"
         },
         {
           "label": "Competition",
-          "value": "Premier League"
+          "value": "Primeira Liga"
         },
         {
           "label": "Date",
-          "value": "Mon 21 Dec"
+          "value": "Tue 22 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
+          "value": "20:45 Europe/Nicosia"
         },
         {
-          "label": "Chelsea position",
-          "value": "9"
-        },
-        {
-          "label": "Chelsea points",
-          "value": "23"
-        },
-        {
-          "label": "Chelsea played",
-          "value": "15"
-        },
-        {
-          "label": "Chelsea goals for",
-          "value": "30"
-        },
-        {
-          "label": "Chelsea goals against",
-          "value": "27"
-        },
-        {
-          "label": "Aston Villa position",
-          "value": "11"
-        },
-        {
-          "label": "Aston Villa points",
-          "value": "22"
-        },
-        {
-          "label": "Aston Villa played",
-          "value": "15"
-        },
-        {
-          "label": "Aston Villa goals for",
-          "value": "27"
-        },
-        {
-          "label": "Aston Villa goals against",
-          "value": "23"
-        },
-        {
-          "label": "Stadium",
-          "value": "Stamford Bridge"
-        },
-        {
-          "label": "Chelsea form",
-          "value": "DWWLLLWL"
-        },
-        {
-          "label": "Aston Villa form",
-          "value": "WDDWD"
-        }
-      ],
-      "paragraphs": [
-        "Chelsea against Aston Villa is on the Premier League scoreboard for Mon 21 Dec at 22:00 Europe/Nicosia, at Stamford Bridge.",
-        "Chelsea are 9th in the fetched table, with 23 points from 15 matches, 30 goals for and 27 against.",
-        "Aston Villa are 11th, with 22 points from 15 matches, 27 goals for and 23 against.",
-        "Fetched recent results for Chelsea, most recent first: DWWLLLWL.",
-        "Fetched recent results for Aston Villa, most recent first: WDDWD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "chelsea",
-          "name": "Chelsea"
-        },
-        {
-          "slug": "aston-villa",
-          "name": "Aston Villa"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879202",
-          "leagueId": "epl",
-          "label": "Chelsea vs Aston Villa"
-        }
-      ]
-    },
-    {
-      "slug": "preview-athletic-club-real-betis-401882765",
-      "title": "Athletic Club vs Real Betis pre-match comparison",
-      "firstPublished": "2026-12-20",
-      "generatedOn": "2026-12-21",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Athletic Club vs Real Betis"
-        },
-        {
-          "label": "Competition",
-          "value": "La Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 21 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Athletic Club position",
-          "value": "8"
-        },
-        {
-          "label": "Athletic Club points",
-          "value": "24"
-        },
-        {
-          "label": "Athletic Club played",
-          "value": "16"
-        },
-        {
-          "label": "Athletic Club goals for",
-          "value": "26"
-        },
-        {
-          "label": "Athletic Club goals against",
-          "value": "17"
-        },
-        {
-          "label": "Real Betis position",
-          "value": "4"
-        },
-        {
-          "label": "Real Betis points",
-          "value": "31"
-        },
-        {
-          "label": "Real Betis played",
-          "value": "16"
-        },
-        {
-          "label": "Real Betis goals for",
-          "value": "28"
-        },
-        {
-          "label": "Real Betis goals against",
-          "value": "23"
-        },
-        {
-          "label": "Stadium",
-          "value": "San Mamés"
-        },
-        {
-          "label": "Athletic Club form",
-          "value": "WDWDW"
-        },
-        {
-          "label": "Real Betis form",
-          "value": "WDDWW"
-        }
-      ],
-      "paragraphs": [
-        "Athletic Club against Real Betis is on the La Liga scoreboard for Mon 21 Dec at 22:00 Europe/Nicosia, at San Mamés.",
-        "Athletic Club are 8th in the fetched table, with 24 points from 16 matches, 26 goals for and 17 against.",
-        "Real Betis are 4th, with 31 points from 16 matches, 28 goals for and 23 against.",
-        "Fetched recent results for Athletic Club, most recent first: WDWDW.",
-        "Fetched recent results for Real Betis, most recent first: WDDWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "athletic-club",
-          "name": "Athletic Club"
-        },
-        {
-          "slug": "real-betis",
-          "name": "Real Betis"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401882765",
-          "leagueId": "laliga",
-          "label": "Athletic Club vs Real Betis"
-        }
-      ]
-    },
-    {
-      "slug": "preview-trabzonspor-kocaelispor-401888220",
-      "title": "Trabzonspor vs Kocaelispor pre-match comparison",
-      "firstPublished": "2026-12-20",
-      "generatedOn": "2026-12-21",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Trabzonspor vs Kocaelispor"
-        },
-        {
-          "label": "Competition",
-          "value": "Super Lig"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 21 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:00 Europe/Nicosia"
-        },
-        {
-          "label": "Trabzonspor position",
-          "value": "3"
-        },
-        {
-          "label": "Trabzonspor points",
-          "value": "34"
-        },
-        {
-          "label": "Trabzonspor played",
-          "value": "15"
-        },
-        {
-          "label": "Trabzonspor goals for",
-          "value": "32"
-        },
-        {
-          "label": "Trabzonspor goals against",
-          "value": "11"
-        },
-        {
-          "label": "Kocaelispor position",
+          "label": "Braga position",
           "value": "7"
         },
         {
-          "label": "Kocaelispor points",
-          "value": "27"
+          "label": "Braga points",
+          "value": "21"
         },
         {
-          "label": "Kocaelispor played",
-          "value": "15"
-        },
-        {
-          "label": "Kocaelispor goals for",
-          "value": "20"
-        },
-        {
-          "label": "Kocaelispor goals against",
+          "label": "Braga played",
           "value": "14"
         },
         {
+          "label": "Braga goals for",
+          "value": "19"
+        },
+        {
+          "label": "Braga goals against",
+          "value": "17"
+        },
+        {
+          "label": "Académico de Viseu position",
+          "value": "8"
+        },
+        {
+          "label": "Académico de Viseu points",
+          "value": "21"
+        },
+        {
+          "label": "Académico de Viseu played",
+          "value": "14"
+        },
+        {
+          "label": "Académico de Viseu goals for",
+          "value": "18"
+        },
+        {
+          "label": "Académico de Viseu goals against",
+          "value": "19"
+        },
+        {
           "label": "Stadium",
-          "value": "Papara Park"
+          "value": "Estádio Municipal de Braga"
         },
         {
-          "label": "Trabzonspor form",
-          "value": "LLWWW"
+          "label": "Braga form",
+          "value": "WLLWD"
         },
         {
-          "label": "Kocaelispor form",
-          "value": "WDWDW"
+          "label": "Académico de Viseu form",
+          "value": "DLLLW"
         }
       ],
       "paragraphs": [
-        "Trabzonspor against Kocaelispor is on the Super Lig scoreboard for Mon 21 Dec at 19:00 Europe/Nicosia, at Papara Park.",
-        "Trabzonspor are 3rd in the fetched table, with 34 points from 15 matches, 32 goals for and 11 against.",
-        "Kocaelispor are 7th, with 27 points from 15 matches, 20 goals for and 14 against.",
-        "Fetched recent results for Trabzonspor, most recent first: LLWWW.",
-        "Fetched recent results for Kocaelispor, most recent first: WDWDW.",
+        "Braga against Académico de Viseu is on the Primeira Liga scoreboard for Tue 22 Dec at 20:45 Europe/Nicosia, at Estádio Municipal de Braga.",
+        "Braga are 7th in the fetched table, with 21 points from 14 matches, 19 goals for and 17 against.",
+        "Académico de Viseu are 8th, with 21 points from 14 matches, 18 goals for and 19 against.",
+        "Fetched recent results for Braga, most recent first: WLLWD.",
+        "Fetched recent results for Académico de Viseu, most recent first: DLLLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "trabzonspor",
-          "name": "Trabzonspor"
+          "slug": "braga",
+          "name": "Braga"
         },
         {
-          "slug": "kocaelispor",
-          "name": "Kocaelispor"
+          "slug": "academico-de-viseu",
+          "name": "Académico de Viseu"
         }
       ],
       "events": [
         {
-          "eventId": "401888220",
-          "leagueId": "superlig",
-          "label": "Trabzonspor vs Kocaelispor"
+          "eventId": "401885363",
+          "leagueId": "primeira",
+          "label": "Braga vs Académico de Viseu"
+        }
+      ]
+    },
+    {
+      "slug": "preview-sporting-cp-estoril-401885358",
+      "title": "Sporting CP vs Estoril pre-match comparison",
+      "firstPublished": "2026-12-22",
+      "generatedOn": "2026-12-22",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Sporting CP vs Estoril"
+        },
+        {
+          "label": "Competition",
+          "value": "Primeira Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Tue 22 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:45 Europe/Nicosia"
+        },
+        {
+          "label": "Sporting CP position",
+          "value": "3"
+        },
+        {
+          "label": "Sporting CP points",
+          "value": "30"
+        },
+        {
+          "label": "Sporting CP played",
+          "value": "14"
+        },
+        {
+          "label": "Sporting CP goals for",
+          "value": "31"
+        },
+        {
+          "label": "Sporting CP goals against",
+          "value": "15"
+        },
+        {
+          "label": "Estoril position",
+          "value": "18"
+        },
+        {
+          "label": "Estoril points",
+          "value": "6"
+        },
+        {
+          "label": "Estoril played",
+          "value": "13"
+        },
+        {
+          "label": "Estoril goals for",
+          "value": "8"
+        },
+        {
+          "label": "Estoril goals against",
+          "value": "23"
+        },
+        {
+          "label": "Stadium",
+          "value": "Estádio José Alvalade"
+        },
+        {
+          "label": "Sporting CP form",
+          "value": "WWDWL"
+        },
+        {
+          "label": "Estoril form",
+          "value": "WDLLL"
+        }
+      ],
+      "paragraphs": [
+        "Sporting CP against Estoril is on the Primeira Liga scoreboard for Tue 22 Dec at 22:45 Europe/Nicosia, at Estádio José Alvalade.",
+        "Sporting CP are 3rd in the fetched table, with 30 points from 14 matches, 31 goals for and 15 against.",
+        "Estoril are 18th, with 6 points from 13 matches, 8 goals for and 23 against.",
+        "Fetched recent results for Sporting CP, most recent first: WWDWL.",
+        "Fetched recent results for Estoril, most recent first: WDLLL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "sporting-cp",
+          "name": "Sporting CP"
+        },
+        {
+          "slug": "estoril",
+          "name": "Estoril"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401885358",
+          "leagueId": "primeira",
+          "label": "Sporting CP vs Estoril"
+        }
+      ]
+    },
+    {
+      "slug": "preview-olympiacos-aek-athens-401896717",
+      "title": "Olympiacos vs AEK Athens pre-match comparison",
+      "firstPublished": "2026-12-22",
+      "generatedOn": "2026-12-22",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Olympiacos vs AEK Athens"
+        },
+        {
+          "label": "Competition",
+          "value": "Super League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 23 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "20:00 Europe/Nicosia"
+        },
+        {
+          "label": "Olympiacos position",
+          "value": "2"
+        },
+        {
+          "label": "Olympiacos points",
+          "value": "35"
+        },
+        {
+          "label": "Olympiacos played",
+          "value": "14"
+        },
+        {
+          "label": "Olympiacos goals for",
+          "value": "30"
+        },
+        {
+          "label": "Olympiacos goals against",
+          "value": "8"
+        },
+        {
+          "label": "AEK Athens position",
+          "value": "3"
+        },
+        {
+          "label": "AEK Athens points",
+          "value": "33"
+        },
+        {
+          "label": "AEK Athens played",
+          "value": "14"
+        },
+        {
+          "label": "AEK Athens goals for",
+          "value": "34"
+        },
+        {
+          "label": "AEK Athens goals against",
+          "value": "8"
+        },
+        {
+          "label": "Stadium",
+          "value": "Georgios Karaiskakis Stadium"
+        },
+        {
+          "label": "Olympiacos form",
+          "value": "WWDWL"
+        },
+        {
+          "label": "AEK Athens form",
+          "value": "DWWDW"
+        }
+      ],
+      "paragraphs": [
+        "Olympiacos against AEK Athens is on the Super League scoreboard for Wed 23 Dec at 20:00 Europe/Nicosia, at Georgios Karaiskakis Stadium.",
+        "Olympiacos are 2nd in the fetched table, with 35 points from 14 matches, 30 goals for and 8 against.",
+        "AEK Athens are 3rd, with 33 points from 14 matches, 34 goals for and 8 against.",
+        "Fetched recent results for Olympiacos, most recent first: WWDWL.",
+        "Fetched recent results for AEK Athens, most recent first: DWWDW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "olympiacos",
+          "name": "Olympiacos"
+        },
+        {
+          "slug": "aek-athens",
+          "name": "AEK Athens"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401896717",
+          "leagueId": "greek",
+          "label": "Olympiacos vs AEK Athens"
         }
       ]
     }
