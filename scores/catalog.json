@@ -630,36 +630,6 @@
       "path": "/scores/football/matches/chelsea-vs-aston-villa-401879202/"
     },
     {
-      "eventId": "401874836",
-      "leagueId": "seriea",
-      "label": "Fiorentina vs Bologna",
-      "path": "/scores/football/matches/fiorentina-vs-bologna-401874836/"
-    },
-    {
-      "eventId": "401874785",
-      "leagueId": "seriea",
-      "label": "Torino vs Cagliari",
-      "path": "/scores/football/matches/torino-vs-cagliari-401874785/"
-    },
-    {
-      "eventId": "401875118",
-      "leagueId": "seriea",
-      "label": "Venezia vs Monza",
-      "path": "/scores/football/matches/venezia-vs-monza-401875118/"
-    },
-    {
-      "eventId": "401875045",
-      "leagueId": "seriea",
-      "label": "Genoa vs Udinese",
-      "path": "/scores/football/matches/genoa-vs-udinese-401875045/"
-    },
-    {
-      "eventId": "401874777",
-      "leagueId": "seriea",
-      "label": "Atalanta vs Napoli",
-      "path": "/scores/football/matches/atalanta-vs-napoli-401874777/"
-    },
-    {
       "eventId": "401882759",
       "leagueId": "laliga",
       "label": "Rayo Vallecano vs Málaga",
@@ -694,6 +664,48 @@
       "leagueId": "laliga",
       "label": "Athletic Club vs Real Betis",
       "path": "/scores/football/matches/athletic-club-vs-real-betis-401882765/"
+    },
+    {
+      "eventId": "401899486",
+      "leagueId": "serieb",
+      "label": "Catanzaro vs Arezzo",
+      "path": "/scores/football/matches/catanzaro-vs-arezzo-401899486/"
+    },
+    {
+      "eventId": "401899480",
+      "leagueId": "serieb",
+      "label": "Palermo vs Virtus Entella",
+      "path": "/scores/football/matches/palermo-vs-virtus-entella-401899480/"
+    },
+    {
+      "eventId": "401874836",
+      "leagueId": "seriea",
+      "label": "Fiorentina vs Bologna",
+      "path": "/scores/football/matches/fiorentina-vs-bologna-401874836/"
+    },
+    {
+      "eventId": "401874785",
+      "leagueId": "seriea",
+      "label": "Torino vs Cagliari",
+      "path": "/scores/football/matches/torino-vs-cagliari-401874785/"
+    },
+    {
+      "eventId": "401875118",
+      "leagueId": "seriea",
+      "label": "Venezia vs Monza",
+      "path": "/scores/football/matches/venezia-vs-monza-401875118/"
+    },
+    {
+      "eventId": "401875045",
+      "leagueId": "seriea",
+      "label": "Genoa vs Udinese",
+      "path": "/scores/football/matches/genoa-vs-udinese-401875045/"
+    },
+    {
+      "eventId": "401874777",
+      "leagueId": "seriea",
+      "label": "Atalanta vs Napoli",
+      "path": "/scores/football/matches/atalanta-vs-napoli-401874777/"
     },
     {
       "eventId": "401884697",
@@ -742,18 +754,6 @@
       "leagueId": "eredivisie",
       "label": "PSV Eindhoven vs PEC Zwolle",
       "path": "/scores/football/matches/psv-eindhoven-vs-pec-zwolle-401875505/"
-    },
-    {
-      "eventId": "401899486",
-      "leagueId": "serieb",
-      "label": "Catanzaro vs Arezzo",
-      "path": "/scores/football/matches/catanzaro-vs-arezzo-401899486/"
-    },
-    {
-      "eventId": "401899480",
-      "leagueId": "serieb",
-      "label": "Palermo vs Virtus Entella",
-      "path": "/scores/football/matches/palermo-vs-virtus-entella-401899480/"
     },
     {
       "eventId": "401888362",
@@ -822,30 +822,6 @@
       "path": "/scores/football/matches/sporting-cp-vs-estoril-401885358/"
     },
     {
-      "eventId": "401896704",
-      "leagueId": "greek",
-      "label": "Olympiacos vs Panetolikos",
-      "path": "/scores/football/matches/olympiacos-vs-panetolikos-401896704/"
-    },
-    {
-      "eventId": "401896801",
-      "leagueId": "greek",
-      "label": "Panathinaikos vs Iraklis",
-      "path": "/scores/football/matches/panathinaikos-vs-iraklis-401896801/"
-    },
-    {
-      "eventId": "401896802",
-      "leagueId": "greek",
-      "label": "OFI Crete vs Kalamata",
-      "path": "/scores/football/matches/ofi-crete-vs-kalamata-401896802/"
-    },
-    {
-      "eventId": "401896707",
-      "leagueId": "greek",
-      "label": "Aris vs AEK Athens",
-      "path": "/scores/football/matches/aris-vs-aek-athens-401896707/"
-    },
-    {
       "eventId": "401878308",
       "leagueId": "scottish",
       "label": "Aberdeen vs Celtic",
@@ -880,6 +856,30 @@
       "leagueId": "belgian",
       "label": "KVC Westerlo vs KAA Gent",
       "path": "/scores/football/matches/kvc-westerlo-vs-kaa-gent-401878907/"
+    },
+    {
+      "eventId": "401896704",
+      "leagueId": "greek",
+      "label": "Olympiacos vs Panetolikos",
+      "path": "/scores/football/matches/olympiacos-vs-panetolikos-401896704/"
+    },
+    {
+      "eventId": "401896801",
+      "leagueId": "greek",
+      "label": "Panathinaikos vs Iraklis",
+      "path": "/scores/football/matches/panathinaikos-vs-iraklis-401896801/"
+    },
+    {
+      "eventId": "401896802",
+      "leagueId": "greek",
+      "label": "OFI Crete vs Kalamata",
+      "path": "/scores/football/matches/ofi-crete-vs-kalamata-401896802/"
+    },
+    {
+      "eventId": "401896707",
+      "leagueId": "greek",
+      "label": "Aris vs AEK Athens",
+      "path": "/scores/football/matches/aris-vs-aek-athens-401896707/"
     }
   ],
   "leagues": [
