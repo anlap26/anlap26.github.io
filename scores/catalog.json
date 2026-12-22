@@ -612,6 +612,18 @@
       "path": "/scores/football/matches/athletic-club-vs-real-betis-401882765/"
     },
     {
+      "eventId": "401888220",
+      "leagueId": "superlig",
+      "label": "Trabzonspor vs Kocaelispor",
+      "path": "/scores/football/matches/trabzonspor-vs-kocaelispor-401888220/"
+    },
+    {
+      "eventId": "401896717",
+      "leagueId": "greek",
+      "label": "Olympiacos vs AEK Athens",
+      "path": "/scores/football/matches/olympiacos-vs-aek-athens-401896717/"
+    },
+    {
       "eventId": "401885360",
       "leagueId": "primeira",
       "label": "Rio Ave vs Benfica",
@@ -634,18 +646,6 @@
       "leagueId": "primeira",
       "label": "Sporting CP vs Estoril",
       "path": "/scores/football/matches/sporting-cp-vs-estoril-401885358/"
-    },
-    {
-      "eventId": "401896717",
-      "leagueId": "greek",
-      "label": "Olympiacos vs AEK Athens",
-      "path": "/scores/football/matches/olympiacos-vs-aek-athens-401896717/"
-    },
-    {
-      "eventId": "401888220",
-      "leagueId": "superlig",
-      "label": "Trabzonspor vs Kocaelispor",
-      "path": "/scores/football/matches/trabzonspor-vs-kocaelispor-401888220/"
     }
   ],
   "leagues": [
