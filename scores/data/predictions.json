@@ -16245,10 +16245,14 @@
       "awayPoints": 21,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a home win for Braga. Braga: 21 points from 14 matches. 19 goals for and 17 against. Recent form, most recent first: WLLWD. Strength 1.48. Académico de Viseu: 21 points from 14 matches. 18 goals for and 19 against. Recent form, most recent first: DLLLW. Strength 1.21. Edge after a fixed +0.25 home adjustment is 0.52. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "2",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-22T23:33:31.445Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–2, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "primeira:401885358",
@@ -16273,10 +16277,14 @@
       "awayPoints": 6,
       "awayPlayed": 13,
       "explanation": "Model form-table-v1 calls a home win for Sporting CP. Sporting CP: 30 points from 14 matches. 31 goals for and 15 against. Recent form, most recent first: WWDWL. Strength 2.26. Estoril: 6 points from 13 matches. 8 goals for and 23 against. Recent form, most recent first: WDLLL. Strength 0.42. Edge after a fixed +0.25 home adjustment is 2.08. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "3",
+        "away": "1",
+        "code": "H"
+      },
+      "hit": true,
+      "settledAt": "2026-12-22T23:33:31.445Z",
+      "review": "What matched: the pre-match call was a home win, and the match finished 3–1, a home win. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     },
     {
       "id": "greek:401896717",

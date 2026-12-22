@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-22",
+  "generatedOn": "2026-12-23",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,212 +595,10 @@
       "events": []
     },
     {
-      "slug": "preview-braga-academico-de-viseu-401885363",
-      "title": "Braga vs Académico de Viseu pre-match comparison",
-      "firstPublished": "2026-12-22",
-      "generatedOn": "2026-12-22",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Braga vs Académico de Viseu"
-        },
-        {
-          "label": "Competition",
-          "value": "Primeira Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Tue 22 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "20:45 Europe/Nicosia"
-        },
-        {
-          "label": "Braga position",
-          "value": "7"
-        },
-        {
-          "label": "Braga points",
-          "value": "21"
-        },
-        {
-          "label": "Braga played",
-          "value": "14"
-        },
-        {
-          "label": "Braga goals for",
-          "value": "19"
-        },
-        {
-          "label": "Braga goals against",
-          "value": "17"
-        },
-        {
-          "label": "Académico de Viseu position",
-          "value": "8"
-        },
-        {
-          "label": "Académico de Viseu points",
-          "value": "21"
-        },
-        {
-          "label": "Académico de Viseu played",
-          "value": "14"
-        },
-        {
-          "label": "Académico de Viseu goals for",
-          "value": "18"
-        },
-        {
-          "label": "Académico de Viseu goals against",
-          "value": "19"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estádio Municipal de Braga"
-        },
-        {
-          "label": "Braga form",
-          "value": "WLLWD"
-        },
-        {
-          "label": "Académico de Viseu form",
-          "value": "DLLLW"
-        }
-      ],
-      "paragraphs": [
-        "Braga against Académico de Viseu is on the Primeira Liga scoreboard for Tue 22 Dec at 20:45 Europe/Nicosia, at Estádio Municipal de Braga.",
-        "Braga are 7th in the fetched table, with 21 points from 14 matches, 19 goals for and 17 against.",
-        "Académico de Viseu are 8th, with 21 points from 14 matches, 18 goals for and 19 against.",
-        "Fetched recent results for Braga, most recent first: WLLWD.",
-        "Fetched recent results for Académico de Viseu, most recent first: DLLLW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "braga",
-          "name": "Braga"
-        },
-        {
-          "slug": "academico-de-viseu",
-          "name": "Académico de Viseu"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401885363",
-          "leagueId": "primeira",
-          "label": "Braga vs Académico de Viseu"
-        }
-      ]
-    },
-    {
-      "slug": "preview-sporting-cp-estoril-401885358",
-      "title": "Sporting CP vs Estoril pre-match comparison",
-      "firstPublished": "2026-12-22",
-      "generatedOn": "2026-12-22",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Sporting CP vs Estoril"
-        },
-        {
-          "label": "Competition",
-          "value": "Primeira Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Tue 22 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:45 Europe/Nicosia"
-        },
-        {
-          "label": "Sporting CP position",
-          "value": "3"
-        },
-        {
-          "label": "Sporting CP points",
-          "value": "30"
-        },
-        {
-          "label": "Sporting CP played",
-          "value": "14"
-        },
-        {
-          "label": "Sporting CP goals for",
-          "value": "31"
-        },
-        {
-          "label": "Sporting CP goals against",
-          "value": "15"
-        },
-        {
-          "label": "Estoril position",
-          "value": "18"
-        },
-        {
-          "label": "Estoril points",
-          "value": "6"
-        },
-        {
-          "label": "Estoril played",
-          "value": "13"
-        },
-        {
-          "label": "Estoril goals for",
-          "value": "8"
-        },
-        {
-          "label": "Estoril goals against",
-          "value": "23"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estádio José Alvalade"
-        },
-        {
-          "label": "Sporting CP form",
-          "value": "WWDWL"
-        },
-        {
-          "label": "Estoril form",
-          "value": "WDLLL"
-        }
-      ],
-      "paragraphs": [
-        "Sporting CP against Estoril is on the Primeira Liga scoreboard for Tue 22 Dec at 22:45 Europe/Nicosia, at Estádio José Alvalade.",
-        "Sporting CP are 3rd in the fetched table, with 30 points from 14 matches, 31 goals for and 15 against.",
-        "Estoril are 18th, with 6 points from 13 matches, 8 goals for and 23 against.",
-        "Fetched recent results for Sporting CP, most recent first: WWDWL.",
-        "Fetched recent results for Estoril, most recent first: WDLLL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "sporting-cp",
-          "name": "Sporting CP"
-        },
-        {
-          "slug": "estoril",
-          "name": "Estoril"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401885358",
-          "leagueId": "primeira",
-          "label": "Sporting CP vs Estoril"
-        }
-      ]
-    },
-    {
       "slug": "preview-olympiacos-aek-athens-401896717",
       "title": "Olympiacos vs AEK Athens pre-match comparison",
       "firstPublished": "2026-12-22",
-      "generatedOn": "2026-12-22",
+      "generatedOn": "2026-12-23",
       "facts": [
         {
           "label": "Match",
