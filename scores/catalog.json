@@ -600,18 +600,6 @@
   ],
   "matches": [
     {
-      "eventId": "401885363",
-      "leagueId": "primeira",
-      "label": "Braga vs Académico de Viseu",
-      "path": "/scores/football/matches/braga-vs-academico-de-viseu-401885363/"
-    },
-    {
-      "eventId": "401885358",
-      "leagueId": "primeira",
-      "label": "Sporting CP vs Estoril",
-      "path": "/scores/football/matches/sporting-cp-vs-estoril-401885358/"
-    },
-    {
       "eventId": "401896717",
       "leagueId": "greek",
       "label": "Olympiacos vs AEK Athens",
@@ -820,18 +808,6 @@
         "juventus",
         "liverpool",
         "manchester-city"
-      ]
-    },
-    {
-      "slug": "preview-olympiacos-aek-athens-401896717",
-      "title": "Olympiacos vs AEK Athens pre-match comparison",
-      "path": "/scores/football/analysis/preview-olympiacos-aek-athens-401896717/",
-      "eventIds": [
-        "401896717"
-      ],
-      "clubSlugs": [
-        "olympiacos",
-        "aek-athens"
       ]
     }
   ],

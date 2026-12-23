@@ -16309,10 +16309,14 @@
       "awayPoints": 33,
       "awayPlayed": 14,
       "explanation": "Model form-table-v1 calls a draw. Olympiacos: 35 points from 14 matches. 30 goals for and 8 against. Recent form, most recent first: WWDWL. Strength 2.54. AEK Athens: 33 points from 14 matches. 34 goals for and 8 against. Recent form, most recent first: DWWDW. Strength 2.57. Edge after a fixed +0.25 home adjustment is 0.21. A home win needs an edge of at least 0.35, an away win needs -0.35 or lower, and the band in between is a draw call.",
-      "actual": null,
-      "hit": null,
-      "settledAt": null,
-      "review": null
+      "actual": {
+        "home": "1",
+        "away": "1",
+        "code": "D"
+      },
+      "hit": true,
+      "settledAt": "2026-12-23T22:52:42.286Z",
+      "review": "What matched: the pre-match call was a draw, and the match finished 1–1, a draw. Where it was wrong: nothing in the outcome call. Why: form-table-v1 compared season points per game, the form string stored with the call, goal difference per game, and a fixed +0.25 home adjustment. The result was not used to write the call."
     }
   ]
 }

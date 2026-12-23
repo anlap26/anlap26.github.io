@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-23",
+  "generatedOn": "2026-12-24",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-23",
+      "generatedOn": "2026-12-24",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -593,107 +593,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "slug": "preview-olympiacos-aek-athens-401896717",
-      "title": "Olympiacos vs AEK Athens pre-match comparison",
-      "firstPublished": "2026-12-22",
-      "generatedOn": "2026-12-23",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Olympiacos vs AEK Athens"
-        },
-        {
-          "label": "Competition",
-          "value": "Super League"
-        },
-        {
-          "label": "Date",
-          "value": "Wed 23 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "20:00 Europe/Nicosia"
-        },
-        {
-          "label": "Olympiacos position",
-          "value": "2"
-        },
-        {
-          "label": "Olympiacos points",
-          "value": "35"
-        },
-        {
-          "label": "Olympiacos played",
-          "value": "14"
-        },
-        {
-          "label": "Olympiacos goals for",
-          "value": "30"
-        },
-        {
-          "label": "Olympiacos goals against",
-          "value": "8"
-        },
-        {
-          "label": "AEK Athens position",
-          "value": "3"
-        },
-        {
-          "label": "AEK Athens points",
-          "value": "33"
-        },
-        {
-          "label": "AEK Athens played",
-          "value": "14"
-        },
-        {
-          "label": "AEK Athens goals for",
-          "value": "34"
-        },
-        {
-          "label": "AEK Athens goals against",
-          "value": "8"
-        },
-        {
-          "label": "Stadium",
-          "value": "Georgios Karaiskakis Stadium"
-        },
-        {
-          "label": "Olympiacos form",
-          "value": "WWDWL"
-        },
-        {
-          "label": "AEK Athens form",
-          "value": "DWWDW"
-        }
-      ],
-      "paragraphs": [
-        "Olympiacos against AEK Athens is on the Super League scoreboard for Wed 23 Dec at 20:00 Europe/Nicosia, at Georgios Karaiskakis Stadium.",
-        "Olympiacos are 2nd in the fetched table, with 35 points from 14 matches, 30 goals for and 8 against.",
-        "AEK Athens are 3rd, with 33 points from 14 matches, 34 goals for and 8 against.",
-        "Fetched recent results for Olympiacos, most recent first: WWDWL.",
-        "Fetched recent results for AEK Athens, most recent first: DWWDW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "olympiacos",
-          "name": "Olympiacos"
-        },
-        {
-          "slug": "aek-athens",
-          "name": "AEK Athens"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401896717",
-          "leagueId": "greek",
-          "label": "Olympiacos vs AEK Athens"
-        }
-      ]
     }
   ]
 }
