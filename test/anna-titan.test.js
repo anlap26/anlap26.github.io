@@ -22,11 +22,22 @@ test("Anna: Shadow of the Titan page has schema, controls, assets and no promo w
     "tex-cobble.webp", "tex-wall-citadel.webp", "bg-sunset-castles.webp", "bg-burning-city.webp",
     "anna-horse-back.webp", "anna-knight-back.webp", "anna-knight-side.webp",
     "dragon-flight.webp", "rune-dragon-eye.webp", "models/manifest.json", "models/titan.glb",
+    "tex-cobble-normal.webp", "tex-cobble-rough.webp",
+    "tex-wall-citadel-normal.webp", "tex-wall-citadel-rough.webp",
+    "tex-ground-earth.webp", "tex-ground-earth-normal.webp", "tex-ground-earth-rough.webp",
+    "tex-mountain-rock.webp", "tex-mountain-rock-normal.webp", "tex-mountain-rock-rough.webp",
+    "tex-lava-river.webp",
+    "prop-pine-tree.webp", "prop-gnarled-tree.webp", "prop-rock-boulder.webp", "prop-fire-brazier.webp",
   ]) {
     await access(new URL(f, dir));
   }
   await access(new URL("../games/art/anna-titan.webp", import.meta.url));
   assert.match(js, /tex-cobble\.webp/);
+  assert.match(js, /tex-ground-earth\.webp/);
+  assert.match(js, /tex-mountain-rock\.webp/);
+  assert.match(js, /tex-lava-river\.webp/);
+  assert.match(js, /prop-pine-tree\.webp/);
+  assert.match(js, /prop-fire-brazier\.webp/);
   assert.match(js, /anna-horse-back\.webp/);
   assert.match(js, /dragon-flight\.webp/);
   assert.match(js, /rune-dragon-eye\.webp/);
