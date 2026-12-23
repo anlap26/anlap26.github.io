@@ -17,8 +17,19 @@ test("Anna: Shadow of the Titan page has schema, controls, assets and no promo w
   const promo = html.slice(html.indexOf("<h1>"), html.indexOf("<section>"));
   assert.doesNotMatch(promo, /\bfree\b/i);
   assert.match(js, /Shadow of the Titan|anna-titan|Phase/);
-  for (const f of ["anna-titan.js", "og-anna-titan.jpg", "poster.jpg", "CREDITS.txt"]) {
+  for (const f of [
+    "anna-titan.js", "og-anna-titan.jpg", "poster.jpg", "CREDITS.txt",
+    "tex-cobble.webp", "tex-wall-citadel.webp", "bg-sunset-castles.webp", "bg-burning-city.webp",
+    "anna-horse-back.webp", "anna-knight-back.webp", "anna-knight-side.webp",
+    "dragon-flight.webp", "rune-dragon-eye.webp", "models/manifest.json",
+  ]) {
     await access(new URL(f, dir));
   }
   await access(new URL("../games/art/anna-titan.webp", import.meta.url));
+  assert.match(js, /tex-cobble\.webp/);
+  assert.match(js, /anna-horse-back\.webp/);
+  assert.match(js, /dragon-flight\.webp/);
+  assert.match(js, /rune-dragon-eye\.webp/);
+  assert.match(js, /GLTFLoader|models\/titan\.glb|models\/manifest\.json/);
+  assert.doesNotMatch(js, /Cyprus|Limassol/);
 });
