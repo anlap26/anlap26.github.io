@@ -4,6 +4,6 @@ Game design, code and sounds: Plibli.
 Sequel to Anna and the Lost Dragon (https://plibli.com/play/dragon-maze/).
 3D engine: three.js, MIT licence, https://threejs.org/ (bundled in anna-titan.js).
 Key art, citadel textures, painted backdrops, character sprites and the Dragon Eye rune: original artwork created for this game.
-3D Titan: procedural fallback until models/titan.glb is present; GLTFLoader then dresses the same boss.
+3D Titan: original GLB model created for this game, loaded with three.js GLTFLoader.
 Sound effects: synthesised live in the browser with the Web Audio API.
 Fonts: Outfit, Oxanium and Cinzel from Google Fonts, SIL Open Font Licence 1.1.

@@ -21,7 +21,7 @@ test("Anna: Shadow of the Titan page has schema, controls, assets and no promo w
     "anna-titan.js", "og-anna-titan.jpg", "poster.jpg", "CREDITS.txt",
     "tex-cobble.webp", "tex-wall-citadel.webp", "bg-sunset-castles.webp", "bg-burning-city.webp",
     "anna-horse-back.webp", "anna-knight-back.webp", "anna-knight-side.webp",
-    "dragon-flight.webp", "rune-dragon-eye.webp", "models/manifest.json",
+    "dragon-flight.webp", "rune-dragon-eye.webp", "models/manifest.json", "models/titan.glb",
   ]) {
     await access(new URL(f, dir));
   }
@@ -30,6 +30,7 @@ test("Anna: Shadow of the Titan page has schema, controls, assets and no promo w
   assert.match(js, /anna-horse-back\.webp/);
   assert.match(js, /dragon-flight\.webp/);
   assert.match(js, /rune-dragon-eye\.webp/);
-  assert.match(js, /GLTFLoader|models\/titan\.glb|models\/manifest\.json/);
+  assert.match(js, /models\/titan\.glb/);
+  assert.match(js, /GLTFLoader/);
   assert.doesNotMatch(js, /Cyprus|Limassol/);
 });
