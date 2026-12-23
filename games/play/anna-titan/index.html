@@ -28,7 +28,7 @@
 <link rel="preload" as="image" href="/games/play/anna-titan/tex-cobble.webp" type="image/webp">
 <link rel="preload" as="image" href="/games/play/anna-titan/tex-wall-citadel.webp" type="image/webp">
 <link rel="preload" as="image" href="/games/play/anna-titan/bg-sunset-castles.webp" type="image/webp">
-<link rel="preload" as="image" href="/games/play/anna-titan/anna-horse-back.webp" type="image/webp">
+<link rel="preload" as="image" href="/games/play/anna-titan/rune-dragon-eye.webp" type="image/webp">
 <link rel="icon" href="/games/favicon.ico" sizes="16x16 32x32">
 <link rel="icon" href="/games/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/games/favicon-48.png" type="image/png" sizes="48x48">
@@ -54,6 +54,7 @@
 .at-ico { position: absolute; z-index: 4; border: 0; cursor: pointer; background: rgba(28,12,6,.55); color: #fff; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-size: 1rem; }
 #at-pause { top: 10px; left: 10px; }
 #at-fs { top: 10px; right: 10px; }
+#at-quality { position: absolute; z-index: 4; top: 12px; right: 60px; border: 1px solid rgba(255,210,140,.42); background: rgba(16,9,7,.74); color: #ffe7b0; border-radius: 999px; padding: .28rem .72rem; font: 700 .72rem Outfit, system-ui, sans-serif; letter-spacing: .02em; cursor: pointer; }
 #at-mute { left: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); }
 .at-touch { position: absolute; z-index: 4; left: 0; right: 0; bottom: calc(58px + env(safe-area-inset-bottom)); display: none; justify-content: space-between; align-items: flex-end; padding: 0 12px; pointer-events: none; }
 .at-touch.on { display: flex; }
@@ -114,6 +115,7 @@
   <div id="at-toast" role="status"></div>
   <button class="at-ico" id="at-pause" type="button" aria-label="Pause" hidden>II</button>
   <button class="at-ico" id="at-fs" type="button" aria-label="Fullscreen">⛶</button>
+  <button id="at-quality" type="button" aria-label="Switch graphics quality">Ultra HD</button>
   <button class="at-ico" id="at-mute" type="button" aria-label="Mute sound" aria-pressed="false">🔊</button>
   <div class="at-touch" id="at-touch">
     <div id="at-joy" aria-label="Move"><div id="at-knob"></div></div>

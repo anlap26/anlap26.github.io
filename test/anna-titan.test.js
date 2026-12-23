@@ -22,6 +22,9 @@ test("Anna: Shadow of the Titan page has schema, controls, assets and no promo w
     "tex-cobble.webp", "tex-wall-citadel.webp", "bg-sunset-castles.webp", "bg-burning-city.webp",
     "anna-horse-back.webp", "anna-knight-back.webp", "anna-knight-side.webp",
     "dragon-flight.webp", "rune-dragon-eye.webp", "models/manifest.json", "models/titan.glb",
+    "models/titan-hd.glb", "models/anna-knight.glb", "models/anna-knight-hd.glb",
+    "models/anna-horse.glb", "models/anna-horse-hd.glb",
+    "models/dragon-flight.glb", "models/dragon-flight-hd.glb",
     "tex-cobble-normal.webp", "tex-cobble-rough.webp",
     "tex-wall-citadel-normal.webp", "tex-wall-citadel-rough.webp",
     "tex-ground-earth.webp", "tex-ground-earth-normal.webp", "tex-ground-earth-rough.webp",
@@ -38,10 +41,14 @@ test("Anna: Shadow of the Titan page has schema, controls, assets and no promo w
   assert.match(js, /tex-lava-river\.webp/);
   assert.match(js, /prop-pine-tree\.webp/);
   assert.match(js, /prop-fire-brazier\.webp/);
-  assert.match(js, /anna-horse-back\.webp/);
-  assert.match(js, /dragon-flight\.webp/);
+  assert.match(js, /anna-horse/);
+  assert.match(js, /anna-knight/);
+  assert.match(js, /dragon-flight/);
   assert.match(js, /rune-dragon-eye\.webp/);
-  assert.match(js, /models\/titan\.glb/);
+  assert.match(js, /models\/titan\.glb|titan-hd\.glb/);
+  assert.match(js, /quality/);
+  assert.match(js, /Ultra HD|at-quality/);
   assert.match(js, /GLTFLoader/);
+  assert.match(html, /at-quality/);
   assert.doesNotMatch(js, /Cyprus|Limassol/);
 });
