@@ -734,20 +734,21 @@ function makeBackdropMaterial(map) {
   return new THREE.ShaderMaterial({
     uniforms: { uMap: { value: map } },
     side: THREE.BackSide,
-    transparent: true,
-    depthWrite: false,
+    transparent: false,
+    depthWrite: true,
     fog: false,
     vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
     fragmentShader: `
       uniform sampler2D uMap; varying vec2 vUv;
       void main(){
-        float x = vUv.x * 2.0;
-        float cell = floor(x);
-        float fx = fract(x);
-        if (mod(cell, 2.0) > 0.5) fx = 1.0 - fx;
-        vec3 col = texture2D(uMap, vec2(fx, clamp(vUv.y, 0.001, 0.999))).rgb;
-        float fade = smoothstep(0.0, 0.2, vUv.y) * smoothstep(1.0, 0.48, vUv.y);
-        gl_FragColor = vec4(col, fade);
+        float u = fract(vUv.x);
+        float v = clamp(vUv.y, 0.001, 0.999);
+        vec3 col = texture2D(uMap, vec2(u, v)).rgb;
+        float seam = min(u, 1.0 - u);
+        float blend = smoothstep(0.0, 0.08, seam);
+        vec3 edge = mix(texture2D(uMap, vec2(0.002, v)).rgb, texture2D(uMap, vec2(0.998, v)).rgb, 0.5);
+        col = mix(edge, col, blend);
+        gl_FragColor = vec4(col, 1.0);
       }`,
   });
 }
@@ -767,16 +768,6 @@ function addBackdrop(phase, title = false) {
   sky.renderOrder = -8;
   sky.userData.backdrop = true;
   world.add(sky);
-  const mistCol = phase === 2 ? 0x6a1810 : phase === 3 ? 0x6a4030 : 0xb87848;
-  const mist = new THREE.Mesh(
-    new THREE.PlaneGeometry(phase === 2 ? 70 : 160, phase === 2 ? 28 : 46),
-    new THREE.MeshBasicMaterial({ color: mistCol, transparent: true, opacity: phase === 2 ? 0.16 : 0.1, depthWrite: false, fog: true, side: THREE.DoubleSide })
-  );
-  mist.rotation.x = -Math.PI / 2;
-  mist.position.y = phase === 3 ? -6.4 : 0.35;
-  mist.position.z = sky.position.z;
-  mist.userData.mistSheet = true;
-  world.add(mist);
 }
 
 function makeHorseRider() {
@@ -910,7 +901,39 @@ const mats = {
   fire: new THREE.MeshStandardMaterial({ color: 0xff8a22, emissive: 0xff4a00, emissiveIntensity: 2.1, transparent: true, opacity: 0.82 }),
   membrane: new THREE.MeshStandardMaterial({ color: 0xd46228, roughness: 0.42, metalness: 0.08, transparent: true, opacity: 0.82, side: THREE.DoubleSide, emissive: 0xff4a10, emissiveIntensity: 0.45 }),
   dragonWing: new THREE.MeshStandardMaterial({ map: maps.scales, color: 0xe0d2b0, roughness: 0.48, side: THREE.DoubleSide, transparent: true, opacity: 0.95 }),
-  cloud: new THREE.MeshStandardMaterial({ map: maps.cloud, color: 0xe8c8a4, roughness: 1, transparent: true, opacity: 0.48, depthWrite: false }),
+  cloud: new THREE.ShaderMaterial({
+    transparent: true,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+    fog: true,
+    uniforms: THREE.UniformsUtils.merge([
+      THREE.UniformsLib.fog,
+      { uMap: { value: maps.cloud }, uColor: { value: new THREE.Color(0xc4b09a) }, uOpacity: { value: 0.34 } },
+    ]),
+    vertexShader: `
+      varying vec2 vUv;
+      #include <fog_pars_vertex>
+      void main(){
+        vUv = uv;
+        vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+        gl_Position = projectionMatrix * mvPosition;
+        #include <fog_vertex>
+      }`,
+    fragmentShader: `
+      uniform sampler2D uMap;
+      uniform vec3 uColor;
+      uniform float uOpacity;
+      varying vec2 vUv;
+      #include <fog_pars_fragment>
+      void main(){
+        vec4 tex = texture2D(uMap, vUv);
+        float edge = smoothstep(0.0, 0.22, vUv.x) * smoothstep(1.0, 0.78, vUv.x) * smoothstep(0.0, 0.22, vUv.y) * smoothstep(1.0, 0.78, vUv.y);
+        float a = tex.a * edge * uOpacity;
+        if (a < 0.015) discard;
+        gl_FragColor = vec4(uColor * tex.rgb, a);
+        #include <fog_fragment>
+      }`,
+  }),
   rune: new THREE.MeshStandardMaterial({ color: 0xffe08a, emissive: 0xffb020, emissiveIntensity: 1.8, roughness: 0.25, metalness: 0.4 }),
   window: new THREE.MeshStandardMaterial({ color: 0xffc878, emissive: 0xff9a30, emissiveIntensity: 1.6, roughness: 0.3 }),
   smoke: new THREE.MeshStandardMaterial({ color: 0x3a2a24, roughness: 1, transparent: true, opacity: 0.28, depthWrite: false }),
@@ -984,9 +1007,11 @@ function makeRidge(w, d, h, seed, segs) {
     const x = pos.getX(i), z = pos.getZ(i);
     const nx = x / w + seed, nz = z / d + seed * 0.7;
     const ridge = Math.pow(fbm(nx * 2.2, nz * 2.2), 1.35);
-    const jag = fbm(nx * 7.5, nz * 7.5) * 0.35;
-    const edge = 1 - Math.pow(Math.abs(x) / (w * 0.5), 1.6);
-    const y = (ridge + jag) * h * Math.max(0.15, edge);
+    const jag = fbm(nx * 7.5, nz * 7.5) * 0.42;
+    const spur = fbm(nx * 13.0, nz * 11.0) * 0.18;
+    const edgeX = Math.max(0, 1 - Math.pow(Math.abs(x) / (w * 0.5), 1.25));
+    const edgeZ = Math.max(0, 1 - Math.pow(Math.abs(z) / (d * 0.5), 1.35));
+    const y = (ridge + jag + spur) * h * edgeX * edgeZ;
     pos.setY(i, y);
     const rock = 0.72 + ridge * 0.28;
     colors.push(rock, rock * 0.9, rock * 0.78);
@@ -1417,12 +1442,12 @@ function makeLavaRiver(len, width = 7.5) {
     const z = -len * 0.5 + (i + 0.5) * (len / steps);
     const cx = Math.sin(z * 0.045) * 2.6;
     for (const side of [-1, 1]) {
-      const bank = box(2.1, 1.35, len / steps + 0.35, bankMat);
-      bank.position.set(cx + side * (width * 0.5 + 0.7), 0.12, z);
-      bank.rotation.y = Math.cos(z * 0.045) * 0.08 * side;
+      const bank = roughStone(1.55 + (i % 3) * 0.18, 0.72 + (i % 2) * 0.16, 1.35 + (i % 2) * 0.22, bankMat, i * 1.7 + side + len);
+      bank.position.set(cx + side * (width * 0.5 + 0.85), 0.28, z + Math.sin(i + side) * 0.18);
+      bank.rotation.y = i * 0.47 + side * 0.3;
       g.add(bank);
-      const lip = box(0.55, 0.28, len / steps + 0.2, bankMat);
-      lip.position.set(cx + side * (width * 0.5 + 0.08), 0.22, z);
+      const lip = roughStone(0.62, 0.28, 0.7, bankMat, i + side * 3.1);
+      lip.position.set(cx + side * (width * 0.5 + 0.18), 0.12, z + 0.22);
       g.add(lip);
     }
   }
@@ -1572,62 +1597,124 @@ function addCrenels(g, w, d, y, s, mat) {
   }
 }
 
+function weatheredRock(tint = 0xd8cbb8) {
+  const mat = tiledMaterial(mats.rock, 1.35, 1.2);
+  mat.color.set(tint);
+  mat.roughness = 0.9;
+  mat.metalness = 0.02;
+  mat.emissive.set(0x4a4036);
+  mat.emissiveIntensity = 0.42;
+  return mat;
+}
+
+function roughStone(sx, sy, sz, mat, seed) {
+  const geo = new THREE.IcosahedronGeometry(0.5, 1);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const n = Math.sin(i * 12.9898 + seed * 78.233) * 43758.5453;
+    const u = n - Math.floor(n);
+    const n2 = Math.sin(i * 4.171 + seed * 19.19) * 23421.631;
+    const v = n2 - Math.floor(n2);
+    const jx = 0.62 + u * 0.55;
+    const jy = 0.7 + v * 0.42;
+    const jz = 0.58 + ((u + v) * 0.5) * 0.62;
+    pos.setXYZ(i, pos.getX(i) * sx * jx, pos.getY(i) * sy * jy, pos.getZ(i) * sz * jz);
+  }
+  geo.computeVertexNormals();
+  stoneProjectUVs(geo, 0.55);
+  const m = mesh(geo, mat);
+  m.rotation.set(seed * 0.35, seed * 0.9, seed * 0.22);
+  return m;
+}
+
+function stoneTone(i) {
+  const tones = [0xe7d7c2, 0xd2c2ae, 0xc4b29c, 0xf0e4d2, 0xb9a894];
+  return weatheredRock(tones[Math.abs(i) % tones.length]);
+}
+
 function makeWallRun(x, z, len, h) {
   const g = new THREE.Group();
-  const stone = weatheredStone(Math.max(1.4, len / 2.6), Math.max(1.8, h / 1.8), 0x9a9288);
-  const dark = weatheredStone(Math.max(1.2, len / 2.8), 0.8, 0x6a645c);
-  const body = box(1.35, h, len, stone);
-  body.position.y = h * 0.5;
-  g.add(body);
-  const batter = box(1.62, h * 0.28, len + 0.15, dark);
-  batter.position.y = h * 0.14;
-  g.add(batter);
-  const cap = box(1.58, 0.28, len + 0.22, stone);
-  cap.position.y = h + 0.1;
-  g.add(cap);
-  const coping = box(1.72, 0.12, len + 0.3, dark);
-  coping.position.y = h + 0.28;
-  g.add(coping);
-  for (let zz = -len * 0.5 + 0.45; zz <= len * 0.5 - 0.35; zz += 0.92) {
-    if (Math.abs(Math.sin(zz * 1.7 + x)) < 0.22) continue;
-    const merlon = box(1.22, 0.62 + Math.abs(Math.sin(zz)) * 0.12, 0.48, stone);
-    merlon.position.set((Math.sin(zz * 2.1) * 0.04), h + 0.62, zz);
-    merlon.rotation.y = Math.sin(zz) * 0.04;
-    g.add(merlon);
+  const steps = Math.max(6, Math.round(len / 1.15));
+  for (let i = 0; i < steps; i++) {
+    const t = i / Math.max(1, steps - 1);
+    const zz = -len * 0.5 + t * len;
+    const broken = i % 5 === 3;
+    const layers = broken ? 1 : 2 + (i % 2);
+    for (let layer = 0; layer < layers; layer++) {
+      const sy = (h / layers) * (0.72 + ((i + layer) % 3) * 0.08);
+      const rock = roughStone(1.15 + (i % 3) * 0.12, sy, 1.05 + (layer % 2) * 0.16, stoneTone(i + layer), i * 1.7 + layer + x);
+      rock.position.set(Math.sin(i * 1.3 + layer) * 0.22, sy * 0.48 + layer * (h / layers) * 0.72, zz + Math.sin(i + layer) * 0.12);
+      rock.rotation.y = i * 0.55 + layer * 0.4;
+      g.add(rock);
+    }
+    if (i % 2 === 0) {
+      const fallen = roughStone(0.62, 0.34, 0.55, stoneTone(i + 2), i + 4.4);
+      fallen.position.set(x > 0 ? -1.05 : 1.05, 0.18, zz);
+      g.add(fallen);
+    }
   }
-  for (let i = 0; i < 3; i++) {
-    const butt = box(0.48, h * (0.55 + i * 0.06), 0.78, dark);
-    butt.position.set(x > 0 ? -0.82 : 0.82, h * 0.32, -len * 0.32 + i * len * 0.32);
-    g.add(butt);
-  }
-  const moss = box(1.42, 0.55, len * 0.42, weatheredStone(1.2, 0.6, 0x3a4636));
-  moss.position.set(0.02, 0.32, len * 0.12);
-  g.add(moss);
-  g.add(makeRubble(x > 0 ? -0.9 : 0.9, len * 0.2, 4));
+  g.add(makeRubble(x > 0 ? -1.25 : 1.25, 0.15, 7));
   g.position.set(x, 0, z);
   return g;
 }
 
 function makeRoadWall(x, len) {
   const g = new THREE.Group();
-  const stone = weatheredStone(Math.max(2, len / 4.5), 1.1, 0x9a9288);
-  const dark = weatheredStone(Math.max(2, len / 5), 0.5, 0x6e675e);
-  const body = box(0.62, 1.05, len, stone);
-  body.position.set(x, 0.52, len * 0.45);
-  g.add(body);
-  const cap = box(0.82, 0.16, len + 0.2, dark);
-  cap.position.set(x, 1.1, len * 0.45);
-  g.add(cap);
-  for (let z = 1.2; z < len; z += 3.4) {
-    const post = box(0.78, 1.28, 0.55, dark);
-    post.position.set(x, 0.64, z);
-    g.add(post);
-    if (Math.sin(z * 0.7 + x) > 0.35) {
-      const chip = box(0.34, 0.22, 0.4, stone);
-      chip.position.set(x + (x > 0 ? 0.2 : -0.2), 1.22, z + 0.4);
-      chip.rotation.z = 0.3;
-      g.add(chip);
+  let z = 0.3;
+  let i = 0;
+  while (z < len - 0.4) {
+    const broken = i % 6 === 4;
+    const sy = broken ? 0.26 : 0.48 + (i % 5) * 0.07;
+    const rock = roughStone(0.82 + (i % 4) * 0.11, sy, 0.68 + (i % 3) * 0.1, stoneTone(i + Math.round(x)), i * 0.8 + x);
+    rock.position.set(x + Math.sin(i * 1.5) * 0.2, sy * 0.4, z);
+    rock.rotation.set(Math.sin(i) * 0.12, i * 0.63, Math.cos(i * 0.7) * 0.1);
+    g.add(rock);
+    if (!broken) {
+      const lower = roughStone(0.58 + (i % 3) * 0.08, 0.3 + (i % 2) * 0.06, 0.52, stoneTone(i + 5), i + 1.4 + x);
+      lower.position.set(x + Math.sin(i * 2.1) * 0.18, 0.16, z + 0.28);
+      lower.rotation.y = i * 0.9;
+      g.add(lower);
     }
+    if (!broken && i % 2 === 0) {
+      const cap = roughStone(0.42 + (i % 3) * 0.06, 0.24 + (i % 2) * 0.05, 0.4, stoneTone(i + 3), i + 2.2);
+      cap.position.set(x + Math.sin(i) * 0.14, sy * 0.82, z + 0.12);
+      cap.rotation.set(0.1, i * 0.5, -0.08);
+      g.add(cap);
+    }
+    if (broken || i % 4 === 0) {
+      const fallen = roughStone(0.38, 0.2, 0.34, stoneTone(i + 1), i + 6.1);
+      fallen.position.set(x + (x > 0 ? -0.62 : 0.62), 0.1, z + 0.2);
+      g.add(fallen);
+    }
+    z += broken ? 1.15 : 0.78 + (i % 3) * 0.06;
+    i++;
+  }
+  return g;
+}
+
+function makeDebrisChunk(seed) {
+  const g = new THREE.Group();
+  const tones = [0x6e645c, 0x85786c, 0x5c554e];
+  for (let i = 0; i < 4; i++) {
+    const rock = roughStone(0.55 + (i % 2) * 0.18, 0.38 + (i % 3) * 0.08, 0.5 + (i % 2) * 0.12, weatheredRock(tones[i % 3]), seed + i);
+    rock.position.set((i - 1.5) * 0.22, (i % 2) * 0.16, ((i * 2) % 3 - 1) * 0.16);
+    g.add(rock);
+  }
+  return g;
+}
+
+function makeVolcanicOutcrop(seed) {
+  const g = new THREE.Group();
+  const rock = tiledMaterial(mats.rock, 1.7, 1.9);
+  rock.color.set(0x4a3832);
+  rock.roughness = 0.96;
+  const dark = tiledMaterial(mats.rock, 1.3, 1.5);
+  dark.color.set(0x2c2420);
+  dark.roughness = 0.97;
+  for (let i = 0; i < 8; i++) {
+    const boulder = roughStone(1.5 + (i % 3) * 0.45, 0.85 + (i % 2) * 0.55, 1.25 + (i % 3) * 0.28, i % 2 ? dark : rock, seed + i * 0.7);
+    boulder.position.set((i - 3.5) * 0.95 + Math.sin(i + seed) * 0.3, 0.35 + (i % 3) * 0.18, Math.cos(i * 1.3 + seed) * 0.7);
+    g.add(boulder);
   }
   return g;
 }
@@ -1663,10 +1750,10 @@ function makeCastle(x, z, s = 1) {
 
 function makeRubble(x, z, n = 4) {
   const g = new THREE.Group();
+  const tones = [0x8a7d70, 0x6e655c, 0x9a8c7c];
   for (let i = 0; i < n; i++) {
-    const bit = box(0.28 + (i % 3) * 0.12, 0.16 + (i % 2) * 0.1, 0.24 + (i % 2) * 0.1, tiledMaterial(mats.darkStone, 0.8, 0.6));
+    const bit = roughStone(0.28 + (i % 3) * 0.1, 0.16 + (i % 2) * 0.08, 0.24 + (i % 2) * 0.1, weatheredRock(tones[i % 3]), i + x);
     bit.position.set((i - n / 2) * 0.28, 0.1, ((i * 3) % 5 - 2) * 0.12);
-    bit.rotation.y = i * 0.7;
     g.add(bit);
   }
   g.position.set(x, 0, z);
@@ -1867,9 +1954,9 @@ function buildSky(phase) {
 function addVista(phase) {
   const segs = lowQ ? 28 : 48;
   if (phase === 3) {
-    const left = makeRidge(78, 110, 28, 1.2, segs); left.position.set(-42, -10, -18); world.add(left);
-    const right = makeRidge(82, 116, 32, 2.4, segs); right.position.set(44, -11, -22); world.add(right);
-    const far = makeRidge(140, 64, 36, 3.1, segs); far.position.set(0, -12, -78); world.add(far);
+    const left = makeRidge(70, 118, 30, 1.2, segs); left.position.set(-58, -13.2, -22); world.add(left);
+    const right = makeRidge(72, 122, 34, 2.4, segs); right.position.set(60, -13.4, -26); world.add(right);
+    const far = makeRidge(150, 58, 38, 3.1, segs); far.position.set(0, -14.5, -86); world.add(far);
     const floor = makeTerrain(140, 160, lowQ ? 20 : 32, lowQ ? 24 : 40, mats.rock, 1.8, 2.2, false);
     floor.position.set(0, -8.6, -16); world.add(floor);
     const lava = makeLavaRiver(130, 12.5); lava.position.set(1.5, -7.7, -16); world.add(lava);
@@ -1878,7 +1965,7 @@ function addVista(phase) {
       const side = i % 2 ? 1 : -1;
       world.add(makeProp(maps.boulder, 3.2 + (i % 3) * 0.5, 512 / 371, side * (18 + (i % 4) * 3), -8.1, -8 - i * 8));
     }
-    world.add(makeCloudSea(-9.2, 110, lowQ ? 10 : 16));
+    world.add(makeCloudSea(-18.5, 110, lowQ ? 10 : 16));
     return;
   }
   const left = makeRidge(70, 90, 22, 1.2, segs); left.position.set(-38, -2, -10); world.add(left);
@@ -1948,15 +2035,20 @@ function buildP1() {
   const gaps = TEST ? [18, 36, 54] : [28, 52, 78, 104, 128, 148];
   gaps.forEach((z, i) => {
     const fiss = new THREE.Group();
-    const bankL = box(0.38, 0.28, 1.9, tiledMaterial(mats.darkStone, 0.8, 1.1)); bankL.position.set(-1.55, 0.02, 0); fiss.add(bankL);
-    const bankR = box(0.38, 0.28, 1.9, tiledMaterial(mats.darkStone, 0.8, 1.1)); bankR.position.set(1.55, 0.02, 0); fiss.add(bankR);
+    for (const side of [-1, 1]) {
+      for (let b = 0; b < 3; b++) {
+        const bank = roughStone(0.42, 0.26, 0.55, weatheredRock(b % 2 ? 0x6a5e54 : 0x7d7064), i * 3 + b + side);
+        bank.position.set(side * 1.55, 0.1, -0.55 + b * 0.55);
+        fiss.add(bank);
+      }
+    }
     const lava = mesh(new THREE.PlaneGeometry(2.7, 1.35), tiledMaterial(mats.lava, 1.4, 0.7), false);
     lava.rotation.x = -Math.PI / 2; lava.position.y = -0.04; lava.userData.lavaFlow = true; fiss.add(lava);
     const heat = new THREE.PointLight(0xff5a18, 1.8, 7, 2); heat.position.y = 0.4; heat.userData.flicker = true; fiss.add(heat);
     const sparks = makeEmbers(lowQ ? 6 : 12, 1.6, 0xff8a30); sparks.position.y = 0.1; fiss.add(sparks);
     fiss.position.set((i % 2 ? 1.4 : -1.4), 0, z); world.add(fiss);
     obstacles.push({ type: "fissure", x: fiss.position.x, z, w: 1.7, mesh: fiss, hit: false });
-    const deb = box(1.05, 0.7, 1.05, tiledMaterial(mats.darkStone, 1.1, 1.1)); deb.position.set(i % 2 ? -2.2 : 2.2, 6, z + 8); world.add(deb);
+    const deb = makeDebrisChunk(i + 2.4); deb.position.set(i % 2 ? -2.2 : 2.2, 6, z + 8); world.add(deb);
     obstacles.push({ type: "debris", x: deb.position.x, z: z + 8, y: 6, mesh: deb, hit: false, fall: 0 });
     const shock = new THREE.Group();
     world.add(makeBrazier(-4.6, z + 14));
@@ -2007,11 +2099,14 @@ function buildP2() {
 
 function buildP3() {
   clearWorld(); buildSky(3); addVista(3); addBackdrop(3);
-  const keepL = makeCastle(-18, -40, 1.35); keepL.position.y = -6.2; world.add(keepL);
-  const keepR = makeCastle(20, -46, 1.55); keepR.position.y = -6.6; world.add(keepR);
+  [[-16, -7.2, -38, 5.4], [-19, -7.6, -44, 4.2], [17, -7.4, -40, 5.8], [21, -7.8, -48, 4.4], [14, -7.1, -34, 3.6]].forEach(([x, y, z, h], i) => {
+    world.add(makeProp(maps.boulder, h, 512 / 371, x, y, z, i % 2 === 0));
+  });
   world.add(makeProp(maps.boulder, 4.2, 512 / 371, -14, -7.4, -32));
   world.add(makeProp(maps.boulder, 3.6, 512 / 371, 16, -7.6, -36, true));
-  const portal = makePortal(); portal.position.set(0, -1, -36); world.add(portal); actors.portal = portal;
+  const leftRocks = makeVolcanicOutcrop(2.4); leftRocks.position.set(-15.5, -6.8, -46); world.add(leftRocks);
+  const rightRocks = makeVolcanicOutcrop(5.1); rightRocks.position.set(17.2, -7.0, -50); rightRocks.rotation.y = 0.4; world.add(rightRocks);
+  actors.portal = null;
   const titan = spawnTitan(); titan.position.set(0, -0.45, -18); titan.scale.setScalar(1.38); world.add(titan); actors.titan = titan;
   const dragon = makeDragonFlight(); world.add(dragon); actors.dragon = dragon;
   actors.anna = dragon;
@@ -2315,7 +2410,6 @@ function tickWorld(dt) {
     if (o.userData.brazier) o.intensity = 5.1 + Math.sin(S.t * 13 + o.position.z) * 1.15;
     else if (o.userData.flicker && !o.userData.lava) o.intensity = 1.3 + Math.sin(S.t * 14 + o.position.x) * 0.45;
     if (o.userData.billboard) faceCamera(o);
-    if (o.userData.mistSheet) o.material.opacity = (S.phase === 2 ? 0.26 : 0.2) + Math.sin(S.t * 0.6) * 0.04;
     if (o.userData.fireball) {
       const flick = 0.86 + Math.sin(S.t * 18 + o.position.x) * 0.16;
       const fs = o.userData.fireScale || 1;
