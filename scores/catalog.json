@@ -600,10 +600,184 @@
   ],
   "matches": [
     {
-      "eventId": "401896717",
-      "leagueId": "greek",
-      "label": "Olympiacos vs AEK Athens",
-      "path": "/scores/football/matches/olympiacos-vs-aek-athens-401896717/"
+      "eventId": "401880075",
+      "leagueId": "elc",
+      "label": "Bolton Wanderers vs Burnley",
+      "path": "/scores/football/matches/bolton-wanderers-vs-burnley-401880075/"
+    },
+    {
+      "eventId": "401879681",
+      "leagueId": "elc",
+      "label": "Sheffield United vs Middlesbrough",
+      "path": "/scores/football/matches/sheffield-united-vs-middlesbrough-401879681/"
+    },
+    {
+      "eventId": "401880076",
+      "leagueId": "elc",
+      "label": "Blackburn Rovers vs Birmingham City",
+      "path": "/scores/football/matches/blackburn-rovers-vs-birmingham-city-401880076/"
+    },
+    {
+      "eventId": "401880074",
+      "leagueId": "elc",
+      "label": "Cardiff City vs Millwall",
+      "path": "/scores/football/matches/cardiff-city-vs-millwall-401880074/"
+    },
+    {
+      "eventId": "401880073",
+      "leagueId": "elc",
+      "label": "Charlton Athletic vs Southampton",
+      "path": "/scores/football/matches/charlton-athletic-vs-southampton-401880073/"
+    },
+    {
+      "eventId": "401880072",
+      "leagueId": "elc",
+      "label": "Lincoln City vs West Bromwich Albion",
+      "path": "/scores/football/matches/lincoln-city-vs-west-bromwich-albion-401880072/"
+    },
+    {
+      "eventId": "401880071",
+      "leagueId": "elc",
+      "label": "Portsmouth vs Watford",
+      "path": "/scores/football/matches/portsmouth-vs-watford-401880071/"
+    },
+    {
+      "eventId": "401880070",
+      "leagueId": "elc",
+      "label": "Preston North End vs Derby County",
+      "path": "/scores/football/matches/preston-north-end-vs-derby-county-401880070/"
+    },
+    {
+      "eventId": "401880069",
+      "leagueId": "elc",
+      "label": "Queens Park Rangers vs Bristol City",
+      "path": "/scores/football/matches/queens-park-rangers-vs-bristol-city-401880069/"
+    },
+    {
+      "eventId": "401879680",
+      "leagueId": "elc",
+      "label": "Stoke City vs Wrexham",
+      "path": "/scores/football/matches/stoke-city-vs-wrexham-401879680/"
+    },
+    {
+      "eventId": "401879679",
+      "leagueId": "elc",
+      "label": "West Ham United vs Norwich City",
+      "path": "/scores/football/matches/west-ham-united-vs-norwich-city-401879679/"
+    },
+    {
+      "eventId": "401879678",
+      "leagueId": "elc",
+      "label": "Wolverhampton Wanderers vs Swansea City",
+      "path": "/scores/football/matches/wolverhampton-wanderers-vs-swansea-city-401879678/"
+    },
+    {
+      "eventId": "401878737",
+      "leagueId": "epl",
+      "label": "Aston Villa vs Leeds United",
+      "path": "/scores/football/matches/aston-villa-vs-leeds-united-401878737/"
+    },
+    {
+      "eventId": "401879197",
+      "leagueId": "epl",
+      "label": "Everton vs Sunderland",
+      "path": "/scores/football/matches/everton-vs-sunderland-401879197/"
+    },
+    {
+      "eventId": "401878734",
+      "leagueId": "epl",
+      "label": "Fulham vs Brighton & Hove Albion",
+      "path": "/scores/football/matches/fulham-vs-brighton-hove-albion-401878734/"
+    },
+    {
+      "eventId": "401879196",
+      "leagueId": "epl",
+      "label": "Ipswich Town vs Brentford",
+      "path": "/scores/football/matches/ipswich-town-vs-brentford-401879196/"
+    },
+    {
+      "eventId": "401878731",
+      "leagueId": "epl",
+      "label": "Tottenham Hotspur vs AFC Bournemouth",
+      "path": "/scores/football/matches/tottenham-hotspur-vs-afc-bournemouth-401878731/"
+    },
+    {
+      "eventId": "401878733",
+      "leagueId": "epl",
+      "label": "Hull City vs Liverpool",
+      "path": "/scores/football/matches/hull-city-vs-liverpool-401878733/"
+    },
+    {
+      "eventId": "401878732",
+      "leagueId": "epl",
+      "label": "Newcastle United vs Manchester City",
+      "path": "/scores/football/matches/newcastle-united-vs-manchester-city-401878732/"
+    },
+    {
+      "eventId": "401899478",
+      "leagueId": "serieb",
+      "label": "US Avellino vs Juve Stabia",
+      "path": "/scores/football/matches/us-avellino-vs-juve-stabia-401899478/"
+    },
+    {
+      "eventId": "401878906",
+      "leagueId": "belgian",
+      "label": "Club Brugge vs Royal Charleroi SC",
+      "path": "/scores/football/matches/club-brugge-vs-royal-charleroi-sc-401878906/"
+    },
+    {
+      "eventId": "401878903",
+      "leagueId": "belgian",
+      "label": "KV Kortrijk vs Cercle Brugge KSV",
+      "path": "/scores/football/matches/kv-kortrijk-vs-cercle-brugge-ksv-401878903/"
+    },
+    {
+      "eventId": "401878902",
+      "leagueId": "belgian",
+      "label": "OH Leuven vs KVC Westerlo",
+      "path": "/scores/football/matches/oh-leuven-vs-kvc-westerlo-401878902/"
+    },
+    {
+      "eventId": "401878899",
+      "leagueId": "belgian",
+      "label": "RAAL La Louvière vs Waasland-Beveren",
+      "path": "/scores/football/matches/raal-la-louviere-vs-waasland-beveren-401878899/"
+    },
+    {
+      "eventId": "401878898",
+      "leagueId": "belgian",
+      "label": "Standard Liege vs Union St.-Gilloise",
+      "path": "/scores/football/matches/standard-liege-vs-union-st-gilloise-401878898/"
+    },
+    {
+      "eventId": "401878302",
+      "leagueId": "scottish",
+      "label": "Celtic vs Motherwell",
+      "path": "/scores/football/matches/celtic-vs-motherwell-401878302/"
+    },
+    {
+      "eventId": "401878301",
+      "leagueId": "scottish",
+      "label": "Dundee vs St Mirren",
+      "path": "/scores/football/matches/dundee-vs-st-mirren-401878301/"
+    },
+    {
+      "eventId": "401878300",
+      "leagueId": "scottish",
+      "label": "Falkirk vs Dundee United",
+      "path": "/scores/football/matches/falkirk-vs-dundee-united-401878300/"
+    },
+    {
+      "eventId": "401878297",
+      "leagueId": "scottish",
+      "label": "St Johnstone vs Aberdeen",
+      "path": "/scores/football/matches/st-johnstone-vs-aberdeen-401878297/"
+    },
+    {
+      "eventId": "401878298",
+      "leagueId": "scottish",
+      "label": "Kilmarnock vs Rangers",
+      "path": "/scores/football/matches/kilmarnock-vs-rangers-401878298/"
     }
   ],
   "leagues": [
@@ -808,6 +982,42 @@
         "juventus",
         "liverpool",
         "manchester-city"
+      ]
+    },
+    {
+      "slug": "preview-aston-villa-leeds-united-401878737",
+      "title": "Aston Villa vs Leeds United pre-match comparison",
+      "path": "/scores/football/analysis/preview-aston-villa-leeds-united-401878737/",
+      "eventIds": [
+        "401878737"
+      ],
+      "clubSlugs": [
+        "aston-villa",
+        "leeds-united"
+      ]
+    },
+    {
+      "slug": "preview-everton-sunderland-401879197",
+      "title": "Everton vs Sunderland pre-match comparison",
+      "path": "/scores/football/analysis/preview-everton-sunderland-401879197/",
+      "eventIds": [
+        "401879197"
+      ],
+      "clubSlugs": [
+        "everton",
+        "sunderland"
+      ]
+    },
+    {
+      "slug": "preview-fulham-brighton-hove-albion-401878734",
+      "title": "Fulham vs Brighton & Hove Albion pre-match comparison",
+      "path": "/scores/football/analysis/preview-fulham-brighton-hove-albion-401878734/",
+      "eventIds": [
+        "401878734"
+      ],
+      "clubSlugs": [
+        "fulham",
+        "brighton-hove-albion"
       ]
     }
   ],
@@ -3871,6 +4081,186 @@
       "leagueId": "greek",
       "label": "Olympiacos vs AEK Athens",
       "path": "/scores/football/predictions/olympiacos-vs-aek-athens-401896717/"
+    },
+    {
+      "eventId": "401880075",
+      "leagueId": "elc",
+      "label": "Bolton Wanderers vs Burnley",
+      "path": "/scores/football/predictions/bolton-wanderers-vs-burnley-401880075/"
+    },
+    {
+      "eventId": "401879681",
+      "leagueId": "elc",
+      "label": "Sheffield United vs Middlesbrough",
+      "path": "/scores/football/predictions/sheffield-united-vs-middlesbrough-401879681/"
+    },
+    {
+      "eventId": "401878737",
+      "leagueId": "epl",
+      "label": "Aston Villa vs Leeds United",
+      "path": "/scores/football/predictions/aston-villa-vs-leeds-united-401878737/"
+    },
+    {
+      "eventId": "401878906",
+      "leagueId": "belgian",
+      "label": "Club Brugge vs Royal Charleroi SC",
+      "path": "/scores/football/predictions/club-brugge-vs-royal-charleroi-sc-401878906/"
+    },
+    {
+      "eventId": "401880076",
+      "leagueId": "elc",
+      "label": "Blackburn Rovers vs Birmingham City",
+      "path": "/scores/football/predictions/blackburn-rovers-vs-birmingham-city-401880076/"
+    },
+    {
+      "eventId": "401880074",
+      "leagueId": "elc",
+      "label": "Cardiff City vs Millwall",
+      "path": "/scores/football/predictions/cardiff-city-vs-millwall-401880074/"
+    },
+    {
+      "eventId": "401880073",
+      "leagueId": "elc",
+      "label": "Charlton Athletic vs Southampton",
+      "path": "/scores/football/predictions/charlton-athletic-vs-southampton-401880073/"
+    },
+    {
+      "eventId": "401880072",
+      "leagueId": "elc",
+      "label": "Lincoln City vs West Bromwich Albion",
+      "path": "/scores/football/predictions/lincoln-city-vs-west-bromwich-albion-401880072/"
+    },
+    {
+      "eventId": "401880071",
+      "leagueId": "elc",
+      "label": "Portsmouth vs Watford",
+      "path": "/scores/football/predictions/portsmouth-vs-watford-401880071/"
+    },
+    {
+      "eventId": "401880070",
+      "leagueId": "elc",
+      "label": "Preston North End vs Derby County",
+      "path": "/scores/football/predictions/preston-north-end-vs-derby-county-401880070/"
+    },
+    {
+      "eventId": "401880069",
+      "leagueId": "elc",
+      "label": "Queens Park Rangers vs Bristol City",
+      "path": "/scores/football/predictions/queens-park-rangers-vs-bristol-city-401880069/"
+    },
+    {
+      "eventId": "401879680",
+      "leagueId": "elc",
+      "label": "Stoke City vs Wrexham",
+      "path": "/scores/football/predictions/stoke-city-vs-wrexham-401879680/"
+    },
+    {
+      "eventId": "401879679",
+      "leagueId": "elc",
+      "label": "West Ham United vs Norwich City",
+      "path": "/scores/football/predictions/west-ham-united-vs-norwich-city-401879679/"
+    },
+    {
+      "eventId": "401879678",
+      "leagueId": "elc",
+      "label": "Wolverhampton Wanderers vs Swansea City",
+      "path": "/scores/football/predictions/wolverhampton-wanderers-vs-swansea-city-401879678/"
+    },
+    {
+      "eventId": "401879197",
+      "leagueId": "epl",
+      "label": "Everton vs Sunderland",
+      "path": "/scores/football/predictions/everton-vs-sunderland-401879197/"
+    },
+    {
+      "eventId": "401878734",
+      "leagueId": "epl",
+      "label": "Fulham vs Brighton & Hove Albion",
+      "path": "/scores/football/predictions/fulham-vs-brighton-hove-albion-401878734/"
+    },
+    {
+      "eventId": "401879196",
+      "leagueId": "epl",
+      "label": "Ipswich Town vs Brentford",
+      "path": "/scores/football/predictions/ipswich-town-vs-brentford-401879196/"
+    },
+    {
+      "eventId": "401878731",
+      "leagueId": "epl",
+      "label": "Tottenham Hotspur vs AFC Bournemouth",
+      "path": "/scores/football/predictions/tottenham-hotspur-vs-afc-bournemouth-401878731/"
+    },
+    {
+      "eventId": "401878903",
+      "leagueId": "belgian",
+      "label": "KV Kortrijk vs Cercle Brugge KSV",
+      "path": "/scores/football/predictions/kv-kortrijk-vs-cercle-brugge-ksv-401878903/"
+    },
+    {
+      "eventId": "401878302",
+      "leagueId": "scottish",
+      "label": "Celtic vs Motherwell",
+      "path": "/scores/football/predictions/celtic-vs-motherwell-401878302/"
+    },
+    {
+      "eventId": "401878301",
+      "leagueId": "scottish",
+      "label": "Dundee vs St Mirren",
+      "path": "/scores/football/predictions/dundee-vs-st-mirren-401878301/"
+    },
+    {
+      "eventId": "401878300",
+      "leagueId": "scottish",
+      "label": "Falkirk vs Dundee United",
+      "path": "/scores/football/predictions/falkirk-vs-dundee-united-401878300/"
+    },
+    {
+      "eventId": "401878297",
+      "leagueId": "scottish",
+      "label": "St Johnstone vs Aberdeen",
+      "path": "/scores/football/predictions/st-johnstone-vs-aberdeen-401878297/"
+    },
+    {
+      "eventId": "401899478",
+      "leagueId": "serieb",
+      "label": "US Avellino vs Juve Stabia",
+      "path": "/scores/football/predictions/us-avellino-vs-juve-stabia-401899478/"
+    },
+    {
+      "eventId": "401878902",
+      "leagueId": "belgian",
+      "label": "Oud-Heverlee Leuven vs KVC Westerlo",
+      "path": "/scores/football/predictions/oud-heverlee-leuven-vs-kvc-westerlo-401878902/"
+    },
+    {
+      "eventId": "401878733",
+      "leagueId": "epl",
+      "label": "Hull City vs Liverpool",
+      "path": "/scores/football/predictions/hull-city-vs-liverpool-401878733/"
+    },
+    {
+      "eventId": "401878298",
+      "leagueId": "scottish",
+      "label": "Kilmarnock vs Rangers",
+      "path": "/scores/football/predictions/kilmarnock-vs-rangers-401878298/"
+    },
+    {
+      "eventId": "401878899",
+      "leagueId": "belgian",
+      "label": "RAAL La Louvière vs Waasland-Beveren",
+      "path": "/scores/football/predictions/raal-la-louviere-vs-waasland-beveren-401878899/"
+    },
+    {
+      "eventId": "401878898",
+      "leagueId": "belgian",
+      "label": "Standard Liege vs Union St.-Gilloise",
+      "path": "/scores/football/predictions/standard-liege-vs-union-st-gilloise-401878898/"
+    },
+    {
+      "eventId": "401878732",
+      "leagueId": "epl",
+      "label": "Newcastle United vs Manchester City",
+      "path": "/scores/football/predictions/newcastle-united-vs-manchester-city-401878732/"
     }
   ]
 }

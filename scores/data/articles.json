@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-24",
+  "generatedOn": "2026-12-25",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-24",
+      "generatedOn": "2026-12-25",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -593,6 +593,309 @@
         }
       ],
       "events": []
+    },
+    {
+      "slug": "preview-aston-villa-leeds-united-401878737",
+      "title": "Aston Villa vs Leeds United pre-match comparison",
+      "firstPublished": "2026-12-25",
+      "generatedOn": "2026-12-25",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Aston Villa vs Leeds United"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 26 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "14:30 Europe/Nicosia"
+        },
+        {
+          "label": "Aston Villa position",
+          "value": "7"
+        },
+        {
+          "label": "Aston Villa points",
+          "value": "25"
+        },
+        {
+          "label": "Aston Villa played",
+          "value": "16"
+        },
+        {
+          "label": "Aston Villa goals for",
+          "value": "29"
+        },
+        {
+          "label": "Aston Villa goals against",
+          "value": "23"
+        },
+        {
+          "label": "Leeds United position",
+          "value": "5"
+        },
+        {
+          "label": "Leeds United points",
+          "value": "27"
+        },
+        {
+          "label": "Leeds United played",
+          "value": "16"
+        },
+        {
+          "label": "Leeds United goals for",
+          "value": "22"
+        },
+        {
+          "label": "Leeds United goals against",
+          "value": "12"
+        },
+        {
+          "label": "Stadium",
+          "value": "Villa Park"
+        },
+        {
+          "label": "Aston Villa form",
+          "value": "WWDDW"
+        },
+        {
+          "label": "Leeds United form",
+          "value": "WDWLW"
+        }
+      ],
+      "paragraphs": [
+        "Aston Villa against Leeds United is on the Premier League scoreboard for Sat 26 Dec at 14:30 Europe/Nicosia, at Villa Park.",
+        "Aston Villa are 7th in the fetched table, with 25 points from 16 matches, 29 goals for and 23 against.",
+        "Leeds United are 5th, with 27 points from 16 matches, 22 goals for and 12 against.",
+        "Fetched recent results for Aston Villa, most recent first: WWDDW.",
+        "Fetched recent results for Leeds United, most recent first: WDWLW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "aston-villa",
+          "name": "Aston Villa"
+        },
+        {
+          "slug": "leeds-united",
+          "name": "Leeds United"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878737",
+          "leagueId": "epl",
+          "label": "Aston Villa vs Leeds United"
+        }
+      ]
+    },
+    {
+      "slug": "preview-everton-sunderland-401879197",
+      "title": "Everton vs Sunderland pre-match comparison",
+      "firstPublished": "2026-12-25",
+      "generatedOn": "2026-12-25",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Everton vs Sunderland"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 26 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Everton position",
+          "value": "14"
+        },
+        {
+          "label": "Everton points",
+          "value": "18"
+        },
+        {
+          "label": "Everton played",
+          "value": "16"
+        },
+        {
+          "label": "Everton goals for",
+          "value": "18"
+        },
+        {
+          "label": "Everton goals against",
+          "value": "23"
+        },
+        {
+          "label": "Sunderland position",
+          "value": "16"
+        },
+        {
+          "label": "Sunderland points",
+          "value": "14"
+        },
+        {
+          "label": "Sunderland played",
+          "value": "16"
+        },
+        {
+          "label": "Sunderland goals for",
+          "value": "14"
+        },
+        {
+          "label": "Sunderland goals against",
+          "value": "25"
+        },
+        {
+          "label": "Stadium",
+          "value": "Hill Dickinson Stadium"
+        },
+        {
+          "label": "Everton form",
+          "value": "LWLDL"
+        },
+        {
+          "label": "Sunderland form",
+          "value": "DLDLW"
+        }
+      ],
+      "paragraphs": [
+        "Everton against Sunderland is on the Premier League scoreboard for Sat 26 Dec at 17:00 Europe/Nicosia, at Hill Dickinson Stadium.",
+        "Everton are 14th in the fetched table, with 18 points from 16 matches, 18 goals for and 23 against.",
+        "Sunderland are 16th, with 14 points from 16 matches, 14 goals for and 25 against.",
+        "Fetched recent results for Everton, most recent first: LWLDL.",
+        "Fetched recent results for Sunderland, most recent first: DLDLW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "everton",
+          "name": "Everton"
+        },
+        {
+          "slug": "sunderland",
+          "name": "Sunderland"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879197",
+          "leagueId": "epl",
+          "label": "Everton vs Sunderland"
+        }
+      ]
+    },
+    {
+      "slug": "preview-fulham-brighton-hove-albion-401878734",
+      "title": "Fulham vs Brighton & Hove Albion pre-match comparison",
+      "firstPublished": "2026-12-25",
+      "generatedOn": "2026-12-25",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Fulham vs Brighton & Hove Albion"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 26 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Fulham position",
+          "value": "17"
+        },
+        {
+          "label": "Fulham points",
+          "value": "13"
+        },
+        {
+          "label": "Fulham played",
+          "value": "16"
+        },
+        {
+          "label": "Fulham goals for",
+          "value": "15"
+        },
+        {
+          "label": "Fulham goals against",
+          "value": "23"
+        },
+        {
+          "label": "Brighton & Hove Albion position",
+          "value": "3"
+        },
+        {
+          "label": "Brighton & Hove Albion points",
+          "value": "30"
+        },
+        {
+          "label": "Brighton & Hove Albion played",
+          "value": "16"
+        },
+        {
+          "label": "Brighton & Hove Albion goals for",
+          "value": "32"
+        },
+        {
+          "label": "Brighton & Hove Albion goals against",
+          "value": "11"
+        },
+        {
+          "label": "Stadium",
+          "value": "Craven Cottage"
+        },
+        {
+          "label": "Fulham form",
+          "value": "LLDDL"
+        },
+        {
+          "label": "Brighton & Hove Albion form",
+          "value": "WDWDD"
+        }
+      ],
+      "paragraphs": [
+        "Fulham against Brighton & Hove Albion is on the Premier League scoreboard for Sat 26 Dec at 17:00 Europe/Nicosia, at Craven Cottage.",
+        "Fulham are 17th in the fetched table, with 13 points from 16 matches, 15 goals for and 23 against.",
+        "Brighton & Hove Albion are 3rd, with 30 points from 16 matches, 32 goals for and 11 against.",
+        "Fetched recent results for Fulham, most recent first: LLDDL.",
+        "Fetched recent results for Brighton & Hove Albion, most recent first: WDWDD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "fulham",
+          "name": "Fulham"
+        },
+        {
+          "slug": "brighton-hove-albion",
+          "name": "Brighton & Hove Albion"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878734",
+          "leagueId": "epl",
+          "label": "Fulham vs Brighton & Hove Albion"
+        }
+      ]
     }
   ]
 }
