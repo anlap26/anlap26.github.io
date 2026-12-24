@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" data-portal="gamepix" data-game="pava-run">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Pava Run</title>
+<link rel="icon" href="data:,">
+<script>window.GamePixConfig = { lifecycle: "manual" };</script>
+<script src="https://integration.gamepix.com/sdk/v3/gamepix.sdk.js"></script>
+<script src="bridge.js"></script>
+<style>
+:root { --bg:#07080f; --panel:#10121c; --line:#2c3150; --text:#f5f7ff; --muted:#d5dbe8; --shadow:0 18px 40px rgba(0,0,0,.35); --sans:Outfit,"Segoe UI",sans-serif; --display:Oxanium,Outfit,sans-serif; }
+html, body { margin:0; width:100%; height:100%; overflow:hidden; background:#1d3a1a; color:#fff; font-family:var(--sans); user-select:none; -webkit-user-select:none; touch-action:none; }
+
+.pr-wrap { max-width: 520px; margin: 0 auto; }
+.pr-hud { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .6rem 0; }
+.pr-hud div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .4rem .3rem; text-align: center; }
+.pr-hud span { display: block; color: var(--muted); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; }
+.pr-hud strong { font-family: var(--display); font-size: 1.35rem; }
+.pr-stage { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #1d3a1a; box-shadow: var(--shadow); touch-action: none; -webkit-user-select: none; user-select: none; }
+.pr-frame { position: relative; --u: 1; width: fit-content; max-width: 100%; }
+#pr { display: block; height: auto; max-width: 100%; margin: 0 auto; }
+#pr-ui { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background: radial-gradient(ellipse at 50% 55%, rgba(0,0,0,0) 58%, rgba(10,20,10,.32) 100%); }
+.pr-stage:fullscreen, .pr-stage.pr-full { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; max-width: none; border: 0; border-radius: 0; background: #000; }
+.pr-stage.pr-full { position: fixed; inset: 0; z-index: 9999; }
+html.pr-noscroll, html.pr-noscroll body { overflow: hidden; }
+.pr-card { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--u) * 7px); padding: calc(var(--u) * 14px) calc(var(--u) * 16px); text-align: center; background: rgba(10,30,14,.74); color: #fff; overflow: hidden; font-size: calc(var(--u) * 15px); line-height: 1.3; }
+.pr-card[hidden] { display: none; }
+.pr-card h2 { margin: 0; font-family: var(--display); font-size: calc(var(--u) * 30px); color: #ffd84e; line-height: 1.1; }
+.pr-card p { margin: 0; max-width: 24rem; }
+.pr-big { font-family: var(--display); font-size: calc(var(--u) * 22px); }
+.pr-btn { font: inherit; font-weight: 700; border: 0; border-radius: 999px; padding: calc(var(--u) * 10px) calc(var(--u) * 22px); cursor: pointer; background: #ffd84e; color: #1d2b12; min-width: calc(var(--u) * 190px); max-width: 100%; flex: 0 0 auto; }
+.pr-btn.alt { background: #fff; }
+.pr-fact { background: rgba(255,255,255,.12); border-radius: 14px; padding: calc(var(--u) * 9px) calc(var(--u) * 12px); font-size: calc(var(--u) * 13.5px); flex: 0 1 auto; min-height: 0; overflow-y: auto; max-width: 100%; }
+.pr-fact a { color: #ffe680; font-weight: 700; }
+.pr-info { min-height: 0; overflow-y: auto; flex: 0 1 auto; display: flex; flex-direction: column; gap: calc(var(--u) * 7px); }
+.pr-small { font-size: calc(var(--u) * 13px); }
+.pr-ico { position: absolute; z-index: 2; border: 0; cursor: pointer; background: rgba(0,0,0,.38); color: #fff; width: calc(var(--u) * 38px); height: calc(var(--u) * 38px); padding: 0; display: grid; place-items: center; font-size: calc(var(--u) * 20px); line-height: 1; }
+.pr-fs { top: calc(var(--u) * 10px); left: 50%; transform: translateX(-50%); }
+.pr-jump { right: calc(var(--u) * 12px); bottom: calc(var(--u) * 14px); width: calc(var(--u) * 64px); height: calc(var(--u) * 64px); font-size: calc(var(--u) * 28px); background: rgba(255,216,78,.82); color: #1d2b12; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.pr-tip { color: var(--muted); text-align: center; margin: .6rem 0 0; font-size: .92rem; }
+.pr-hero { width: auto; height: calc(var(--u) * 150px); max-height: 28%; border-radius: calc(var(--u) * 14px); flex: 0 1 auto; min-height: 0; object-fit: cover; }
+.pr-sub { color: #ffe680; font-weight: 700; margin-top: calc(var(--u) * -4px) !important; }
+.pr-mute { left: calc(var(--u) * 12px); bottom: calc(var(--u) * 14px); border-radius: 50%; width: calc(var(--u) * 46px); height: calc(var(--u) * 46px); }
+.pr-jump { border-radius: 50%; }
+#pr-start { justify-content: flex-start; padding-top: calc(var(--u) * 52px); }
+.pr-prev { width: calc(var(--u) * 116px); height: calc(var(--u) * 135px); flex: 0 0 auto; filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
+.pr-info.pr-v6 { display: none; }
+.pr-prev[hidden], .pr-mlist[hidden], .pr-menu[hidden], .pr-stats[hidden], .pr-ico[hidden] { display: none; }
+.pr-stats { font-weight: 700; color: #fff; display: flex; gap: calc(var(--u) * 12px); align-items: center; justify-content: center; }
+.pr-coin { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: -.22em; background: url(pickups-v6.webp) 0 0 / 700% 100% no-repeat; margin-right: .15em; }
+.pr-menu { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 8px); width: 100%; max-width: calc(var(--u) * 300px); flex: 0 0 auto; }
+.pr-mbtn { position: relative; font: inherit; font-weight: 700; font-size: calc(var(--u) * 11px); color: #fff; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22); border-radius: calc(var(--u) * 14px); padding: calc(var(--u) * 7px) 2px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.pr-mbtn > :first-child { font-size: calc(var(--u) * 20px); line-height: 1; }
+.pr-dot { position: absolute; top: 4px; right: 6px; width: 10px; height: 10px; border-radius: 50%; background: #ff4d6d; box-shadow: 0 0 0 2px rgba(255,255,255,.7); animation: prp 1s infinite alternate; }
+.pr-dot[hidden] { display: none; }
+@keyframes prp { to { transform: scale(1.35); } }
+.pr-panel { justify-content: flex-start; padding-top: calc(var(--u) * 54px); }
+.pr-mlist { list-style: none; margin: 0; padding: 0; width: 100%; max-width: calc(var(--u) * 310px); display: flex; flex-direction: column; gap: calc(var(--u) * 7px); text-align: left; flex: 0 1 auto; min-height: 0; overflow-y: auto; }
+.pr-mlist li { background: rgba(255,255,255,.12); border-radius: calc(var(--u) * 12px); padding: calc(var(--u) * 7px) calc(var(--u) * 10px); display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; font-size: calc(var(--u) * 13px); }
+.pr-mlist.small li { padding: calc(var(--u) * 4px) calc(var(--u) * 9px); font-size: calc(var(--u) * 11.5px); }
+.pr-mt { grid-column: 1 / -1; }
+.pr-mbar { height: calc(var(--u) * 7px); background: rgba(0,0,0,.35); border-radius: 9px; overflow: hidden; align-self: center; }
+.pr-mbar i { display: block; height: 100%; background: linear-gradient(90deg, #ffd84e, #ffb02e); border-radius: 9px; }
+.pr-mr { font-size: .92em; color: #ffe680; white-space: nowrap; }
+.pr-skins { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 6px); width: 100%; max-width: calc(var(--u) * 300px); flex: 0 0 auto; }
+.pr-skin { font: inherit; font-size: calc(var(--u) * 11px); font-weight: 700; color: #fff; background: rgba(255,255,255,.1); border: 2px solid transparent; border-radius: calc(var(--u) * 12px); padding: 3px 2px calc(var(--u) * 4px); cursor: pointer; display: flex; flex-direction: column; align-items: center; }
+.pr-skin i { display: block; width: calc(var(--u) * 46px); height: calc(var(--u) * 58px); background: url(skins-thumbs.webp) 0 0 / 600% 100% no-repeat; }
+.pr-skin.sel { border-color: #ffd84e; background: rgba(255,216,78,.18); }
+.pr-skin.eq span { color: #9ff59f; }
+#pr-wprev { width: calc(var(--u) * 92px); height: calc(var(--u) * 107px); flex: 0 0 auto; }
+.pr-days { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 6px); width: 100%; max-width: calc(var(--u) * 300px); }
+.pr-day { background: rgba(255,255,255,.1); border-radius: calc(var(--u) * 12px); padding: calc(var(--u) * 6px) 2px; font-size: calc(var(--u) * 12px); display: flex; flex-direction: column; align-items: center; gap: 2px; border: 2px solid transparent; }
+.pr-day:last-child { grid-column: span 2; background: rgba(255,216,78,.16); }
+.pr-day.got { opacity: .55; } .pr-day.got b::after { content: " ¹3"; color: #9ff59f; }
+.pr-day.next { border-color: #ffd84e; background: rgba(255,216,78,.25); animation: prp 1s infinite alternate; }
+.pr-btn:disabled { opacity: .55; cursor: default; }
+.pr-row { display: flex; gap: calc(var(--u) * 8px); justify-content: center; flex-wrap: wrap; }
+.pr-row .pr-btn { min-width: calc(var(--u) * 120px); padding: calc(var(--u) * 8px) calc(var(--u) * 14px); }
+.pr-pause { top: calc(var(--u) * 10px); left: calc(50% - var(--u) * 62px); font-size: calc(var(--u) * 15px); font-weight: 800; }
+#pr-over { gap: calc(var(--u) * 5px); }
+.pr-credits { font-size: .85rem; color: var(--muted); }
+.pr-goal { text-align: center; margin: .2rem 0 .4rem; color: var(--muted); }
+.pr-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: .8rem; }
+.pr-shots figure { margin: 0; }
+.pr-shots img { width: 100%; max-width: 320px; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; margin: 0 auto; }
+.pr-shots figcaption { color: var(--muted); font-size: .88rem; margin-top: .35rem; text-align: center; }
+.pr-controls { width: 100%; border-collapse: collapse; }
+.pr-controls th, .pr-controls td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.pr-skins-list li { margin: .25rem 0; }
+
+.fr-wrap,.pr-wrap,.dm-wrap { max-width:none; margin:0; height:100%; }
+.fr-stage,.dm-stage { width:100% !important; height:100% !important; max-height:none !important; aspect-ratio:auto !important; border:0 !important; border-radius:0 !important; }
+body:has(.pr-stage) { display:flex; flex-direction:column; align-items:center; }
+.pr-hud { display:none !important; }
+.pr-stage { margin:0 auto; max-height:calc(100% - 72px); }
+#pr-share, #dm-share, #pr-factlink, .pr-fact a { display:none !important; }
+
+#portal-load { position:fixed; inset:0; z-index:50; display:grid; place-items:center; background:#1d3a1a; color:#fff; font:700 18px/1.3 var(--sans); }
+#portal-load[hidden] { display:none; }
+#portal-load-track { width:min(240px,70vw); height:8px; margin-top:12px; border-radius:99px; background:rgba(255,255,255,.2); overflow:hidden; }
+#portal-load-bar { display:block; height:100%; width:8%; background:#ffe08a; }
+</style>
+</head>
+<body>
+<div id="portal-load"><div>Pava Run<div id="portal-load-track"><i id="portal-load-bar"></i></div></div></div>
+<div class="pr-hud" aria-live="polite">
+  <div><span>Score</span><strong id="pr-sc">0</strong></div>
+  <div><span>Hearts</span><strong id="pr-hearts">❤️❤️❤️</strong></div>
+  <div><span>Best</span><strong id="pr-best">0</strong></div>
+</div>
+<div class="pr-stage" id="pr-stage"><div class="pr-frame" id="pr-frame">
+  <canvas id="pr" width="648" height="1152" aria-label="Pava Run game area. Swipe left or right to change lanes, swipe up or press Space to jump, tap again to flap and hold to glide."></canvas>
+  <canvas id="pr-ui" width="648" height="1152" aria-hidden="true"></canvas>
+  <button class="pr-ico pr-pause" id="pr-pause" type="button" aria-label="Pause" hidden>II</button>
+  <button class="pr-ico pr-fs" id="pr-fs" type="button" aria-label="Fullscreen">&#x26F6;</button>
+  <button class="pr-ico pr-jump" id="pr-jump" type="button" aria-label="Jump (tap again to flap, hold to glide)">&#x2B06;</button>
+  <button class="pr-ico pr-mute" id="pr-mute" type="button" aria-label="Mute music" aria-pressed="false">&#x1F50A;</button>
+  <div class="pr-card" id="pr-start">
+    <canvas class="pr-prev" id="pr-prev" width="292" height="340" hidden aria-label="Pava in her current outfit"></canvas>
+    <img class="pr-hero" id="pr-hero" src="xmas-pava.webp" width="384" height="420" alt="Pava the peahen in a Santa hat">
+    <h2>PAVA RUN</h2>
+    <p class="pr-sub">Christmas edition</p>
+    <p class="pr-stats" id="pr-stats" hidden><span>Best <b id="pr-best3">0</b></span><span><span class="pr-coin"></span><b class="pr-coinsv">0</b></span></p>
+    <div class="pr-info">
+      <p>Swipe left or right (or ← → / A D) to switch lanes. Swipe up, press Space or tap ⬆ to jump. Tap again in the air to flap, hold to glide.</p>
+      <p>🏔️ Jump and glide over cliffs. 🌽 Eat good food for combos, dodge bad food and the cat. 🪙 Grab golden corn coins and power-ups. 🥚 Catch falling eggs in their lane!</p>
+    </div>
+    <ul class="pr-mlist small" id="pr-mlist0" hidden aria-label="Active missions"></ul>
+    <button class="pr-btn" id="pr-go" type="button">Play</button>
+    <div class="pr-menu" id="pr-menu" hidden>
+      <button class="pr-mbtn" id="pr-m-missions" type="button"><span>&#x1F3AF;</span><span>Missions</span></button>
+      <button class="pr-mbtn" id="pr-m-wardrobe" type="button"><span>&#x1F9E3;</span><span>Wardrobe</span></button>
+      <button class="pr-mbtn" id="pr-m-daily" type="button"><span>&#x1F381;</span><span>Daily</span><i class="pr-dot" id="pr-dailydot" hidden></i></button>
+      <button class="pr-mbtn" id="pr-m-sound" type="button"><span>&#x1F50A;</span><span>Sound on</span></button>
+    </div>
+  </div>
+  <div class="pr-card pr-panel" id="pr-missions" hidden>
+    <h2>Missions</h2>
+    <ul class="pr-mlist" id="pr-mlist"></ul>
+    <p class="pr-small">Finish a mission to win coins. A new one takes its place right away.</p>
+    <button class="pr-btn alt pr-back" type="button">Back</button>
+  </div>
+  <div class="pr-card pr-panel" id="pr-wardrobe" hidden>
+    <h2>Wardrobe</h2>
+    <p class="pr-stats"><span><span class="pr-coin"></span><b class="pr-coinsv">0</b></span></p>
+    <canvas id="pr-wprev" width="292" height="340" aria-label="Outfit preview"></canvas>
+    <p class="pr-big" id="pr-wname">Santa hat &amp; cape</p>
+    <div class="pr-skins" id="pr-skins"></div>
+    <div class="pr-row"><button class="pr-btn" id="pr-wbuy" type="button">Wear it</button><button class="pr-btn alt pr-back" type="button">Back</button></div>
+  </div>
+  <div class="pr-card pr-panel" id="pr-daily" hidden>
+    <h2>Daily reward</h2>
+    <p class="pr-small">Play every day: the reward grows for 7 days in a row.</p>
+    <p class="pr-stats"><span><span class="pr-coin"></span><b class="pr-coinsv">0</b></span></p>
+    <div class="pr-days" id="pr-days"></div>
+    <p class="pr-small" id="pr-dmsg"></p>
+    <div class="pr-row"><button class="pr-btn" id="pr-dclaim" type="button">Claim</button><button class="pr-btn alt pr-back" type="button">Back</button></div>
+  </div>
+  <div class="pr-card" id="pr-pausec" hidden>
+    <h2>Paused</h2>
+    <button class="pr-btn" id="pr-resume" type="button">Resume</button>
+    <button class="pr-btn alt" id="pr-quit" type="button">Main menu</button>
+  </div>
+  <div class="pr-card" id="pr-over" hidden>
+    <h2>Game over</h2>
+    <p class="pr-big">Score <span id="pr-score">0</span></p>
+    <p>Pava ate <b id="pr-fed2">0</b> treats · Best: <b id="pr-best2">0</b> <span id="pr-newbest" hidden>· New best! 🎉</span></p>
+    <p class="pr-stats" id="pr-runcoins" hidden><span><span class="pr-coin"></span>+<b id="pr-coins2">0</b> coins</span></p>
+    <ul class="pr-mlist small" id="pr-mlist2" hidden></ul>
+    <button class="pr-btn" id="pr-again" type="button">Play again</button>
+    <div class="pr-row"><button class="pr-btn alt" id="pr-share" type="button">Share my score</button><button class="pr-btn alt" id="pr-menu2" type="button" hidden>Main menu</button></div>
+    <p id="pr-copied" class="pr-small" hidden>Copied! Paste it to challenge a friend.</p>
+    <p class="pr-fact"><b>Fun fact:</b> <span id="pr-fact"></span><br><a id="pr-factlink" hidden></a></p>
+  </div>
+</div></div>
+<script src="pava-run-v6.js" defer></script>
+</body>
+</html>

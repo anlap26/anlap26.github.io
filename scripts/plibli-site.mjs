@@ -51,6 +51,7 @@ export async function publishRoot(root, outDir, domain) {
   let count = 0;
   for await (const file of walk(src)) {
     const rel = path.relative(src, file);
+    if (rel.split(path.sep).join("/").startsWith("play/portal-builds/")) continue;
     const dest = path.join(outDir, rel);
     await mkdir(path.dirname(dest), { recursive: true });
     if (TEXT_EXT.has(path.extname(file))) {
@@ -77,6 +78,7 @@ export async function legacyPass(root, domain) {
     if (path.extname(file) !== ".html") continue;
     const rel = path.relative(src, file).split(path.sep).join("/");
     if (rel.startsWith("google") ) continue; // search-console verification file
+    if (rel.startsWith("play/portal-builds/")) continue; // portal zips are not the live site
     let html = await readFile(file, "utf8");
     const before = html;
     html = html.replace(REDIRECT_RE, "");

@@ -1,0 +1,37 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { readFile, access } from "node:fs/promises";
+
+const portals = ["gamedistribution", "gamepix", "crazygames"];
+const games = ["pava-frost-rush", "pava-run", "dragon-maze"];
+
+test("portal builds omit analytics, donation buttons and outbound game links", async () => {
+  for (const portal of portals) {
+    for (const game of games) {
+      const dir = new URL(`../games/play/portal-builds/${portal}/${game}/`, import.meta.url);
+      const html = await readFile(new URL("index.html", dir), "utf8");
+      assert.match(html, /index|Pava|Dragon/);
+      assert.doesNotMatch(html, /goatcounter|gc\.zgo\.at|Помочь Паве|whydonate|lemonstudiocy|plibli\.com|Cyprus|Limassol/i);
+      assert.match(html, /bridge\.js/);
+      if (portal === "gamedistribution") assert.match(html, /html5\.api\.gamedistribution\.com\/main\.min\.js/);
+      if (portal === "gamepix") assert.match(html, /integration\.gamepix\.com\/sdk\/v3\/gamepix\.sdk\.js/);
+      if (portal === "crazygames") {
+        assert.match(html, /sdk\.crazygames\.com\/crazygames-sdk-v3\.js/);
+        assert.match(html, /#fr-fs,#fr-fs|#dm-fs\{display:none/);
+      }
+      await access(new URL(game === "pava-frost-rush" ? "pava-frost-rush.js" : game === "pava-run" ? "pava-run-v6.js" : "dragon-maze.js", dir));
+    }
+  }
+});
+
+test("plibli Pava pages load the help button and Dragon Maze does not", async () => {
+  const frost = await readFile(new URL("../games/play/pava-frost-rush/index.html", import.meta.url), "utf8");
+  const run = await readFile(new URL("../games/play/pava-run/index.html", import.meta.url), "utf8");
+  const maze = await readFile(new URL("../games/play/dragon-maze/index.html", import.meta.url), "utf8");
+  assert.match(frost, /pava-help\.js/);
+  assert.match(run, /pava-help\.js/);
+  assert.doesNotMatch(maze, /pava-help|Помочь Паве|whydonate/);
+  const help = await readFile(new URL("../games/play/pava-help.js", import.meta.url), "utf8");
+  assert.match(help, /plibli\.com/);
+  assert.match(help, /whydonate\.com\/fundraising\/safe-garden-for-peacock-pava-hen-on-cyprus/);
+});
