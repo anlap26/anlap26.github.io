@@ -51,4 +51,7 @@ test("plibli Pava pages load the help button and Dragon Maze does not", async ()
   const help = await readFile(new URL("../games/play/pava-help.js", import.meta.url), "utf8");
   assert.match(help, /plibli\.com/);
   assert.match(help, /whydonate\.com\/fundraising\/safe-garden-for-peacock-pava-hen-on-cyprus/);
+  assert.match(help, />Help Pava</);
+  assert.match(help, /aria-label="Close"/);
+  assert.doesNotMatch(help, /Помочь Паве|Закрыть/);
 });
