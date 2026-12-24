@@ -1,4 +1,4 @@
-/* "Помочь Паве" appears only on plibli.com, after the first level is finished.
+/* "Help Pava" appears only on plibli.com, after the first level is finished.
    It does not pause the game. Close hides it for this browser. */
 (function () {
   "use strict";
@@ -28,7 +28,7 @@
     var bar = document.createElement("div");
     bar.id = "pava-help";
     bar.setAttribute("role", "complementary");
-    bar.innerHTML = '<a href="https://whydonate.com/fundraising/safe-garden-for-peacock-pava-hen-on-cyprus" target="_blank" rel="noopener noreferrer">Помочь Паве</a><button type="button" aria-label="Закрыть">×</button>';
+    bar.innerHTML = '<a href="https://whydonate.com/fundraising/safe-garden-for-peacock-pava-hen-on-cyprus" target="_blank" rel="noopener noreferrer">Help Pava</a><button type="button" aria-label="Close">×</button>';
     var close = bar.querySelector("button");
     close.addEventListener("click", function () {
       bar.remove();
