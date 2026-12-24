@@ -91,6 +91,17 @@ body:has(.pr-stage) { display:flex; flex-direction:column; align-items:center; }
 #portal-load[hidden] { display:none; }
 #portal-load-track { width:min(240px,70vw); height:8px; margin-top:12px; border-radius:99px; background:rgba(255,255,255,.2); overflow:hidden; }
 #portal-load-bar { display:block; height:100%; width:8%; background:#ffe08a; }
+#portal-continue { display:flex; flex-direction:column; align-items:center; gap:.45rem; width:min(100%, 22rem); }
+#portal-continue[hidden] { display:none; }
+#portal-continue button { font:inherit; font-weight:800; border:0; border-radius:999px; padding:.72rem 1.15rem; cursor:pointer; min-width:min(16.5rem, 100%); min-height:44px; }
+#portal-continue-btn { background:#fff; color:#1b2430; }
+#portal-continue-skip { background:#f2d48a; color:#1b2430; }
+#portal-continue button:disabled { opacity:.55; cursor:default; }
+.pr-card #portal-continue { width:100%; }
+.pr-card #portal-continue button { background:#fff; color:#1d2b12; min-width:calc(var(--u, 1) * 190px); }
+.dm-card#portal-continue { position:absolute; inset:0; z-index:8; display:flex; width:auto; max-width:none; align-items:center; justify-content:center; }
+.dm-card#portal-continue[hidden] { display:none; }
+.fr-pause[hidden], .fr-fs[hidden] { display:none !important; }
 </style>
 </head>
 <body>
