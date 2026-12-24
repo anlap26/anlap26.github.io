@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-24",
   "note": "Only offers seen on the service's own page or announcement, or Epic's public free-games feed. Times are converted to Cyprus time (Asia/Nicosia, UTC+2). Refresh weekly; expired offers are also hidden by the page script.",
   "services": [
     {
@@ -10,11 +10,11 @@
       "link": "https://store.epicgames.com/en-US/free-games",
       "offers": [
         {
-          "title": "My Time at Sandrock",
+          "title": "Sea of Stars: Sunset Edition",
           "platforms": "PC (Epic Games Store)",
-          "starts": "2026-12-17T16:00:00Z",
-          "ends": "2026-12-18T16:00:00Z",
-          "detail": "Second mystery game of Epic's 2026 holiday giveaway, free for 24 hours only. From 17 December Epic reveals a new mystery game every day.",
+          "starts": "2026-12-24T16:00:00Z",
+          "ends": "2026-12-25T16:00:00Z",
+          "detail": "Christmas Eve mystery game of Epic's 2026 holiday giveaway, free for 24 hours only, until Friday 25 December, 18:00 Cyprus time. Epic reveals a new mystery game every day during the holiday sale.",
           "sources": [
             {
               "name": "Epic Games Store: free games",
@@ -23,20 +23,16 @@
             {
               "name": "Epic Games Store free-games feed",
               "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US"
-            },
-            {
-              "name": "Comicbook.com",
-              "url": "https://comicbook.com/gaming/deals/epic-games-store-launcher-egs-free-game-pc-holiday-december-17/"
             }
           ]
         },
         {
-          "title": "Mystery Game 3 (Holiday Sale 2026)",
+          "title": "Mystery Game 10 (Holiday Sale 2026)",
           "platforms": "PC (Epic Games Store)",
-          "starts": "2026-12-18T16:00:00Z",
-          "ends": "2026-12-19T16:00:00Z",
-          "detail": "Epic's feed lists the next daily mystery slot for 24 hours. The title is revealed when it unlocks.",
+          "starts": "2026-12-25T16:00:00Z",
+          "ends": "2026-12-26T16:00:00Z",
           "upcoming": true,
+          "detail": "Epic's feed lists the Christmas Day mystery slot for 24 hours, from Friday 25 December, 18:00 Cyprus time. The title is revealed when it unlocks; after that a new mystery game unlocks daily.",
           "sources": [
             {
               "name": "Epic Games Store: free games",
@@ -58,78 +54,130 @@
       "link": "https://luna.amazon.com/claims/home",
       "offers": [
         {
-          "title": "ABRISS – Build to Destroy",
-          "platforms": "PC (Epic Games Store code)",
-          "starts": "2026-12-10",
-          "detail": "Arrived 10 December.",
+          "title": "Arcadia Fallen",
+          "platforms": "PC (Amazon Games app)",
+          "detail": "Claim by 28 December 2026. Listed on Luna's claim games.",
           "sources": [
             {
-              "name": "Amazon Game Studios: Luna December update",
-              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+              "name": "Amazon Luna: Arcadia Fallen",
+              "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae"
             }
-          ]
-        },
-        {
-          "title": "Bloodshed",
-          "platforms": "PC (Epic Games Store code)",
-          "starts": "2026-12-03",
-          "detail": "Arrived 3 December.",
-          "sources": [
-            {
-              "name": "Amazon Game Studios: Luna December update",
-              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
-            }
-          ]
+          ],
+          "ends": "2026-12-28"
         },
         {
           "title": "Warhammer 40,000: Space Marine – Master Crafted Edition",
           "platforms": "PC (Epic Games Store code)",
           "starts": "2026-12-03",
-          "detail": "Arrived 3 December.",
+          "detail": "Arrived 3 December. Claim by 6 January 2027.",
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
               "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            },
+            {
+              "name": "Amazon Luna: Warhammer 40,000: Space Marine – Master Crafted Edition",
+              "url": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab"
             }
-          ]
+          ],
+          "ends": "2027-01-06"
+        },
+        {
+          "title": "Bloodshed",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-03",
+          "detail": "Arrived 3 December. Claim by 6 January 2027.",
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            },
+            {
+              "name": "Amazon Luna: Bloodshed",
+              "url": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed"
+            }
+          ],
+          "ends": "2027-01-06"
+        },
+        {
+          "title": "WarBreeds",
+          "platforms": "PC (GOG code)",
+          "detail": "Claim by 8 January 2027. Listed on Luna's claim games.",
+          "sources": [
+            {
+              "name": "Amazon Luna: WarBreeds",
+              "url": "https://luna.amazon.com/claims/dp/amzn1.pg.item.886d058d-6e68-4f53-8e58-3044de3e6bb4"
+            }
+          ],
+          "ends": "2027-01-08"
+        },
+        {
+          "title": "ABRISS – Build to Destroy",
+          "platforms": "PC (Epic Games Store code)",
+          "starts": "2026-12-10",
+          "detail": "Arrived 10 December. Claim by 13 January 2027.",
+          "sources": [
+            {
+              "name": "Amazon Game Studios: Luna December update",
+              "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            },
+            {
+              "name": "Amazon Luna: ABRISS – Build to Destroy",
+              "url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c"
+            }
+          ],
+          "ends": "2027-01-13"
         },
         {
           "title": "The Coma 2B: Catacomb",
           "platforms": "PC (Epic Games Store code)",
           "starts": "2026-12-17",
-          "detail": "Arrived 17 December.",
+          "detail": "Arrived 17 December. Claim by 20 January 2027.",
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
               "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            },
+            {
+              "name": "Amazon Luna: The Coma 2B: Catacomb",
+              "url": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b"
             }
-          ]
+          ],
+          "ends": "2027-01-20"
         },
         {
           "title": "Unrailed!",
           "platforms": "PC (Epic Games Store code)",
           "starts": "2026-12-22",
-          "detail": "Coming 22 December.",
-          "upcoming": true,
+          "detail": "Arrived 22 December. Claim by 25 January 2027.",
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
               "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            },
+            {
+              "name": "Amazon Luna: Unrailed!",
+              "url": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89"
             }
-          ]
+          ],
+          "ends": "2027-01-25"
         },
         {
           "title": "Construction Simulator 3",
           "platforms": "PC (GOG code)",
           "starts": "2026-12-29",
           "detail": "Coming 29 December.",
-          "upcoming": true,
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
               "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
+            },
+            {
+              "name": "Amazon Luna: claim games",
+              "url": "https://luna.amazon.com/claims/home"
             }
-          ]
+          ],
+          "upcoming": true
         }
       ]
     },
@@ -248,7 +296,7 @@
           "title": "Schedule I",
           "platforms": "Xbox Series X|S, PC, Cloud (Ultimate, Premium, PC Game Pass)",
           "starts": "2026-12-10",
-          "detail": "Joins 10 December.",
+          "detail": "Joined 10 December.",
           "sources": [
             {
               "name": "Xbox Wire",
@@ -348,7 +396,7 @@
           "sources": [
             {
               "name": "Xbox Wire",
-              "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+              "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/"
             }
           ]
         }
