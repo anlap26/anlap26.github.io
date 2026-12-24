@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-portal="gamedistribution" data-game="pava-frost-rush">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Pava Frost Rush</title>
+<link rel="icon" href="data:,">
+<script>
+window.GD_OPTIONS = {
+  gameId: "REPLACE_WITH_GD_GAME_ID",
+  onEvent: function (event) {
+    if (window.__portalGdEvent) window.__portalGdEvent(event);
+  }
+};
+(function (d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s);
+  js.id = id;
+  js.src = "https://html5.api.gamedistribution.com/main.min.js";
+  fjs.parentNode.insertBefore(js, fjs);
+})(document, "script", "gamedistribution-jssdk");
+</script>
+<script src="bridge.js"></script>
+<style>
+:root { --bg:#07080f; --panel:#10121c; --line:#2c3150; --text:#f5f7ff; --muted:#d5dbe8; --shadow:0 18px 40px rgba(0,0,0,.35); --sans:Outfit,"Segoe UI",sans-serif; --display:Oxanium,Outfit,sans-serif; }
+html, body { margin:0; width:100%; height:100%; overflow:hidden; background:#1a1748; color:#fff; font-family:var(--sans); user-select:none; -webkit-user-select:none; touch-action:none; }
+
+.fr-wrap { max-width: 980px; margin: 0 auto; }
+.fr-goal-line { text-align: center; margin: .2rem 0 .6rem; color: var(--muted); }
+.fr-stage { position: relative; width: 100%; aspect-ratio: 9 / 16; max-height: calc(100svh - 64px); margin: 0 auto; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #1a1748; box-shadow: var(--shadow); color: #fff; font-family: var(--sans, Outfit, system-ui, sans-serif); user-select: none; touch-action: none; }
+@media (min-width: 700px) { .fr-stage { aspect-ratio: 16 / 10; } }
+@media (max-width: 900px) and (orientation: landscape) { .fr-stage { aspect-ratio: 16 / 9; max-height: calc(100svh - 52px); } }
+#fr-c { display: block; width: 100%; height: 100%; }
+.fr-stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse at 50% 42%, transparent 54%, rgba(8, 10, 28, .32) 100%); }
+.fr-stage:fullscreen, .fr-stage.fr-full { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
+.fr-hud { position: absolute; z-index: 2; top: 50px; left: 10px; right: 10px; display: grid; grid-template-columns: 1.3fr .8fr .5fr .7fr; gap: .35rem; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.fr-hud.on { opacity: 1; }
+.fr-hud div { text-align: center; }
+.fr-hud span { display: block; font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.78); text-shadow: 0 1px 2px rgba(0,0,0,.45); }
+.fr-hud strong { font-family: var(--display); font-size: clamp(.95rem, 2.2vw, 1.35rem); text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+.fr-fever-track { position: absolute; z-index: 2; top: 92px; left: 12%; right: 12%; height: 7px; border-radius: 99px; background: rgba(8,16,32,.45); overflow: hidden; pointer-events: none; opacity: 0; }
+.fr-hud.on ~ .fr-fever-track, .fr-stage.playing .fr-fever-track { opacity: 1; }
+.fr-fever-track i { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, #7ef6c8, #ffe08a); box-shadow: 0 0 10px rgba(140,255,210,.8); }
+.fr-mini { position: absolute; z-index: 2; top: 118px; left: 12px; right: 12px; text-align: center; font-size: .78rem; color: rgba(255,255,255,.9); text-shadow: 0 1px 2px rgba(0,0,0,.55); pointer-events: none; opacity: 0; }
+.fr-stage.playing .fr-mini { opacity: 1; }
+.fr-ico { position: absolute; z-index: 4; border: 0; cursor: pointer; background: rgba(8,16,28,.45); color: #fff; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-size: 1rem; }
+.fr-pause { top: 10px; left: 10px; }
+.fr-fs { top: 10px; right: 10px; }
+.fr-mute { left: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); }
+.fr-q { left: 62px; bottom: calc(12px + env(safe-area-inset-bottom)); width: auto; min-width: 64px; border-radius: 999px; padding: 0 .7rem; font-family: inherit; font-size: .78rem; }
+.fr-touch { position: absolute; z-index: 4; left: 0; right: 0; bottom: calc(58px + env(safe-area-inset-bottom)); display: none; justify-content: space-between; padding: 0 10px; pointer-events: none; }
+.fr-stage.playing .fr-touch { display: flex; }
+@media (min-width: 900px) and (pointer: fine) { .fr-touch { display: none !important; } }
+.fr-touch button { pointer-events: auto; width: 64px; height: 64px; border: 0; border-radius: 50%; background: rgba(255,255,255,.78); color: #163044; font-size: 1.3rem; font-weight: 800; box-shadow: 0 4px 14px rgba(0,0,0,.28); }
+.fr-touch .fr-jump { width: 74px; height: 74px; background: #f2d48a; }
+.fr-card { position: absolute; z-index: 5; left: 50%; bottom: 0; transform: translateX(-50%); width: min(520px, 100%); display: flex; flex-direction: column; align-items: center; gap: .4rem; padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom)); text-align: center; background: linear-gradient(to top, rgba(8,12,28,.94) 42%, rgba(8,12,28,.72) 78%, transparent); max-height: 86%; overflow: auto; }
+.fr-card.center { top: 50%; bottom: auto; transform: translate(-50%, -50%); width: min(420px, calc(100% - 1.2rem)); padding: 1rem; border-radius: 18px; background: rgba(8,12,28,.88); }
+.fr-card[hidden] { display: none; }
+.fr-card h2 { margin: 0; font-family: var(--display); font-size: clamp(1.45rem, 4vw, 2.15rem); color: #f4fbff; letter-spacing: .02em; }
+.fr-card p { margin: 0; max-width: 34rem; line-height: 1.35; }
+.fr-card .sub { color: #f2d48a; font-weight: 700; }
+.fr-btn { font: inherit; font-weight: 800; border: 0; border-radius: 999px; padding: .72rem 1.3rem; cursor: pointer; background: #f2d48a; color: #1b2430; min-width: 11rem; }
+.fr-btn.alt { background: #fff; }
+.fr-btn.ghost { background: transparent; color: #f2d48a; border: 1px solid rgba(242,212,138,.55); }
+.fr-btn:disabled { opacity: .55; cursor: default; }
+.fr-row { display: flex; gap: .45rem; flex-wrap: wrap; justify-content: center; }
+.fr-pop { position: absolute; z-index: 3; left: 50%; top: 30%; transform: translate(-50%, 8px); font-family: var(--display); font-size: clamp(1.2rem, 3vw, 1.8rem); color: #ffe28a; opacity: 0; pointer-events: none; text-shadow: 0 2px 8px rgba(0,0,0,.5); }
+.fr-pop.show { animation: frpop .7s ease; }
+@keyframes frpop { 0% { opacity: 0; transform: translate(-50%, 10px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -22px); } }
+.fr-flash { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; }
+.fr-flash.on { animation: frflash .28s ease; }
+@keyframes frflash { 0% { opacity: .9; } 100% { opacity: 0; } }
+.fr-grid, .fr-shopgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; width: min(460px, 100%); max-height: 38vh; overflow: auto; }
+.fr-lv, .fr-item { font: inherit; color: #fff; background: rgba(16,28,48,.78); border: 1px solid rgba(255,255,255,.28); border-radius: 12px; padding: 8px; cursor: pointer; text-align: left; }
+.fr-lv b, .fr-item b { display: block; font-family: var(--display); color: #f2d48a; }
+.fr-lv span, .fr-item span { color: #ffd84e; font-size: .85rem; }
+.fr-item.on { outline: 2px solid #f2d48a; }
+.fr-lv:disabled, .fr-item:disabled { opacity: .45; cursor: default; }
+.fr-tip { color: var(--muted); text-align: center; margin: .6rem 0 0; font-size: .92rem; }
+.fr-credits { font-size: .85rem; color: var(--muted); }
+#fr-stars { font-size: 2rem; color: #ffd84e; letter-spacing: 4px; }
+
+.fr-wrap,.pr-wrap,.dm-wrap { max-width:none; margin:0; height:100%; }
+.fr-stage,.dm-stage { width:100% !important; height:100% !important; max-height:none !important; aspect-ratio:auto !important; border:0 !important; border-radius:0 !important; }
+body:has(.pr-stage) { display:flex; flex-direction:column; align-items:center; }
+.pr-hud { display:none !important; }
+.pr-stage { margin:0 auto; max-height:calc(100% - 72px); }
+#pr-share, #dm-share, #pr-factlink, .pr-fact a { display:none !important; }
+
+#portal-load { position:fixed; inset:0; z-index:50; display:grid; place-items:center; background:#1a1748; color:#fff; font:700 18px/1.3 var(--sans); }
+#portal-load[hidden] { display:none; }
+#portal-load-track { width:min(240px,70vw); height:8px; margin-top:12px; border-radius:99px; background:rgba(255,255,255,.2); overflow:hidden; }
+#portal-load-bar { display:block; height:100%; width:8%; background:#ffe08a; }
+</style>
+</head>
+<body>
+<div id="portal-load"><div>Pava Frost Rush<div id="portal-load-track"><i id="portal-load-bar"></i></div></div></div>
+<div class="fr-stage" id="fr-stage">
+  <canvas id="fr-c" aria-label="Pava Frost Rush. Steer with A and D or the arrow keys. Jump with Space. On a phone, drag to steer and swipe up to jump."></canvas>
+  <div class="fr-hud" id="fr-hud" aria-live="polite">
+    <div><span id="fr-name">Twilight</span><strong id="fr-score">0</strong></div>
+    <div><span>Distance</span><strong id="fr-dist">0 m</strong></div>
+    <div><span>Combo</span><strong id="fr-combo">x1</strong></div>
+    <div><span>Best</span><strong id="fr-best">0</strong></div>
+  </div>
+  <div class="fr-fever-track" aria-hidden="true"><i id="fr-fever"></i></div>
+  <p class="fr-mini" id="fr-goal"></p>
+  <button class="fr-ico fr-pause" id="fr-pause" type="button" aria-label="Pause" hidden>II</button>
+  <button class="fr-ico fr-fs" id="fr-fs" type="button" aria-label="Fullscreen">&#x26F6;</button>
+  <button class="fr-ico fr-mute" id="fr-mute" type="button" aria-label="Mute sound" aria-pressed="false">&#x1F50A;</button>
+  <button class="fr-ico fr-q" id="fr-q" type="button" aria-label="Graphics quality">High</button>
+  <div class="fr-touch">
+    <button id="fr-left" type="button" aria-label="Steer left">&#x25C0;</button>
+    <button id="fr-slide" type="button" aria-label="Slide">&#x25BC;</button>
+    <button class="fr-jump" id="fr-jump" type="button" aria-label="Jump">&#x2B06;</button>
+    <button id="fr-right" type="button" aria-label="Steer right">&#x25B6;</button>
+  </div>
+  <div class="fr-pop" id="fr-pop" aria-hidden="true"></div>
+  <div class="fr-flash" id="fr-flash"></div>
+  <div class="fr-card" id="fr-start">
+    <h2>PAVA FROST RUSH</h2>
+    <p class="sub">Twilight lake. Ten stages. One more run.</p>
+    <p id="fr-status">Lighting the lake…</p>
+    <p id="fr-menu-meta"></p>
+    <button class="fr-btn" id="fr-go" type="button" disabled>Play</button>
+    <div class="fr-row">
+      <button class="fr-btn alt" id="fr-endless" type="button">Endless</button>
+      <button class="fr-btn alt" id="fr-daily" type="button">Daily</button>
+    </div>
+    <div class="fr-row">
+      <button class="fr-btn ghost" id="fr-stages-btn" type="button">Stages</button>
+      <button class="fr-btn ghost" id="fr-shop-btn" type="button">Cosmetics</button>
+    </div>
+  </div>
+  <div class="fr-card center" id="fr-stages" hidden>
+    <h2>Stages</h2>
+    <div class="fr-grid" id="fr-grid"></div>
+    <button class="fr-btn ghost" id="fr-stages-back" type="button">Back</button>
+  </div>
+  <div class="fr-card center" id="fr-shop" hidden>
+    <h2>Cosmetics</h2>
+    <p class="sub" id="fr-coins">0 coins</p>
+    <div class="fr-shopgrid" id="fr-shop-grid"></div>
+    <button class="fr-btn ghost" id="fr-shop-back" type="button">Back</button>
+  </div>
+  <div class="fr-card center" id="fr-pausec" hidden>
+    <h2>Paused</h2>
+    <button class="fr-btn" id="fr-resume" type="button">Resume</button>
+    <button class="fr-btn alt" id="fr-quit" type="button">Main menu</button>
+  </div>
+  <div class="fr-card" id="fr-over" hidden>
+    <h2 id="fr-over-title">Almost!</h2>
+    <p class="sub" id="fr-over-sub">Almost! 0 m from your best</p>
+    <p>Score <b id="fr-score2">0</b> · <b id="fr-dist2">0</b> m</p>
+    <div class="fr-row">
+      <button class="fr-btn" id="fr-again" type="button">Play again</button>
+      <button class="fr-btn alt" id="fr-over-menu" type="button">Menu</button>
+    </div>
+  </div>
+  <div class="fr-card" id="fr-clear" hidden>
+    <div id="fr-stars">☆☆☆</div>
+    <h2>Stage clear</h2>
+    <p class="sub" id="fr-clear-sub">New Best!</p>
+    <p id="fr-clear-meta"></p>
+    <div class="fr-row">
+      <button class="fr-btn" id="fr-next" type="button">Next stage</button>
+      <button class="fr-btn alt" id="fr-retry" type="button">Replay</button>
+      <button class="fr-btn ghost" id="fr-clear-menu" type="button">Menu</button>
+    </div>
+  </div>
+</div>
+<script src="pava-frost-rush.js" defer></script>
+</body>
+</html>
