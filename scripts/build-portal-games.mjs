@@ -72,6 +72,42 @@ function patchScript(text, game) {
   return out;
 }
 
+function mustReplace(text, needle, replacement, label) {
+  if (!text.includes(needle)) throw new Error("portal patch missed " + label);
+  return text.replace(needle, replacement);
+}
+
+function patchPortalContinue(text, game) {
+  if (game === "pava-frost-rush") {
+    const hook = 'window.__portalFrost={mute:function(m){try{Tt.setMute(!!m||!!Ne.mute)}catch(e){}},lose:function(){zc("over")},continueRun:function(){if(Ae!=="over")return false;for(let i of eh){if(i.live&&i.z>T.z-2&&i.z<T.z+28){i.done=true;i.hit=true;i.live=false;if(i.mesh)i.mesh.visible=false}}if(Q.avalanche)Q.gap=Math.max(Q.gap,14);T.shield=Math.max(T.shield||0,1);jt=Q.speed0||16;Ae="play";Qt("none");try{Tt.resume()}catch(e){}return true}};';
+    let out = mustReplace(text, 'de.pause.hidden=Ae!=="play"}function nh()', 'de.pause.hidden=Ae!=="play"}' + hook + "function nh()", "frost continue hook");
+    out = mustReplace(out, 'Qt("over"),th("rgba(255,80,90,0.22)")', 'Qt("over"),th("rgba(255,80,90,0.22)"),window.__portalOnLose&&window.__portalOnLose()', "frost lose hook");
+    return out;
+  }
+  if (game === "dragon-maze") {
+    let out = mustReplace(
+      text,
+      'scare:()=>({t:h.scareT,n:ke&&ke.visible})}',
+      'scare:()=>({t:h.scareT,n:ke&&ke.visible}),muteAd:i=>{if(xe&&xe.master)xe.master.gain.value=i||me.mute?0:.8},loseLast:()=>{h.hearts=1;h.inv=0;na(h.x+0.2,h.z)}}',
+      "maze mute hook",
+    );
+    out = mustReplace(
+      out,
+      "af(h.hearts<=0?h.shrine:h.lastSafe),h.hearts<=0?(h.hearts=3,fn(\"Anna rests at the shrine\",2)):fn(\"Careful! Jump the gaps\",1.6)",
+      "af(h.hearts<=0?(window.__portalMazeDown?h.lastSafe:h.shrine):h.lastSafe),h.hearts<=0?(window.__portalMazeDown?window.__portalMazeDown(\"fall\"):(h.hearts=3,fn(\"Anna rests at the shrine\",2))):fn(\"Careful! Jump the gaps\",1.6)",
+      "maze fall hook",
+    );
+    out = mustReplace(
+      out,
+      'h.hearts<=0&&(h.hearts=3,af(h.shrine),fn("Anna rests at the shrine",2))',
+      'h.hearts<=0&&(window.__portalMazeDown?window.__portalMazeDown("hit"):(h.hearts=3,af(h.shrine),fn("Anna rests at the shrine",2)))',
+      "maze hit hook",
+    );
+    return out;
+  }
+  return text;
+}
+
 function sdkHead(portal) {
   if (portal === "gamedistribution") {
     return `<script>
@@ -124,6 +160,17 @@ ${hideFs}
 #portal-load[hidden] { display:none; }
 #portal-load-track { width:min(240px,70vw); height:8px; margin-top:12px; border-radius:99px; background:rgba(255,255,255,.2); overflow:hidden; }
 #portal-load-bar { display:block; height:100%; width:8%; background:#ffe08a; }
+#portal-continue { display:flex; flex-direction:column; align-items:center; gap:.45rem; width:min(100%, 22rem); }
+#portal-continue[hidden] { display:none; }
+#portal-continue button { font:inherit; font-weight:800; border:0; border-radius:999px; padding:.72rem 1.15rem; cursor:pointer; min-width:min(16.5rem, 100%); min-height:44px; }
+#portal-continue-btn { background:#fff; color:#1b2430; }
+#portal-continue-skip { background:#f2d48a; color:#1b2430; }
+#portal-continue button:disabled { opacity:.55; cursor:default; }
+.pr-card #portal-continue { width:100%; }
+.pr-card #portal-continue button { background:#fff; color:#1d2b12; min-width:calc(var(--u, 1) * 190px); }
+.dm-card#portal-continue { position:absolute; inset:0; z-index:8; display:flex; width:auto; max-width:none; align-items:center; justify-content:center; }
+.dm-card#portal-continue[hidden] { display:none; }
+.fr-pause[hidden], .fr-fs[hidden] { display:none !important; }
 </style>
 </head>
 <body>
@@ -173,7 +220,7 @@ for (const portal of PORTALS) {
     await writeFile(path.join(dest, "index.html"), page(portal, id, spec, css, markup));
     await writeFile(path.join(dest, "bridge.js"), bridge);
     const scriptPath = path.join(dest, spec.script);
-    await writeFile(scriptPath, patchScript(await readFile(scriptPath, "utf8"), id));
+    await writeFile(scriptPath, patchPortalContinue(patchScript(await readFile(scriptPath, "utf8"), id), id));
     if (id === "pava-run") {
       const fallback = path.join(dest, "v4-2d.js");
       if (existsSync(fallback)) await writeFile(fallback, patchScript(await readFile(fallback, "utf8"), id));
