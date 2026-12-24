@@ -24,12 +24,13 @@ GAMES = {
     },
 }
 
-# Official sizes we could confirm, plus GamePix cover/icon because the public
-# guideline pages require both assets and a title on the cover but do not publish pixels.
+# GamePix sizes come from the public dashboard bundle at my.gamepix.com:
+# cover at least 1360x850, icon at least 256x256. The picker also labels
+# max file size as 1.5 MB for the cover and 1 MB for the icon.
 SIZES = {
     "gamedistribution": [(512, 512), (512, 384), (200, 120), (1280, 550), (1280, 720)],
     "crazygames": [(1920, 1080), (800, 1200), (800, 800)],
-    "gamepix": [(1280, 720), (512, 512)],
+    "gamepix": [(1360, 850), (256, 256)],
 }
 
 
@@ -77,7 +78,8 @@ def main():
             dest.mkdir(parents=True, exist_ok=True)
             for w, h in sizes:
                 im = draw_title(cover_crop(art, w, h, spec["focus"]), spec["title"])
-                name = f"cover-{w}x{h}.jpg"
+                kind = "icon" if portal == "gamepix" and (w, h) == (256, 256) else "cover"
+                name = f"{kind}-{w}x{h}.jpg"
                 im.save(dest / name, quality=88, optimize=True)
                 print(dest / name)
 

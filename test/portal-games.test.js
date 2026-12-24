@@ -24,6 +24,23 @@ test("portal builds omit analytics, donation buttons and outbound game links", a
   }
 });
 
+test("GamePix listing uses the dashboard cover and icon sizes", async () => {
+  for (const game of games) {
+    await access(new URL(`../games/play/portal-builds/listing/gamepix/${game}/cover-1360x850.jpg`, import.meta.url));
+    await access(new URL(`../games/play/portal-builds/listing/gamepix/${game}/icon-256x256.jpg`, import.meta.url));
+  }
+});
+
+test("CrazyGames preview videos are present for each game", async () => {
+  for (const game of games) {
+    for (const name of ["preview-1920x1080.mp4", "preview-1080x1620.mp4"]) {
+      await access(new URL(`../games/play/portal-builds/listing/crazygames/${game}/${name}`, import.meta.url));
+    }
+  }
+  const readme = await readFile(new URL("../games/play/portal-builds/README.md", import.meta.url), "utf8");
+  assert.match(readme, /REPLACE_WITH_GD_GAME_ID/);
+});
+
 test("plibli Pava pages load the help button and Dragon Maze does not", async () => {
   const frost = await readFile(new URL("../games/play/pava-frost-rush/index.html", import.meta.url), "utf8");
   const run = await readFile(new URL("../games/play/pava-run/index.html", import.meta.url), "utf8");

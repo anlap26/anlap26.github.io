@@ -2,7 +2,9 @@
 
 English listing text for the three games. Nothing here has been uploaded. Cover files sit next to this note after `python3 scripts/portal/covers.py`.
 
-GamePix public guideline pages ask for a cover that shows the game title and an icon, and they do not publish pixel dimensions. The GamePix files here are 1280×720 and 512×512 so the owner can match whatever the dashboard asks for at upload time.
+GamePix submission guidelines ask for a cover that shows the game title and an icon. The public dashboard script at `https://my.gamepix.com` sets the upload minimums: cover 1360×850 and at most 1.5 MB, icon 256×256 and at most 1 MB, PNG or JPEG. The GamePix files here are `cover-1360x850.jpg` and `icon-256x256.jpg`.
+
+CrazyGames preview videos, from the game-covers requirements: 18 seconds, no audio, MP4. Landscape is 1920×1080. Portrait is 1080×1620, which is 1080p at the required 2:3 ratio. The opening frame is the matching cover. The docs do not name a container format; these files are H.264 MP4.
 
 ## Pava Frost Rush
 
