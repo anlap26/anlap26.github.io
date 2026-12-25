@@ -129,6 +129,41 @@
 .gw-rates td:first-child { font-weight: 650; }
 .tag-official { color: #9aefff; font-size: 0.78rem; font-weight: 700; }
 .tag-community { color: #ffd98a; font-size: 0.78rem; font-weight: 700; }
+.gw-more { margin: 1.2rem 0; }
+.gw-more nav { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.gw-more a {
+  display: inline-flex;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid #39405a;
+  text-decoration: none;
+  color: inherit;
+}
+.gw-bar {
+  height: 0.85rem;
+  border-radius: 999px;
+  background: #1a1f33;
+  overflow: hidden;
+  border: 1px solid #39405a;
+}
+.gw-bar > span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #7ef3ff, #ffd15a);
+}
+.gw-taps { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.gw-taps button {
+  font: inherit;
+  min-height: 2.6rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid #39405a;
+  background: #11131f;
+  color: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gw-chart { width: 100%; height: 180px; display: block; }
 @media (max-width: 430px) {
   .gw-table th, .gw-table td { padding: 0.48rem 0.38rem; font-size: 0.8rem; }
   .gw-hero h1 { font-size: 1.55rem; }
