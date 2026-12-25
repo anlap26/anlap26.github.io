@@ -10,6 +10,8 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const angDiff = (a, b) => { let d = b - a; while (d > Math.PI) d -= Math.PI * 2; while (d < -Math.PI) d += Math.PI * 2; return d; };
 const BASE = location.pathname.replace(/[^/]*$/, "");
 const TEST = new URLSearchParams(location.search).has("test");
+const DIAG = new URLSearchParams(location.search).has("diag");
+const diag = { gpu: "", errors: [] };
 
 const HSET = {
   back: { cw: 249, ch: 422, idle: 9, file: "hero-back.webp" },
@@ -509,9 +511,7 @@ function addTorch(x, y, z, face, lit) {
   const inwardZ = Math.cos(face) * -0.18;
   let light = null;
   if (lit) {
-    light = new THREE.PointLight(0xffb15a, 16, 11, 1.45);
-    light.position.set(x + inwardX, y + 0.2, z + inwardZ);
-    scene.add(light);
+    light = null;
   }
   const flame = new THREE.Mesh(
     new THREE.PlaneGeometry(0.46, 1.12),
@@ -1020,9 +1020,37 @@ function frame(now) {
   }
   hud();
   renderer.render(scene, camera);
+  if (DIAG) paintDiag();
   } catch (err) {
+    diag.errors.push(String(err && err.message || err).slice(0, 180));
     console.error(err);
+    fallbackDraw();
   }
+}
+
+function fallbackDraw() {
+  if (!scene || !renderer || !camera) return;
+  scene.traverse((o) => {
+    if (!o.isMesh || !o.material) return;
+    const mats = Array.isArray(o.material) ? o.material : [o.material];
+    const next = mats.map((m) => {
+      if (!m || m.isMeshBasicMaterial) return m;
+      return new THREE.MeshBasicMaterial({ map: m.map || null, color: m.color || 0xffffff, toneMapped: false });
+    });
+    o.material = Array.isArray(o.material) ? next : next[0];
+  });
+  try { renderer.render(scene, camera); } catch (err) { console.error(err); }
+}
+
+function paintDiag() {
+  let el = document.getElementById("at-diag");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "at-diag";
+    el.style.cssText = "position:absolute;z-index:7;left:8px;bottom:8px;max-width:70%;color:#ffe7c8;font:11px/1.3 monospace;background:rgba(0,0,0,.45);padding:4px 6px;pointer-events:none";
+    $("at-stage").appendChild(el);
+  }
+  el.textContent = (diag.gpu || "gpu?") + (diag.errors.length ? " | " + diag.errors[0] : " | ok");
 }
 
 function win() {
@@ -1088,11 +1116,19 @@ function bind() {
 }
 
 async function boot() {
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: "default", failIfMajorPerformanceCaveat: false });
   renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.26;
-  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.35));
+  renderer.toneMapping = THREE.NoToneMapping;
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.25));
+  const gl = renderer.getContext();
+  const dbg = gl.getExtension("WEBGL_debug_renderer_info");
+  diag.gpu = dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); diag.errors.push("webgl context lost"); });
+  renderer.debug.onShaderError = (gl, program, vs, fs) => {
+    const msg = (gl.getShaderInfoLog(fs) || gl.getShaderInfoLog(vs) || "shader error").slice(0, 180);
+    diag.errors.push(msg);
+    console.error(msg);
+  };
   scene = new THREE.Scene();
   scene.background = new THREE.Color(0x8a5a38);
   scene.fog = new THREE.Fog(0xc4966c, 34, 78);
@@ -1119,13 +1155,14 @@ async function boot() {
   wallTex.wrapS = wallTex.wrapT = THREE.RepeatWrapping;
   floorTex.wrapS = floorTex.wrapT = THREE.RepeatWrapping;
 
-  wallMat = new THREE.MeshLambertMaterial({ map: wallTex, color: 0xfff1dc });
-  floorMat = new THREE.MeshLambertMaterial({ map: floorTex, color: 0xfff3e2 });
-  ceilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xe8c49a });
-  alcoveCeilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0x4a3224 });
-  alcoveWallMat = new THREE.MeshLambertMaterial({ map: wallTex, color: 0xfff1dc });
-  beamMat = new THREE.MeshLambertMaterial({ map: wallTex, color: 0xc49a70 });
-  woodMat = new THREE.MeshLambertMaterial({ map: woodTex(), color: 0xffe2c0 });
+  // Unlit textured stone. Lambert and ACES dropped the corridor on the owner's phone while sprites still drew.
+  wallMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xfff1dc, toneMapped: false });
+  floorMat = new THREE.MeshBasicMaterial({ map: floorTex, color: 0xfff3e2, toneMapped: false });
+  ceilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xe8c49a, toneMapped: false });
+  alcoveCeilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0x4a3224, toneMapped: false });
+  alcoveWallMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xfff1dc, toneMapped: false });
+  beamMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xc49a70, toneMapped: false });
+  woodMat = new THREE.MeshBasicMaterial({ map: woodTex(), color: 0xffe2c0, toneMapped: false });
 
   buildRoute();
   buildWorld();
