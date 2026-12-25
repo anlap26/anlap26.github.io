@@ -385,6 +385,197 @@ export function shareText(result, form) {
   return lines.join("\n");
 }
 
+export const INCOME = {
+  commissionsPerDay: 60,
+  welkinPerDay: 90,
+  abyssFullClear: 800,
+  theaterVisionary: 800,
+  theaterLunar: 1000,
+  shopFatesPerMonth: 5,
+  checked: "2026-12-25",
+};
+
+export function fiveStarChanceWithin(banner, pity, wishes) {
+  const hard = RATES[banner].hardPity;
+  let start = clampInt(pity, 0, hard - 1);
+  let miss = 1;
+  const n = Math.max(0, Math.floor(Number(wishes) || 0));
+  for (let i = 1; i <= n; i++) {
+    const p = fiveStarRate(banner, start + i);
+    miss *= 1 - p;
+    if (p >= 1) return 1;
+  }
+  return 1 - miss;
+}
+
+export function pityOutlook(input) {
+  const banner = input.banner === "weapon" ? "weapon" : "character";
+  const rules = RATES[banner];
+  const pity = clampInt(input.pity, 0, rules.hardPity - 1);
+  const toSoft = Math.max(0, rules.softPityStart - pity);
+  const toHard = rules.hardPity - pity;
+  let toFeatured;
+  if (banner === "character") {
+    toFeatured = input.guaranteed ? toHard : toHard + rules.hardPity;
+  } else if (input.charted === false) {
+    toFeatured = input.guaranteed ? toHard : toHard + rules.hardPity;
+  } else {
+    toFeatured = input.fatePoint ? toHard : toHard + rules.hardPity;
+  }
+  return {
+    banner,
+    pity,
+    toSoft,
+    toHard,
+    toFeatured,
+    primosSoft: toSoft * RATES.primosPerWish,
+    primosHard: toHard * RATES.primosPerWish,
+    primosFeatured: toFeatured * RATES.primosPerWish,
+    nextChance: fiveStarRate(banner, pity + 1),
+    nextTen: fiveStarChanceWithin(banner, pity, 10),
+    progress: pity / rules.hardPity,
+    softStart: rules.softPityStart,
+    hardPity: rules.hardPity,
+  };
+}
+
+export function pullsForChance(state, target, copies = 1) {
+  return wishesForChance(state, target, copies);
+}
+
+export function characterThenWeaponChance(pulls, character, weapon) {
+  const n = Math.max(0, Math.floor(Number(pulls) || 0));
+  const charCurve = copyCurve({ ...character, banner: "character" }, n).curve;
+  const weapCurve = copyCurve({ ...weapon, banner: "weapon", charted: weapon.charted !== false }, n).curve;
+  let chance = 0;
+  for (let k = 1; k <= n; k++) {
+    const first = (charCurve[k][1] || 0) - (charCurve[k - 1][1] || 0);
+    chance += first * (weapCurve[n - k][1] || 0);
+  }
+  return chance;
+}
+
+export function pullPlan(input) {
+  const pulls = Math.max(0, Math.floor(Number(input.pulls) || 0));
+  const goal = input.goal || "c0";
+  if (goal === "both") {
+    const character = { banner: "character", pity: input.pity || 0, guaranteed: !!input.guaranteed, radiance: input.radiance || 0 };
+    const weapon = { banner: "weapon", pity: input.weaponPity || 0, guaranteed: !!input.weaponGuaranteed, fatePoint: !!input.fatePoint, charted: true };
+    const certain = certainWishes(character, 1) + certainWishes(weapon, 1);
+    const charCurve = copyCurve(character, certain).curve;
+    const weapCurve = copyCurve(weapon, certain).curve;
+    const curve = [0];
+    for (let n = 1; n <= certain; n++) {
+      let chance = 0;
+      for (let k = 1; k <= n; k++) {
+        const first = (charCurve[k][1] || 0) - (charCurve[k - 1][1] || 0);
+        chance += first * (weapCurve[n - k][1] || 0);
+      }
+      curve.push(chance);
+    }
+    const need = (target) => {
+      for (let n = 0; n < curve.length; n++) if (curve[n] + 1e-12 >= target) return n;
+      return certain;
+    };
+    return {
+      goal,
+      pulls,
+      chance: curve[Math.min(pulls, curve.length - 1)] || 0,
+      p50: need(0.5),
+      p75: need(0.75),
+      p90: need(0.9),
+      certain,
+      curve,
+    };
+  }
+  const weapon = goal.startsWith("r");
+  const copies = Number(goal.slice(1)) + (weapon ? 1 : 1);
+  const state = weapon
+    ? { banner: "weapon", pity: input.pity || 0, guaranteed: !!input.guaranteed, fatePoint: !!input.fatePoint, charted: true }
+    : { banner: "character", pity: input.pity || 0, guaranteed: !!input.guaranteed, radiance: input.radiance || 0 };
+  const copyCount = weapon ? Number(goal.slice(1)) : Number(goal.slice(1)) + 1;
+  const certain = certainWishes(state, copyCount);
+  const { curve } = copyCurve(state, Math.max(pulls, certain));
+  const chanceAt = (n) => curve[Math.min(n, curve.length - 1)][copyCount] || 0;
+  return {
+    goal,
+    pulls,
+    chance: chanceAt(pulls),
+    p50: wishesForChance(state, 0.5, copyCount, curve),
+    p75: wishesForChance(state, 0.75, copyCount, curve),
+    p90: wishesForChance(state, 0.9, copyCount, curve),
+    certain,
+    curve: curve.map((row) => row[copyCount] || 0),
+    copies: copyCount,
+  };
+}
+
+function ymd(date) {
+  return date.toISOString().slice(0, 10);
+}
+
+function addUtcDays(ymdValue, count) {
+  const [y, m, d] = ymdValue.split("-").map(Number);
+  const date = new Date(Date.UTC(y, m - 1, d + count));
+  return ymd(date);
+}
+
+function eachDate(from, to) {
+  const out = [];
+  if (!from || !to || to < from) return out;
+  for (let day = from; day <= to; day = addUtcDays(day, 1)) out.push(day);
+  return out;
+}
+
+export function primogemForecast(input) {
+  const today = input.today;
+  const target = input.targetDate;
+  const claimedToday = !!input.claimedToday;
+  const dates = eachDate(today, target);
+  const incomeDays = dates.filter((day) => !(claimedToday && day === today));
+  const commissions = input.commissions ? incomeDays.length * INCOME.commissionsPerDay : 0;
+  const welkin = input.welkin ? incomeDays.length * INCOME.welkinPerDay : 0;
+  const abyssResets = input.abyss ? dates.filter((day) => day.endsWith("-16") && !(claimedToday && day === today)).length : 0;
+  const theaterResets = input.theater && input.theater !== "none"
+    ? dates.filter((day) => day.endsWith("-01") && !(claimedToday && day === today)).length
+    : 0;
+  const theaterEach = input.theater === "lunar" ? INCOME.theaterLunar : input.theater === "visionary" ? INCOME.theaterVisionary : 0;
+  const shopMonths = input.shopFates ? dates.filter((day) => day.endsWith("-01") && !(claimedToday && day === today)).length : 0;
+  const extra = Math.max(0, Math.floor(Number(input.extraPrimogems) || 0));
+  const abyss = abyssResets * INCOME.abyssFullClear;
+  const theater = theaterResets * theaterEach;
+  const earned = commissions + welkin + abyss + theater + extra;
+  const start = wishesFromWallet(input);
+  const end = wishesFromWallet({
+    primogems: input.primogems,
+    fates: (Number(input.fates) || 0) + shopMonths * INCOME.shopFatesPerMonth,
+    starglitter: input.starglitter,
+    extraPrimogems: earned,
+  });
+  const missing = (need) => Math.max(0, need - end.wishes);
+  return {
+    days: incomeDays.length,
+    commissions,
+    welkin,
+    abyss,
+    theater,
+    extra,
+    shopFates: shopMonths * INCOME.shopFatesPerMonth,
+    earned,
+    wishesNow: start.wishes,
+    wishesEnd: end.wishes,
+    primogemsEnd: (Math.max(0, Math.floor(Number(input.primogems) || 0)) + earned),
+    missing90: missing(90),
+    missing180: missing(180),
+    primosFor90: missing(90) * RATES.primosPerWish,
+    primosFor180: missing(180) * RATES.primosPerWish,
+  };
+}
+
+export function wishesToPrimogems(wishes) {
+  return Math.max(0, Math.floor(Number(wishes) || 0)) * RATES.primosPerWish;
+}
+
 function $(id) {
   return document.getElementById(id);
 }

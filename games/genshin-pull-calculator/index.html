@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- plibli-redirect:start -->
+<meta http-equiv="refresh" content="0;url=https://plibli.com/genshin-pull-calculator/">
+<script>location.replace("https://plibli.com/genshin-pull-calculator/"+location.search+location.hash)</script>
+<!-- plibli-redirect:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genshin Pull Calculator: Pull Chance and Probability by Goal | Plibli</title>
+<meta name="description" content="Genshin pull calculator for pull chance and pull probability. Check C0 to C6, R1 to R5, or character then weapon, with pulls needed for 50%, 75%, 90% and certainty.">
+<link rel="canonical" href="https://plibli.com/genshin-pull-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plibli">
+<meta property="og:title" content="Genshin Pull Calculator: Pull Chance and Probability by Goal | Plibli">
+<meta property="og:description" content="Genshin pull calculator for pull chance and pull probability. Check C0 to C6, R1 to R5, or character then weapon, with pulls needed for 50%, 75%, 90% and certainty.">
+<meta property="og:url" content="https://plibli.com/genshin-pull-calculator/">
+<meta property="og:image" content="https://plibli.com/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Genshin Pull Calculator: Pull Chance and Probability by Goal | Plibli">
+<meta name="twitter:description" content="Genshin pull calculator for pull chance and pull probability. Check C0 to C6, R1 to R5, or character then weapon, with pulls needed for 50%, 75%, 90% and certainty.">
+<link rel="icon" href="/games/favicon.ico" sizes="16x16 32x32">
+<link rel="icon" href="/games/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/games/apple-touch-icon.png">
+<link rel="manifest" href="/games/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@420;560;700&family=Oxanium:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://plibli.com/genshin-pull-calculator/#webpage","url":"https://plibli.com/genshin-pull-calculator/","name":"Genshin Pull Calculator: Pull Chance and Probability by Goal | Plibli","description":"Genshin pull calculator for pull chance and pull probability. Check C0 to C6, R1 to R5, or character then weapon, with pulls needed for 50%, 75%, 90% and certainty.","inLanguage":"en","dateModified":"2026-12-25"},{"@type":["WebApplication","SoftwareApplication"],"name":"Genshin pull calculator","url":"https://plibli.com/genshin-pull-calculator/","applicationCategory":"GameApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"isAccessibleForFree":true},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does C0 or R1 mean here?","acceptedAnswer":{"@type":"Answer","text":"C0 is the first copy of the featured character. C6 is the seventh copy. R1 is the first copy of the chosen weapon, and R5 is the fifth copy."}},{"@type":"Question","name":"How does character then weapon work?","acceptedAnswer":{"@type":"Answer","text":"The calculator spends pulls on the character banner until C0, then spends whatever pulls remain on the weapon banner for R1. Both banners are assumed to start from the pity you enter."}},{"@type":"Question","name":"Are these pull chances exact?","acceptedAnswer":{"@type":"Answer","text":"The chance uses the same pity model as the wish calculator. Hard pity and featured rates are official. The rising soft-pity curve is a community estimate."}}]}]}</script>
+<link rel="stylesheet" href="/games/styles.css">
+<link rel="stylesheet" href="/games/genshin-wish-calculator/calc.css">
+<script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="shell bar">
+    <a class="brand" href="/games/"><picture><source srcset="/games/logo-mark.webp" type="image/webp"><img class="logo-mark" src="/games/logo-mark.png" alt="Plibli" width="52" height="52" decoding="async"></picture></a>
+    <nav class="nav" aria-label="Games"><a href="/games/calendar/">Release Calendar</a><a href="/games/this-week/">This Week</a><a href="/games/platforms/ps5/">PS5</a><a href="/games/platforms/xbox-series/">Xbox</a><a href="/games/platforms/switch-2/">Switch 2</a><a href="/games/platforms/pc/">PC</a><a href="/games/most-anticipated/">Most Anticipated</a><a href="/games/free-games-this-week/">Free Games</a><a href="/games/codes/">Codes</a><a href="/games/play/orbit-gap/">Play</a><a href="/games/fnati/">FNATI</a></nav>
+    <form class="find" action="/games/all/" method="get" role="search">
+      <label class="sr" for="site-q">Search games</label>
+      <input id="site-q" name="q" type="search" placeholder="Search" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</header>
+<main id="content" class="shell">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/games/">Plibli</a><span aria-hidden="true"> / </span><span>Genshin pull calculator</span></nav>
+<section class="gw">
+  <div class="gw-hero">
+    <p class="gw-kicker">Unofficial fan tool</p>
+    <h1>Genshin pull calculator</h1>
+    <p class="gw-lead">What are the chances with the pulls you have? Pick a constellation or refinement goal and read the probability curve.</p>
+  </div>
+  <form id="pull-form" class="gw-form" autocomplete="off">
+    <label>Pulls available <input id="pull-count" type="number" inputmode="numeric" min="0" value="80"></label>
+    <label>Goal
+      <select id="pull-goal">
+        <option value="c0" selected>Character C0</option>
+        <option value="c1">Character C1</option>
+        <option value="c2">Character C2</option>
+        <option value="c3">Character C3</option>
+        <option value="c4">Character C4</option>
+        <option value="c5">Character C5</option>
+        <option value="c6">Character C6</option>
+        <option value="r1">Weapon R1</option>
+        <option value="r2">Weapon R2</option>
+        <option value="r3">Weapon R3</option>
+        <option value="r4">Weapon R4</option>
+        <option value="r5">Weapon R5</option>
+        <option value="both">Character C0, then weapon R1</option>
+      </select>
+    </label>
+    <div id="pull-char-fields" class="gw-grid">
+      <label>Character pity <input id="pull-pity" type="number" min="0" max="89" value="0"></label>
+      <label>Capturing Radiance streak <input id="pull-radiance" type="number" min="0" max="3" value="0"></label>
+      <label class="gw-check"><input id="pull-guaranteed" type="checkbox"> Next character 5-star is guaranteed featured</label>
+    </div>
+    <div id="pull-weapon-fields" class="gw-extra" hidden>
+      <label>Weapon pity <input id="pull-weapon-pity" type="number" min="0" max="79" value="0"></label>
+      <label class="gw-check"><input id="pull-weapon-guaranteed" type="checkbox"> Next weapon 5-star is guaranteed promotional</label>
+      <label class="gw-check"><input id="pull-fate" type="checkbox"> Weapon banner already has 1 Fate Point</label>
+    </div>
+  </form>
+  <div class="gw-results" aria-live="polite">
+    <p class="gw-sentence" id="pull-sentence"></p>
+    <div class="gw-stats">
+      <div class="gw-stat"><span>Chance now</span><strong id="pull-chance">0%</strong></div>
+      <div class="gw-stat"><span>Pulls for 50%</span><strong id="pull-50">0</strong></div>
+      <div class="gw-stat"><span>Pulls for 75%</span><strong id="pull-75">0</strong></div>
+      <div class="gw-stat"><span>Pulls for 90%</span><strong id="pull-90">0</strong></div>
+      <div class="gw-stat"><span>Certain</span><strong id="pull-certain">0</strong></div>
+    </div>
+    <svg class="gw-chart" id="pull-chart" role="img" aria-label="Chance by number of pulls"></svg>
+  </div>
+</section>
+<section>
+  <h2>Assumptions for character then weapon</h2>
+  <p>The combined goal spends every pull on the character banner until the featured character arrives, then spends the leftover pulls on the weapon banner. It assumes Epitomized Path is charted, and that weapon pity does not move while you are wishing on the character banner. If you would rather split pulls another way, check each goal on its own.</p>
+</section>
+<section>
+  <h2>One pull-chance example</h2>
+  <p>From 0 pity, with the 50/50 still live, 80 character pulls is a little over a coin flip for C0. The chart above updates that chance for the goal you pick, and the certainty line is the official worst case, not the average.</p>
+</section>
+<section class="faq"><h2>FAQ</h2>
+<details><summary>What does C0 or R1 mean here?</summary><p>C0 is the first copy of the featured character. C6 is the seventh copy. R1 is the first copy of the chosen weapon, and R5 is the fifth copy.</p></details>
+<details><summary>How does character then weapon work?</summary><p>The calculator spends pulls on the character banner until C0, then spends whatever pulls remain on the weapon banner for R1. Both banners are assumed to start from the pity you enter.</p></details>
+<details><summary>Are these pull chances exact?</summary><p>The chance uses the same pity model as the wish calculator. Hard pity and featured rates are official. The rising soft-pity curve is a community estimate.</p></details>
+</section>
+<section class="gw-more" aria-labelledby="more-calc-h"><h2 id="more-calc-h">More Genshin calculators</h2><nav><a href="/games/genshin-wish-calculator/">Wish calculator</a><a href="/games/genshin-pity-calculator/">Pity calculator</a><a href="/games/genshin-primogem-calculator/">Primogem calculator</a></nav></section>
+</main>
+<footer class="foot">
+  <div class="shell foot-grid">
+    <div>
+      <p class="brand-name">PLIBLI</p>
+      <p>Notable video game release dates, checked against public announcements. Pull calculator last updated 25 December 2026.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/games/calendar/">Release calendar</a>
+      <a href="/games/codes/">Game codes</a>
+      <a href="/games/codes/genshin-impact-codes/">Genshin Impact codes</a>
+      <a href="/games/genshin-wish-calculator/">Genshin wish calculator</a>
+      <a href="/games/about/">About</a>
+      <a href="/games/privacy/">Privacy</a>
+      <a href="/games/contact/">Contact</a>
+    </nav>
+    <p class="disclosure">Plibli is not affiliated with Sony, Microsoft, Nintendo, HoYoverse, or the studios named on these pages. Some links are affiliate links. Amazon.de links use affiliate tag cynews24-21. Pages may also link to gaming stores, digital key shops, and game top-up or gift-card partners. If you buy through an affiliate link, Plibli may earn a commission at no extra cost to you. The merchant sets the price. This site does not list wagers. Cover art on calendar pages is generated pattern art, not publisher key art.</p>
+  </div>
+</footer>
+<script type="module" src="/games/genshin-pull-calculator/pull.js"></script>
+</body>
+</html>

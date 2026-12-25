@@ -424,7 +424,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         </section>
         ${topup ? `${topup}\n        ` : ""}<section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
         ${faqHtml(faqs, esc)}
-        ${relatedBlock([[hubPath, "All game codes"], ...(game.id === "genshin-impact" ? [["/games/genshin-wish-calculator/", "Genshin wish calculator"]] : []), ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}
+        ${relatedBlock([[hubPath, "All game codes"], ...(game.id === "genshin-impact" ? [["/games/genshin-wish-calculator/", "Genshin wish calculator"], ["/games/genshin-pity-calculator/", "Genshin pity calculator"], ["/games/genshin-pull-calculator/", "Genshin pull calculator"], ["/games/genshin-primogem-calculator/", "Genshin Primogem calculator"]] : []), ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}
         ${codesCopyScript()}`,
       }));
     }
