@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Plibli did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
