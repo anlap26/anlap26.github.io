@@ -11,6 +11,10 @@ import {
   summarise,
   wishesForChance,
   wishesFromWallet,
+  REFERENCE_PRIMOGEMS,
+  REFERENCE_PULLS,
+  pct,
+  referencePullChance,
 } from "../games/genshin-wish-calculator/wishcalc.js";
 
 function mulberry32(seed) {
@@ -124,7 +128,13 @@ test("forecast uses days left and daily Primogems", () => {
 
 test("calculator page has unique SEO, LootBar disclosure and codes link", async () => {
   const html = await readFile(new URL("../games/genshin-wish-calculator/index.html", import.meta.url), "utf8");
-  assert.match(html, /<title>Genshin Impact Wish Calculator:/);
+  assert.match(html, /<title>Genshin Wish &amp; Pity Calculator: Pull Chance, Primogems, 50\/50 \| Plibli<\/title>/);
+  assert.match(html, /<h1>Genshin Impact wish calculator<\/h1>/);
+  assert.doesNotMatch(html, /<title>[^<]*\bfree\b/i);
+  assert.doesNotMatch(html, /name="description" content="[^"]*\bfree\b/i);
+  assert.match(html, /How to use this Genshin pity calculator/);
+  assert.match(html, /Primogems to wishes/);
+  assert.match(html, /Pull chance from 0 pity/);
   assert.match(html, /rel="canonical" href="https:\/\/plibli.com\/genshin-wish-calculator\/"/);
   assert.match(html, /"@type": \["WebApplication", "SoftwareApplication"\]/);
   assert.match(html, /FAQPage/);
@@ -136,4 +146,32 @@ test("calculator page has unique SEO, LootBar disclosure and codes link", async 
   assert.doesNotMatch(html, /genshin\.hoyoverse\.com\/.*\.(png|jpg|webp)/);
   const codes = await readFile(new URL("../games/codes/genshin-impact-codes/index.html", import.meta.url), "utf8");
   assert.match(codes, /href="\/games\/genshin-wish-calculator\/"/);
+});
+
+test("reference tables match wishcalc.js and FAQ schema matches visible text", async () => {
+  const html = await readFile(new URL("../games/genshin-wish-calculator/index.html", import.meta.url), "utf8");
+  const convert = [...html.matchAll(/<table class="gw-convert">[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/g)][0][1];
+  const convertRows = [...convert.matchAll(/<tr><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)];
+  assert.equal(convertRows.length, REFERENCE_PRIMOGEMS.length);
+  for (const [index, primos] of REFERENCE_PRIMOGEMS.entries()) {
+    assert.equal(convertRows[index][1], primos.toLocaleString("en-US"));
+    assert.equal(Number(convertRows[index][2]), wishesFromWallet({ primogems: primos }).wishes);
+  }
+  const chance = [...html.matchAll(/<table class="gw-chance">[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/g)][0][1];
+  const chanceRows = [...chance.matchAll(/<tr><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)];
+  assert.equal(chanceRows.length, REFERENCE_PULLS.length);
+  for (const [index, wishes] of REFERENCE_PULLS.entries()) {
+    assert.equal(Number(chanceRows[index][1]), wishes);
+    assert.equal(chanceRows[index][2], pct(referencePullChance(wishes)));
+  }
+  const visible = [...html.matchAll(/<details><summary>([^<]+)<\/summary><p>([^<]+)<\/p><\/details>/g)].map((row) => [row[1], row[2]]);
+  const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const faq = ld["@graph"].find((node) => node["@type"] === "FAQPage");
+  assert.equal(faq.mainEntity.length, visible.length);
+  for (const [index, [question, answer]] of visible.entries()) {
+    assert.equal(faq.mainEntity[index].name, question);
+    assert.equal(faq.mainEntity[index].acceptedAnswer.text, answer);
+  }
+  assert.equal(visible.at(-1)[0], "How is a wish calculator different from a wish simulator?");
+  assert.doesNotMatch(html, /wish simulator calculator|this page is a simulator/i);
 });
