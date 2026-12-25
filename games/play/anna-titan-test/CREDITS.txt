@@ -1,6 +1,8 @@
 Anna corridor test (noindex). Not a published game page.
 
-Character run frames, castle wall/floor textures, and lantern props: copied from Anna and the Lost Dragon (games/play/dragon-maze). Original artwork created for that game.
+Character run frames, castle wall/floor textures, lantern props, stone relief, and painted city backdrop: copied from Anna and the Lost Dragon (games/play/dragon-maze). Original artwork created for that game.
+Brazier, rubble, and sunset castle backdrop: copied from Anna: Shadow of the Titan (games/play/anna-titan). Original artwork created for that game.
+Hanging banner: generated for this corridor test.
 Titan model: copied from Anna: Shadow of the Titan (games/play/anna-titan/models/titan.glb). Original model created for that game.
 3D engine: three.js, MIT licence.
 Sounds: synthesised in the browser with the Web Audio API.

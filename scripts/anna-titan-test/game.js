@@ -37,9 +37,14 @@ const S = {
 
 let renderer, scene, camera, heroMesh, shadowMesh, heroTexs = {}, heroFill;
 let wallMat, floorMat, ceilMat, beamMat, alcoveCeilMat, alcoveWallMat, woodMat, lanternMap;
+let columnMat, baseMat;
+let decor = {};
 let titans = [];
 let debris = [];
 let torches = [];
+let torchSpots = [];
+let floorMeshes = [];
+let glowBits = [];
 let walk = new Set();
 let openings = new Set();
 let solids = [];
@@ -49,6 +54,8 @@ let exit = { x: 0, z: 0 };
 let audio;
 let camX = 0, camZ = 0, camReady = false;
 let pathCells = [];
+let routeS = 0;
+let routeLen = 1;
 
 // Titans stand behind broken end walls. The run turns before each wall,
 // so Anna never has to walk into a dead end.
@@ -58,6 +65,13 @@ const VISTAS = [
   { cx: 4, cz: 54 },
 ];
 const EXIT_CELL = { cx: 16, cz: 62 };
+// Side breaches sit on outer corridor cells so every stretch can see sky, city, and the Titan.
+const BREACHES = [
+  { cx: 5, cz: 10, dx: 1, dz: 0, bg: "sunset" },
+  { cx: 19, cz: 26, dx: 1, dz: 0, bg: "city" },
+  { cx: 3, cz: 43, dx: -1, dz: 0, bg: "sunset" },
+  { cx: 17, cz: 57, dx: 1, dz: 0, bg: "city" },
+];
 
 function key(x, z) { return x + "," + z; }
 function cellOf(x, z) { return [Math.round(x / CELL), Math.round(z / CELL)]; }
@@ -75,7 +89,7 @@ function stampX(cz, x0, x1) {
 
 function stampJunction(cx, cz) {
   // Open the corner cells so a side-corridor wall cannot cut into the hall Anna is leaving.
-  for (let z = cz - 2; z <= cz + 2; z++) for (let x = cx - 2; x <= cx + 2; x++) walk.add(key(x, z));
+  for (let z = cz - 3; z <= cz + 3; z++) for (let x = cx - 3; x <= cx + 3; x++) walk.add(key(x, z));
 }
 
 function buildRoute() {
@@ -203,6 +217,64 @@ function glowTex() {
   return t;
 }
 
+function tintMesh(mesh, kind) {
+  mesh.updateMatrixWorld(true);
+  const pos = mesh.geometry.attributes.position;
+  const colors = new Float32Array(pos.count * 3);
+  const v = new THREE.Vector3();
+  for (let i = 0; i < pos.count; i++) {
+    v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+    let shade = 1;
+    if (kind === "wall" || kind === "stone") {
+      const foot = clamp(v.y / 1.7, 0, 1);
+      shade = 0.56 + 0.44 * foot;
+      if (v.y > 4.7) shade *= 0.84;
+    } else if (kind === "floor") shade = 0.92;
+    else if (kind === "ceil") shade = 0.74;
+    colors[i * 3] = shade;
+    colors[i * 3 + 1] = shade * 0.97;
+    colors[i * 3 + 2] = shade * 0.9;
+  }
+  mesh.geometry.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+}
+
+function shadeFloors() {
+  const v = new THREE.Vector3();
+  for (const mesh of floorMeshes) {
+    mesh.updateMatrixWorld(true);
+    const pos = mesh.geometry.attributes.position;
+    const col = mesh.geometry.attributes.color;
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+      const clear = wallClearance(v.x, v.z);
+      const shade = 0.68 + 0.32 * clamp(clear / 1.7, 0, 1);
+      col.setXYZ(i, shade, shade * 0.97, shade * 0.9);
+    }
+    col.needsUpdate = true;
+  }
+}
+
+function warmTorches() {
+  const v = new THREE.Vector3();
+  scene.traverse((o) => {
+    if (!o.isMesh || !o.geometry || !o.geometry.attributes.color) return;
+    o.updateMatrixWorld(true);
+    const pos = o.geometry.attributes.position;
+    const col = o.geometry.attributes.color;
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld);
+      let warm = 0;
+      for (const t of torchSpots) {
+        const d = Math.hypot(v.x - t.x, v.z - t.z);
+        warm = Math.max(warm, clamp(1 - d / 3.4, 0, 1));
+      }
+      if (warm <= 0) continue;
+      col.setXYZ(i, Math.min(1.15, col.getX(i) * (1 + warm * 0.22)), Math.min(1.08, col.getY(i) * (1 + warm * 0.08)), col.getZ(i) * (1 - warm * 0.1));
+    }
+    col.needsUpdate = true;
+  });
+}
+
 function alignWallUv(mesh, rx, ry) {
   const geo = mesh.geometry;
   const pos = geo.attributes.position;
@@ -221,37 +293,46 @@ function alignWallUv(mesh, rx, ry) {
 }
 
 function addBox(w, h, d, mat, x, y, z, rx = 2.4, ry = 2.4, solid = false, track = true) {
-  const geo = new THREE.BoxGeometry(w, h, d);
+  const geo = new THREE.BoxGeometry(w, h, d, 1, Math.max(1, Math.round(h / 1.35)), 1);
   const m = new THREE.Mesh(geo, mat);
   m.position.set(x, y, z);
   alignWallUv(m, rx, ry);
+  if (mat && mat.vertexColors) tintMesh(m, "wall");
   scene.add(m);
   if (track) wallBoxes.push({ x, z, hx: w * 0.5, hz: d * 0.5, y0: y - h * 0.5, y1: y + h * 0.5 });
   if (solid) solids.push({ x, z, hx: w * 0.5, hz: d * 0.5 });
   return m;
 }
 
+function paintPlaneUv(mesh, tile) {
+  mesh.updateMatrixWorld(true);
+  const uv = mesh.geometry.attributes.uv;
+  const pos = mesh.geometry.attributes.position;
+  const v = new THREE.Vector3();
+  for (let i = 0; i < pos.count; i++) {
+    v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+    uv.setXY(i, v.x / tile, v.z / tile);
+  }
+  uv.needsUpdate = true;
+}
+
 function addFloorCeil(cx, cz, tall) {
   const [x, z] = worldOf(cx, cz);
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(CELL + WALL_T * 2 + 0.16, CELL + WALL_T * 2 + 0.16), floorMat);
+  const span = CELL + 0.03;
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(span, span, 2, 2), floorMat);
   floor.rotation.x = -Math.PI / 2;
   floor.position.set(x, 0, z);
-  const uv = floor.geometry.attributes.uv;
-  const tile = 3.4;
-  const span = CELL + WALL_T * 2 + 0.16;
-  const u0 = (x - span * 0.5) / tile, v0 = (z - span * 0.5) / tile, du = span / tile;
-  uv.setXY(0, u0, v0 + du); uv.setXY(1, u0 + du, v0 + du); uv.setXY(2, u0, v0); uv.setXY(3, u0 + du, v0);
+  paintPlaneUv(floor, 3.4);
+  tintMesh(floor, "floor");
   scene.add(floor);
+  floorMeshes.push(floor);
 
   const h = tall ? ALCOVE_H : WALL_H;
-  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(CELL + WALL_T * 2 + 0.2, CELL + WALL_T * 2 + 0.2), tall ? ceilMat : ceilMat);
+  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(span, span, 1, 1), ceilMat);
   ceil.rotation.x = Math.PI / 2;
   ceil.position.set(x, h, z);
-  const cuv = ceil.geometry.attributes.uv;
-  const ctile = 2.4;
-  const cspan = CELL + WALL_T * 2 + 0.2;
-  const cu0 = (x - cspan * 0.5) / ctile, cv0 = (z - cspan * 0.5) / ctile, cdu = cspan / ctile;
-  cuv.setXY(0, cu0, cv0 + cdu); cuv.setXY(1, cu0 + cdu, cv0 + cdu); cuv.setXY(2, cu0, cv0); cuv.setXY(3, cu0 + cdu, cv0);
+  paintPlaneUv(ceil, 2.4);
+  tintMesh(ceil, "ceil");
   scene.add(ceil);
 }
 
@@ -265,6 +346,7 @@ function addStone(w, h, d, x, y, z, rotY = 0, rotZ = 0) {
   mesh.position.set(x, y, z);
   mesh.rotation.y = rotY;
   mesh.rotation.z = rotZ;
+  tintMesh(mesh, "stone");
   scene.add(mesh);
   return mesh;
 }
@@ -332,6 +414,10 @@ function isOpening(cx, cz, dx, dz) {
   return openings.has(cx + "," + cz + "," + dx + "," + dz);
 }
 
+function breachAt(cx, cz, dx, dz) {
+  return BREACHES.find((b) => b.cx === cx && b.cz === cz && b.dx === dx && b.dz === dz);
+}
+
 function closedEdge(cx, cz, dx, dz) {
   if (walk.has(key(cx + dx, cz + dz))) return false;
   if (isOpening(cx, cz, dx, dz)) return false;
@@ -348,6 +434,7 @@ function buildWorld() {
     const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]];
     for (const [dx, dz] of dirs) {
       if (!closedEdge(cx, cz, dx, dz)) continue;
+      if (breachAt(cx, cz, dx, dz)) continue;
       const wx = x + dx * (CELL * 0.5 + WALL_T * 0.5);
       const wz = z + dz * (CELL * 0.5 + WALL_T * 0.5);
       const alongX = dz !== 0;
@@ -388,12 +475,12 @@ function buildWorld() {
       else addBox(0.28, 0.24, CELL * 2.55, beamMat, x, beamY, z, 1.6, 1.6, false, false);
     }
     const near = VISTAS.some((v) => Math.abs(cx - v.cx) <= 2 && cz >= v.cz - 3 && cz <= v.cz);
-    const nearStart = cz <= 5 && cx <= 6;
     const nearTurn = pathCells.some(([tx, tz], i) => i > 0 && i < pathCells.length - 1 && Math.abs(cx - tx) + Math.abs(cz - tz) <= 2);
-    if (!near && !nearStart && !nearTurn && (cx * 3 + cz) % 5 === 0) addArch(x, z, axis === "z");
+    if (!near && !nearTurn && (cx * 3 + cz) % 4 === 0) addArch(x, z, axis === "z");
   }
 
   for (const v of VISTAS) placeVista(v);
+  for (const b of BREACHES) placeSideBreach(b);
   placeExit();
 }
 
@@ -427,6 +514,7 @@ function placeVista(v) {
 
   const backZ = faceZ + CELL * 4.55;
   addBox(CELL * 5.6, ALCOVE_H, 0.82, wallMat, x, ALCOVE_H * 0.5, backZ, 2.35, 2.35);
+  placeBackdrop(decor.city, x, 5.4, backZ - 0.55, Math.PI, 15.5, 9.4);
   addBox(0.82, ALCOVE_H, CELL * 4.7, wallMat, x - CELL * 2.7, ALCOVE_H * 0.5, faceZ + CELL * 2.25, 2.35, 2.35);
   addBox(0.82, ALCOVE_H, CELL * 4.7, wallMat, x + CELL * 2.7, ALCOVE_H * 0.5, faceZ + CELL * 2.25, 2.35, 2.35);
   addTorch(x - 3.55, 3.15, faceZ - 0.62, Math.PI, true);
@@ -448,6 +536,49 @@ function placeVista(v) {
     x: x + 0.1, z: hz,
     yaw: Math.PI + 0.08,
     breachX: x, breachZ: faceZ - 0.9,
+    seen: false, root: null, fire: null,
+  });
+}
+
+function placeBackdrop(map, x, y, z, yaw, w, h) {
+  if (!map) return;
+  const plane = new THREE.Mesh(
+    new THREE.PlaneGeometry(w, h),
+    new THREE.MeshBasicMaterial({ map, toneMapped: false, side: THREE.DoubleSide }),
+  );
+  plane.position.set(x, y, z);
+  plane.rotation.y = yaw;
+  scene.add(plane);
+}
+
+function placeSideBreach(b) {
+  const [x, z] = worldOf(b.cx, b.cz);
+  const wx = x + b.dx * (CELL * 0.5);
+  const wz = z + b.dz * (CELL * 0.5);
+  const alongX = b.dz !== 0;
+  const sillW = alongX ? CELL + 0.2 : 0.7;
+  const sillD = alongX ? 0.7 : CELL + 0.2;
+  addBox(sillW, 1.05, sillD, wallMat, wx, 0.52, wz, 1.8, 1.8, true);
+  addStone(1.15, 0.42, 0.7, wx - b.dz * 0.7, 0.22, wz - b.dx * 0.7, 0.3, 0.08);
+  addStone(0.95, 0.34, 0.62, wx + b.dz * 0.85, 0.18, wz + b.dx * 0.55, -0.25, -0.06);
+  addStone(1.35, 0.7, 0.85, wx - (alongX ? 1.15 : 0), 3.55, wz - (alongX ? 0 : 1.15), 0.1, 0.28);
+  addStone(1.2, 0.62, 0.8, wx + (alongX ? 1.2 : 0), 3.15, wz + (alongX ? 0 : 1.2), -0.12, -0.22);
+  addBox(alongX ? 0.7 : 0.55, 2.4, alongX ? 0.55 : 0.7, wallMat, wx - (alongX ? CELL * 0.55 : 0), 3.7, wz - (alongX ? 0 : CELL * 0.55), 1.8, 1.8, false, false);
+  addBox(alongX ? 0.7 : 0.55, 2.2, alongX ? 0.55 : 0.7, wallMat, wx + (alongX ? CELL * 0.55 : 0), 3.85, wz + (alongX ? 0 : CELL * 0.55), 1.8, 1.8, false, false);
+  const inward = Math.atan2(-b.dx, -b.dz);
+  const map = b.bg === "city" ? decor.city : decor.sunset;
+  placeBackdrop(map, wx + b.dx * 8.2, 4.8, wz + b.dz * 8.2, inward, 16, 10);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), floorMat);
+  ground.rotation.x = -Math.PI / 2;
+  ground.position.set(wx + b.dx * 4.2, -0.02, wz + b.dz * 4.2);
+  paintPlaneUv(ground, 3.4);
+  tintMesh(ground, "floor");
+  scene.add(ground);
+  floorMeshes.push(ground);
+  titans.push({
+    x: wx + b.dx * 4.4, z: wz + b.dz * 4.4,
+    yaw: inward,
+    breachX: wx, breachZ: wz,
     seen: false, root: null, fire: null,
   });
 }
@@ -528,6 +659,7 @@ function addTorch(x, y, z, face, lit) {
   halo.rotation.y = face;
   scene.add(halo);
   torches.push({ light, flame, halo, base: 16 });
+  torchSpots.push({ x, z });
 }
 
 function scatterTorches() {
@@ -545,6 +677,173 @@ function scatterTorches() {
       addTorch(x + dx * (CELL * 0.5 - 0.05), 2.12, z + dz * (CELL * 0.5 - 0.05), face, lit);
     }
   }
+}
+
+function addBillboards(map, items, alpha) {
+  if (!items.length || !map) return;
+  const geo = new THREE.PlaneGeometry(1, 1);
+  const mat = new THREE.MeshBasicMaterial({ map, alphaTest: alpha, side: THREE.DoubleSide, toneMapped: false });
+  const mesh = new THREE.InstancedMesh(geo, mat, items.length);
+  const dummy = new THREE.Object3D();
+  items.forEach((it, i) => {
+    dummy.position.set(it.x, it.y, it.z);
+    dummy.rotation.set(0, it.yaw, 0);
+    dummy.scale.set(it.w, it.h, 1);
+    dummy.updateMatrix();
+    mesh.setMatrixAt(i, dummy.matrix);
+  });
+  mesh.instanceMatrix.needsUpdate = true;
+  scene.add(mesh);
+}
+
+function addGlowPool(x, z) {
+  const pool = new THREE.Mesh(
+    new THREE.PlaneGeometry(2.6, 2.6),
+    new THREE.MeshBasicMaterial({ map: decor.glow, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, opacity: 0.38 }),
+  );
+  pool.rotation.x = -Math.PI / 2;
+  pool.position.set(x, 0.04, z);
+  scene.add(pool);
+  glowBits.push(pool);
+}
+
+function sectionOf(cx, cz) {
+  const [x, z] = worldOf(cx, cz);
+  return nearestRoute(x, z, false).seg;
+}
+
+function dressHalls() {
+  const banners = [], braziers = [], rubble = [], plants = [], flowers = [], reliefs = [], stones = [];
+  const shafts = [], bases = [], caps = [];
+  const dirs = [[1, 0, Math.PI / 2], [-1, 0, -Math.PI / 2], [0, 1, 0], [0, -1, Math.PI]];
+  let n = 0;
+  for (const k of walk) {
+    const [cx, cz] = k.split(",").map(Number);
+    if (nearVista(cx, cz)) continue;
+    const [x, z] = worldOf(cx, cz);
+    const axis = corridorAxis(cx, cz);
+    const sec = sectionOf(cx, cz);
+    for (const [dx, dz, face] of dirs) {
+      if (!closedEdge(cx, cz, dx, dz) || breachAt(cx, cz, dx, dz)) continue;
+      n++;
+      const wx = x + dx * (CELL * 0.5 - 0.08);
+      const wz = z + dz * (CELL * 0.5 - 0.08);
+      const inward = face + Math.PI;
+      // Seven halls, each with a different dominant dressing so a turn is readable.
+      if ((sec === 0 || sec === 6 || n % 5 === 0)) {
+        banners.push({ x: wx - dx * 0.12, y: 2.55, z: wz - dz * 0.12, yaw: inward, w: 1.15, h: 2.35 });
+      }
+      if ((sec === 1 || sec === 5 || n % 6 === 1)) {
+        reliefs.push({ x: wx - dx * 0.05, y: 2.4, z: wz - dz * 0.05, yaw: inward, w: 1.55, h: 2.05 });
+        addBox(1.75, 2.25, 0.16, wallMat, wx + dx * 0.02, 2.4, wz + dz * 0.02, 1.6, 1.6, false, false);
+      }
+      if ((sec === 2 || sec === 6 || n % 4 === 2)) {
+        const bx = x + dx * (CELL * 0.5 - 0.72);
+        const bz = z + dz * (CELL * 0.5 - 0.72);
+        braziers.push({ x: bx, y: 0.95, z: bz, yaw: inward, w: 1.15, h: 1.9 });
+        solids.push({ x: bx, z: bz, hx: 0.38, hz: 0.38 });
+        torchSpots.push({ x: bx, z: bz });
+        addGlowPool(bx, bz);
+        const halo = new THREE.Mesh(
+          new THREE.PlaneGeometry(2.3, 2.3),
+          new THREE.MeshBasicMaterial({ map: decor.glow, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, side: THREE.DoubleSide, opacity: 0.55 }),
+        );
+        halo.position.set(bx, 1.55, bz);
+        halo.rotation.y = inward;
+        scene.add(halo);
+        torches.push({ light: null, flame: halo, halo, base: 16 });
+      }
+      if (sec === 3 || sec === 4) {
+        if (n % 2 === 0) rubble.push({ x: x + dx * (CELL * 0.5 - 0.55), y: 0.42, z: z + dz * (CELL * 0.5 - 0.55), yaw: inward, w: 1.15, h: 0.85 });
+        else plants.push({ x: x + dx * (CELL * 0.5 - 0.48), y: 0.38, z: z + dz * (CELL * 0.5 - 0.42), yaw: inward, w: 0.72, h: 0.72 });
+      } else if (n % 4 === 0) {
+        rubble.push({ x: x + dx * (CELL * 0.5 - 0.55), y: 0.42, z: z + dz * (CELL * 0.5 - 0.55), yaw: inward, w: 1.05, h: 0.78 });
+      }
+      if ((sec === 3 || sec === 0) && n % 3 === 1) {
+        flowers.push({ x: wx - dx * 0.2, y: 3.55, z: wz - dz * 0.2, yaw: inward, w: 0.95, h: 1.15 });
+      }
+      if (sec === 1 && n % 3 === 0) {
+        stones.push({ x: wx - dx * 0.05, y: 1.7, z: wz - dz * 0.05, yaw: inward, w: 0.85, h: 0.85 });
+      }
+      if (sec === 4) {
+        const moon = new THREE.Mesh(
+          new THREE.PlaneGeometry(2.8, 2.8),
+          new THREE.MeshBasicMaterial({ map: decor.glow, color: 0x8eb7ff, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, opacity: 0.42 }),
+        );
+        moon.rotation.x = -Math.PI / 2;
+        moon.position.set(x, 0.05, z);
+        scene.add(moon);
+      }
+    }
+    if (axis && (cx + cz) % 3 === 0) {
+      const side = axis === "z" ? [[1, 0], [-1, 0]] : [[0, 1], [0, -1]];
+      for (const [dx, dz] of side) {
+        const ox = cx + dx, oz = cz + dz;
+        if (!walk.has(key(ox, oz)) || !closedEdge(ox, oz, dx, dz) || breachAt(ox, oz, dx, dz)) continue;
+        const [ex, ez] = worldOf(ox, oz);
+        const px = ex + dx * (CELL * 0.5 - 0.58);
+        const pz = ez + dz * (CELL * 0.5 - 0.58);
+        shafts.push({ x: px, z: pz });
+        bases.push({ x: px, z: pz });
+        caps.push({ x: px, z: pz });
+        columns.push({ x: px, z: pz, r: 0.42, h: 4.7 });
+        solids.push({ x: px, z: pz, hx: 0.42, hz: 0.42 });
+      }
+    }
+  }
+  // Turn walls face the camera before Anna rounds the corner, so they carry a banner and a relief.
+  for (const [cx, cz] of pathCells.slice(1, -1)) {
+    const [x, z] = worldOf(cx, cz);
+    for (const [dx, dz, face] of dirs) {
+      if (!closedEdge(cx, cz, dx, dz)) continue;
+      const wx = x + dx * (CELL * 0.5 - 0.1);
+      const wz = z + dz * (CELL * 0.5 - 0.1);
+      banners.push({ x: wx, y: 2.6, z: wz, yaw: face + Math.PI, w: 1.25, h: 2.5 });
+      reliefs.push({ x: wx - dz * 1.15, y: 2.2, z: wz - dx * 1.15, yaw: face + Math.PI, w: 1.4, h: 1.75 });
+    }
+  }
+  for (const [cx, cz] of pathCells.slice(1, -1)) {
+    const [x, z] = worldOf(cx, cz);
+    addGlowPool(x, z);
+    const mark = new THREE.Mesh(
+      new THREE.PlaneGeometry(3.4, 3.4),
+      new THREE.MeshBasicMaterial({ map: decor.glow, color: 0xffe2a0, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, opacity: 0.5 }),
+    );
+    mark.rotation.x = -Math.PI / 2;
+    mark.position.set(x, 0.06, z);
+    scene.add(mark);
+  }
+  addBillboards(decor.banner, banners, 0.2);
+  addBillboards(decor.brazier, braziers, 0.22);
+  addBillboards(decor.rubble, rubble, 0.22);
+  addBillboards(decor.lotus, plants, 0.22);
+  addBillboards(decor.flowers, flowers, 0.22);
+  addBillboards(decor.relief, reliefs, 0.08);
+  addBillboards(decor.spiral, stones, 0.22);
+  placeColumns(shafts, bases, caps);
+}
+
+function placeColumns(shafts, bases, caps) {
+  if (!shafts.length) return;
+  const dummy = new THREE.Object3D();
+  const make = (geo, mat, list, y, sy) => {
+    const mesh = new THREE.InstancedMesh(geo, mat, list.length);
+    list.forEach((p, i) => {
+      dummy.position.set(p.x, y, p.z);
+      dummy.rotation.set(0, 0, 0);
+      dummy.scale.set(1, sy, 1);
+      dummy.updateMatrix();
+      mesh.setMatrixAt(i, dummy.matrix);
+    });
+    mesh.instanceMatrix.needsUpdate = true;
+    scene.add(mesh);
+  };
+  const shaft = new THREE.CylinderGeometry(0.34, 0.38, 3.85, 8, 3);
+  const base = new THREE.CylinderGeometry(0.54, 0.58, 0.42, 8, 1);
+  const cap = new THREE.CylinderGeometry(0.58, 0.4, 0.4, 8, 1);
+  make(shaft, columnMat, shafts, 2.15, 1);
+  make(base, baseMat, bases, 0.2, 1);
+  make(cap, baseMat, caps, 4.15, 1);
 }
 
 function blocked(x, z) {
@@ -617,7 +916,7 @@ function openLength(yaw) {
 // At a corner the wall ahead is close, so look down the corridor that is still open.
 function lookYaw() {
   const ahead = openLength(S.camYaw);
-  if (ahead >= 5.2) return S.camYaw;
+  if (ahead >= 4.4) return S.camYaw;
   let bestYaw = S.camYaw, best = ahead;
   for (let i = 0; i < 28; i++) {
     const yaw = (i / 28) * Math.PI * 2;
@@ -635,6 +934,94 @@ function cameraSeesAhead(tx, tz) {
   const fx = Math.sin(yaw), fz = Math.cos(yaw);
   if (!losClear(tx, 1.7, tz, S.x, 1.3, S.z)) return false;
   return losClear(tx, 1.8, tz, S.x + fx * 3.2, 1.25, S.z + fz * 3.2);
+}
+
+function routePoints() {
+  return pathCells.map(([cx, cz]) => worldOf(cx, cz));
+}
+
+function segLen(i) {
+  const pts = routePoints();
+  return Math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]);
+}
+
+function segYaw(i) {
+  const pts = routePoints();
+  return Math.atan2(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]);
+}
+
+function vistaSeg(cx, cz) {
+  if (Math.abs(cx - 4) <= 2 && cz >= 19 && cz <= 23) return 0;
+  if (Math.abs(cx - 18) <= 2 && cz >= 35 && cz <= 39) return 2;
+  if (Math.abs(cx - 4) <= 2 && cz >= 51 && cz <= 55) return 4;
+  return -1;
+}
+
+function nearestRoute(x, z, keep) {
+  const pts = routePoints();
+  const [cx, cz] = cellOf(x, z);
+  const forced = vistaSeg(cx, cz);
+  let best = { d: 1e9, s: 0, seg: 0 };
+  let acc = 0;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const ax = pts[i][0], az = pts[i][1], bx = pts[i + 1][0], bz = pts[i + 1][1];
+    const vx = bx - ax, vz = bz - az;
+    const len = Math.hypot(vx, vz) || 1;
+    let t = ((x - ax) * vx + (z - az) * vz) / (len * len);
+    t = clamp(t, 0, 1);
+    const px = ax + vx * t, pz = az + vz * t;
+    const d = Math.hypot(x - px, z - pz);
+    const s = acc + t * len;
+    const jump = keep ? Math.abs(s - routeS) : 0;
+    const score = d + (forced >= 0 && i !== forced ? 12 : 0) + (keep && jump > 7 ? 6 : 0);
+    if (score < best.d) best = { d: score, s, seg: i };
+    acc += len;
+  }
+  routeLen = acc;
+  return best;
+}
+
+function routeHeading(x, z) {
+  const hit = nearestRoute(x, z, true);
+  routeS = hit.s;
+  let acc = 0;
+  const before = 5.4, after = 2.6;
+  for (let i = 0; i < pathCells.length - 2; i++) {
+    acc += segLen(i);
+    if (hit.s > acc - before && hit.s < acc + after) {
+      const t = clamp((hit.s - (acc - before)) / (before + after), 0, 1);
+      const ease = t * t * (3 - 2 * t);
+      const y0 = segYaw(i), y1 = segYaw(i + 1);
+      return y0 + angDiff(y0, y1) * ease;
+    }
+  }
+  return segYaw(hit.seg);
+}
+
+function tintSections() {
+  const tint = [
+    [1.04, 0.98, 0.9],
+    [0.96, 0.97, 1.02],
+    [1.06, 0.93, 0.82],
+    [0.93, 1.0, 0.9],
+    [0.8, 0.9, 1.1],
+    [1.0, 0.94, 0.88],
+    [1.1, 0.98, 0.76],
+  ];
+  const v = new THREE.Vector3();
+  scene.traverse((o) => {
+    if (!o.isMesh || !o.geometry || !o.geometry.attributes.color) return;
+    o.updateMatrixWorld(true);
+    const pos = o.geometry.attributes.position;
+    const col = o.geometry.attributes.color;
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld);
+      const [cx, cz] = cellOf(v.x, v.z);
+      const t = tint[sectionOf(cx, cz)] || tint[0];
+      col.setXYZ(i, col.getX(i) * t[0], col.getY(i) * t[1], col.getZ(i) * t[2]);
+    }
+    col.needsUpdate = true;
+  });
 }
 
 function moveHero(dt) {
@@ -732,10 +1119,9 @@ function viewReach(x, z, yaw) {
 }
 
 function updateCamera(dt) {
-  if (Math.hypot(S.vx, S.vz) > 0.4) {
-    const want = Math.atan2(S.vx, S.vz);
-    S.camYaw += Math.sin(angDiff(S.camYaw, want)) * Math.min(1, dt * 2.3);
-  }
+  // Heading follows the route toward the exit. The stick never turns the camera.
+  const want = routeHeading(S.x, S.z);
+  S.camYaw += Math.sin(angDiff(S.camYaw, want)) * Math.min(1, dt * 3.4);
   S.camYaw = Math.atan2(Math.sin(S.camYaw), Math.cos(S.camYaw));
   const portrait = camera.aspect < 0.8;
   const backMax = portrait ? 3.9 : 3.5;
@@ -808,8 +1194,9 @@ function updateCamera(dt) {
   }
   const liveDist = Math.hypot(S.x - camX, S.z - camZ) || best.dist;
   const ahead = openLength(S.camYaw);
-  const turnYaw = lookYaw();
-  const turning = ahead < 7.4 && Math.abs(angDiff(S.camYaw, turnYaw)) > 0.4;
+  const hit = nearestRoute(S.x, S.z, true);
+  // Vista bays stay open past a corner, so look along the route heading once it starts turning.
+  const turning = Math.abs(angDiff(segYaw(hit.seg), S.camYaw)) > 0.22 || (ahead < 7.2 && Math.abs(angDiff(S.camYaw, lookYaw())) > 0.32);
   const camY = turning || ahead < 5.4 ? 2.85 : liveDist < 2.8 ? 2.5 : 2.24;
   camera.position.set(camX, camY, camZ);
   if (S.shake > 0) {
@@ -820,17 +1207,26 @@ function updateCamera(dt) {
   // Straight halls keep Anna centered. At a corner, look into the open turn so the wall does not fill the phone.
   let lookX = S.x, lookZ = S.z, lookY = 1.08;
   if (turning) {
-    const reach = Math.min(5.2, Math.max(2.4, openLength(turnYaw) * 0.62));
-    lookX = S.x + Math.sin(turnYaw) * reach;
-    lookZ = S.z + Math.cos(turnYaw) * reach;
-    lookY = 1.32;
+    const reach = Math.min(6.4, Math.max(2.8, openLength(S.camYaw) * 0.7));
+    lookX = S.x + Math.sin(S.camYaw) * reach;
+    lookZ = S.z + Math.cos(S.camYaw) * reach;
+    lookY = 1.38;
   }
   camera.lookAt(lookX, lookY, lookZ);
   camera.updateMatrixWorld();
   const framed = new THREE.Vector3(S.x, 1.15, S.z).project(camera);
-  // Keep the corner look unless Anna would leave the phone screen.
-  const edge = turning ? 0.9 : 0.62;
-  if (Math.abs(framed.x) > edge || framed.y < -0.82 || framed.y > 0.62) camera.lookAt(S.x, 1.08, S.z);
+  // Keep looking into the turn. If Anna nears the edge, ease the look back toward her instead of filling the phone with the wall.
+  const edge = turning ? 0.92 : 0.62;
+  if (Math.abs(framed.x) > edge || framed.y < -0.82 || framed.y > 0.62) {
+    if (turning) {
+      lookX = lerp(lookX, S.x, 0.55);
+      lookZ = lerp(lookZ, S.z, 0.55);
+      camera.lookAt(lookX, 1.16, lookZ);
+      camera.updateMatrixWorld();
+      const again = new THREE.Vector3(S.x, 1.15, S.z).project(camera);
+      if (Math.abs(again.x) > 0.96 || again.y < -0.86 || again.y > 0.7) camera.lookAt(S.x, 1.08, S.z);
+    } else camera.lookAt(S.x, 1.08, S.z);
+  }
   const wantFov = portrait ? 78 : 58;
   if (Math.abs(camera.fov - wantFov) > 0.2) {
     camera.fov = wantFov;
@@ -995,6 +1391,8 @@ function hud() {
   $("at-hud").classList.toggle("on", S.mode === "play");
   const t = Math.floor(S.time);
   $("at-time").textContent = Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0");
+  const left = Math.max(0, Math.round(routeLen - routeS));
+  $("at-goal").textContent = "Reach the exit gate · " + left + " m";
 }
 
 let last = 0, stepAcc = 0;
@@ -1072,7 +1470,7 @@ function start() {
   S.shake = 0;
   camReady = false;
   const [sx, sz] = worldOf(4, 3);
-  S.x = sx; S.z = sz; S.yaw = 0; S.camYaw = 0; S.anim = 0;
+  S.x = sx; S.z = sz; S.yaw = 0; S.camYaw = 0; S.anim = 0; routeS = 0;
   for (const tn of titans) tn.seen = false;
   $("at-menu").hidden = true;
   $("at-win").hidden = true;
@@ -1140,7 +1538,7 @@ async function boot() {
   heroFill = new THREE.PointLight(0xffe2c0, 8, 8, 1.55);
   scene.add(heroFill);
 
-  const names = ["hero-back.webp", "hero-back34.webp", "hero-side.webp", "hero-front34.webp", "hero-front.webp", "tex-wall.webp", "tex-floor.webp", "props.webp"];
+  const names = ["hero-back.webp", "hero-back34.webp", "hero-side.webp", "hero-front34.webp", "hero-front.webp", "tex-wall.webp", "tex-floor.webp", "props.webp", "banner.webp", "prop-brazier.webp", "prop-rubble.webp", "relief-face.webp", "bg-city.webp", "bg-sunset.webp"];
   const imgs = {};
   await Promise.all(names.map(async (n) => { imgs[n] = await loadImage(n); }));
   for (const [k, hs] of Object.entries(HSET)) {
@@ -1151,22 +1549,43 @@ async function boot() {
   }
   const wallTex = texFrom(imgs["tex-wall.webp"], true);
   const floorTex = texFrom(imgs["tex-floor.webp"], true);
-  lanternMap = frameTex(texFrom(imgs["props.webp"], false), 6, 1);
+  const propsTex = texFrom(imgs["props.webp"], false);
+  lanternMap = frameTex(propsTex, 6, 1);
+  decor.lotus = frameTex(propsTex, 6, 0);
+  decor.flowers = frameTex(propsTex, 6, 2);
+  decor.spiral = frameTex(propsTex, 6, 3);
+  decor.banner = texFrom(imgs["banner.webp"], false);
+  decor.brazier = texFrom(imgs["prop-brazier.webp"], false);
+  decor.rubble = texFrom(imgs["prop-rubble.webp"], false);
+  decor.relief = texFrom(imgs["relief-face.webp"], false);
+  decor.city = texFrom(imgs["bg-city.webp"], false);
+  decor.sunset = texFrom(imgs["bg-sunset.webp"], false);
+  decor.glow = glowTex();
   wallTex.wrapS = wallTex.wrapT = THREE.RepeatWrapping;
   floorTex.wrapS = floorTex.wrapT = THREE.RepeatWrapping;
 
   // Unlit textured stone. Lambert and ACES dropped the corridor on the owner's phone while sprites still drew.
-  wallMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xfff1dc, toneMapped: false });
-  floorMat = new THREE.MeshBasicMaterial({ map: floorTex, color: 0xfff3e2, toneMapped: false });
-  ceilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xe8c49a, toneMapped: false });
+  wallMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xf0e2d0, vertexColors: true, toneMapped: false });
+  floorMat = new THREE.MeshBasicMaterial({ map: floorTex, color: 0xcbb79a, vertexColors: true, toneMapped: false });
+  floorMat.polygonOffset = true;
+  floorMat.polygonOffsetFactor = 1;
+  floorMat.polygonOffsetUnits = 1;
+  ceilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xc4a07c, vertexColors: true, toneMapped: false });
   alcoveCeilMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0x4a3224, toneMapped: false });
-  alcoveWallMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xfff1dc, toneMapped: false });
-  beamMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xc49a70, toneMapped: false });
+  alcoveWallMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xf0e2d0, toneMapped: false });
+  beamMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xb08968, vertexColors: true, toneMapped: false });
   woodMat = new THREE.MeshBasicMaterial({ map: woodTex(), color: 0xffe2c0, toneMapped: false });
+  columnMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xe7d3ba, toneMapped: false });
+  baseMat = new THREE.MeshBasicMaterial({ map: wallTex, color: 0xcbb394, toneMapped: false });
 
   buildRoute();
   buildWorld();
   scatterTorches();
+  dressHalls();
+  shadeFloors();
+  warmTorches();
+  tintSections();
+  nearestRoute(S.x, S.z, false);
 
   const hg = new THREE.PlaneGeometry(1, 1);
   hg.translate(0, 0.5, 0);
