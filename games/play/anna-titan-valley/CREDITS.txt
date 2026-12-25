@@ -1,0 +1,6 @@
+Anna valley test (noindex). Not a published game page.
+
+Character run frames: copied from Anna and the Lost Dragon (games/play/dragon-maze).
+Titan model: copied from Anna: Shadow of the Titan (games/play/anna-titan/models/titan.glb).
+Valley art (grass, dirt, bark, water, trees, undergrowth, boulder, mountains, castle, clouds, sky, dragon): generated for this scene.
+3D engine: three.js, MIT licence.
