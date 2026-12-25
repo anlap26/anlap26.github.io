@@ -6,17 +6,17 @@
 
   var BANKS = {
     aesthetic: {
-      a: ["Soft", "Lunar", "Velvet", "Ivory", "Pearl", "Misty", "Opal", "Satin", "Cloud", "Bloom", "Honey", "Lilac", "Dawn", "Silk", "Aura", "Fawn", "Petal", "Gilded", "Hazy", "Muted"],
-      b: ["Moon", "Petal", "Glow", "Dream", "Lace", "Haze", "Bloom", "Muse", "Lumen", "Veil", "Silk", "Dawn", "Pearl", "Cloud", "Aura", "Fawn", "Ivory", "Mist", "Halo", "Wisp"],
-      s: ["Lux", "Mae", "Rue", "Eve", "Sol", "Nyx", "Lia", "Ora", "Faye", "Elle"]
+      a: ["Soft", "Lunar", "Velvet", "Ivory", "Pearl", "Misty", "Opal", "Satin", "Cloud", "Bloom", "Honey", "Lilac", "Dawn", "Silk", "Auric", "Fawn", "Petal", "Gilded", "Hazy", "Muted"],
+      b: ["Moon", "Petal", "Glow", "Dream", "Lace", "Haze", "Bloom", "Muse", "Lumen", "Veil", "Silk", "Dawn", "Pearl", "Cloud", "Auric", "Fawn", "Ivory", "Mist", "Halo", "Wisp"],
+      s: ["Lux", "Mae", "Rue", "Eve", "Sol", "Nyx", "Lia", "Oria", "Faye", "Lila"]
     },
     cool: {
-      a: ["Frost", "Neon", "Steel", "Rapid", "Silent", "Cobalt", "Arctic", "Prime", "Nova", "Volt", "Onyx", "Blaze", "Storm", "Echo", "Drift", "Apex", "Iron", "Cyber", "Polar", "Sonic"],
+      a: ["Frost", "Neon", "Steel", "Brisk", "Silent", "Cobalt", "Arctic", "Prime", "Nova", "Volt", "Onyx", "Blaze", "Storm", "Echo", "Drift", "Zenith", "Iron", "Cyber", "Polar", "Sonic"],
       b: ["Fox", "Wolf", "Hawk", "Rider", "Byte", "Dash", "Fang", "Claw", "Spark", "Pulse", "Shift", "Edge", "Core", "Wing", "Bolt", "Rush", "Flare", "Drift", "Strike", "Ace"],
       s: ["Rex", "Jax", "Kai", "Neo", "Zen", "Ash", "Rio", "Max", "Ace", "Fox"]
     },
     funny: {
-      a: ["Waffle", "Pickle", "Noodle", "Potato", "Banana", "Taco", "Muffin", "Pudding", "Nugget", "Biscuit", "Pretzel", "Dumpling", "Pancake", "Nacho", "Burrito", "Cookie", "Scone", "Bagel", "Donut", "Tofu"],
+      a: ["Waffle", "Pickle", "Noodle", "Potato", "Mango", "Taco", "Muffin", "Pudding", "Nugget", "Biscuit", "Pretzel", "Dumpling", "Pancake", "Nacho", "Burrito", "Cookie", "Scone", "Bagel", "Donut", "Yam"],
       b: ["Wizard", "Captain", "Ninja", "Potato", "Goblin", "Pirate", "Noodle", "Pickle", "Muffin", "Bandit", "Champ", "Lord", "King", "Panda", "Duck", "Moose", "Llama", "Otter", "Goose", "Bean"],
       s: ["Taco", "Bean", "Spud", "Goof", "Yam", "Pip", "Oof", "Ham", "Fig", "Gus"]
     },
@@ -31,7 +31,7 @@
       s: ["Bee", "Pip", "Bun", "Cub", "Pup", "Kit", "Dot", "Roo", "Pea", "Bug"]
     },
     gamer: {
-      a: ["Pro", "Clutch", "Elite", "Swift", "Prime", "Hyper", "Ultra", "Ace", "Rank", "Quest", "Pixel", "Combo", "Rush", "Frag", "Aim", "Loot", "Raid", "Spawn", "Turbo", "Nitro"],
+      a: ["Pro", "Clutch", "Elite", "Swift", "Prime", "Hyper", "Mega", "Ace", "Rank", "Quest", "Pixel", "Combo", "Rush", "Frag", "Aim", "Loot", "Raid", "Spawn", "Turbo", "Nitro"],
       b: ["Shot", "Aim", "Rush", "Play", "Win", "Ace", "Clutch", "Quest", "Raid", "Loot", "Pixel", "Combo", "Frag", "Spawn", "Rank", "Elite", "Prime", "Swift", "Hyper", "Nitro"],
       s: ["Pro", "Ace", "GG", "XP", "Aim", "Win", "MVP", "FPS", "RPG", "PVP"]
     },
@@ -53,15 +53,15 @@
   };
 
   var AUDIENCE = {
-    girls: { a: ["Mae", "Lia", "Eve", "Faye", "Elle", "Luna", "Iris", "Pearl", "Daisy", "Honey", "Bunny", "Peachy"], b: ["Bloom", "Petal", "Lace", "Moon", "Aura", "Glow", "Bee", "Sky", "Star", "Dove"] },
+    girls: { a: ["Mae", "Lia", "Eve", "Faye", "Lila", "Luna", "Iris", "Pearl", "Daisy", "Honey", "Bunny", "Peachy"], b: ["Bloom", "Petal", "Lace", "Moon", "Auric", "Glow", "Bee", "Sky", "Star", "Dove"] },
     boys: { a: ["Rex", "Jax", "Kai", "Neo", "Max", "Rio", "Ash", "Ace", "Zen", "Fox"], b: ["Wolf", "Hawk", "Frost", "Dash", "Bolt", "Fang", "Rush", "Byte", "Storm", "Nova"] }
   };
 
   var EXACT = {
-    3: ["Ace", "Ash", "Bee", "Eve", "Fae", "Fox", "Jay", "Kai", "Lux", "Mae", "Max", "Neo", "Nyx", "Oak", "Owl", "Pip", "Rex", "Rio", "Rue", "Sky", "Sol", "Wyn", "Zen", "Rin", "Lia", "Ora", "Jax", "Hex", "Ray", "Pix"],
-    4: ["Aura", "Dawn", "Echo", "Fawn", "Glow", "Halo", "Haze", "Lace", "Mist", "Moon", "Muse", "Nova", "Opal", "Silk", "Star", "Veil", "Wisp", "Wolf", "Hawk", "Byte", "Dash", "Fang", "Neon", "Onyx", "Rune", "Song", "Leaf", "Wind", "Mage", "Dove", "Lark", "Fern", "Iris", "Jade", "Kite", "Lynx", "Reed", "Sage"],
+    3: ["Ace", "Ash", "Bee", "Eve", "Fae", "Fox", "Jay", "Kai", "Lux", "Mae", "Max", "Neo", "Nyx", "Oak", "Owl", "Pip", "Rex", "Rio", "Rue", "Sky", "Sol", "Wyn", "Zen", "Rin", "Lia", "Oria", "Jax", "Hex", "Ray", "Pix"],
+    4: ["Auric", "Dawn", "Echo", "Fawn", "Glow", "Halo", "Haze", "Lace", "Mist", "Moon", "Muse", "Nova", "Opal", "Silk", "Star", "Veil", "Wisp", "Wolf", "Hawk", "Byte", "Dash", "Fang", "Neon", "Onyx", "Rune", "Song", "Leaf", "Wind", "Mage", "Dove", "Lark", "Fern", "Iris", "Jade", "Kite", "Lynx", "Reed", "Sage"],
     5: ["Blaze", "Bloom", "Bunny", "Cloud", "Cyber", "Daisy", "Honey", "Ivory", "Lilac", "Lunar", "Mochi", "Pearl", "Petal", "Pixel", "Poppy", "Quest", "Satin", "Storm", "Sunny", "Swift", "Dream", "Maple", "Olive", "Raven", "Spark", "Peach", "Berry", "Frost", "Ghost", "Coral"],
-    6: ["Arctic", "Banana", "Bubbly", "Cobalt", "Cookie", "Dragon", "Gilded", "Golden", "Muffin", "Peachy", "Planet", "Silent", "Silver", "Velvet", "Willow", "Chrome", "Glossy", "Starry", "Bubble", "Frosty", "Sunset", "Meadow", "Pebble", "Nimbus", "Velour", "Pastel", "Glitch", "Comet", "Orbit", "Lumen"]
+    6: ["Arctic", "Mango", "Bubbly", "Cobalt", "Cookie", "Dragon", "Gilded", "Golden", "Muffin", "Peachy", "Planet", "Silent", "Silver", "Velvet", "Willow", "Chrome", "Glossy", "Starry", "Bubble", "Frosty", "Sunset", "Meadow", "Pebble", "Nimbus", "Velour", "Pastel", "Glitch", "Comet", "Orbit", "Lumen"]
   };
 
   /* Unambiguous blocked fragments. Short tokens are checked separately. */
@@ -70,13 +70,25 @@
     "nigg", "faggot", "retard", "pussy", "penis", "vagina", "nude", "nudes", "dildo",
     "blowjob", "handjob", "jizz", "cumshot", "molest", "pedo", "paedo", "incest",
     "suicide", "murder", "terror", "kkk", "rapist", "hentai", "orgasm", "horny",
-    "boobs", "tits", "cock", "dick", "anal", "semen", "sperm"
+    "boobs", "tits", "cock", "dick", "anal", "semen", "sperm",
+    "kike", "puta", "puto", "putas", "pene", "dike", "dyke",
+    "boner", "caca", "cuca", "paki", "fuka", "fuca",
+    "fagot", "gook", "tranny", "shemale",
+    "joder", "mierda", "cabron", "pendejo", "caralho", "porra", "merda",
+    "foder", "merde", "putain", "salope", "connard", "scheisse", "fotze",
+    "hurensohn", "cazzo", "stronzo", "puttana", "blyat", "suka", "pidor",
+    "mudak", "khuy", "pizda"
   ];
   var BLOCK_TOKEN = [
     "ass", "sex", "hell", "kill", "die", "dead", "damn", "crap", "piss", "tit",
-    "cum", "fag", "hoe", "kkk", "xxx", "wtf", "stfu", "nsfw", "rape", "porn"
+    "cum", "fag", "hoe", "kkk", "xxx", "wtf", "stfu", "nsfw", "rape", "porn",
+    "kike", "puta", "puto", "pene", "dike", "mofo", "caca", "cuca", "paki",
+    "fuka", "fuca", "rapo", "coon", "negro", "negra", "verga", "chink", "spic"
   ];
-  var SAFE_SUB = ["classic", "class", "pass", "bass", "grass", "mass", "glass", "brass", "compass", "hello", "shell", "skill", "cocktail"];
+  function camelTokens(s) {
+    return String(s || "").replace(/([a-z])([A-Z])/g, "$1 $2").split(/[^A-Za-z]+/).filter(Boolean);
+  }
+  var SAFE_SUB = ["classic", "class", "pass", "bass", "grass", "mass", "glass", "brass", "compass", "hello", "shell", "skill", "cocktail", "grape", "grapes"];
 
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
   function cap(s) {
@@ -110,18 +122,18 @@
       w = BLOCK_SUB[i];
       if (w && joined.indexOf(w) >= 0) return false;
     }
-    list = tokens(raw).concat(tokens(joined));
-    if (joined) list.push(joined);
+    var plain = String(raw || "").toLowerCase().replace(/[^a-z]/g, "");
+    for (i = 0; i < SAFE_SUB.length; i++) plain = plain.split(SAFE_SUB[i]).join("");
+    list = tokens(raw).concat(tokens(plain), camelTokens(raw));
+    if (plain) list.push(plain);
     for (i = 0; i < list.length; i++) {
-      t = lettersOnly(list[i]);
+      t = String(list[i] || "").toLowerCase().replace(/[^a-z]/g, "");
       if (BLOCK_TOKEN.indexOf(t) >= 0) return false;
     }
-    if (BLOCK_TOKEN.indexOf(joined) >= 0) return false;
+    if (BLOCK_TOKEN.indexOf(plain) >= 0) return false;
     for (i = 0; i < BLOCK_TOKEN.length; i++) {
       w = BLOCK_TOKEN[i];
-      if (w.length >= 3 && (joined.indexOf(w) === 0 || joined.lastIndexOf(w) === joined.length - w.length || joined.indexOf(w) > 0)) {
-        if (joined.indexOf(w) >= 0) return false;
-      }
+      if (w.length >= 4 && ["negro","negra","verga","chink","spic","mofo","rapo","coon"].indexOf(w) < 0 && plain.indexOf(w) >= 0) return false;
     }
     return true;
   }
@@ -343,8 +355,61 @@
     formatIssues: formatIssues,
     isValidFormat: isValidFormat,
     isClean: isClean,
-    sanitizeWord: sanitizeWord
+    sanitizeWord: sanitizeWord,
+    allPossibleOutputs: allPossibleOutputs
   };
+
+  function allPossibleOutputs() {
+    var out = [];
+    var seen = {};
+    function add(name) {
+      var key = String(name || "").toLowerCase();
+      if (!name || seen[key]) return;
+      seen[key] = 1;
+      out.push(name);
+    }
+    function joins(aList, bList) {
+      var i, j, a, b;
+      for (i = 0; i < aList.length; i++) {
+        for (j = 0; j < bList.length; j++) {
+          a = aList[i]; b = bList[j];
+          if (!a || !b || a.toLowerCase() === b.toLowerCase()) continue;
+          add(a + b);
+          add(b + a);
+          add(a + "_" + b);
+          add(b + "_" + a);
+          for (var n = 10; n <= 99; n++) {
+            if (hasYear(a + b + n)) continue;
+            add(a + b + n);
+            add(a + "_" + b + n);
+          }
+        }
+      }
+    }
+    STYLES.forEach(function (style) {
+      var bank = BANKS[style];
+      var n, i, j;
+      joins(bank.a, bank.b);
+      joins(bank.s, bank.a.concat(bank.b));
+      ["girls", "boys"].forEach(function (aud) {
+        joins(bank.a.concat(AUDIENCE[aud].a), bank.b.concat(AUDIENCE[aud].b));
+      });
+      var shorts = shortWords(style);
+      joins(shorts, shorts);
+      [3, 4, 5, 6].forEach(function (len) {
+        exactPool(style, len).forEach(add);
+      });
+      var left = exactPool(style, 3);
+      var right = exactPool(style, 3);
+      for (i = 0; i < left.length; i++) for (j = 0; j < right.length; j++) add(left[i] + right[j]);
+      bankWords(bank).forEach(function (part) {
+        add("Nova" + part);
+        add(part + "Nova");
+        add("Nova_" + part);
+      });
+    });
+    return out;
+  }
   if (typeof module === "object" && module.exports) module.exports = api;
   root.RobloxUsernameGen = api;
 
