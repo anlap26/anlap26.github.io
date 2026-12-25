@@ -1,6 +1,6 @@
 /* Roblox username generator. Runs locally; favourites stay in localStorage. */
 (function (root) {
-  var STYLES = ["aesthetic", "cool", "funny", "dark", "cute", "gamer", "fantasy", "short"];
+  var STYLES = ["aesthetic", "cool", "funny", "dark", "cute", "gamer", "fantasy", "short", "y2k"];
   var MIN_LEN = 3;
   var MAX_LEN = 20;
 
@@ -44,7 +44,24 @@
       a: ["Nyx", "Lux", "Kai", "Rio", "Zen", "Ash", "Fox", "Owl", "Jay", "Sky", "Neo", "Vex", "Rin", "Sol", "Ace", "Rex"],
       b: ["Moon", "Fox", "Sky", "Ash", "Lux", "Zen", "Rio", "Kai", "Owl", "Jay", "Neo", "Ace"],
       s: ["Nyx", "Lux", "Kai", "Rio", "Zen", "Ash", "Fox", "Owl", "Jay", "Sky", "Neo", "Vex", "Rin", "Sol", "Ace", "Rex", "Jax", "Mae", "Rue", "Eve", "Pip", "Bee", "Fae", "Oak", "Wyn", "Lumen", "Nova", "Echo", "Frost", "Bloom"]
+    },
+    y2k: {
+      a: ["Chrome", "Gloss", "Pixel", "Cyber", "Disco", "Bubble", "Vinyl", "Laser", "Flip", "Glitz", "Spark", "Candy", "Starry", "Frosty", "Neon", "Halo"],
+      b: ["Star", "Pop", "Byte", "Glow", "Wave", "Beat", "Disc", "Wing", "Clip", "Moon", "Lux", "Pix", "Dot", "Ray", "Sky", "Bee"],
+      s: ["Y2K", "Pop", "Lux", "Pix", "Star", "Glow", "Byte", "Disc"]
     }
+  };
+
+  var AUDIENCE = {
+    girls: { a: ["Mae", "Lia", "Eve", "Faye", "Elle", "Luna", "Iris", "Pearl", "Daisy", "Honey", "Bunny", "Peachy"], b: ["Bloom", "Petal", "Lace", "Moon", "Aura", "Glow", "Bee", "Sky", "Star", "Dove"] },
+    boys: { a: ["Rex", "Jax", "Kai", "Neo", "Max", "Rio", "Ash", "Ace", "Zen", "Fox"], b: ["Wolf", "Hawk", "Frost", "Dash", "Bolt", "Fang", "Rush", "Byte", "Storm", "Nova"] }
+  };
+
+  var EXACT = {
+    3: ["Ace", "Ash", "Bee", "Eve", "Fae", "Fox", "Jay", "Kai", "Lux", "Mae", "Max", "Neo", "Nyx", "Oak", "Owl", "Pip", "Rex", "Rio", "Rue", "Sky", "Sol", "Wyn", "Zen", "Rin", "Lia", "Ora", "Jax", "Hex", "Ray", "Pix"],
+    4: ["Aura", "Dawn", "Echo", "Fawn", "Glow", "Halo", "Haze", "Lace", "Mist", "Moon", "Muse", "Nova", "Opal", "Silk", "Star", "Veil", "Wisp", "Wolf", "Hawk", "Byte", "Dash", "Fang", "Neon", "Onyx", "Rune", "Song", "Leaf", "Wind", "Mage", "Dove", "Lark", "Fern", "Iris", "Jade", "Kite", "Lynx", "Reed", "Sage"],
+    5: ["Blaze", "Bloom", "Bunny", "Cloud", "Cyber", "Daisy", "Honey", "Ivory", "Lilac", "Lunar", "Mochi", "Pearl", "Petal", "Pixel", "Poppy", "Quest", "Satin", "Storm", "Sunny", "Swift", "Dream", "Maple", "Olive", "Raven", "Spark", "Peach", "Berry", "Frost", "Ghost", "Coral"],
+    6: ["Arctic", "Banana", "Bubbly", "Cobalt", "Cookie", "Dragon", "Gilded", "Golden", "Muffin", "Peachy", "Planet", "Silent", "Silver", "Velvet", "Willow", "Chrome", "Glossy", "Starry", "Bubble", "Frosty", "Sunset", "Meadow", "Pebble", "Nimbus", "Velour", "Pastel", "Glitch", "Comet", "Orbit", "Lumen"]
   };
 
   /* Unambiguous blocked fragments. Short tokens are checked separately. */
@@ -147,13 +164,44 @@
     return String(word || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 16);
   }
   function lengthRange(style, length) {
+    var n = Number(length);
+    if (n === 3 || n === 4 || n === 5 || n === 6) return { min: n, max: n, lettersOnly: true };
     if (style === "short" || length === "short") return { min: 3, max: 8 };
     if (length === "medium") return { min: 8, max: 14 };
     if (length === "long") return { min: 12, max: 20 };
     if (length === "any" || !length) return { min: 3, max: 20 };
-    var n = Number(length);
     if (n >= 3 && n <= 20) return { min: n, max: n };
     return { min: 3, max: 20 };
+  }
+  function exactPool(style, n) {
+    var bank = BANKS[style] || BANKS.short;
+    var pool = (EXACT[n] || []).concat(bankWords(bank), bankWords(BANKS.short));
+    var out = [];
+    var seen = {};
+    pool.forEach(function (w) {
+      var clean = String(w || "");
+      if (/^[A-Za-z]+$/.test(clean) && clean.length === n && isClean(clean) && !seen[clean.toLowerCase()]) {
+        seen[clean.toLowerCase()] = 1;
+        out.push(cap(clean));
+      }
+    });
+    return out;
+  }
+  function exactCombo(style, n) {
+    var left = n === 6 ? 3 : 0;
+    var right = n - left;
+    var aPool, bPool, a, b, name, i;
+    if (!left) return "";
+    aPool = exactPool(style, left);
+    bPool = exactPool(style, right);
+    if (!aPool.length || !bPool.length) return "";
+    for (i = 0; i < 20; i++) {
+      a = pick(aPool);
+      b = pick(bPool);
+      name = String(a || "") + String(b || "");
+      if (name.length === n && isClean(name)) return name;
+    }
+    return "";
   }
   function cleanEdges(name) {
     var n = String(name || "").replace(/__+/g, "_");
@@ -207,15 +255,30 @@
     var style = STYLES.indexOf(opts.style) >= 0 ? opts.style : pick(STYLES);
     var bank = BANKS[style];
     var range = lengthRange(style, opts.length);
+    if (opts.audience === "girls" || opts.audience === "boys") {
+      var extra = AUDIENCE[opts.audience];
+      bank = { a: bank.a.concat(extra.a), b: bank.b.concat(extra.b), s: bank.s.concat(extra.a) };
+    }
     var word = sanitizeWord(opts.word);
     var allowNumbers = !!opts.numbers;
     var allowUnderscore = !!opts.underscore;
     var a, b, name, tries = 0;
     var shorts = shortWords(style);
     if (word && (!isClean(word) || hasYear(word) || looksLikePhone(word))) word = "";
+    if (range.lettersOnly) {
+      allowNumbers = false;
+      allowUnderscore = false;
+    }
     while (tries < 50) {
       tries++;
-      if (range.max <= 8) {
+      if (range.lettersOnly) {
+        var pool = exactPool(style, range.min);
+        if (word && word.replace(/[^A-Za-z]/g, "").length === range.min && Math.random() < 0.35) name = cap(word.replace(/[^A-Za-z]/g, ""));
+        else if (pool.length && Math.random() < 0.7) name = pick(pool);
+        else name = exactCombo(style, range.min) || pick(pool);
+        name = String(name || "").replace(/[^A-Za-z]/g, "");
+        if (name.length !== range.min) continue;
+      } else if (range.max <= 8) {
         a = word && word.length >= 3 && word.length <= 6 ? cap(word) : pick(shorts);
         b = pick(shorts);
         if (a.toLowerCase() === b.toLowerCase()) b = pick(shorts);
@@ -241,6 +304,10 @@
       if (name.length >= range.min && name.length <= range.max && isValidFormat(name) && isClean(name) && !hasYear(name) && !looksLikePhone(name)) {
         return name;
       }
+    }
+    if (range.lettersOnly) {
+      name = pick(exactPool(style, range.min)) || "Nova".slice(0, range.min);
+      return name;
     }
     name = grow(pick(shorts), bank, range, false, allowNumbers);
     if (name.length > range.max) name = name.slice(0, range.max);
@@ -338,6 +405,7 @@
       style: document.getElementById("rbx-style").value,
       word: document.getElementById("rbx-word").value.trim(),
       length: document.getElementById("rbx-length").value,
+      audience: document.getElementById("rbx-audience") ? document.getElementById("rbx-audience").value : "any",
       numbers: document.getElementById("rbx-numbers").checked,
       underscore: document.getElementById("rbx-under").checked,
       count: 12
