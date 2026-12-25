@@ -299,6 +299,19 @@ export function planSentence({ banner, wishesNow, wishesEnd, daysLeft, chanceNow
   return `You are unlikely to get ${target} with the wishes you have now: about ${pct(chance)}.`;
 }
 
+export const REFERENCE_PRIMOGEMS = [1600, 8000, 14400, 28800];
+export const REFERENCE_PULLS = [10, 20, 50, 75, 90, 180];
+
+export function referencePullChance(wishes) {
+  return copyChances({
+    banner: "character",
+    wishes,
+    pity: 0,
+    guaranteed: false,
+    radiance: 0,
+  }).atLeast[1];
+}
+
 export function pct(value) {
   if (!Number.isFinite(value)) return "—";
   if (value <= 0) return "0%";
