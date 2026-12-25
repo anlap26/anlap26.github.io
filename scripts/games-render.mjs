@@ -54,6 +54,7 @@ export const MANUAL_PAGES = [
   { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
   { path: "/games/play/pava-on-ice/", lastmod: "2026-12-17" },
   { path: "/games/play/dragon-maze/", lastmod: "2026-12-17" },
+  { path: "/games/genshin-wish-calculator/", lastmod: "2026-12-25" },
 ];
 
 export const FNATI_GUIDES = [
