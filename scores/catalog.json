@@ -150,60 +150,60 @@
       "path": "/scores/football/players/noni-madueke-293236/"
     },
     {
-      "id": "234306",
-      "name": "Federico Chiesa",
+      "id": "249299",
+      "name": "Alexis Mac Allister",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/federico-chiesa-234306/"
+      "path": "/scores/football/players/alexis-mac-allister-249299/"
     },
     {
-      "id": "235662",
-      "name": "Alexander Isak",
+      "id": "257206",
+      "name": "Dominik Szoboszlai",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/alexander-isak-235662/"
+      "path": "/scores/football/players/dominik-szoboszlai-257206/"
     },
     {
-      "id": "249524",
-      "name": "Cody Gakpo",
+      "id": "323110",
+      "name": "Milos Kerkez",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/cody-gakpo-249524/"
+      "path": "/scores/football/players/milos-kerkez-323110/"
     },
     {
-      "id": "304901",
-      "name": "Hugo Ekitike",
+      "id": "281119",
+      "name": "Jeremie Frimpong",
       "club": "Liverpool",
       "clubId": "364",
-      "path": "/scores/football/players/hugo-ekitike-304901/"
+      "path": "/scores/football/players/jeremie-frimpong-281119/"
     },
     {
-      "id": "253989",
-      "name": "Erling Haaland",
+      "id": "217092",
+      "name": "Gianluigi Donnarumma",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/erling-haaland-253989/"
+      "path": "/scores/football/players/gianluigi-donnarumma-217092/"
     },
     {
-      "id": "268641",
-      "name": "Iliman Ndiaye",
+      "id": "362211",
+      "name": "Abdukodir Khusanov",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/iliman-ndiaye-268641/"
+      "path": "/scores/football/players/abdukodir-khusanov-362211/"
     },
     {
-      "id": "273292",
-      "name": "Antoine Semenyo",
+      "id": "299910",
+      "name": "Josko Gvardiol",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/antoine-semenyo-273292/"
+      "path": "/scores/football/players/josko-gvardiol-299910/"
     },
     {
-      "id": "283672",
-      "name": "Jérémy Doku",
+      "id": "373927",
+      "name": "Ayyoub Bouaddi",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/jeremy-doku-283672/"
+      "path": "/scores/football/players/ayyoub-bouaddi-373927/"
     },
     {
       "id": "230945",
@@ -276,18 +276,18 @@
       "path": "/scores/football/players/sandro-tonali-261047/"
     },
     {
-      "id": "324393",
-      "name": "Antonín Kinsky",
-      "club": "Tottenham Hotspur",
-      "clubId": "367",
-      "path": "/scores/football/players/antonin-kinsky-324393/"
-    },
-    {
       "id": "268533",
       "name": "Pedro Porro",
       "club": "Tottenham Hotspur",
       "clubId": "367",
       "path": "/scores/football/players/pedro-porro-268533/"
+    },
+    {
+      "id": "395939",
+      "name": "Luca Williams-Barnett",
+      "club": "Tottenham Hotspur",
+      "clubId": "367",
+      "path": "/scores/football/players/luca-williams-barnett-395939/"
     },
     {
       "id": "231388",
@@ -1081,7 +1081,6 @@
         "manchester-united",
         "omonoia",
         "real-madrid",
-        "tottenham",
         "atletico-madrid",
         "bayern-munich",
         "borussia-dortmund",
@@ -1089,19 +1088,8 @@
         "inter",
         "juventus",
         "liverpool",
-        "manchester-city"
-      ]
-    },
-    {
-      "slug": "preview-hull-city-liverpool-401878733",
-      "title": "Hull City vs Liverpool pre-match comparison",
-      "path": "/scores/football/analysis/preview-hull-city-liverpool-401878733/",
-      "eventIds": [
-        "401878733"
-      ],
-      "clubSlugs": [
-        "hull-city",
-        "liverpool"
+        "manchester-city",
+        "tottenham"
       ]
     },
     {
@@ -1126,6 +1114,18 @@
       "clubSlugs": [
         "coventry-city",
         "chelsea"
+      ]
+    },
+    {
+      "slug": "preview-manchester-united-nottingham-forest-401879195",
+      "title": "Manchester United vs Nottingham Forest pre-match comparison",
+      "path": "/scores/football/analysis/preview-manchester-united-nottingham-forest-401879195/",
+      "eventIds": [
+        "401879195"
+      ],
+      "clubSlugs": [
+        "manchester-united",
+        "nottingham-forest"
       ]
     }
   ],
