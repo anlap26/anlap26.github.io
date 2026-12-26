@@ -17,11 +17,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "453"
+          "value": "455"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "160.0"
+          "value": "161.0"
         },
         {
           "label": "Goals per match",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 453 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 160.0 matches and 2.83 goals per match.",
+        "Added together, those clubs have 455 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 161.0 matches and 2.83 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 32. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -317,13 +317,13 @@
         },
         {
           "label": "Premier League goals",
-          "value": "453"
+          "value": "455"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.83 goals per match from 453 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.83 goals per match from 455 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -595,14 +595,14 @@
       "events": []
     },
     {
-      "slug": "preview-aston-villa-leeds-united-401878737",
-      "title": "Aston Villa vs Leeds United pre-match comparison",
-      "firstPublished": "2026-12-25",
+      "slug": "preview-hull-city-liverpool-401878733",
+      "title": "Hull City vs Liverpool pre-match comparison",
+      "firstPublished": "2026-12-26",
       "generatedOn": "2026-12-26",
       "facts": [
         {
           "label": "Match",
-          "value": "Aston Villa vs Leeds United"
+          "value": "Hull City vs Liverpool"
         },
         {
           "label": "Competition",
@@ -614,96 +614,96 @@
         },
         {
           "label": "Kick-off",
-          "value": "14:30 Europe/Nicosia"
+          "value": "19:30 Europe/Nicosia"
         },
         {
-          "label": "Aston Villa position",
-          "value": "7"
+          "label": "Hull City position",
+          "value": "9"
         },
         {
-          "label": "Aston Villa points",
-          "value": "25"
+          "label": "Hull City points",
+          "value": "24"
         },
         {
-          "label": "Aston Villa played",
+          "label": "Hull City played",
           "value": "16"
         },
         {
-          "label": "Aston Villa goals for",
-          "value": "29"
-        },
-        {
-          "label": "Aston Villa goals against",
-          "value": "23"
-        },
-        {
-          "label": "Leeds United position",
-          "value": "5"
-        },
-        {
-          "label": "Leeds United points",
-          "value": "27"
-        },
-        {
-          "label": "Leeds United played",
-          "value": "16"
-        },
-        {
-          "label": "Leeds United goals for",
+          "label": "Hull City goals for",
           "value": "22"
         },
         {
-          "label": "Leeds United goals against",
-          "value": "12"
+          "label": "Hull City goals against",
+          "value": "16"
+        },
+        {
+          "label": "Liverpool position",
+          "value": "4"
+        },
+        {
+          "label": "Liverpool points",
+          "value": "29"
+        },
+        {
+          "label": "Liverpool played",
+          "value": "16"
+        },
+        {
+          "label": "Liverpool goals for",
+          "value": "23"
+        },
+        {
+          "label": "Liverpool goals against",
+          "value": "16"
         },
         {
           "label": "Stadium",
-          "value": "Villa Park"
+          "value": "The MKM Stadium"
         },
         {
-          "label": "Aston Villa form",
-          "value": "WWDDW"
+          "label": "Hull City form",
+          "value": "LWWDW"
         },
         {
-          "label": "Leeds United form",
-          "value": "WDWLW"
+          "label": "Liverpool form",
+          "value": "WDLWDWWL"
         }
       ],
       "paragraphs": [
-        "Aston Villa against Leeds United is on the Premier League scoreboard for Sat 26 Dec at 14:30 Europe/Nicosia, at Villa Park.",
-        "Aston Villa are 7th in the fetched table, with 25 points from 16 matches, 29 goals for and 23 against.",
-        "Leeds United are 5th, with 27 points from 16 matches, 22 goals for and 12 against.",
-        "Fetched recent results for Aston Villa, most recent first: WWDDW.",
-        "Fetched recent results for Leeds United, most recent first: WDWLW.",
+        "Hull City against Liverpool is on the Premier League scoreboard for Sat 26 Dec at 19:30 Europe/Nicosia, at The MKM Stadium.",
+        "Hull City are 9th in the fetched table, with 24 points from 16 matches, 22 goals for and 16 against.",
+        "Liverpool are 4th, with 29 points from 16 matches, 23 goals for and 16 against.",
+        "Fetched recent results for Hull City, most recent first: LWWDW.",
+        "Fetched recent results for Liverpool, most recent first: WDLWDWWL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "aston-villa",
-          "name": "Aston Villa"
+          "slug": "hull-city",
+          "name": "Hull City"
         },
         {
-          "slug": "leeds-united",
-          "name": "Leeds United"
+          "slug": "liverpool",
+          "name": "Liverpool"
         }
       ],
       "events": [
         {
-          "eventId": "401878737",
+          "eventId": "401878733",
           "leagueId": "epl",
-          "label": "Aston Villa vs Leeds United"
+          "label": "Hull City vs Liverpool"
         }
       ]
     },
     {
-      "slug": "preview-everton-sunderland-401879197",
-      "title": "Everton vs Sunderland pre-match comparison",
-      "firstPublished": "2026-12-25",
+      "slug": "preview-newcastle-united-manchester-city-401878732",
+      "title": "Newcastle United vs Manchester City pre-match comparison",
+      "firstPublished": "2026-12-26",
       "generatedOn": "2026-12-26",
       "facts": [
         {
           "label": "Match",
-          "value": "Everton vs Sunderland"
+          "value": "Newcastle United vs Manchester City"
         },
         {
           "label": "Competition",
@@ -715,96 +715,96 @@
         },
         {
           "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
+          "value": "22:00 Europe/Nicosia"
         },
         {
-          "label": "Everton position",
-          "value": "14"
+          "label": "Newcastle United position",
+          "value": "8"
         },
         {
-          "label": "Everton points",
-          "value": "18"
-        },
-        {
-          "label": "Everton played",
-          "value": "16"
-        },
-        {
-          "label": "Everton goals for",
-          "value": "18"
-        },
-        {
-          "label": "Everton goals against",
-          "value": "23"
-        },
-        {
-          "label": "Sunderland position",
-          "value": "16"
-        },
-        {
-          "label": "Sunderland points",
-          "value": "14"
-        },
-        {
-          "label": "Sunderland played",
-          "value": "16"
-        },
-        {
-          "label": "Sunderland goals for",
-          "value": "14"
-        },
-        {
-          "label": "Sunderland goals against",
+          "label": "Newcastle United points",
           "value": "25"
         },
         {
+          "label": "Newcastle United played",
+          "value": "16"
+        },
+        {
+          "label": "Newcastle United goals for",
+          "value": "25"
+        },
+        {
+          "label": "Newcastle United goals against",
+          "value": "21"
+        },
+        {
+          "label": "Manchester City position",
+          "value": "2"
+        },
+        {
+          "label": "Manchester City points",
+          "value": "31"
+        },
+        {
+          "label": "Manchester City played",
+          "value": "16"
+        },
+        {
+          "label": "Manchester City goals for",
+          "value": "32"
+        },
+        {
+          "label": "Manchester City goals against",
+          "value": "21"
+        },
+        {
           "label": "Stadium",
-          "value": "Hill Dickinson Stadium"
+          "value": "St. James' Park"
         },
         {
-          "label": "Everton form",
-          "value": "LWLDL"
+          "label": "Newcastle United form",
+          "value": "WWLWW"
         },
         {
-          "label": "Sunderland form",
-          "value": "DLDLW"
+          "label": "Manchester City form",
+          "value": "WDDWDDLL"
         }
       ],
       "paragraphs": [
-        "Everton against Sunderland is on the Premier League scoreboard for Sat 26 Dec at 17:00 Europe/Nicosia, at Hill Dickinson Stadium.",
-        "Everton are 14th in the fetched table, with 18 points from 16 matches, 18 goals for and 23 against.",
-        "Sunderland are 16th, with 14 points from 16 matches, 14 goals for and 25 against.",
-        "Fetched recent results for Everton, most recent first: LWLDL.",
-        "Fetched recent results for Sunderland, most recent first: DLDLW.",
+        "Newcastle United against Manchester City is on the Premier League scoreboard for Sat 26 Dec at 22:00 Europe/Nicosia, at St. James' Park.",
+        "Newcastle United are 8th in the fetched table, with 25 points from 16 matches, 25 goals for and 21 against.",
+        "Manchester City are 2nd, with 31 points from 16 matches, 32 goals for and 21 against.",
+        "Fetched recent results for Newcastle United, most recent first: WWLWW.",
+        "Fetched recent results for Manchester City, most recent first: WDDWDDLL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "everton",
-          "name": "Everton"
+          "slug": "newcastle-united",
+          "name": "Newcastle United"
         },
         {
-          "slug": "sunderland",
-          "name": "Sunderland"
+          "slug": "manchester-city",
+          "name": "Manchester City"
         }
       ],
       "events": [
         {
-          "eventId": "401879197",
+          "eventId": "401878732",
           "leagueId": "epl",
-          "label": "Everton vs Sunderland"
+          "label": "Newcastle United vs Manchester City"
         }
       ]
     },
     {
-      "slug": "preview-fulham-brighton-hove-albion-401878734",
-      "title": "Fulham vs Brighton & Hove Albion pre-match comparison",
-      "firstPublished": "2026-12-25",
+      "slug": "preview-coventry-city-chelsea-401878736",
+      "title": "Coventry City vs Chelsea pre-match comparison",
+      "firstPublished": "2026-12-26",
       "generatedOn": "2026-12-26",
       "facts": [
         {
           "label": "Match",
-          "value": "Fulham vs Brighton & Hove Albion"
+          "value": "Coventry City vs Chelsea"
         },
         {
           "label": "Competition",
@@ -812,88 +812,88 @@
         },
         {
           "label": "Date",
-          "value": "Sat 26 Dec"
+          "value": "Sun 27 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "17:00 Europe/Nicosia"
+          "value": "16:00 Europe/Nicosia"
         },
         {
-          "label": "Fulham position",
-          "value": "17"
-        },
-        {
-          "label": "Fulham points",
-          "value": "13"
-        },
-        {
-          "label": "Fulham played",
-          "value": "16"
-        },
-        {
-          "label": "Fulham goals for",
+          "label": "Coventry City position",
           "value": "15"
         },
         {
-          "label": "Fulham goals against",
-          "value": "23"
-        },
-        {
-          "label": "Brighton & Hove Albion position",
-          "value": "3"
-        },
-        {
-          "label": "Brighton & Hove Albion points",
-          "value": "30"
-        },
-        {
-          "label": "Brighton & Hove Albion played",
+          "label": "Coventry City points",
           "value": "16"
         },
         {
-          "label": "Brighton & Hove Albion goals for",
-          "value": "32"
+          "label": "Coventry City played",
+          "value": "16"
         },
         {
-          "label": "Brighton & Hove Albion goals against",
-          "value": "11"
+          "label": "Coventry City goals for",
+          "value": "17"
+        },
+        {
+          "label": "Coventry City goals against",
+          "value": "34"
+        },
+        {
+          "label": "Chelsea position",
+          "value": "10"
+        },
+        {
+          "label": "Chelsea points",
+          "value": "23"
+        },
+        {
+          "label": "Chelsea played",
+          "value": "16"
+        },
+        {
+          "label": "Chelsea goals for",
+          "value": "30"
+        },
+        {
+          "label": "Chelsea goals against",
+          "value": "29"
         },
         {
           "label": "Stadium",
-          "value": "Craven Cottage"
+          "value": "Coventry Building Society Arena"
         },
         {
-          "label": "Fulham form",
-          "value": "LLDDL"
+          "label": "Coventry City form",
+          "value": "DLLWL"
         },
         {
-          "label": "Brighton & Hove Albion form",
-          "value": "WDWDD"
+          "label": "Chelsea form",
+          "value": "LDWWLLLW"
         }
       ],
       "paragraphs": [
-        "Fulham against Brighton & Hove Albion is on the Premier League scoreboard for Sat 26 Dec at 17:00 Europe/Nicosia, at Craven Cottage.",
-        "Fulham are 17th in the fetched table, with 13 points from 16 matches, 15 goals for and 23 against.",
-        "Brighton & Hove Albion are 3rd, with 30 points from 16 matches, 32 goals for and 11 against.",
-        "Fetched recent results for Fulham, most recent first: LLDDL.",
-        "Fetched recent results for Brighton & Hove Albion, most recent first: WDWDD.",
+        "Coventry City against Chelsea is on the Premier League scoreboard for Sun 27 Dec at 16:00 Europe/Nicosia, at Coventry Building Society Arena.",
+        "Coventry City are 15th in the fetched table, with 16 points from 16 matches, 17 goals for and 34 against.",
+        "Chelsea are 10th, with 23 points from 16 matches, 30 goals for and 29 against.",
+        "Fetched recent results for Coventry City, most recent first: DLLWL.",
+        "Fetched recent results for Chelsea, most recent first: LDWWLLLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "fulham",
-          "name": "Fulham"
+          "slug": "coventry-city",
+          "name": "Coventry City"
         },
         {
-          "slug": "brighton-hove-albion",
-          "name": "Brighton & Hove Albion"
+          "slug": "chelsea",
+          "name": "Chelsea"
         }
       ],
       "events": [
         {
-          "eventId": "401878734",
+          "eventId": "401878736",
           "leagueId": "epl",
-          "label": "Fulham vs Brighton & Hove Albion"
+          "label": "Coventry City vs Chelsea"
         }
       ]
     }
