@@ -732,12 +732,6 @@
       "path": "/scores/football/matches/wolverhampton-wanderers-vs-swansea-city-401879678/"
     },
     {
-      "eventId": "401885351",
-      "leagueId": "primeira",
-      "label": "Santa Clara vs Estrela",
-      "path": "/scores/football/matches/santa-clara-vs-estrela-401885351/"
-    },
-    {
       "eventId": "401899478",
       "leagueId": "serieb",
       "label": "US Avellino vs Juve Stabia",
@@ -886,6 +880,12 @@
       "leagueId": "scottish",
       "label": "Heart of Midlothian vs Hibernian",
       "path": "/scores/football/matches/heart-of-midlothian-vs-hibernian-401878299/"
+    },
+    {
+      "eventId": "401885351",
+      "leagueId": "primeira",
+      "label": "Santa Clara vs Estrela",
+      "path": "/scores/football/matches/santa-clara-vs-estrela-401885351/"
     }
   ],
   "leagues": [
