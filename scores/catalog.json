@@ -642,6 +642,24 @@
       "path": "/scores/football/matches/newcastle-united-vs-manchester-city-401878732/"
     },
     {
+      "eventId": "401878736",
+      "leagueId": "epl",
+      "label": "Coventry City vs Chelsea",
+      "path": "/scores/football/matches/coventry-city-vs-chelsea-401878736/"
+    },
+    {
+      "eventId": "401879195",
+      "leagueId": "epl",
+      "label": "Manchester United vs Nottingham Forest",
+      "path": "/scores/football/matches/manchester-united-vs-nottingham-forest-401879195/"
+    },
+    {
+      "eventId": "401878735",
+      "leagueId": "epl",
+      "label": "Crystal Palace vs Arsenal",
+      "path": "/scores/football/matches/crystal-palace-vs-arsenal-401878735/"
+    },
+    {
       "eventId": "401880075",
       "leagueId": "elc",
       "label": "Bolton Wanderers vs Burnley",
@@ -714,6 +732,72 @@
       "path": "/scores/football/matches/wolverhampton-wanderers-vs-swansea-city-401879678/"
     },
     {
+      "eventId": "401885351",
+      "leagueId": "primeira",
+      "label": "Santa Clara vs Estrela",
+      "path": "/scores/football/matches/santa-clara-vs-estrela-401885351/"
+    },
+    {
+      "eventId": "401899478",
+      "leagueId": "serieb",
+      "label": "US Avellino vs Juve Stabia",
+      "path": "/scores/football/matches/us-avellino-vs-juve-stabia-401899478/"
+    },
+    {
+      "eventId": "401899473",
+      "leagueId": "serieb",
+      "label": "Modena vs Palermo",
+      "path": "/scores/football/matches/modena-vs-palermo-401899473/"
+    },
+    {
+      "eventId": "401899479",
+      "leagueId": "serieb",
+      "label": "Arezzo vs Vicenza",
+      "path": "/scores/football/matches/arezzo-vs-vicenza-401899479/"
+    },
+    {
+      "eventId": "401899477",
+      "leagueId": "serieb",
+      "label": "Catanzaro vs Empoli",
+      "path": "/scores/football/matches/catanzaro-vs-empoli-401899477/"
+    },
+    {
+      "eventId": "401899475",
+      "leagueId": "serieb",
+      "label": "Cremonese vs Ascoli",
+      "path": "/scores/football/matches/cremonese-vs-ascoli-401899475/"
+    },
+    {
+      "eventId": "401899474",
+      "leagueId": "serieb",
+      "label": "Mantova vs Padova",
+      "path": "/scores/football/matches/mantova-vs-padova-401899474/"
+    },
+    {
+      "eventId": "401899471",
+      "leagueId": "serieb",
+      "label": "Sudtirol vs Carrarese",
+      "path": "/scores/football/matches/sudtirol-vs-carrarese-401899471/"
+    },
+    {
+      "eventId": "401899470",
+      "leagueId": "serieb",
+      "label": "Virtus Entella vs Benevento",
+      "path": "/scores/football/matches/virtus-entella-vs-benevento-401899470/"
+    },
+    {
+      "eventId": "401899476",
+      "leagueId": "serieb",
+      "label": "Cesena vs Pisa",
+      "path": "/scores/football/matches/cesena-vs-pisa-401899476/"
+    },
+    {
+      "eventId": "401899472",
+      "leagueId": "serieb",
+      "label": "Sampdoria vs Hellas Verona",
+      "path": "/scores/football/matches/sampdoria-vs-hellas-verona-401899472/"
+    },
+    {
       "eventId": "401878906",
       "leagueId": "belgian",
       "label": "Club Brugge vs Royal Charleroi SC",
@@ -742,6 +826,30 @@
       "leagueId": "belgian",
       "label": "Standard Liege vs Union St.-Gilloise",
       "path": "/scores/football/matches/standard-liege-vs-union-st-gilloise-401878898/"
+    },
+    {
+      "eventId": "401878901",
+      "leagueId": "belgian",
+      "label": "Anderlecht vs Sint-Truidense",
+      "path": "/scores/football/matches/anderlecht-vs-sint-truidense-401878901/"
+    },
+    {
+      "eventId": "401878905",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs Lommel SK",
+      "path": "/scores/football/matches/racing-genk-vs-lommel-sk-401878905/"
+    },
+    {
+      "eventId": "401878904",
+      "leagueId": "belgian",
+      "label": "KAA Gent vs Antwerp",
+      "path": "/scores/football/matches/kaa-gent-vs-antwerp-401878904/"
+    },
+    {
+      "eventId": "401878900",
+      "leagueId": "belgian",
+      "label": "KV Mechelen vs Zulte-Waregem",
+      "path": "/scores/football/matches/kv-mechelen-vs-zulte-waregem-401878900/"
     },
     {
       "eventId": "401878302",
@@ -774,10 +882,10 @@
       "path": "/scores/football/matches/kilmarnock-vs-rangers-401878298/"
     },
     {
-      "eventId": "401899478",
-      "leagueId": "serieb",
-      "label": "US Avellino vs Juve Stabia",
-      "path": "/scores/football/matches/us-avellino-vs-juve-stabia-401899478/"
+      "eventId": "401878299",
+      "leagueId": "scottish",
+      "label": "Heart of Midlothian vs Hibernian",
+      "path": "/scores/football/matches/heart-of-midlothian-vs-hibernian-401878299/"
     }
   ],
   "leagues": [
@@ -4261,6 +4369,114 @@
       "leagueId": "epl",
       "label": "Newcastle United vs Manchester City",
       "path": "/scores/football/predictions/newcastle-united-vs-manchester-city-401878732/"
+    },
+    {
+      "eventId": "401899473",
+      "leagueId": "serieb",
+      "label": "Modena vs Palermo",
+      "path": "/scores/football/predictions/modena-vs-palermo-401899473/"
+    },
+    {
+      "eventId": "401878299",
+      "leagueId": "scottish",
+      "label": "Heart of Midlothian vs Hibernian",
+      "path": "/scores/football/predictions/heart-of-midlothian-vs-hibernian-401878299/"
+    },
+    {
+      "eventId": "401878901",
+      "leagueId": "belgian",
+      "label": "Anderlecht vs Sint-Truidense",
+      "path": "/scores/football/predictions/anderlecht-vs-sint-truidense-401878901/"
+    },
+    {
+      "eventId": "401878736",
+      "leagueId": "epl",
+      "label": "Coventry City vs Chelsea",
+      "path": "/scores/football/predictions/coventry-city-vs-chelsea-401878736/"
+    },
+    {
+      "eventId": "401899479",
+      "leagueId": "serieb",
+      "label": "Arezzo vs Vicenza",
+      "path": "/scores/football/predictions/arezzo-vs-vicenza-401899479/"
+    },
+    {
+      "eventId": "401899477",
+      "leagueId": "serieb",
+      "label": "Catanzaro vs Empoli",
+      "path": "/scores/football/predictions/catanzaro-vs-empoli-401899477/"
+    },
+    {
+      "eventId": "401899475",
+      "leagueId": "serieb",
+      "label": "Cremonese vs Ascoli",
+      "path": "/scores/football/predictions/cremonese-vs-ascoli-401899475/"
+    },
+    {
+      "eventId": "401899474",
+      "leagueId": "serieb",
+      "label": "Mantova vs Padova",
+      "path": "/scores/football/predictions/mantova-vs-padova-401899474/"
+    },
+    {
+      "eventId": "401899471",
+      "leagueId": "serieb",
+      "label": "Sudtirol vs Carrarese",
+      "path": "/scores/football/predictions/sudtirol-vs-carrarese-401899471/"
+    },
+    {
+      "eventId": "401899470",
+      "leagueId": "serieb",
+      "label": "Virtus Entella vs Benevento",
+      "path": "/scores/football/predictions/virtus-entella-vs-benevento-401899470/"
+    },
+    {
+      "eventId": "401878905",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs Lommel SK",
+      "path": "/scores/football/predictions/racing-genk-vs-lommel-sk-401878905/"
+    },
+    {
+      "eventId": "401885351",
+      "leagueId": "primeira",
+      "label": "Santa Clara vs Estrela",
+      "path": "/scores/football/predictions/santa-clara-vs-estrela-401885351/"
+    },
+    {
+      "eventId": "401899476",
+      "leagueId": "serieb",
+      "label": "Cesena vs Pisa",
+      "path": "/scores/football/predictions/cesena-vs-pisa-401899476/"
+    },
+    {
+      "eventId": "401879195",
+      "leagueId": "epl",
+      "label": "Manchester United vs Nottingham Forest",
+      "path": "/scores/football/predictions/manchester-united-vs-nottingham-forest-401879195/"
+    },
+    {
+      "eventId": "401878904",
+      "leagueId": "belgian",
+      "label": "KAA Gent vs Antwerp",
+      "path": "/scores/football/predictions/kaa-gent-vs-antwerp-401878904/"
+    },
+    {
+      "eventId": "401878900",
+      "leagueId": "belgian",
+      "label": "KV Mechelen vs Zulte-Waregem",
+      "path": "/scores/football/predictions/kv-mechelen-vs-zulte-waregem-401878900/"
+    },
+    {
+      "eventId": "401899472",
+      "leagueId": "serieb",
+      "label": "Sampdoria vs Hellas Verona",
+      "path": "/scores/football/predictions/sampdoria-vs-hellas-verona-401899472/"
+    },
+    {
+      "eventId": "401878735",
+      "leagueId": "epl",
+      "label": "Crystal Palace vs Arsenal",
+      "path": "/scores/football/predictions/crystal-palace-vs-arsenal-401878735/"
     }
   ]
 }
