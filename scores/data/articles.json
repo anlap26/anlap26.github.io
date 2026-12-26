@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "League",
@@ -17,11 +17,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "464"
+          "value": "467"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "166.0"
+          "value": "167.0"
         },
         {
           "label": "Goals per match",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 464 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 166.0 matches and 2.80 goals per match.",
+        "Added together, those clubs have 467 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 167.0 matches and 2.80 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 36. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -317,13 +317,13 @@
         },
         {
           "label": "Premier League goals",
-          "value": "464"
+          "value": "467"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 464 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 467 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -420,22 +420,22 @@
           "value": "2"
         },
         {
-          "label": "Primeira Liga first",
-          "value": "FC Porto 43"
+          "label": "Premier League first",
+          "value": "Arsenal 37"
         },
         {
-          "label": "Primeira Liga second",
-          "value": "Benfica 40"
+          "label": "Premier League second",
+          "value": "Manchester City 34"
         },
         {
-          "label": "Primeira Liga gap",
+          "label": "Premier League gap",
           "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 41, Modena 39, gap 2. Primeira Liga: FC Porto 43, Benfica 40, gap 3.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 41, Modena 39, gap 2. Premier League: Arsenal 37, Manchester City 34, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -465,6 +465,10 @@
         },
         {
           "label": "Arsenal",
+          "value": "2 wins"
+        },
+        {
+          "label": "Manchester City",
           "value": "2 wins"
         },
         {
@@ -508,10 +512,6 @@
           "value": "1 draws"
         },
         {
-          "label": "Manchester City",
-          "value": "1 wins"
-        },
-        {
           "label": "Tottenham Hotspur",
           "value": "1 wins"
         }
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 defeats. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Manchester City: 1 wins. Tottenham Hotspur: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester City: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 defeats. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Tottenham Hotspur: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -542,6 +542,10 @@
         {
           "slug": "arsenal",
           "name": "Arsenal"
+        },
+        {
+          "slug": "manchester-city",
+          "name": "Manchester City"
         },
         {
           "slug": "manchester-united",
@@ -584,10 +588,6 @@
           "name": "Liverpool"
         },
         {
-          "slug": "manchester-city",
-          "name": "Manchester City"
-        },
-        {
           "slug": "tottenham",
           "name": "Tottenham Hotspur"
         }
@@ -595,111 +595,10 @@
       "events": []
     },
     {
-      "slug": "preview-newcastle-united-manchester-city-401878732",
-      "title": "Newcastle United vs Manchester City pre-match comparison",
-      "firstPublished": "2026-12-26",
-      "generatedOn": "2026-12-26",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Newcastle United vs Manchester City"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sat 26 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Newcastle United position",
-          "value": "9"
-        },
-        {
-          "label": "Newcastle United points",
-          "value": "25"
-        },
-        {
-          "label": "Newcastle United played",
-          "value": "16"
-        },
-        {
-          "label": "Newcastle United goals for",
-          "value": "25"
-        },
-        {
-          "label": "Newcastle United goals against",
-          "value": "21"
-        },
-        {
-          "label": "Manchester City position",
-          "value": "3"
-        },
-        {
-          "label": "Manchester City points",
-          "value": "31"
-        },
-        {
-          "label": "Manchester City played",
-          "value": "16"
-        },
-        {
-          "label": "Manchester City goals for",
-          "value": "32"
-        },
-        {
-          "label": "Manchester City goals against",
-          "value": "21"
-        },
-        {
-          "label": "Stadium",
-          "value": "St. James' Park"
-        },
-        {
-          "label": "Newcastle United form",
-          "value": "WWLWW"
-        },
-        {
-          "label": "Manchester City form",
-          "value": "WDDWDDLL"
-        }
-      ],
-      "paragraphs": [
-        "Newcastle United against Manchester City is on the Premier League scoreboard for Sat 26 Dec at 22:00 Europe/Nicosia, at St. James' Park.",
-        "Newcastle United are 9th in the fetched table, with 25 points from 16 matches, 25 goals for and 21 against.",
-        "Manchester City are 3rd, with 31 points from 16 matches, 32 goals for and 21 against.",
-        "Fetched recent results for Newcastle United, most recent first: WWLWW.",
-        "Fetched recent results for Manchester City, most recent first: WDDWDDLL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "newcastle-united",
-          "name": "Newcastle United"
-        },
-        {
-          "slug": "manchester-city",
-          "name": "Manchester City"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878732",
-          "leagueId": "epl",
-          "label": "Newcastle United vs Manchester City"
-        }
-      ]
-    },
-    {
       "slug": "preview-coventry-city-chelsea-401878736",
       "title": "Coventry City vs Chelsea pre-match comparison",
       "firstPublished": "2026-12-26",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "Match",
@@ -800,7 +699,7 @@
       "slug": "preview-manchester-united-nottingham-forest-401879195",
       "title": "Manchester United vs Nottingham Forest pre-match comparison",
       "firstPublished": "2026-12-26",
-      "generatedOn": "2026-12-26",
+      "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "Match",
@@ -894,6 +793,107 @@
           "eventId": "401879195",
           "leagueId": "epl",
           "label": "Manchester United vs Nottingham Forest"
+        }
+      ]
+    },
+    {
+      "slug": "preview-crystal-palace-arsenal-401878735",
+      "title": "Crystal Palace vs Arsenal pre-match comparison",
+      "firstPublished": "2026-12-27",
+      "generatedOn": "2026-12-27",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Crystal Palace vs Arsenal"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 27 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:00 Europe/Nicosia"
+        },
+        {
+          "label": "Crystal Palace position",
+          "value": "19"
+        },
+        {
+          "label": "Crystal Palace points",
+          "value": "12"
+        },
+        {
+          "label": "Crystal Palace played",
+          "value": "16"
+        },
+        {
+          "label": "Crystal Palace goals for",
+          "value": "22"
+        },
+        {
+          "label": "Crystal Palace goals against",
+          "value": "38"
+        },
+        {
+          "label": "Arsenal position",
+          "value": "1"
+        },
+        {
+          "label": "Arsenal points",
+          "value": "37"
+        },
+        {
+          "label": "Arsenal played",
+          "value": "16"
+        },
+        {
+          "label": "Arsenal goals for",
+          "value": "28"
+        },
+        {
+          "label": "Arsenal goals against",
+          "value": "14"
+        },
+        {
+          "label": "Stadium",
+          "value": "Selhurst Park"
+        },
+        {
+          "label": "Crystal Palace form",
+          "value": "DWWDD"
+        },
+        {
+          "label": "Arsenal form",
+          "value": "WWDDDDWW"
+        }
+      ],
+      "paragraphs": [
+        "Crystal Palace against Arsenal is on the Premier League scoreboard for Sun 27 Dec at 21:00 Europe/Nicosia, at Selhurst Park.",
+        "Crystal Palace are 19th in the fetched table, with 12 points from 16 matches, 22 goals for and 38 against.",
+        "Arsenal are 1st, with 37 points from 16 matches, 28 goals for and 14 against.",
+        "Fetched recent results for Crystal Palace, most recent first: DWWDD.",
+        "Fetched recent results for Arsenal, most recent first: WWDDDDWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "crystal-palace",
+          "name": "Crystal Palace"
+        },
+        {
+          "slug": "arsenal",
+          "name": "Arsenal"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878735",
+          "leagueId": "epl",
+          "label": "Crystal Palace vs Arsenal"
         }
       ]
     }

@@ -178,18 +178,18 @@
       "path": "/scores/football/players/jeremie-frimpong-281119/"
     },
     {
-      "id": "217092",
-      "name": "Gianluigi Donnarumma",
+      "id": "253989",
+      "name": "Erling Haaland",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/gianluigi-donnarumma-217092/"
+      "path": "/scores/football/players/erling-haaland-253989/"
     },
     {
-      "id": "362211",
-      "name": "Abdukodir Khusanov",
+      "id": "283672",
+      "name": "Jérémy Doku",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/abdukodir-khusanov-362211/"
+      "path": "/scores/football/players/jeremy-doku-283672/"
     },
     {
       "id": "299910",
@@ -199,11 +199,11 @@
       "path": "/scores/football/players/josko-gvardiol-299910/"
     },
     {
-      "id": "373927",
-      "name": "Ayyoub Bouaddi",
+      "id": "273292",
+      "name": "Antoine Semenyo",
       "club": "Manchester City",
       "clubId": "382",
-      "path": "/scores/football/players/ayyoub-bouaddi-373927/"
+      "path": "/scores/football/players/antoine-semenyo-273292/"
     },
     {
       "id": "230945",
@@ -798,6 +798,24 @@
       "path": "/scores/football/matches/santa-clara-vs-estrela-401885351/"
     },
     {
+      "eventId": "401885354",
+      "leagueId": "primeira",
+      "label": "Maritimo vs Braga",
+      "path": "/scores/football/matches/maritimo-vs-braga-401885354/"
+    },
+    {
+      "eventId": "401885355",
+      "leagueId": "primeira",
+      "label": "Gil Vicente vs Arouca",
+      "path": "/scores/football/matches/gil-vicente-vs-arouca-401885355/"
+    },
+    {
+      "eventId": "401885352",
+      "leagueId": "primeira",
+      "label": "FC Porto vs C.D. Nacional",
+      "path": "/scores/football/matches/fc-porto-vs-c-d-nacional-401885352/"
+    },
+    {
       "eventId": "401878302",
       "leagueId": "scottish",
       "label": "Celtic vs Motherwell",
@@ -1078,6 +1096,7 @@
         "apoel",
         "ac-milan",
         "arsenal",
+        "manchester-city",
         "manchester-united",
         "omonoia",
         "real-madrid",
@@ -1088,20 +1107,7 @@
         "inter",
         "juventus",
         "liverpool",
-        "manchester-city",
         "tottenham"
-      ]
-    },
-    {
-      "slug": "preview-newcastle-united-manchester-city-401878732",
-      "title": "Newcastle United vs Manchester City pre-match comparison",
-      "path": "/scores/football/analysis/preview-newcastle-united-manchester-city-401878732/",
-      "eventIds": [
-        "401878732"
-      ],
-      "clubSlugs": [
-        "newcastle-united",
-        "manchester-city"
       ]
     },
     {
@@ -1126,6 +1132,18 @@
       "clubSlugs": [
         "manchester-united",
         "nottingham-forest"
+      ]
+    },
+    {
+      "slug": "preview-crystal-palace-arsenal-401878735",
+      "title": "Crystal Palace vs Arsenal pre-match comparison",
+      "path": "/scores/football/analysis/preview-crystal-palace-arsenal-401878735/",
+      "eventIds": [
+        "401878735"
+      ],
+      "clubSlugs": [
+        "crystal-palace",
+        "arsenal"
       ]
     }
   ],
@@ -4477,6 +4495,24 @@
       "leagueId": "epl",
       "label": "Crystal Palace vs Arsenal",
       "path": "/scores/football/predictions/crystal-palace-vs-arsenal-401878735/"
+    },
+    {
+      "eventId": "401885354",
+      "leagueId": "primeira",
+      "label": "Maritimo vs Braga",
+      "path": "/scores/football/predictions/maritimo-vs-braga-401885354/"
+    },
+    {
+      "eventId": "401885355",
+      "leagueId": "primeira",
+      "label": "Gil Vicente vs Arouca",
+      "path": "/scores/football/predictions/gil-vicente-vs-arouca-401885355/"
+    },
+    {
+      "eventId": "401885352",
+      "leagueId": "primeira",
+      "label": "FC Porto vs C.D. Nacional",
+      "path": "/scores/football/predictions/fc-porto-vs-c-d-nacional-401885352/"
     }
   ]
 }
