@@ -792,30 +792,6 @@
       "path": "/scores/football/matches/sampdoria-vs-hellas-verona-401899472/"
     },
     {
-      "eventId": "401885351",
-      "leagueId": "primeira",
-      "label": "Santa Clara vs Estrela",
-      "path": "/scores/football/matches/santa-clara-vs-estrela-401885351/"
-    },
-    {
-      "eventId": "401885354",
-      "leagueId": "primeira",
-      "label": "Maritimo vs Braga",
-      "path": "/scores/football/matches/maritimo-vs-braga-401885354/"
-    },
-    {
-      "eventId": "401885355",
-      "leagueId": "primeira",
-      "label": "Gil Vicente vs Arouca",
-      "path": "/scores/football/matches/gil-vicente-vs-arouca-401885355/"
-    },
-    {
-      "eventId": "401885352",
-      "leagueId": "primeira",
-      "label": "FC Porto vs C.D. Nacional",
-      "path": "/scores/football/matches/fc-porto-vs-c-d-nacional-401885352/"
-    },
-    {
       "eventId": "401878906",
       "leagueId": "belgian",
       "label": "Club Brugge vs Royal Charleroi SC",
@@ -904,6 +880,30 @@
       "leagueId": "scottish",
       "label": "Heart of Midlothian vs Hibernian",
       "path": "/scores/football/matches/heart-of-midlothian-vs-hibernian-401878299/"
+    },
+    {
+      "eventId": "401885351",
+      "leagueId": "primeira",
+      "label": "Santa Clara vs Estrela",
+      "path": "/scores/football/matches/santa-clara-vs-estrela-401885351/"
+    },
+    {
+      "eventId": "401885354",
+      "leagueId": "primeira",
+      "label": "Maritimo vs Braga",
+      "path": "/scores/football/matches/maritimo-vs-braga-401885354/"
+    },
+    {
+      "eventId": "401885355",
+      "leagueId": "primeira",
+      "label": "Gil Vicente vs Arouca",
+      "path": "/scores/football/matches/gil-vicente-vs-arouca-401885355/"
+    },
+    {
+      "eventId": "401885352",
+      "leagueId": "primeira",
+      "label": "FC Porto vs C.D. Nacional",
+      "path": "/scores/football/matches/fc-porto-vs-c-d-nacional-401885352/"
     }
   ],
   "leagues": [
