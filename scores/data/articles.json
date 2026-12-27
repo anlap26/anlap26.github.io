@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "471"
+          "value": "475"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "168.0"
+          "value": "170.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.80"
+          "value": "2.79"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 471 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 168.0 matches and 2.80 goals per match.",
+        "Added together, those clubs have 475 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 170.0 matches and 2.79 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 36. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.80"
+          "value": "2.79"
         },
         {
           "label": "Premier League goals",
-          "value": "471"
+          "value": "475"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 471 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 475 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -420,22 +420,22 @@
           "value": "2"
         },
         {
-          "label": "Premier League first",
-          "value": "Arsenal 37"
+          "label": "Primeira Liga first",
+          "value": "FC Porto 43"
         },
         {
-          "label": "Premier League second",
-          "value": "Manchester City 34"
+          "label": "Primeira Liga second",
+          "value": "Benfica 40"
         },
         {
-          "label": "Premier League gap",
+          "label": "Primeira Liga gap",
           "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 42, Modena 40, gap 2. Premier League: Arsenal 37, Manchester City 34, gap 3.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 42, Modena 40, gap 2. Primeira Liga: FC Porto 43, Benfica 40, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -464,16 +464,8 @@
           "value": "2 draws"
         },
         {
-          "label": "Arsenal",
-          "value": "2 wins"
-        },
-        {
           "label": "Manchester City",
           "value": "2 wins"
-        },
-        {
-          "label": "Manchester United",
-          "value": "2 defeats"
         },
         {
           "label": "Omonia Nicosia",
@@ -482,6 +474,10 @@
         {
           "label": "Real Madrid",
           "value": "2 wins"
+        },
+        {
+          "label": "Arsenal",
+          "value": "1 draws"
         },
         {
           "label": "Atlético Madrid",
@@ -512,6 +508,10 @@
           "value": "1 draws"
         },
         {
+          "label": "Manchester United",
+          "value": "1 wins"
+        },
+        {
           "label": "Tottenham Hotspur",
           "value": "1 wins"
         }
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester City: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Tottenham Hotspur: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Manchester City: 2 wins. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Arsenal: 1 draws. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Manchester United: 1 wins. Tottenham Hotspur: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -540,16 +540,8 @@
           "name": "AC Milan"
         },
         {
-          "slug": "arsenal",
-          "name": "Arsenal"
-        },
-        {
           "slug": "manchester-city",
           "name": "Manchester City"
-        },
-        {
-          "slug": "manchester-united",
-          "name": "Manchester United"
         },
         {
           "slug": "omonoia",
@@ -558,6 +550,10 @@
         {
           "slug": "real-madrid",
           "name": "Real Madrid"
+        },
+        {
+          "slug": "arsenal",
+          "name": "Arsenal"
         },
         {
           "slug": "atletico-madrid",
@@ -588,6 +584,10 @@
           "name": "Liverpool"
         },
         {
+          "slug": "manchester-united",
+          "name": "Manchester United"
+        },
+        {
           "slug": "tottenham",
           "name": "Tottenham Hotspur"
         }
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-crystal-palace-arsenal-401878735",
-      "title": "Crystal Palace vs Arsenal pre-match comparison",
+      "slug": "preview-maritimo-braga-401885354",
+      "title": "Maritimo vs Braga pre-match comparison",
       "firstPublished": "2026-12-27",
       "generatedOn": "2026-12-27",
       "facts": [
         {
           "label": "Match",
-          "value": "Crystal Palace vs Arsenal"
+          "value": "Maritimo vs Braga"
         },
         {
           "label": "Competition",
-          "value": "Premier League"
+          "value": "Primeira Liga"
         },
         {
           "label": "Date",
-          "value": "Sun 27 Dec"
+          "value": "Mon 28 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "21:00 Europe/Nicosia"
+          "value": "20:00 Europe/Nicosia"
         },
         {
-          "label": "Crystal Palace position",
-          "value": "19"
+          "label": "Maritimo position",
+          "value": "17"
         },
         {
-          "label": "Crystal Palace points",
-          "value": "12"
-        },
-        {
-          "label": "Crystal Palace played",
-          "value": "16"
-        },
-        {
-          "label": "Crystal Palace goals for",
-          "value": "22"
-        },
-        {
-          "label": "Crystal Palace goals against",
-          "value": "38"
-        },
-        {
-          "label": "Arsenal position",
-          "value": "1"
-        },
-        {
-          "label": "Arsenal points",
-          "value": "37"
-        },
-        {
-          "label": "Arsenal played",
-          "value": "16"
-        },
-        {
-          "label": "Arsenal goals for",
-          "value": "28"
-        },
-        {
-          "label": "Arsenal goals against",
-          "value": "14"
-        },
-        {
-          "label": "Stadium",
-          "value": "Selhurst Park"
-        },
-        {
-          "label": "Crystal Palace form",
-          "value": "DWWDD"
-        },
-        {
-          "label": "Arsenal form",
-          "value": "WWDDDDWW"
-        }
-      ],
-      "paragraphs": [
-        "Crystal Palace against Arsenal is on the Premier League scoreboard for Sun 27 Dec at 21:00 Europe/Nicosia, at Selhurst Park.",
-        "Crystal Palace are 19th in the fetched table, with 12 points from 16 matches, 22 goals for and 38 against.",
-        "Arsenal are 1st, with 37 points from 16 matches, 28 goals for and 14 against.",
-        "Fetched recent results for Crystal Palace, most recent first: DWWDD.",
-        "Fetched recent results for Arsenal, most recent first: WWDDDDWW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "crystal-palace",
-          "name": "Crystal Palace"
-        },
-        {
-          "slug": "arsenal",
-          "name": "Arsenal"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878735",
-          "leagueId": "epl",
-          "label": "Crystal Palace vs Arsenal"
-        }
-      ]
-    },
-    {
-      "slug": "preview-kaa-gent-antwerp-401878904",
-      "title": "KAA Gent vs Antwerp pre-match comparison",
-      "firstPublished": "2026-12-27",
-      "generatedOn": "2026-12-27",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "KAA Gent vs Antwerp"
-        },
-        {
-          "label": "Competition",
-          "value": "Pro League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 27 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "19:30 Europe/Nicosia"
-        },
-        {
-          "label": "KAA Gent position",
-          "value": "5"
-        },
-        {
-          "label": "KAA Gent points",
-          "value": "29"
-        },
-        {
-          "label": "KAA Gent played",
-          "value": "15"
-        },
-        {
-          "label": "KAA Gent goals for",
-          "value": "25"
-        },
-        {
-          "label": "KAA Gent goals against",
-          "value": "15"
-        },
-        {
-          "label": "Antwerp position",
-          "value": "15"
-        },
-        {
-          "label": "Antwerp points",
-          "value": "16"
-        },
-        {
-          "label": "Antwerp played",
-          "value": "15"
-        },
-        {
-          "label": "Antwerp goals for",
-          "value": "23"
-        },
-        {
-          "label": "Antwerp goals against",
-          "value": "29"
-        },
-        {
-          "label": "Stadium",
-          "value": "Ghelamco Arena"
-        },
-        {
-          "label": "KAA Gent form",
-          "value": "LWDWL"
-        },
-        {
-          "label": "Antwerp form",
-          "value": "WDLDD"
-        }
-      ],
-      "paragraphs": [
-        "KAA Gent against Antwerp is on the Pro League scoreboard for Sun 27 Dec at 19:30 Europe/Nicosia, at Ghelamco Arena.",
-        "KAA Gent are 5th in the fetched table, with 29 points from 15 matches, 25 goals for and 15 against.",
-        "Antwerp are 15th, with 16 points from 15 matches, 23 goals for and 29 against.",
-        "Fetched recent results for KAA Gent, most recent first: LWDWL.",
-        "Fetched recent results for Antwerp, most recent first: WDLDD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "kaa-gent",
-          "name": "KAA Gent"
-        },
-        {
-          "slug": "antwerp",
-          "name": "Antwerp"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878904",
-          "leagueId": "belgian",
-          "label": "KAA Gent vs Antwerp"
-        }
-      ]
-    },
-    {
-      "slug": "preview-kv-mechelen-zulte-waregem-401878900",
-      "title": "KV Mechelen vs Zulte-Waregem pre-match comparison",
-      "firstPublished": "2026-12-27",
-      "generatedOn": "2026-12-27",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "KV Mechelen vs Zulte-Waregem"
-        },
-        {
-          "label": "Competition",
-          "value": "Pro League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 27 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "20:15 Europe/Nicosia"
-        },
-        {
-          "label": "KV Mechelen position",
-          "value": "16"
-        },
-        {
-          "label": "KV Mechelen points",
-          "value": "13"
-        },
-        {
-          "label": "KV Mechelen played",
-          "value": "15"
-        },
-        {
-          "label": "KV Mechelen goals for",
-          "value": "16"
-        },
-        {
-          "label": "KV Mechelen goals against",
-          "value": "33"
-        },
-        {
-          "label": "Zulte-Waregem position",
+          "label": "Maritimo points",
           "value": "9"
         },
         {
-          "label": "Zulte-Waregem points",
-          "value": "19"
+          "label": "Maritimo played",
+          "value": "14"
         },
         {
-          "label": "Zulte-Waregem played",
+          "label": "Maritimo goals for",
+          "value": "14"
+        },
+        {
+          "label": "Maritimo goals against",
+          "value": "29"
+        },
+        {
+          "label": "Braga position",
+          "value": "6"
+        },
+        {
+          "label": "Braga points",
+          "value": "24"
+        },
+        {
+          "label": "Braga played",
           "value": "15"
         },
         {
-          "label": "Zulte-Waregem goals for",
-          "value": "23"
+          "label": "Braga goals for",
+          "value": "22"
         },
         {
-          "label": "Zulte-Waregem goals against",
-          "value": "27"
+          "label": "Braga goals against",
+          "value": "19"
         },
         {
           "label": "Stadium",
-          "value": "AFAS Stadion"
+          "value": "Estádio do Marítimo"
         },
         {
-          "label": "KV Mechelen form",
-          "value": "DLLLL"
+          "label": "Maritimo form",
+          "value": "DWLLL"
         },
         {
-          "label": "Zulte-Waregem form",
-          "value": "DWWDL"
+          "label": "Braga form",
+          "value": "WWLLW"
         }
       ],
       "paragraphs": [
-        "KV Mechelen against Zulte-Waregem is on the Pro League scoreboard for Sun 27 Dec at 20:15 Europe/Nicosia, at AFAS Stadion.",
-        "KV Mechelen are 16th in the fetched table, with 13 points from 15 matches, 16 goals for and 33 against.",
-        "Zulte-Waregem are 9th, with 19 points from 15 matches, 23 goals for and 27 against.",
-        "Fetched recent results for KV Mechelen, most recent first: DLLLL.",
-        "Fetched recent results for Zulte-Waregem, most recent first: DWWDL.",
+        "Maritimo against Braga is on the Primeira Liga scoreboard for Mon 28 Dec at 20:00 Europe/Nicosia, at Estádio do Marítimo.",
+        "Maritimo are 17th in the fetched table, with 9 points from 14 matches, 14 goals for and 29 against.",
+        "Braga are 6th, with 24 points from 15 matches, 22 goals for and 19 against.",
+        "Fetched recent results for Maritimo, most recent first: DWLLL.",
+        "Fetched recent results for Braga, most recent first: WWLLW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "kv-mechelen",
-          "name": "KV Mechelen"
+          "slug": "maritimo",
+          "name": "Maritimo"
         },
         {
-          "slug": "zulte-waregem",
-          "name": "Zulte-Waregem"
+          "slug": "braga",
+          "name": "Braga"
         }
       ],
       "events": [
         {
-          "eventId": "401878900",
-          "leagueId": "belgian",
-          "label": "KV Mechelen vs Zulte-Waregem"
+          "eventId": "401885354",
+          "leagueId": "primeira",
+          "label": "Maritimo vs Braga"
+        }
+      ]
+    },
+    {
+      "slug": "preview-gil-vicente-arouca-401885355",
+      "title": "Gil Vicente vs Arouca pre-match comparison",
+      "firstPublished": "2026-12-27",
+      "generatedOn": "2026-12-27",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Gil Vicente vs Arouca"
+        },
+        {
+          "label": "Competition",
+          "value": "Primeira Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Mon 28 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "20:45 Europe/Nicosia"
+        },
+        {
+          "label": "Gil Vicente position",
+          "value": "5"
+        },
+        {
+          "label": "Gil Vicente points",
+          "value": "24"
+        },
+        {
+          "label": "Gil Vicente played",
+          "value": "15"
+        },
+        {
+          "label": "Gil Vicente goals for",
+          "value": "15"
+        },
+        {
+          "label": "Gil Vicente goals against",
+          "value": "14"
+        },
+        {
+          "label": "Arouca position",
+          "value": "7"
+        },
+        {
+          "label": "Arouca points",
+          "value": "23"
+        },
+        {
+          "label": "Arouca played",
+          "value": "15"
+        },
+        {
+          "label": "Arouca goals for",
+          "value": "17"
+        },
+        {
+          "label": "Arouca goals against",
+          "value": "13"
+        },
+        {
+          "label": "Stadium",
+          "value": "Estádio Cidade de Barcelos"
+        },
+        {
+          "label": "Gil Vicente form",
+          "value": "WLLWW"
+        },
+        {
+          "label": "Arouca form",
+          "value": "DDLDL"
+        }
+      ],
+      "paragraphs": [
+        "Gil Vicente against Arouca is on the Primeira Liga scoreboard for Mon 28 Dec at 20:45 Europe/Nicosia, at Estádio Cidade de Barcelos.",
+        "Gil Vicente are 5th in the fetched table, with 24 points from 15 matches, 15 goals for and 14 against.",
+        "Arouca are 7th, with 23 points from 15 matches, 17 goals for and 13 against.",
+        "Fetched recent results for Gil Vicente, most recent first: WLLWW.",
+        "Fetched recent results for Arouca, most recent first: DDLDL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "gil-vicente",
+          "name": "Gil Vicente"
+        },
+        {
+          "slug": "arouca",
+          "name": "Arouca"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401885355",
+          "leagueId": "primeira",
+          "label": "Gil Vicente vs Arouca"
+        }
+      ]
+    },
+    {
+      "slug": "preview-fc-porto-c-d-nacional-401885352",
+      "title": "FC Porto vs C.D. Nacional pre-match comparison",
+      "firstPublished": "2026-12-27",
+      "generatedOn": "2026-12-27",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "FC Porto vs C.D. Nacional"
+        },
+        {
+          "label": "Competition",
+          "value": "Primeira Liga"
+        },
+        {
+          "label": "Date",
+          "value": "Mon 28 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:45 Europe/Nicosia"
+        },
+        {
+          "label": "FC Porto position",
+          "value": "1"
+        },
+        {
+          "label": "FC Porto points",
+          "value": "43"
+        },
+        {
+          "label": "FC Porto played",
+          "value": "15"
+        },
+        {
+          "label": "FC Porto goals for",
+          "value": "38"
+        },
+        {
+          "label": "FC Porto goals against",
+          "value": "12"
+        },
+        {
+          "label": "C.D. Nacional position",
+          "value": "11"
+        },
+        {
+          "label": "C.D. Nacional points",
+          "value": "17"
+        },
+        {
+          "label": "C.D. Nacional played",
+          "value": "15"
+        },
+        {
+          "label": "C.D. Nacional goals for",
+          "value": "15"
+        },
+        {
+          "label": "C.D. Nacional goals against",
+          "value": "25"
+        },
+        {
+          "label": "Stadium",
+          "value": "Estádio do Dragão"
+        },
+        {
+          "label": "FC Porto form",
+          "value": "WWWWD"
+        },
+        {
+          "label": "C.D. Nacional form",
+          "value": "DWLWW"
+        }
+      ],
+      "paragraphs": [
+        "FC Porto against C.D. Nacional is on the Primeira Liga scoreboard for Mon 28 Dec at 22:45 Europe/Nicosia, at Estádio do Dragão.",
+        "FC Porto are 1st in the fetched table, with 43 points from 15 matches, 38 goals for and 12 against.",
+        "C.D. Nacional are 11th, with 17 points from 15 matches, 15 goals for and 25 against.",
+        "Fetched recent results for FC Porto, most recent first: WWWWD.",
+        "Fetched recent results for C.D. Nacional, most recent first: DWLWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "fc-porto",
+          "name": "FC Porto"
+        },
+        {
+          "slug": "c-d-nacional",
+          "name": "C.D. Nacional"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401885352",
+          "leagueId": "primeira",
+          "label": "FC Porto vs C.D. Nacional"
         }
       ]
     }
