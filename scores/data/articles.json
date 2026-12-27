@@ -17,11 +17,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "467"
+          "value": "471"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "167.0"
+          "value": "168.0"
         },
         {
           "label": "Goals per match",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 467 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 167.0 matches and 2.80 goals per match.",
+        "Added together, those clubs have 471 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 168.0 matches and 2.80 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 36. Brighton & Hove Albion have the fewest goals against, 11.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -317,13 +317,13 @@
         },
         {
           "label": "Premier League goals",
-          "value": "467"
+          "value": "471"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 467 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.80 goals per match from 471 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -409,11 +409,11 @@
         },
         {
           "label": "Serie B first",
-          "value": "Palermo 41"
+          "value": "Palermo 42"
         },
         {
           "label": "Serie B second",
-          "value": "Modena 39"
+          "value": "Modena 40"
         },
         {
           "label": "Serie B gap",
@@ -435,7 +435,7 @@
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 41, Modena 39, gap 2. Premier League: Arsenal 37, Manchester City 34, gap 3.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 42, Modena 40, gap 2. Premier League: Arsenal 37, Manchester City 34, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -497,7 +497,7 @@
         },
         {
           "label": "Chelsea",
-          "value": "1 defeats"
+          "value": "1 wins"
         },
         {
           "label": "Internazionale",
@@ -519,7 +519,7 @@
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester City: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 defeats. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Tottenham Hotspur: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Arsenal: 2 wins. Manchester City: 2 wins. Manchester United: 2 defeats. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Tottenham Hotspur: 1 wins.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -593,208 +593,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "slug": "preview-coventry-city-chelsea-401878736",
-      "title": "Coventry City vs Chelsea pre-match comparison",
-      "firstPublished": "2026-12-26",
-      "generatedOn": "2026-12-27",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Coventry City vs Chelsea"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 27 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "16:00 Europe/Nicosia"
-        },
-        {
-          "label": "Coventry City position",
-          "value": "16"
-        },
-        {
-          "label": "Coventry City points",
-          "value": "16"
-        },
-        {
-          "label": "Coventry City played",
-          "value": "16"
-        },
-        {
-          "label": "Coventry City goals for",
-          "value": "17"
-        },
-        {
-          "label": "Coventry City goals against",
-          "value": "34"
-        },
-        {
-          "label": "Chelsea position",
-          "value": "10"
-        },
-        {
-          "label": "Chelsea points",
-          "value": "23"
-        },
-        {
-          "label": "Chelsea played",
-          "value": "16"
-        },
-        {
-          "label": "Chelsea goals for",
-          "value": "30"
-        },
-        {
-          "label": "Chelsea goals against",
-          "value": "29"
-        },
-        {
-          "label": "Stadium",
-          "value": "Coventry Building Society Arena"
-        },
-        {
-          "label": "Coventry City form",
-          "value": "DLLWL"
-        },
-        {
-          "label": "Chelsea form",
-          "value": "LDWWLLLW"
-        }
-      ],
-      "paragraphs": [
-        "Coventry City against Chelsea is on the Premier League scoreboard for Sun 27 Dec at 16:00 Europe/Nicosia, at Coventry Building Society Arena.",
-        "Coventry City are 16th in the fetched table, with 16 points from 16 matches, 17 goals for and 34 against.",
-        "Chelsea are 10th, with 23 points from 16 matches, 30 goals for and 29 against.",
-        "Fetched recent results for Coventry City, most recent first: DLLWL.",
-        "Fetched recent results for Chelsea, most recent first: LDWWLLLW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "coventry-city",
-          "name": "Coventry City"
-        },
-        {
-          "slug": "chelsea",
-          "name": "Chelsea"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401878736",
-          "leagueId": "epl",
-          "label": "Coventry City vs Chelsea"
-        }
-      ]
-    },
-    {
-      "slug": "preview-manchester-united-nottingham-forest-401879195",
-      "title": "Manchester United vs Nottingham Forest pre-match comparison",
-      "firstPublished": "2026-12-26",
-      "generatedOn": "2026-12-27",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Manchester United vs Nottingham Forest"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Sun 27 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "18:30 Europe/Nicosia"
-        },
-        {
-          "label": "Manchester United position",
-          "value": "20"
-        },
-        {
-          "label": "Manchester United points",
-          "value": "11"
-        },
-        {
-          "label": "Manchester United played",
-          "value": "16"
-        },
-        {
-          "label": "Manchester United goals for",
-          "value": "21"
-        },
-        {
-          "label": "Manchester United goals against",
-          "value": "35"
-        },
-        {
-          "label": "Nottingham Forest position",
-          "value": "13"
-        },
-        {
-          "label": "Nottingham Forest points",
-          "value": "18"
-        },
-        {
-          "label": "Nottingham Forest played",
-          "value": "16"
-        },
-        {
-          "label": "Nottingham Forest goals for",
-          "value": "17"
-        },
-        {
-          "label": "Nottingham Forest goals against",
-          "value": "21"
-        },
-        {
-          "label": "Stadium",
-          "value": "Old Trafford"
-        },
-        {
-          "label": "Manchester United form",
-          "value": "LLWLLLDL"
-        },
-        {
-          "label": "Nottingham Forest form",
-          "value": "WDDDW"
-        }
-      ],
-      "paragraphs": [
-        "Manchester United against Nottingham Forest is on the Premier League scoreboard for Sun 27 Dec at 18:30 Europe/Nicosia, at Old Trafford.",
-        "Manchester United are 20th in the fetched table, with 11 points from 16 matches, 21 goals for and 35 against.",
-        "Nottingham Forest are 13th, with 18 points from 16 matches, 17 goals for and 21 against.",
-        "Fetched recent results for Manchester United, most recent first: LLWLLLDL.",
-        "Fetched recent results for Nottingham Forest, most recent first: WDDDW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "manchester-united",
-          "name": "Manchester United"
-        },
-        {
-          "slug": "nottingham-forest",
-          "name": "Nottingham Forest"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879195",
-          "leagueId": "epl",
-          "label": "Manchester United vs Nottingham Forest"
-        }
-      ]
     },
     {
       "slug": "preview-crystal-palace-arsenal-401878735",
@@ -894,6 +692,208 @@
           "eventId": "401878735",
           "leagueId": "epl",
           "label": "Crystal Palace vs Arsenal"
+        }
+      ]
+    },
+    {
+      "slug": "preview-kaa-gent-antwerp-401878904",
+      "title": "KAA Gent vs Antwerp pre-match comparison",
+      "firstPublished": "2026-12-27",
+      "generatedOn": "2026-12-27",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "KAA Gent vs Antwerp"
+        },
+        {
+          "label": "Competition",
+          "value": "Pro League"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 27 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "19:30 Europe/Nicosia"
+        },
+        {
+          "label": "KAA Gent position",
+          "value": "5"
+        },
+        {
+          "label": "KAA Gent points",
+          "value": "29"
+        },
+        {
+          "label": "KAA Gent played",
+          "value": "15"
+        },
+        {
+          "label": "KAA Gent goals for",
+          "value": "25"
+        },
+        {
+          "label": "KAA Gent goals against",
+          "value": "15"
+        },
+        {
+          "label": "Antwerp position",
+          "value": "15"
+        },
+        {
+          "label": "Antwerp points",
+          "value": "16"
+        },
+        {
+          "label": "Antwerp played",
+          "value": "15"
+        },
+        {
+          "label": "Antwerp goals for",
+          "value": "23"
+        },
+        {
+          "label": "Antwerp goals against",
+          "value": "29"
+        },
+        {
+          "label": "Stadium",
+          "value": "Ghelamco Arena"
+        },
+        {
+          "label": "KAA Gent form",
+          "value": "LWDWL"
+        },
+        {
+          "label": "Antwerp form",
+          "value": "WDLDD"
+        }
+      ],
+      "paragraphs": [
+        "KAA Gent against Antwerp is on the Pro League scoreboard for Sun 27 Dec at 19:30 Europe/Nicosia, at Ghelamco Arena.",
+        "KAA Gent are 5th in the fetched table, with 29 points from 15 matches, 25 goals for and 15 against.",
+        "Antwerp are 15th, with 16 points from 15 matches, 23 goals for and 29 against.",
+        "Fetched recent results for KAA Gent, most recent first: LWDWL.",
+        "Fetched recent results for Antwerp, most recent first: WDLDD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "kaa-gent",
+          "name": "KAA Gent"
+        },
+        {
+          "slug": "antwerp",
+          "name": "Antwerp"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878904",
+          "leagueId": "belgian",
+          "label": "KAA Gent vs Antwerp"
+        }
+      ]
+    },
+    {
+      "slug": "preview-kv-mechelen-zulte-waregem-401878900",
+      "title": "KV Mechelen vs Zulte-Waregem pre-match comparison",
+      "firstPublished": "2026-12-27",
+      "generatedOn": "2026-12-27",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "KV Mechelen vs Zulte-Waregem"
+        },
+        {
+          "label": "Competition",
+          "value": "Pro League"
+        },
+        {
+          "label": "Date",
+          "value": "Sun 27 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "20:15 Europe/Nicosia"
+        },
+        {
+          "label": "KV Mechelen position",
+          "value": "16"
+        },
+        {
+          "label": "KV Mechelen points",
+          "value": "13"
+        },
+        {
+          "label": "KV Mechelen played",
+          "value": "15"
+        },
+        {
+          "label": "KV Mechelen goals for",
+          "value": "16"
+        },
+        {
+          "label": "KV Mechelen goals against",
+          "value": "33"
+        },
+        {
+          "label": "Zulte-Waregem position",
+          "value": "9"
+        },
+        {
+          "label": "Zulte-Waregem points",
+          "value": "19"
+        },
+        {
+          "label": "Zulte-Waregem played",
+          "value": "15"
+        },
+        {
+          "label": "Zulte-Waregem goals for",
+          "value": "23"
+        },
+        {
+          "label": "Zulte-Waregem goals against",
+          "value": "27"
+        },
+        {
+          "label": "Stadium",
+          "value": "AFAS Stadion"
+        },
+        {
+          "label": "KV Mechelen form",
+          "value": "DLLLL"
+        },
+        {
+          "label": "Zulte-Waregem form",
+          "value": "DWWDL"
+        }
+      ],
+      "paragraphs": [
+        "KV Mechelen against Zulte-Waregem is on the Pro League scoreboard for Sun 27 Dec at 20:15 Europe/Nicosia, at AFAS Stadion.",
+        "KV Mechelen are 16th in the fetched table, with 13 points from 15 matches, 16 goals for and 33 against.",
+        "Zulte-Waregem are 9th, with 19 points from 15 matches, 23 goals for and 27 against.",
+        "Fetched recent results for KV Mechelen, most recent first: DLLLL.",
+        "Fetched recent results for Zulte-Waregem, most recent first: DWWDL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "kv-mechelen",
+          "name": "KV Mechelen"
+        },
+        {
+          "slug": "zulte-waregem",
+          "name": "Zulte-Waregem"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878900",
+          "leagueId": "belgian",
+          "label": "KV Mechelen vs Zulte-Waregem"
         }
       ]
     }
