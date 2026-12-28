@@ -762,36 +762,6 @@
       "path": "/scores/football/matches/sampdoria-vs-hellas-verona-401899472/"
     },
     {
-      "eventId": "401878901",
-      "leagueId": "belgian",
-      "label": "Anderlecht vs Sint-Truidense",
-      "path": "/scores/football/matches/anderlecht-vs-sint-truidense-401878901/"
-    },
-    {
-      "eventId": "401878905",
-      "leagueId": "belgian",
-      "label": "Racing Genk vs Lommel SK",
-      "path": "/scores/football/matches/racing-genk-vs-lommel-sk-401878905/"
-    },
-    {
-      "eventId": "401878904",
-      "leagueId": "belgian",
-      "label": "KAA Gent vs Antwerp",
-      "path": "/scores/football/matches/kaa-gent-vs-antwerp-401878904/"
-    },
-    {
-      "eventId": "401878900",
-      "leagueId": "belgian",
-      "label": "KV Mechelen vs Zulte-Waregem",
-      "path": "/scores/football/matches/kv-mechelen-vs-zulte-waregem-401878900/"
-    },
-    {
-      "eventId": "401878299",
-      "leagueId": "scottish",
-      "label": "Heart of Midlothian vs Hibernian",
-      "path": "/scores/football/matches/heart-of-midlothian-vs-hibernian-401878299/"
-    },
-    {
       "eventId": "401885351",
       "leagueId": "primeira",
       "label": "Santa Clara vs Estrela",
@@ -826,6 +796,36 @@
       "leagueId": "primeira",
       "label": "Benfica vs Sporting CP",
       "path": "/scores/football/matches/benfica-vs-sporting-cp-401885350/"
+    },
+    {
+      "eventId": "401878299",
+      "leagueId": "scottish",
+      "label": "Heart of Midlothian vs Hibernian",
+      "path": "/scores/football/matches/heart-of-midlothian-vs-hibernian-401878299/"
+    },
+    {
+      "eventId": "401878901",
+      "leagueId": "belgian",
+      "label": "Anderlecht vs Sint-Truidense",
+      "path": "/scores/football/matches/anderlecht-vs-sint-truidense-401878901/"
+    },
+    {
+      "eventId": "401878905",
+      "leagueId": "belgian",
+      "label": "Racing Genk vs Lommel SK",
+      "path": "/scores/football/matches/racing-genk-vs-lommel-sk-401878905/"
+    },
+    {
+      "eventId": "401878904",
+      "leagueId": "belgian",
+      "label": "KAA Gent vs Antwerp",
+      "path": "/scores/football/matches/kaa-gent-vs-antwerp-401878904/"
+    },
+    {
+      "eventId": "401878900",
+      "leagueId": "belgian",
+      "label": "KV Mechelen vs Zulte-Waregem",
+      "path": "/scores/football/matches/kv-mechelen-vs-zulte-waregem-401878900/"
     }
   ],
   "leagues": [
