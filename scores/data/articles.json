@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-27",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,305 +595,305 @@
       "events": []
     },
     {
-      "slug": "preview-maritimo-braga-401885354",
-      "title": "Maritimo vs Braga pre-match comparison",
-      "firstPublished": "2026-12-27",
-      "generatedOn": "2026-12-27",
+      "slug": "preview-hull-city-leeds-united-401879190",
+      "title": "Hull City vs Leeds United pre-match comparison",
+      "firstPublished": "2026-12-28",
+      "generatedOn": "2026-12-28",
       "facts": [
         {
           "label": "Match",
-          "value": "Maritimo vs Braga"
+          "value": "Hull City vs Leeds United"
         },
         {
           "label": "Competition",
-          "value": "Primeira Liga"
+          "value": "Premier League"
         },
         {
           "label": "Date",
-          "value": "Mon 28 Dec"
+          "value": "Tue 29 Dec"
         },
         {
           "label": "Kick-off",
-          "value": "20:00 Europe/Nicosia"
+          "value": "21:30 Europe/Nicosia"
         },
         {
-          "label": "Maritimo position",
-          "value": "17"
-        },
-        {
-          "label": "Maritimo points",
+          "label": "Hull City position",
           "value": "9"
         },
         {
-          "label": "Maritimo played",
-          "value": "14"
-        },
-        {
-          "label": "Maritimo goals for",
-          "value": "14"
-        },
-        {
-          "label": "Maritimo goals against",
-          "value": "29"
-        },
-        {
-          "label": "Braga position",
-          "value": "6"
-        },
-        {
-          "label": "Braga points",
-          "value": "24"
-        },
-        {
-          "label": "Braga played",
-          "value": "15"
-        },
-        {
-          "label": "Braga goals for",
-          "value": "22"
-        },
-        {
-          "label": "Braga goals against",
-          "value": "19"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estádio do Marítimo"
-        },
-        {
-          "label": "Maritimo form",
-          "value": "DWLLL"
-        },
-        {
-          "label": "Braga form",
-          "value": "WWLLW"
-        }
-      ],
-      "paragraphs": [
-        "Maritimo against Braga is on the Primeira Liga scoreboard for Mon 28 Dec at 20:00 Europe/Nicosia, at Estádio do Marítimo.",
-        "Maritimo are 17th in the fetched table, with 9 points from 14 matches, 14 goals for and 29 against.",
-        "Braga are 6th, with 24 points from 15 matches, 22 goals for and 19 against.",
-        "Fetched recent results for Maritimo, most recent first: DWLLL.",
-        "Fetched recent results for Braga, most recent first: WWLLW.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "maritimo",
-          "name": "Maritimo"
-        },
-        {
-          "slug": "braga",
-          "name": "Braga"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401885354",
-          "leagueId": "primeira",
-          "label": "Maritimo vs Braga"
-        }
-      ]
-    },
-    {
-      "slug": "preview-gil-vicente-arouca-401885355",
-      "title": "Gil Vicente vs Arouca pre-match comparison",
-      "firstPublished": "2026-12-27",
-      "generatedOn": "2026-12-27",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Gil Vicente vs Arouca"
-        },
-        {
-          "label": "Competition",
-          "value": "Primeira Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 28 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "20:45 Europe/Nicosia"
-        },
-        {
-          "label": "Gil Vicente position",
-          "value": "5"
-        },
-        {
-          "label": "Gil Vicente points",
-          "value": "24"
-        },
-        {
-          "label": "Gil Vicente played",
-          "value": "15"
-        },
-        {
-          "label": "Gil Vicente goals for",
-          "value": "15"
-        },
-        {
-          "label": "Gil Vicente goals against",
-          "value": "14"
-        },
-        {
-          "label": "Arouca position",
-          "value": "7"
-        },
-        {
-          "label": "Arouca points",
-          "value": "23"
-        },
-        {
-          "label": "Arouca played",
-          "value": "15"
-        },
-        {
-          "label": "Arouca goals for",
-          "value": "17"
-        },
-        {
-          "label": "Arouca goals against",
-          "value": "13"
-        },
-        {
-          "label": "Stadium",
-          "value": "Estádio Cidade de Barcelos"
-        },
-        {
-          "label": "Gil Vicente form",
-          "value": "WLLWW"
-        },
-        {
-          "label": "Arouca form",
-          "value": "DDLDL"
-        }
-      ],
-      "paragraphs": [
-        "Gil Vicente against Arouca is on the Primeira Liga scoreboard for Mon 28 Dec at 20:45 Europe/Nicosia, at Estádio Cidade de Barcelos.",
-        "Gil Vicente are 5th in the fetched table, with 24 points from 15 matches, 15 goals for and 14 against.",
-        "Arouca are 7th, with 23 points from 15 matches, 17 goals for and 13 against.",
-        "Fetched recent results for Gil Vicente, most recent first: WLLWW.",
-        "Fetched recent results for Arouca, most recent first: DDLDL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "gil-vicente",
-          "name": "Gil Vicente"
-        },
-        {
-          "slug": "arouca",
-          "name": "Arouca"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401885355",
-          "leagueId": "primeira",
-          "label": "Gil Vicente vs Arouca"
-        }
-      ]
-    },
-    {
-      "slug": "preview-fc-porto-c-d-nacional-401885352",
-      "title": "FC Porto vs C.D. Nacional pre-match comparison",
-      "firstPublished": "2026-12-27",
-      "generatedOn": "2026-12-27",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "FC Porto vs C.D. Nacional"
-        },
-        {
-          "label": "Competition",
-          "value": "Primeira Liga"
-        },
-        {
-          "label": "Date",
-          "value": "Mon 28 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:45 Europe/Nicosia"
-        },
-        {
-          "label": "FC Porto position",
-          "value": "1"
-        },
-        {
-          "label": "FC Porto points",
-          "value": "43"
-        },
-        {
-          "label": "FC Porto played",
-          "value": "15"
-        },
-        {
-          "label": "FC Porto goals for",
-          "value": "38"
-        },
-        {
-          "label": "FC Porto goals against",
-          "value": "12"
-        },
-        {
-          "label": "C.D. Nacional position",
-          "value": "11"
-        },
-        {
-          "label": "C.D. Nacional points",
-          "value": "17"
-        },
-        {
-          "label": "C.D. Nacional played",
-          "value": "15"
-        },
-        {
-          "label": "C.D. Nacional goals for",
-          "value": "15"
-        },
-        {
-          "label": "C.D. Nacional goals against",
+          "label": "Hull City points",
           "value": "25"
         },
         {
+          "label": "Hull City played",
+          "value": "17"
+        },
+        {
+          "label": "Hull City goals for",
+          "value": "23"
+        },
+        {
+          "label": "Hull City goals against",
+          "value": "17"
+        },
+        {
+          "label": "Leeds United position",
+          "value": "6"
+        },
+        {
+          "label": "Leeds United points",
+          "value": "27"
+        },
+        {
+          "label": "Leeds United played",
+          "value": "17"
+        },
+        {
+          "label": "Leeds United goals for",
+          "value": "22"
+        },
+        {
+          "label": "Leeds United goals against",
+          "value": "14"
+        },
+        {
           "label": "Stadium",
-          "value": "Estádio do Dragão"
+          "value": "The MKM Stadium"
         },
         {
-          "label": "FC Porto form",
-          "value": "WWWWD"
+          "label": "Hull City form",
+          "value": "DLWWD"
         },
         {
-          "label": "C.D. Nacional form",
-          "value": "DWLWW"
+          "label": "Leeds United form",
+          "value": "LWDWL"
         }
       ],
       "paragraphs": [
-        "FC Porto against C.D. Nacional is on the Primeira Liga scoreboard for Mon 28 Dec at 22:45 Europe/Nicosia, at Estádio do Dragão.",
-        "FC Porto are 1st in the fetched table, with 43 points from 15 matches, 38 goals for and 12 against.",
-        "C.D. Nacional are 11th, with 17 points from 15 matches, 15 goals for and 25 against.",
-        "Fetched recent results for FC Porto, most recent first: WWWWD.",
-        "Fetched recent results for C.D. Nacional, most recent first: DWLWW.",
+        "Hull City against Leeds United is on the Premier League scoreboard for Tue 29 Dec at 21:30 Europe/Nicosia, at The MKM Stadium.",
+        "Hull City are 9th in the fetched table, with 25 points from 17 matches, 23 goals for and 17 against.",
+        "Leeds United are 6th, with 27 points from 17 matches, 22 goals for and 14 against.",
+        "Fetched recent results for Hull City, most recent first: DLWWD.",
+        "Fetched recent results for Leeds United, most recent first: LWDWL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "fc-porto",
-          "name": "FC Porto"
+          "slug": "hull-city",
+          "name": "Hull City"
         },
         {
-          "slug": "c-d-nacional",
-          "name": "C.D. Nacional"
+          "slug": "leeds-united",
+          "name": "Leeds United"
         }
       ],
       "events": [
         {
-          "eventId": "401885352",
-          "leagueId": "primeira",
-          "label": "FC Porto vs C.D. Nacional"
+          "eventId": "401879190",
+          "leagueId": "epl",
+          "label": "Hull City vs Leeds United"
+        }
+      ]
+    },
+    {
+      "slug": "preview-tottenham-brighton-hove-albion-401879186",
+      "title": "Tottenham Hotspur vs Brighton & Hove Albion pre-match comparison",
+      "firstPublished": "2026-12-28",
+      "generatedOn": "2026-12-28",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Tottenham Hotspur vs Brighton & Hove Albion"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Tue 29 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:30 Europe/Nicosia"
+        },
+        {
+          "label": "Tottenham Hotspur position",
+          "value": "11"
+        },
+        {
+          "label": "Tottenham Hotspur points",
+          "value": "23"
+        },
+        {
+          "label": "Tottenham Hotspur played",
+          "value": "17"
+        },
+        {
+          "label": "Tottenham Hotspur goals for",
+          "value": "18"
+        },
+        {
+          "label": "Tottenham Hotspur goals against",
+          "value": "17"
+        },
+        {
+          "label": "Brighton & Hove Albion position",
+          "value": "3"
+        },
+        {
+          "label": "Brighton & Hove Albion points",
+          "value": "33"
+        },
+        {
+          "label": "Brighton & Hove Albion played",
+          "value": "17"
+        },
+        {
+          "label": "Brighton & Hove Albion goals for",
+          "value": "36"
+        },
+        {
+          "label": "Brighton & Hove Albion goals against",
+          "value": "11"
+        },
+        {
+          "label": "Stadium",
+          "value": "Tottenham Hotspur Stadium"
+        },
+        {
+          "label": "Tottenham Hotspur form",
+          "value": "WLLDDWWL"
+        },
+        {
+          "label": "Brighton & Hove Albion form",
+          "value": "WWDWD"
+        }
+      ],
+      "paragraphs": [
+        "Tottenham Hotspur against Brighton & Hove Albion is on the Premier League scoreboard for Tue 29 Dec at 21:30 Europe/Nicosia, at Tottenham Hotspur Stadium.",
+        "Tottenham Hotspur are 11th in the fetched table, with 23 points from 17 matches, 18 goals for and 17 against.",
+        "Brighton & Hove Albion are 3rd, with 33 points from 17 matches, 36 goals for and 11 against.",
+        "Fetched recent results for Tottenham Hotspur, most recent first: WLLDDWWL.",
+        "Fetched recent results for Brighton & Hove Albion, most recent first: WWDWD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "tottenham",
+          "name": "Tottenham Hotspur"
+        },
+        {
+          "slug": "brighton-hove-albion",
+          "name": "Brighton & Hove Albion"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879186",
+          "leagueId": "epl",
+          "label": "Tottenham Hotspur vs Brighton & Hove Albion"
+        }
+      ]
+    },
+    {
+      "slug": "preview-everton-manchester-city-401879192",
+      "title": "Everton vs Manchester City pre-match comparison",
+      "firstPublished": "2026-12-28",
+      "generatedOn": "2026-12-28",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Everton vs Manchester City"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Tue 29 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "22:15 Europe/Nicosia"
+        },
+        {
+          "label": "Everton position",
+          "value": "14"
+        },
+        {
+          "label": "Everton points",
+          "value": "18"
+        },
+        {
+          "label": "Everton played",
+          "value": "17"
+        },
+        {
+          "label": "Everton goals for",
+          "value": "18"
+        },
+        {
+          "label": "Everton goals against",
+          "value": "25"
+        },
+        {
+          "label": "Manchester City position",
+          "value": "2"
+        },
+        {
+          "label": "Manchester City points",
+          "value": "34"
+        },
+        {
+          "label": "Manchester City played",
+          "value": "17"
+        },
+        {
+          "label": "Manchester City goals for",
+          "value": "34"
+        },
+        {
+          "label": "Manchester City goals against",
+          "value": "22"
+        },
+        {
+          "label": "Stadium",
+          "value": "Hill Dickinson Stadium"
+        },
+        {
+          "label": "Everton form",
+          "value": "LLWLD"
+        },
+        {
+          "label": "Manchester City form",
+          "value": "WWDDWDDL"
+        }
+      ],
+      "paragraphs": [
+        "Everton against Manchester City is on the Premier League scoreboard for Tue 29 Dec at 22:15 Europe/Nicosia, at Hill Dickinson Stadium.",
+        "Everton are 14th in the fetched table, with 18 points from 17 matches, 18 goals for and 25 against.",
+        "Manchester City are 2nd, with 34 points from 17 matches, 34 goals for and 22 against.",
+        "Fetched recent results for Everton, most recent first: LLWLD.",
+        "Fetched recent results for Manchester City, most recent first: WWDDWDDL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "everton",
+          "name": "Everton"
+        },
+        {
+          "slug": "manchester-city",
+          "name": "Manchester City"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879192",
+          "leagueId": "epl",
+          "label": "Everton vs Manchester City"
         }
       ]
     }
