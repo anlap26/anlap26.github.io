@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Plibli did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
@@ -25,6 +25,11 @@
         }
       ],
       "codes": [
+        {
+          "code": "HAPPYNEWYEAR",
+          "reward": "20,000 Mora, 3 Hero's Wit, Grace of Everwinter, Order of the Morning, Energy-Replenishing Meal, Hoarfrost Soup, Iridescent Aria",
+          "note": "New (27–28 December). Reward code of the \"New Year's Blessings from the Land of Snow\" social media event. Listed as active by Gachafeed, HoyoBuild and KodeGG on 28 December. HoyoBuild: expires on 9 January 2027."
+        },
         {
           "code": "ULBBS93Q1I7R",
           "reward": "10,000 Mora, 10 Adventurer's Experience, 5 Fine Enhancement Ore, 5 Jueyun Chili Chicken, 5 Stir-Fried Fish Noodles",
@@ -200,6 +205,11 @@
       ],
       "codes": [
         {
+          "code": "SEASUNBRINGER",
+          "reward": "1 W-Engine Energy Module, 20,000 Dennies",
+          "note": "New (27 December). Shared by the official account with its year-end countdown artwork. Listed as active by Gachafeed, HoyoBuild and KodeGG on 28 December. No announced expiry date."
+        },
+        {
           "code": "RETURN2ZZZ",
           "reward": "60 Polychrome, 6,666 Dennies",
           "note": "HoyoBuild: same reward group as ZZZ34SUNBRINGER, only one of the two works per account."
@@ -357,13 +367,18 @@
     }
   ],
   "announce": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "games": [
       {
-        "id": "honkai-star-rail",
+        "id": "genshin-impact",
         "codes": [
-          "5A5VAMGNBAV3",
-          "STARRAILZZZERO"
+          "HAPPYNEWYEAR"
+        ]
+      },
+      {
+        "id": "zenless-zone-zero",
+        "codes": [
+          "SEASUNBRINGER"
         ]
       }
     ]
