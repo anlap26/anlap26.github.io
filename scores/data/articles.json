@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-29",
+  "generatedOn": "2026-12-30",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "League",
@@ -17,11 +17,11 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "475"
+          "value": "482"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "170.0"
+          "value": "173.0"
         },
         {
           "label": "Goals per match",
@@ -29,17 +29,17 @@
         },
         {
           "label": "Most goals for",
-          "value": "Brighton & Hove Albion 36"
+          "value": "Brighton & Hove Albion 37"
         },
         {
           "label": "Fewest goals against",
-          "value": "Brighton & Hove Albion 11"
+          "value": "Brighton & Hove Albion 12"
         }
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 475 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 170.0 matches and 2.79 goals per match.",
-        "Brighton & Hove Albion have the most goals for on that table, 36. Brighton & Hove Albion have the fewest goals against, 11.",
+        "Added together, those clubs have 482 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 173.0 matches and 2.79 goals per match.",
+        "Brighton & Hove Albion have the most goals for on that table, 37. Brighton & Hove Albion have the fewest goals against, 12.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
       "clubs": [],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -317,13 +317,13 @@
         },
         {
           "label": "Premier League goals",
-          "value": "475"
+          "value": "482"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 475 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.79 goals per match from 482 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -396,18 +396,6 @@
           "value": "1"
         },
         {
-          "label": "Championship first",
-          "value": "Middlesbrough 45"
-        },
-        {
-          "label": "Championship second",
-          "value": "Wolverhampton Wanderers 43"
-        },
-        {
-          "label": "Championship gap",
-          "value": "2"
-        },
-        {
           "label": "Serie B first",
           "value": "Palermo 42"
         },
@@ -420,22 +408,34 @@
           "value": "2"
         },
         {
-          "label": "UEFA Champions League first",
-          "value": "Real Madrid 18"
+          "label": "Championship first",
+          "value": "Middlesbrough 48"
         },
         {
-          "label": "UEFA Champions League second",
-          "value": "Barcelona 15"
+          "label": "Championship second",
+          "value": "Stoke City 45"
         },
         {
-          "label": "UEFA Champions League gap",
+          "label": "Championship gap",
+          "value": "3"
+        },
+        {
+          "label": "Premier League first",
+          "value": "Arsenal 38"
+        },
+        {
+          "label": "Premier League second",
+          "value": "Manchester City 35"
+        },
+        {
+          "label": "Premier League gap",
           "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 42, Modena 40, gap 2. UEFA Champions League: Real Madrid 18, Barcelona 15, gap 3.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Serie B: Palermo 42, Modena 40, gap 2. Championship: Middlesbrough 48, Stoke City 45, gap 3. Premier League: Arsenal 38, Manchester City 35, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-29",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -462,10 +462,6 @@
         {
           "label": "AC Milan",
           "value": "2 draws"
-        },
-        {
-          "label": "Manchester City",
-          "value": "2 wins"
         },
         {
           "label": "Omonia Nicosia",
@@ -508,18 +504,22 @@
           "value": "1 draws"
         },
         {
+          "label": "Manchester City",
+          "value": "1 draws"
+        },
+        {
           "label": "Manchester United",
           "value": "1 wins"
         },
         {
           "label": "Tottenham Hotspur",
-          "value": "1 wins"
+          "value": "1 draws"
         }
       ],
       "paragraphs": [
         "A streak is the run of the same result at the top of a club's fetched schedule, most recent match first. A win is the club scoring more than the opponent, a defeat is the reverse, and a draw is an equal score. Only matches the schedule marks as finished are counted.",
         "The longest current run in this set is Paris Saint-Germain, 11 wins.",
-        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Manchester City: 2 wins. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Arsenal: 1 draws. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Manchester United: 1 wins. Tottenham Hotspur: 1 wins.",
+        "Paris Saint-Germain: 11 wins. Barcelona: 8 wins. Apoel Nicosia: 4 defeats. AC Milan: 2 draws. Omonia Nicosia: 2 wins. Real Madrid: 2 wins. Arsenal: 1 draws. Atlético Madrid: 1 wins. Bayern Munich: 1 wins. Borussia Dortmund: 1 defeats. Chelsea: 1 wins. Internazionale: 1 wins. Juventus: 1 wins. Liverpool: 1 draws. Manchester City: 1 draws. Manchester United: 1 wins. Tottenham Hotspur: 1 draws.",
         "Clubs with no finished match on the fetched schedule are left out."
       ],
       "clubs": [
@@ -538,10 +538,6 @@
         {
           "slug": "ac-milan",
           "name": "AC Milan"
-        },
-        {
-          "slug": "manchester-city",
-          "name": "Manchester City"
         },
         {
           "slug": "omonoia",
@@ -584,6 +580,10 @@
           "name": "Liverpool"
         },
         {
+          "slug": "manchester-city",
+          "name": "Manchester City"
+        },
+        {
           "slug": "manchester-united",
           "name": "Manchester United"
         },
@@ -595,14 +595,14 @@
       "events": []
     },
     {
-      "slug": "preview-hull-city-leeds-united-401879190",
-      "title": "Hull City vs Leeds United pre-match comparison",
-      "firstPublished": "2026-12-28",
-      "generatedOn": "2026-12-29",
+      "slug": "preview-coventry-city-brentford-401878730",
+      "title": "Coventry City vs Brentford pre-match comparison",
+      "firstPublished": "2026-12-30",
+      "generatedOn": "2026-12-30",
       "facts": [
         {
           "label": "Match",
-          "value": "Hull City vs Leeds United"
+          "value": "Coventry City vs Brentford"
         },
         {
           "label": "Competition",
@@ -610,290 +610,290 @@
         },
         {
           "label": "Date",
-          "value": "Tue 29 Dec"
+          "value": "Wed 30 Dec"
         },
         {
           "label": "Kick-off",
           "value": "21:30 Europe/Nicosia"
         },
         {
-          "label": "Hull City position",
-          "value": "9"
+          "label": "Coventry City position",
+          "value": "16"
         },
         {
-          "label": "Hull City points",
-          "value": "25"
+          "label": "Coventry City points",
+          "value": "16"
         },
         {
-          "label": "Hull City played",
+          "label": "Coventry City played",
           "value": "17"
         },
         {
-          "label": "Hull City goals for",
+          "label": "Coventry City goals for",
+          "value": "18"
+        },
+        {
+          "label": "Coventry City goals against",
+          "value": "37"
+        },
+        {
+          "label": "Brentford position",
+          "value": "7"
+        },
+        {
+          "label": "Brentford points",
+          "value": "26"
+        },
+        {
+          "label": "Brentford played",
+          "value": "17"
+        },
+        {
+          "label": "Brentford goals for",
+          "value": "29"
+        },
+        {
+          "label": "Brentford goals against",
+          "value": "17"
+        },
+        {
+          "label": "Stadium",
+          "value": "Coventry Building Society Arena"
+        },
+        {
+          "label": "Coventry City form",
+          "value": "LDLLW"
+        },
+        {
+          "label": "Brentford form",
+          "value": "DLWDD"
+        }
+      ],
+      "paragraphs": [
+        "Coventry City against Brentford is on the Premier League scoreboard for Wed 30 Dec at 21:30 Europe/Nicosia, at Coventry Building Society Arena.",
+        "Coventry City are 16th in the fetched table, with 16 points from 17 matches, 18 goals for and 37 against.",
+        "Brentford are 7th, with 26 points from 17 matches, 29 goals for and 17 against.",
+        "Fetched recent results for Coventry City, most recent first: LDLLW.",
+        "Fetched recent results for Brentford, most recent first: DLWDD.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "coventry-city",
+          "name": "Coventry City"
+        },
+        {
+          "slug": "brentford",
+          "name": "Brentford"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401878730",
+          "leagueId": "epl",
+          "label": "Coventry City vs Brentford"
+        }
+      ]
+    },
+    {
+      "slug": "preview-crystal-palace-afc-bournemouth-401879193",
+      "title": "Crystal Palace vs AFC Bournemouth pre-match comparison",
+      "firstPublished": "2026-12-30",
+      "generatedOn": "2026-12-30",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Crystal Palace vs AFC Bournemouth"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 30 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:30 Europe/Nicosia"
+        },
+        {
+          "label": "Crystal Palace position",
+          "value": "19"
+        },
+        {
+          "label": "Crystal Palace points",
+          "value": "13"
+        },
+        {
+          "label": "Crystal Palace played",
+          "value": "17"
+        },
+        {
+          "label": "Crystal Palace goals for",
           "value": "23"
         },
         {
-          "label": "Hull City goals against",
+          "label": "Crystal Palace goals against",
+          "value": "39"
+        },
+        {
+          "label": "AFC Bournemouth position",
+          "value": "12"
+        },
+        {
+          "label": "AFC Bournemouth points",
+          "value": "23"
+        },
+        {
+          "label": "AFC Bournemouth played",
           "value": "17"
         },
         {
-          "label": "Leeds United position",
-          "value": "6"
+          "label": "AFC Bournemouth goals for",
+          "value": "22"
         },
         {
-          "label": "Leeds United points",
+          "label": "AFC Bournemouth goals against",
+          "value": "23"
+        },
+        {
+          "label": "Stadium",
+          "value": "Selhurst Park"
+        },
+        {
+          "label": "Crystal Palace form",
+          "value": "DDWWD"
+        },
+        {
+          "label": "AFC Bournemouth form",
+          "value": "LDLLL"
+        }
+      ],
+      "paragraphs": [
+        "Crystal Palace against AFC Bournemouth is on the Premier League scoreboard for Wed 30 Dec at 21:30 Europe/Nicosia, at Selhurst Park.",
+        "Crystal Palace are 19th in the fetched table, with 13 points from 17 matches, 23 goals for and 39 against.",
+        "AFC Bournemouth are 12th, with 23 points from 17 matches, 22 goals for and 23 against.",
+        "Fetched recent results for Crystal Palace, most recent first: DDWWD.",
+        "Fetched recent results for AFC Bournemouth, most recent first: LDLLL.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "crystal-palace",
+          "name": "Crystal Palace"
+        },
+        {
+          "slug": "afc-bournemouth",
+          "name": "AFC Bournemouth"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879193",
+          "leagueId": "epl",
+          "label": "Crystal Palace vs AFC Bournemouth"
+        }
+      ]
+    },
+    {
+      "slug": "preview-fulham-arsenal-401879191",
+      "title": "Fulham vs Arsenal pre-match comparison",
+      "firstPublished": "2026-12-30",
+      "generatedOn": "2026-12-30",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Fulham vs Arsenal"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Wed 30 Dec"
+        },
+        {
+          "label": "Kick-off",
+          "value": "21:30 Europe/Nicosia"
+        },
+        {
+          "label": "Fulham position",
+          "value": "18"
+        },
+        {
+          "label": "Fulham points",
+          "value": "13"
+        },
+        {
+          "label": "Fulham played",
+          "value": "17"
+        },
+        {
+          "label": "Fulham goals for",
+          "value": "15"
+        },
+        {
+          "label": "Fulham goals against",
           "value": "27"
         },
         {
-          "label": "Leeds United played",
+          "label": "Arsenal position",
+          "value": "1"
+        },
+        {
+          "label": "Arsenal points",
+          "value": "38"
+        },
+        {
+          "label": "Arsenal played",
           "value": "17"
         },
         {
-          "label": "Leeds United goals for",
-          "value": "22"
+          "label": "Arsenal goals for",
+          "value": "29"
         },
         {
-          "label": "Leeds United goals against",
-          "value": "14"
+          "label": "Arsenal goals against",
+          "value": "15"
         },
         {
           "label": "Stadium",
-          "value": "The MKM Stadium"
+          "value": "Craven Cottage"
         },
         {
-          "label": "Hull City form",
-          "value": "DLWWD"
+          "label": "Fulham form",
+          "value": "LLLDD"
         },
         {
-          "label": "Leeds United form",
-          "value": "LWDWL"
+          "label": "Arsenal form",
+          "value": "DWWDDDDW"
         }
       ],
       "paragraphs": [
-        "Hull City against Leeds United is on the Premier League scoreboard for Tue 29 Dec at 21:30 Europe/Nicosia, at The MKM Stadium.",
-        "Hull City are 9th in the fetched table, with 25 points from 17 matches, 23 goals for and 17 against.",
-        "Leeds United are 6th, with 27 points from 17 matches, 22 goals for and 14 against.",
-        "Fetched recent results for Hull City, most recent first: DLWWD.",
-        "Fetched recent results for Leeds United, most recent first: LWDWL.",
+        "Fulham against Arsenal is on the Premier League scoreboard for Wed 30 Dec at 21:30 Europe/Nicosia, at Craven Cottage.",
+        "Fulham are 18th in the fetched table, with 13 points from 17 matches, 15 goals for and 27 against.",
+        "Arsenal are 1st, with 38 points from 17 matches, 29 goals for and 15 against.",
+        "Fetched recent results for Fulham, most recent first: LLLDD.",
+        "Fetched recent results for Arsenal, most recent first: DWWDDDDW.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "hull-city",
-          "name": "Hull City"
+          "slug": "fulham",
+          "name": "Fulham"
         },
         {
-          "slug": "leeds-united",
-          "name": "Leeds United"
+          "slug": "arsenal",
+          "name": "Arsenal"
         }
       ],
       "events": [
         {
-          "eventId": "401879190",
+          "eventId": "401879191",
           "leagueId": "epl",
-          "label": "Hull City vs Leeds United"
-        }
-      ]
-    },
-    {
-      "slug": "preview-tottenham-brighton-hove-albion-401879186",
-      "title": "Tottenham Hotspur vs Brighton & Hove Albion pre-match comparison",
-      "firstPublished": "2026-12-28",
-      "generatedOn": "2026-12-29",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Tottenham Hotspur vs Brighton & Hove Albion"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Tue 29 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "21:30 Europe/Nicosia"
-        },
-        {
-          "label": "Tottenham Hotspur position",
-          "value": "11"
-        },
-        {
-          "label": "Tottenham Hotspur points",
-          "value": "23"
-        },
-        {
-          "label": "Tottenham Hotspur played",
-          "value": "17"
-        },
-        {
-          "label": "Tottenham Hotspur goals for",
-          "value": "18"
-        },
-        {
-          "label": "Tottenham Hotspur goals against",
-          "value": "17"
-        },
-        {
-          "label": "Brighton & Hove Albion position",
-          "value": "3"
-        },
-        {
-          "label": "Brighton & Hove Albion points",
-          "value": "33"
-        },
-        {
-          "label": "Brighton & Hove Albion played",
-          "value": "17"
-        },
-        {
-          "label": "Brighton & Hove Albion goals for",
-          "value": "36"
-        },
-        {
-          "label": "Brighton & Hove Albion goals against",
-          "value": "11"
-        },
-        {
-          "label": "Stadium",
-          "value": "Tottenham Hotspur Stadium"
-        },
-        {
-          "label": "Tottenham Hotspur form",
-          "value": "WLLDDWWL"
-        },
-        {
-          "label": "Brighton & Hove Albion form",
-          "value": "WWDWD"
-        }
-      ],
-      "paragraphs": [
-        "Tottenham Hotspur against Brighton & Hove Albion is on the Premier League scoreboard for Tue 29 Dec at 21:30 Europe/Nicosia, at Tottenham Hotspur Stadium.",
-        "Tottenham Hotspur are 11th in the fetched table, with 23 points from 17 matches, 18 goals for and 17 against.",
-        "Brighton & Hove Albion are 3rd, with 33 points from 17 matches, 36 goals for and 11 against.",
-        "Fetched recent results for Tottenham Hotspur, most recent first: WLLDDWWL.",
-        "Fetched recent results for Brighton & Hove Albion, most recent first: WWDWD.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "tottenham",
-          "name": "Tottenham Hotspur"
-        },
-        {
-          "slug": "brighton-hove-albion",
-          "name": "Brighton & Hove Albion"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879186",
-          "leagueId": "epl",
-          "label": "Tottenham Hotspur vs Brighton & Hove Albion"
-        }
-      ]
-    },
-    {
-      "slug": "preview-everton-manchester-city-401879192",
-      "title": "Everton vs Manchester City pre-match comparison",
-      "firstPublished": "2026-12-28",
-      "generatedOn": "2026-12-29",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Everton vs Manchester City"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Tue 29 Dec"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:15 Europe/Nicosia"
-        },
-        {
-          "label": "Everton position",
-          "value": "14"
-        },
-        {
-          "label": "Everton points",
-          "value": "18"
-        },
-        {
-          "label": "Everton played",
-          "value": "17"
-        },
-        {
-          "label": "Everton goals for",
-          "value": "18"
-        },
-        {
-          "label": "Everton goals against",
-          "value": "25"
-        },
-        {
-          "label": "Manchester City position",
-          "value": "2"
-        },
-        {
-          "label": "Manchester City points",
-          "value": "34"
-        },
-        {
-          "label": "Manchester City played",
-          "value": "17"
-        },
-        {
-          "label": "Manchester City goals for",
-          "value": "34"
-        },
-        {
-          "label": "Manchester City goals against",
-          "value": "22"
-        },
-        {
-          "label": "Stadium",
-          "value": "Hill Dickinson Stadium"
-        },
-        {
-          "label": "Everton form",
-          "value": "LLWLD"
-        },
-        {
-          "label": "Manchester City form",
-          "value": "WWDDWDDL"
-        }
-      ],
-      "paragraphs": [
-        "Everton against Manchester City is on the Premier League scoreboard for Tue 29 Dec at 22:15 Europe/Nicosia, at Hill Dickinson Stadium.",
-        "Everton are 14th in the fetched table, with 18 points from 17 matches, 18 goals for and 25 against.",
-        "Manchester City are 2nd, with 34 points from 17 matches, 34 goals for and 22 against.",
-        "Fetched recent results for Everton, most recent first: LLWLD.",
-        "Fetched recent results for Manchester City, most recent first: WWDDWDDL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "everton",
-          "name": "Everton"
-        },
-        {
-          "slug": "manchester-city",
-          "name": "Manchester City"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879192",
-          "leagueId": "epl",
-          "label": "Everton vs Manchester City"
+          "label": "Fulham vs Arsenal"
         }
       ]
     }

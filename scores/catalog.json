@@ -178,32 +178,32 @@
       "path": "/scores/football/players/hugo-ekitike-304901/"
     },
     {
-      "id": "253989",
-      "name": "Erling Haaland",
-      "club": "Manchester City",
-      "clubId": "382",
-      "path": "/scores/football/players/erling-haaland-253989/"
-    },
-    {
-      "id": "268641",
-      "name": "Iliman Ndiaye",
-      "club": "Manchester City",
-      "clubId": "382",
-      "path": "/scores/football/players/iliman-ndiaye-268641/"
-    },
-    {
-      "id": "273292",
-      "name": "Antoine Semenyo",
-      "club": "Manchester City",
-      "clubId": "382",
-      "path": "/scores/football/players/antoine-semenyo-273292/"
-    },
-    {
       "id": "283672",
       "name": "Jérémy Doku",
       "club": "Manchester City",
       "clubId": "382",
       "path": "/scores/football/players/jeremy-doku-283672/"
+    },
+    {
+      "id": "298008",
+      "name": "Rayan Cherki",
+      "club": "Manchester City",
+      "clubId": "382",
+      "path": "/scores/football/players/rayan-cherki-298008/"
+    },
+    {
+      "id": "303785",
+      "name": "Matheus Nunes",
+      "club": "Manchester City",
+      "clubId": "382",
+      "path": "/scores/football/players/matheus-nunes-303785/"
+    },
+    {
+      "id": "167192",
+      "name": "Gerónimo Rulli",
+      "club": "Manchester City",
+      "clubId": "382",
+      "path": "/scores/football/players/geronimo-rulli-167192/"
     },
     {
       "id": "230945",
@@ -262,20 +262,6 @@
       "path": "/scores/football/players/emmanuel-emegha-304871/"
     },
     {
-      "id": "156799",
-      "name": "Richarlison",
-      "club": "Tottenham Hotspur",
-      "clubId": "367",
-      "path": "/scores/football/players/richarlison-156799/"
-    },
-    {
-      "id": "194115",
-      "name": "Dominic Solanke",
-      "club": "Tottenham Hotspur",
-      "clubId": "367",
-      "path": "/scores/football/players/dominic-solanke-194115/"
-    },
-    {
       "id": "303745",
       "name": "Omar Marmoush",
       "club": "Tottenham Hotspur",
@@ -283,11 +269,25 @@
       "path": "/scores/football/players/omar-marmoush-303745/"
     },
     {
-      "id": "304470",
-      "name": "Sávio",
+      "id": "325042",
+      "name": "Mathys Tel",
       "club": "Tottenham Hotspur",
       "clubId": "367",
-      "path": "/scores/football/players/savio-304470/"
+      "path": "/scores/football/players/mathys-tel-325042/"
+    },
+    {
+      "id": "266696",
+      "name": "Conor Gallagher",
+      "club": "Tottenham Hotspur",
+      "clubId": "367",
+      "path": "/scores/football/players/conor-gallagher-266696/"
+    },
+    {
+      "id": "356379",
+      "name": "Lucas Bergvall",
+      "club": "Tottenham Hotspur",
+      "clubId": "367",
+      "path": "/scores/football/players/lucas-bergvall-356379/"
     },
     {
       "id": "330352",
@@ -600,66 +600,6 @@
   ],
   "matches": [
     {
-      "eventId": "401879190",
-      "leagueId": "epl",
-      "label": "Hull City vs Leeds United",
-      "path": "/scores/football/matches/hull-city-vs-leeds-united-401879190/"
-    },
-    {
-      "eventId": "401879186",
-      "leagueId": "epl",
-      "label": "Tottenham Hotspur vs Brighton & Hove Albion",
-      "path": "/scores/football/matches/tottenham-hotspur-vs-brighton-hove-albion-401879186/"
-    },
-    {
-      "eventId": "401879192",
-      "leagueId": "epl",
-      "label": "Everton vs Manchester City",
-      "path": "/scores/football/matches/everton-vs-manchester-city-401879192/"
-    },
-    {
-      "eventId": "401878730",
-      "leagueId": "epl",
-      "label": "Coventry City vs Brentford",
-      "path": "/scores/football/matches/coventry-city-vs-brentford-401878730/"
-    },
-    {
-      "eventId": "401879193",
-      "leagueId": "epl",
-      "label": "Crystal Palace vs AFC Bournemouth",
-      "path": "/scores/football/matches/crystal-palace-vs-afc-bournemouth-401879193/"
-    },
-    {
-      "eventId": "401879191",
-      "leagueId": "epl",
-      "label": "Fulham vs Arsenal",
-      "path": "/scores/football/matches/fulham-vs-arsenal-401879191/"
-    },
-    {
-      "eventId": "401879188",
-      "leagueId": "epl",
-      "label": "Manchester United vs Sunderland",
-      "path": "/scores/football/matches/manchester-united-vs-sunderland-401879188/"
-    },
-    {
-      "eventId": "401879187",
-      "leagueId": "epl",
-      "label": "Newcastle United vs Nottingham Forest",
-      "path": "/scores/football/matches/newcastle-united-vs-nottingham-forest-401879187/"
-    },
-    {
-      "eventId": "401879194",
-      "leagueId": "epl",
-      "label": "Aston Villa vs Liverpool",
-      "path": "/scores/football/matches/aston-villa-vs-liverpool-401879194/"
-    },
-    {
-      "eventId": "401879189",
-      "leagueId": "epl",
-      "label": "Ipswich Town vs Chelsea",
-      "path": "/scores/football/matches/ipswich-town-vs-chelsea-401879189/"
-    },
-    {
       "eventId": "401879666",
       "leagueId": "elc",
       "label": "Wrexham vs Blackburn Rovers",
@@ -732,22 +672,64 @@
       "path": "/scores/football/matches/southampton-vs-west-ham-united-401879670/"
     },
     {
-      "eventId": "401885354",
-      "leagueId": "primeira",
-      "label": "Maritimo vs Braga",
-      "path": "/scores/football/matches/maritimo-vs-braga-401885354/"
+      "eventId": "401879190",
+      "leagueId": "epl",
+      "label": "Hull City vs Leeds United",
+      "path": "/scores/football/matches/hull-city-vs-leeds-united-401879190/"
     },
     {
-      "eventId": "401885355",
-      "leagueId": "primeira",
-      "label": "Gil Vicente vs Arouca",
-      "path": "/scores/football/matches/gil-vicente-vs-arouca-401885355/"
+      "eventId": "401879186",
+      "leagueId": "epl",
+      "label": "Tottenham Hotspur vs Brighton & Hove Albion",
+      "path": "/scores/football/matches/tottenham-hotspur-vs-brighton-hove-albion-401879186/"
     },
     {
-      "eventId": "401885352",
-      "leagueId": "primeira",
-      "label": "FC Porto vs C.D. Nacional",
-      "path": "/scores/football/matches/fc-porto-vs-c-d-nacional-401885352/"
+      "eventId": "401879192",
+      "leagueId": "epl",
+      "label": "Everton vs Manchester City",
+      "path": "/scores/football/matches/everton-vs-manchester-city-401879192/"
+    },
+    {
+      "eventId": "401878730",
+      "leagueId": "epl",
+      "label": "Coventry City vs Brentford",
+      "path": "/scores/football/matches/coventry-city-vs-brentford-401878730/"
+    },
+    {
+      "eventId": "401879193",
+      "leagueId": "epl",
+      "label": "Crystal Palace vs AFC Bournemouth",
+      "path": "/scores/football/matches/crystal-palace-vs-afc-bournemouth-401879193/"
+    },
+    {
+      "eventId": "401879191",
+      "leagueId": "epl",
+      "label": "Fulham vs Arsenal",
+      "path": "/scores/football/matches/fulham-vs-arsenal-401879191/"
+    },
+    {
+      "eventId": "401879188",
+      "leagueId": "epl",
+      "label": "Manchester United vs Sunderland",
+      "path": "/scores/football/matches/manchester-united-vs-sunderland-401879188/"
+    },
+    {
+      "eventId": "401879187",
+      "leagueId": "epl",
+      "label": "Newcastle United vs Nottingham Forest",
+      "path": "/scores/football/matches/newcastle-united-vs-nottingham-forest-401879187/"
+    },
+    {
+      "eventId": "401879194",
+      "leagueId": "epl",
+      "label": "Aston Villa vs Liverpool",
+      "path": "/scores/football/matches/aston-villa-vs-liverpool-401879194/"
+    },
+    {
+      "eventId": "401879189",
+      "leagueId": "epl",
+      "label": "Ipswich Town vs Chelsea",
+      "path": "/scores/football/matches/ipswich-town-vs-chelsea-401879189/"
     },
     {
       "eventId": "401885357",
@@ -993,7 +975,6 @@
         "barcelona",
         "apoel",
         "ac-milan",
-        "manchester-city",
         "omonoia",
         "real-madrid",
         "arsenal",
@@ -1004,44 +985,45 @@
         "inter",
         "juventus",
         "liverpool",
+        "manchester-city",
         "manchester-united",
         "tottenham"
       ]
     },
     {
-      "slug": "preview-hull-city-leeds-united-401879190",
-      "title": "Hull City vs Leeds United pre-match comparison",
-      "path": "/scores/football/analysis/preview-hull-city-leeds-united-401879190/",
+      "slug": "preview-coventry-city-brentford-401878730",
+      "title": "Coventry City vs Brentford pre-match comparison",
+      "path": "/scores/football/analysis/preview-coventry-city-brentford-401878730/",
       "eventIds": [
-        "401879190"
+        "401878730"
       ],
       "clubSlugs": [
-        "hull-city",
-        "leeds-united"
+        "coventry-city",
+        "brentford"
       ]
     },
     {
-      "slug": "preview-tottenham-brighton-hove-albion-401879186",
-      "title": "Tottenham Hotspur vs Brighton & Hove Albion pre-match comparison",
-      "path": "/scores/football/analysis/preview-tottenham-brighton-hove-albion-401879186/",
+      "slug": "preview-crystal-palace-afc-bournemouth-401879193",
+      "title": "Crystal Palace vs AFC Bournemouth pre-match comparison",
+      "path": "/scores/football/analysis/preview-crystal-palace-afc-bournemouth-401879193/",
       "eventIds": [
-        "401879186"
+        "401879193"
       ],
       "clubSlugs": [
-        "tottenham",
-        "brighton-hove-albion"
+        "crystal-palace",
+        "afc-bournemouth"
       ]
     },
     {
-      "slug": "preview-everton-manchester-city-401879192",
-      "title": "Everton vs Manchester City pre-match comparison",
-      "path": "/scores/football/analysis/preview-everton-manchester-city-401879192/",
+      "slug": "preview-fulham-arsenal-401879191",
+      "title": "Fulham vs Arsenal pre-match comparison",
+      "path": "/scores/football/analysis/preview-fulham-arsenal-401879191/",
       "eventIds": [
-        "401879192"
+        "401879191"
       ],
       "clubSlugs": [
-        "everton",
-        "manchester-city"
+        "fulham",
+        "arsenal"
       ]
     }
   ],
