@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "Bundesliga first",
@@ -420,22 +420,22 @@
           "value": "2"
         },
         {
-          "label": "Primeira Liga first",
-          "value": "FC Porto 43"
+          "label": "UEFA Champions League first",
+          "value": "Real Madrid 18"
         },
         {
-          "label": "Primeira Liga second",
-          "value": "Benfica 40"
+          "label": "UEFA Champions League second",
+          "value": "Barcelona 15"
         },
         {
-          "label": "Primeira Liga gap",
+          "label": "UEFA Champions League gap",
           "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
         "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 42, Modena 40, gap 2. Primeira Liga: FC Porto 43, Benfica 40, gap 3.",
+        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Championship: Middlesbrough 45, Wolverhampton Wanderers 43, gap 2. Serie B: Palermo 42, Modena 40, gap 2. UEFA Champions League: Real Madrid 18, Barcelona 15, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -598,7 +598,7 @@
       "slug": "preview-hull-city-leeds-united-401879190",
       "title": "Hull City vs Leeds United pre-match comparison",
       "firstPublished": "2026-12-28",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "Match",
@@ -699,7 +699,7 @@
       "slug": "preview-tottenham-brighton-hove-albion-401879186",
       "title": "Tottenham Hotspur vs Brighton & Hove Albion pre-match comparison",
       "firstPublished": "2026-12-28",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "Match",
@@ -800,7 +800,7 @@
       "slug": "preview-everton-manchester-city-401879192",
       "title": "Everton vs Manchester City pre-match comparison",
       "firstPublished": "2026-12-28",
-      "generatedOn": "2026-12-28",
+      "generatedOn": "2026-12-29",
       "facts": [
         {
           "label": "Match",
