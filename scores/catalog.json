@@ -660,42 +660,6 @@
       "path": "/scores/football/matches/ipswich-town-vs-chelsea-401879189/"
     },
     {
-      "eventId": "401885354",
-      "leagueId": "primeira",
-      "label": "Maritimo vs Braga",
-      "path": "/scores/football/matches/maritimo-vs-braga-401885354/"
-    },
-    {
-      "eventId": "401885355",
-      "leagueId": "primeira",
-      "label": "Gil Vicente vs Arouca",
-      "path": "/scores/football/matches/gil-vicente-vs-arouca-401885355/"
-    },
-    {
-      "eventId": "401885352",
-      "leagueId": "primeira",
-      "label": "FC Porto vs C.D. Nacional",
-      "path": "/scores/football/matches/fc-porto-vs-c-d-nacional-401885352/"
-    },
-    {
-      "eventId": "401885357",
-      "leagueId": "primeira",
-      "label": "Casa Pia vs FC Famalicao",
-      "path": "/scores/football/matches/casa-pia-vs-fc-famalicao-401885357/"
-    },
-    {
-      "eventId": "401885350",
-      "leagueId": "primeira",
-      "label": "Benfica vs Sporting CP",
-      "path": "/scores/football/matches/benfica-vs-sporting-cp-401885350/"
-    },
-    {
-      "eventId": "401885356",
-      "leagueId": "primeira",
-      "label": "Estoril vs Alverca",
-      "path": "/scores/football/matches/estoril-vs-alverca-401885356/"
-    },
-    {
       "eventId": "401879666",
       "leagueId": "elc",
       "label": "Wrexham vs Blackburn Rovers",
@@ -766,6 +730,42 @@
       "leagueId": "elc",
       "label": "Southampton vs West Ham United",
       "path": "/scores/football/matches/southampton-vs-west-ham-united-401879670/"
+    },
+    {
+      "eventId": "401885354",
+      "leagueId": "primeira",
+      "label": "Maritimo vs Braga",
+      "path": "/scores/football/matches/maritimo-vs-braga-401885354/"
+    },
+    {
+      "eventId": "401885355",
+      "leagueId": "primeira",
+      "label": "Gil Vicente vs Arouca",
+      "path": "/scores/football/matches/gil-vicente-vs-arouca-401885355/"
+    },
+    {
+      "eventId": "401885352",
+      "leagueId": "primeira",
+      "label": "FC Porto vs C.D. Nacional",
+      "path": "/scores/football/matches/fc-porto-vs-c-d-nacional-401885352/"
+    },
+    {
+      "eventId": "401885357",
+      "leagueId": "primeira",
+      "label": "Casa Pia vs FC Famalicao",
+      "path": "/scores/football/matches/casa-pia-vs-fc-famalicao-401885357/"
+    },
+    {
+      "eventId": "401885350",
+      "leagueId": "primeira",
+      "label": "Benfica vs Sporting CP",
+      "path": "/scores/football/matches/benfica-vs-sporting-cp-401885350/"
+    },
+    {
+      "eventId": "401885356",
+      "leagueId": "primeira",
+      "label": "Estoril vs Alverca",
+      "path": "/scores/football/matches/estoril-vs-alverca-401885356/"
     },
     {
       "eventId": "401878296",
