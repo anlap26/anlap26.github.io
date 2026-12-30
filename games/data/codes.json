@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Plibli did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
@@ -25,6 +25,11 @@
         }
       ],
       "codes": [
+        {
+          "code": "TSARITSA",
+          "reward": "30 Primogems, 20,000 Mora, 2 Hero's Wit",
+          "note": "New (29 December). Listed as active by Gachafeed, Kaption, HoyoBuild and KodeGG on 30 December. Kaption: valid until 30 January 2027, 16:00 UTC."
+        },
         {
           "code": "HAPPYNEWYEAR",
           "reward": "20,000 Mora, 3 Hero's Wit, Grace of Everwinter, Order of the Morning, Energy-Replenishing Meal, Hoarfrost Soup, Iridescent Aria",
@@ -87,20 +92,13 @@
           "reward": "20 Primogems, 160 Geodes of Replication"
         },
         {
-          "code": "QYJWFB784MFL",
-          "reward": "60 Primogems, 5 Adventurer's Experience"
-        },
-        {
           "code": "CDOF4X83H7X2",
           "reward": "10,000 Mora, 10 Adventurer's Experience, 5 Fine Enhancement Ore, 5 Stir-Fried Fish Noodles, 5 Jueyun Chili Chicken"
-        },
-        {
-          "code": "PJ2KEBRAYSRM",
-          "reward": "60 Primogems, 5 Adventurer's Experience",
-          "note": "Gachafeed lists an end date of 29 December 2026."
         }
       ],
       "expired": [
+        "QYJWFB784MFL",
+        "PJ2KEBRAYSRM",
         "THEHEADMAID",
         "CRYOARCHONAFS",
         "THEWORLDSHELOVES",
@@ -367,19 +365,14 @@
     }
   ],
   "announce": {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "games": [
       {
         "id": "genshin-impact",
         "codes": [
-          "HAPPYNEWYEAR"
-        ]
-      },
-      {
-        "id": "zenless-zone-zero",
-        "codes": [
-          "SEASUNBRINGER"
-        ]
+          "TSARITSA"
+        ],
+        "note": "valid until 30 January 2027"
       }
     ]
   }
