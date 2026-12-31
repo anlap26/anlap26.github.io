@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-31",
   "note": "Only offers seen on the service's own page or announcement, or Epic's public free-games feed. Times are converted to Cyprus time (Asia/Nicosia, UTC+2). Refresh weekly; expired offers are also hidden by the page script.",
   "services": [
     {
@@ -10,29 +10,11 @@
       "link": "https://store.epicgames.com/en-US/free-games",
       "offers": [
         {
-          "title": "Sea of Stars: Sunset Edition",
+          "title": "PAYDAY 3",
           "platforms": "PC (Epic Games Store)",
-          "starts": "2026-12-24T16:00:00Z",
-          "ends": "2026-12-25T16:00:00Z",
-          "detail": "Christmas Eve mystery game of Epic's 2026 holiday giveaway, free for 24 hours only, until Friday 25 December, 18:00 Cyprus time. Epic reveals a new mystery game every day during the holiday sale.",
-          "sources": [
-            {
-              "name": "Epic Games Store: free games",
-              "url": "https://store.epicgames.com/en-US/free-games"
-            },
-            {
-              "name": "Epic Games Store free-games feed",
-              "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US"
-            }
-          ]
-        },
-        {
-          "title": "Mystery Game 10 (Holiday Sale 2026)",
-          "platforms": "PC (Epic Games Store)",
-          "starts": "2026-12-25T16:00:00Z",
-          "ends": "2026-12-26T16:00:00Z",
-          "upcoming": true,
-          "detail": "Epic's feed lists the Christmas Day mystery slot for 24 hours, from Friday 25 December, 18:00 Cyprus time. The title is revealed when it unlocks; after that a new mystery game unlocks daily.",
+          "starts": "2026-12-31T16:00:00Z",
+          "ends": "2027-01-07T16:00:00Z",
+          "detail": "Holiday mystery game of Epic's 2026 holiday giveaway, free for a week until Thursday 7 January 2027, 18:00 Cyprus time. Epic's feed does not yet list the free game after 7 January.",
           "sources": [
             {
               "name": "Epic Games Store: free games",
@@ -53,18 +35,6 @@
       "how": "Prime members claim these PC games from Amazon's Luna claims page; most are Epic Games Store codes.",
       "link": "https://luna.amazon.com/claims/home",
       "offers": [
-        {
-          "title": "Arcadia Fallen",
-          "platforms": "PC (Amazon Games app)",
-          "detail": "Claim by 28 December 2026. Listed on Luna's claim games.",
-          "sources": [
-            {
-              "name": "Amazon Luna: Arcadia Fallen",
-              "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae"
-            }
-          ],
-          "ends": "2026-12-28"
-        },
         {
           "title": "Warhammer 40,000: Space Marine – Master Crafted Edition",
           "platforms": "PC (Epic Games Store code)",
@@ -166,18 +136,18 @@
           "title": "Construction Simulator 3",
           "platforms": "PC (GOG code)",
           "starts": "2026-12-29",
-          "detail": "Coming 29 December.",
+          "detail": "Listed by Amazon for 29 December. Claim by 1 February 2027.",
           "sources": [
             {
               "name": "Amazon Game Studios: Luna December update",
               "url": "https://www.amazongamestudios.com/en-us/news/articles/luna-december-2026"
             },
             {
-              "name": "Amazon Luna: claim games",
-              "url": "https://luna.amazon.com/claims/home"
+              "name": "Amazon Luna: Construction Simulator 3",
+              "url": "https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9"
             }
           ],
-          "upcoming": true
+          "ends": "2027-02-01"
         }
       ]
     },
@@ -228,18 +198,70 @@
           ]
         },
         {
+          "title": "Ghost of Yōtei Legends",
+          "platforms": "PS5",
+          "starts": "2027-01-05",
+          "ends": "2027-02-01",
+          "upcoming": true,
+          "detail": "January monthly game, all tiers. Available from Tuesday 5 January to Monday 1 February 2027. Standalone experience; the base Ghost of Yōtei game is not included.",
+          "sources": [
+            {
+              "name": "PlayStation Blog: January 2027 monthly games",
+              "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            }
+          ]
+        },
+        {
+          "title": "Kena: Bridge of Spirits",
+          "platforms": "PS5, PS4",
+          "starts": "2027-01-05",
+          "ends": "2027-02-01",
+          "upcoming": true,
+          "detail": "January monthly game, all tiers. Available from Tuesday 5 January to Monday 1 February 2027.",
+          "sources": [
+            {
+              "name": "PlayStation Blog: January 2027 monthly games",
+              "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            }
+          ]
+        },
+        {
+          "title": "Party Animals",
+          "platforms": "PS5",
+          "starts": "2027-01-05",
+          "ends": "2027-02-01",
+          "upcoming": true,
+          "detail": "January monthly game, all tiers. Available from Tuesday 5 January to Monday 1 February 2027.",
+          "sources": [
+            {
+              "name": "PlayStation Blog: January 2027 monthly games",
+              "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            }
+          ]
+        },
+        {
+          "title": "Tails of Iron 2: Whiskers of Winter",
+          "platforms": "PS5, PS4",
+          "starts": "2027-01-05",
+          "ends": "2027-02-01",
+          "upcoming": true,
+          "detail": "January monthly game, all tiers. Available from Tuesday 5 January to Monday 1 February 2027.",
+          "sources": [
+            {
+              "name": "PlayStation Blog: January 2027 monthly games",
+              "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            }
+          ]
+        },
+        {
           "title": "The Alters",
           "platforms": "PS5 (Extra/Premium)",
           "starts": "2026-12-09",
           "detail": "Game Catalog. 9 December in the US and UK, 15 December worldwide.",
           "sources": [
             {
-              "name": "PlayStation Blog",
+              "name": "PlayStation Blog: December 2026 Game Catalog",
               "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
-            },
-            {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
             }
           ]
         },
@@ -250,12 +272,8 @@
           "detail": "Game Catalog, available worldwide since 15 December.",
           "sources": [
             {
-              "name": "PlayStation Blog",
+              "name": "PlayStation Blog: December 2026 Game Catalog",
               "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
-            },
-            {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
             }
           ]
         },
@@ -266,8 +284,8 @@
           "detail": "Game Catalog. Available since 15 December in most regions; Sony lists 22 December for the US, UK and Japan.",
           "sources": [
             {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
+              "name": "PlayStation Blog: December 2026 Game Catalog",
+              "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
             }
           ]
         },
@@ -278,8 +296,8 @@
           "detail": "Classics Catalog, Premium tier, available since 15 December.",
           "sources": [
             {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"
+              "name": "PlayStation Blog: December 2026 Game Catalog",
+              "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
             }
           ]
         }
@@ -401,7 +419,7 @@
           ]
         }
       ],
-      "leaving": "Leaving 31 December: Arkheron (Game Preview), Brews & Bastards, Final Fantasy, House Flipper, Legend of Mana, Nickelodeon All-Star Brawl 2, Trials of Mana, Visions of Mana."
+      "leaving": "Leaving 31 December 2026: Arkheron (Game Preview), Brews & Bastards, Final Fantasy, House Flipper, Legend of Mana, Nickelodeon All-Star Brawl 2, Trials of Mana, Visions of Mana."
     }
   ]
 }

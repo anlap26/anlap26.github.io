@@ -298,7 +298,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
     const faqs = [
       { q: "What is free on the Epic Games Store this week?", a: `${epicNow.join(", ") || "See the Epic section"}. Epic's own feed gives the start and end times; Plibli shows them in Cyprus time (UTC+2). Claimed games stay in your Epic library.` },
       { q: "Are PS Plus and Game Pass games really free?", a: "No. They are included with a paid subscription and stay playable only while you subscribe. Epic giveaways and Prime Gaming PC claims are yours to keep once claimed (Prime claims need an Amazon Prime membership)." },
-      { q: "When do the PS Plus December 2026 games end?", a: "PlayStation's blog says Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker can be added from Tuesday 1 December 2026 until Monday 4 January 2027." },
+      { q: "When can I add the PS Plus January 2027 games?", a: "PlayStation's blog says Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter are available from Tuesday 5 January to Monday 1 February 2027. The December games (Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker) can be added until Monday 4 January 2027." },
       { q: "How often is this page checked?", a: `Every offer here was checked on ${dayLabel(checked)} against the service's own page or announcement. Offers whose end time has passed are hidden automatically.` },
     ];
     const week = weekRange(checked);
@@ -310,7 +310,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       current: "free",
       title,
       description,
-      keywords: `free games this week, free epic games this week, epic games free game, ps plus december 2026, ps plus monthly games, game pass december 2026, prime gaming december 2026, free pc games ${label.toLowerCase()}, Plibli`,
+      keywords: `free games this week, free epic games this week, epic games free game, ps plus december 2026, ps plus january 2027, ps plus monthly games, game pass december 2026, prime gaming december 2026, free pc games ${label.toLowerCase()}, Plibli`,
       h1: `Free games this week (${week})`,
       crumbs: [...baseCrumbs(), { href: path, label: "Free games this week" }],
       intro: [

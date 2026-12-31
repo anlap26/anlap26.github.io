@@ -1699,7 +1699,8 @@ export function buildGamesSite(data, { today, extras } = {}) {
   for (const built of pages) {
     if (titles.has(built.title)) throw new Error(`duplicate title ${built.title}`);
     if (descriptions.has(built.description)) throw new Error(`duplicate description ${built.description}`);
-    if (built.title.length > 75) throw new Error(`title too long (${built.title.length}) ${built.title}`);
+    const freeCrossYear = built.path === "/games/free-games-this-week/" && /\(Dec \d+, \d{4} – Jan \d+, \d{4}\)/.test(built.title);
+    if (built.title.length > (freeCrossYear ? 82 : 75)) throw new Error(`title too long (${built.title.length}) ${built.title}`);
     if (built.description.length < 50 || built.description.length > 170) throw new Error(`description length ${built.description.length} ${built.path}`);
     titles.add(built.title);
     descriptions.add(built.description);
