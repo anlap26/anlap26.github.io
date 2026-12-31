@@ -336,6 +336,18 @@
       "generatedOn": "2026-12-31",
       "facts": [
         {
+          "label": "Liga MX first",
+          "value": "Atlante 0"
+        },
+        {
+          "label": "Liga MX second",
+          "value": "Atlas 0"
+        },
+        {
+          "label": "Liga MX gap",
+          "value": "0"
+        },
+        {
           "label": "Bundesliga first",
           "value": "Bayer Leverkusen 31"
         },
@@ -345,18 +357,6 @@
         },
         {
           "label": "Bundesliga gap",
-          "value": "1"
-        },
-        {
-          "label": "Liga MX first",
-          "value": "Guadalajara 33"
-        },
-        {
-          "label": "Liga MX second",
-          "value": "Cruz Azul 32"
-        },
-        {
-          "label": "Liga MX gap",
           "value": "1"
         },
         {
@@ -434,8 +434,8 @@
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 1 point, in the Bundesliga: Bayer Leverkusen on 31, SC Freiburg on 30.",
-        "Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga MX: Guadalajara 33, Cruz Azul 32, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Serie B: Palermo 42, Modena 40, gap 2. Championship: Middlesbrough 48, Stoke City 45, gap 3. Primeira Liga: FC Porto 46, Benfica 43, gap 3.",
+        "The smallest gap in this fetch is 0 points, in the Liga MX: Atlante on 0, Atlas on 0.",
+        "Liga MX: Atlante 0, Atlas 0, gap 0. Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Serie B: Palermo 42, Modena 40, gap 2. Championship: Middlesbrough 48, Stoke City 45, gap 3. Primeira Liga: FC Porto 46, Benfica 43, gap 3.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],

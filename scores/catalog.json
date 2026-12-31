@@ -600,54 +600,6 @@
   ],
   "matches": [
     {
-      "eventId": "401878730",
-      "leagueId": "epl",
-      "label": "Coventry City vs Brentford",
-      "path": "/scores/football/matches/coventry-city-vs-brentford-401878730/"
-    },
-    {
-      "eventId": "401879193",
-      "leagueId": "epl",
-      "label": "Crystal Palace vs AFC Bournemouth",
-      "path": "/scores/football/matches/crystal-palace-vs-afc-bournemouth-401879193/"
-    },
-    {
-      "eventId": "401879191",
-      "leagueId": "epl",
-      "label": "Fulham vs Arsenal",
-      "path": "/scores/football/matches/fulham-vs-arsenal-401879191/"
-    },
-    {
-      "eventId": "401879188",
-      "leagueId": "epl",
-      "label": "Manchester United vs Sunderland",
-      "path": "/scores/football/matches/manchester-united-vs-sunderland-401879188/"
-    },
-    {
-      "eventId": "401879187",
-      "leagueId": "epl",
-      "label": "Newcastle United vs Nottingham Forest",
-      "path": "/scores/football/matches/newcastle-united-vs-nottingham-forest-401879187/"
-    },
-    {
-      "eventId": "401879194",
-      "leagueId": "epl",
-      "label": "Aston Villa vs Liverpool",
-      "path": "/scores/football/matches/aston-villa-vs-liverpool-401879194/"
-    },
-    {
-      "eventId": "401879189",
-      "leagueId": "epl",
-      "label": "Ipswich Town vs Chelsea",
-      "path": "/scores/football/matches/ipswich-town-vs-chelsea-401879189/"
-    },
-    {
-      "eventId": "401879182",
-      "leagueId": "epl",
-      "label": "Leeds United vs Everton",
-      "path": "/scores/football/matches/leeds-united-vs-everton-401879182/"
-    },
-    {
       "eventId": "401879660",
       "leagueId": "elc",
       "label": "Millwall vs Wolverhampton Wanderers",
@@ -720,10 +672,52 @@
       "path": "/scores/football/matches/burnley-vs-sheffield-united-401879663/"
     },
     {
-      "eventId": "401885356",
-      "leagueId": "primeira",
-      "label": "Estoril vs Alverca",
-      "path": "/scores/football/matches/estoril-vs-alverca-401885356/"
+      "eventId": "401878730",
+      "leagueId": "epl",
+      "label": "Coventry City vs Brentford",
+      "path": "/scores/football/matches/coventry-city-vs-brentford-401878730/"
+    },
+    {
+      "eventId": "401879193",
+      "leagueId": "epl",
+      "label": "Crystal Palace vs AFC Bournemouth",
+      "path": "/scores/football/matches/crystal-palace-vs-afc-bournemouth-401879193/"
+    },
+    {
+      "eventId": "401879191",
+      "leagueId": "epl",
+      "label": "Fulham vs Arsenal",
+      "path": "/scores/football/matches/fulham-vs-arsenal-401879191/"
+    },
+    {
+      "eventId": "401879188",
+      "leagueId": "epl",
+      "label": "Manchester United vs Sunderland",
+      "path": "/scores/football/matches/manchester-united-vs-sunderland-401879188/"
+    },
+    {
+      "eventId": "401879187",
+      "leagueId": "epl",
+      "label": "Newcastle United vs Nottingham Forest",
+      "path": "/scores/football/matches/newcastle-united-vs-nottingham-forest-401879187/"
+    },
+    {
+      "eventId": "401879194",
+      "leagueId": "epl",
+      "label": "Aston Villa vs Liverpool",
+      "path": "/scores/football/matches/aston-villa-vs-liverpool-401879194/"
+    },
+    {
+      "eventId": "401879189",
+      "leagueId": "epl",
+      "label": "Ipswich Town vs Chelsea",
+      "path": "/scores/football/matches/ipswich-town-vs-chelsea-401879189/"
+    },
+    {
+      "eventId": "401879182",
+      "leagueId": "epl",
+      "label": "Leeds United vs Everton",
+      "path": "/scores/football/matches/leeds-united-vs-everton-401879182/"
     },
     {
       "eventId": "401878296",
@@ -760,6 +754,12 @@
       "leagueId": "scottish",
       "label": "St Johnstone vs Heart of Midlothian",
       "path": "/scores/football/matches/st-johnstone-vs-heart-of-midlothian-401878291/"
+    },
+    {
+      "eventId": "401885356",
+      "leagueId": "primeira",
+      "label": "Estoril vs Alverca",
+      "path": "/scores/football/matches/estoril-vs-alverca-401885356/"
     }
   ],
   "leagues": [
