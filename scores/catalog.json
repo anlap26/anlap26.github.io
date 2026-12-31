@@ -720,6 +720,12 @@
       "path": "/scores/football/matches/leeds-united-vs-everton-401879182/"
     },
     {
+      "eventId": "401885356",
+      "leagueId": "primeira",
+      "label": "Estoril vs Alverca",
+      "path": "/scores/football/matches/estoril-vs-alverca-401885356/"
+    },
+    {
       "eventId": "401878296",
       "leagueId": "scottish",
       "label": "Aberdeen vs Motherwell",
@@ -754,12 +760,6 @@
       "leagueId": "scottish",
       "label": "St Johnstone vs Heart of Midlothian",
       "path": "/scores/football/matches/st-johnstone-vs-heart-of-midlothian-401878291/"
-    },
-    {
-      "eventId": "401885356",
-      "leagueId": "primeira",
-      "label": "Estoril vs Alverca",
-      "path": "/scores/football/matches/estoril-vs-alverca-401885356/"
     }
   ],
   "leagues": [
