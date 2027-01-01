@@ -977,3 +977,12 @@ a.codes-announce-game:hover { color: #fff; }
   .codes-card { transition: none; }
   .codes-card:hover { transform: none; }
 }
+
+/* gear:css:start */
+.gear-block{margin:1.25rem 0 .5rem;padding:.9rem 1.1rem;border-radius:1rem;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04)}
+.gear-kicker{margin:0 0 .15rem;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.gear-title{margin:0 0 .5rem;font-weight:700}
+.gear-links{display:flex;flex-wrap:wrap;gap:.45rem}
+.gear-links a{display:inline-block;padding:.35rem .75rem;border-radius:999px;border:1px solid rgba(255,255,255,.22);text-decoration:none}
+.gear-note{margin:.55rem 0 0;font-size:.82rem;opacity:.75}
+/* gear:css:end */

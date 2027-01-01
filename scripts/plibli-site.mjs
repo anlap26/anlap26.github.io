@@ -72,6 +72,15 @@ export async function publishRoot(root, outDir, domain) {
 
 // Old site: canonical -> plibli.com + redirect to the same path, for every games/**/*.html
 export async function legacyPass(root, domain) {
+  const done = await legacyRedirects(root, domain);
+  // Quality pass: broken-link repointing, noindex for duplicate/thin pages, sitemap trim, gear blocks.
+  const { qualityPass } = await import("./plibli-quality.mjs");
+  const q = await qualityPass(root);
+  console.log(`Quality pass: ${q.relinked} links repointed, ${q.noindex.length} pages noindex, ${q.sitemapRemoved} sitemap entries removed, gear block on ${q.gear} pages`);
+  return done;
+}
+
+async function legacyRedirects(root, domain) {
   const src = path.join(root, "games");
   let changed = 0;
   for await (const file of walk(src)) {

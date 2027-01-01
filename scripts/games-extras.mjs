@@ -65,6 +65,65 @@ function weekRange(ymd) {
   return `${sm} ${start.getUTCDate()}–${end.getUTCDate()}, ${end.getUTCFullYear()}`;
 }
 
+// Quality pass (1 Jan 2027): extra help on the codes pages, kept on every rebuild.
+const REDEEM_STEPS = {
+  "genshin-impact": [
+    "Open the official Genshin Impact redemption page (link below) in a browser, or in the game open the Paimon menu, then Settings, then Account, then Redeem Code.",
+    "Log in with the HoYoverse account you play on. Your Adventure Rank must be 10 or higher.",
+    "Choose the server your character is on (Europe, America, Asia or TW, HK, MO).",
+    "Paste the code exactly as written and confirm. A missing or extra character makes the code invalid.",
+    "Open the in-game mail. Rewards arrive by mail and can take a few minutes.",
+  ],
+  "honkai-star-rail": [
+    "Open the official Honkai: Star Rail redemption page (link below). On PC or Android you can also use Phone menu, then the menu icon, then Redemption Code. On iOS, use the website.",
+    "Log in with the HoYoverse account you play on. Trailblaze Level 4 or higher is needed.",
+    "Pick the server your account is on.",
+    "Paste the code and confirm.",
+    "Collect the rewards from the in-game mail.",
+  ],
+  "zenless-zone-zero": [
+    "Open the official Zenless Zone Zero redemption page (link below), or in game open Menu, then More, then Redemption Code.",
+    "Log in with the HoYoverse account you play on. Inter-Knot Level 5 and the finished prologue are needed.",
+    "Pick the server your account is on.",
+    "Paste the code and confirm.",
+    "Collect the rewards from the in-game mail.",
+  ],
+  "blox-fruits": [
+    "Open Blox Fruits on Roblox and wait until your character has loaded.",
+    "Press the settings (gear) icon on the left side of the screen.",
+    "Choose Redeem Codes.",
+    "Paste the code exactly as written. Blox Fruits codes are case-sensitive.",
+    "Press Redeem. The reward is added straight away.",
+  ],
+};
+
+function redeemStepsHtml(game, esc) {
+  const steps = REDEEM_STEPS[game.id];
+  if (!steps) return "";
+  return `<section class="redeem-steps"><h2>How to redeem ${esc(game.name)} codes, step by step</h2><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol></section>`;
+}
+
+function codeProblemsHtml(game, checkedLabel, esc) {
+  const rows = [
+    ["The code has expired", "Codes often end without notice, sometimes on a date the publisher set. Check the expired list below."],
+    ["It was already redeemed", "Each code works once per account. If you used it earlier, it will be rejected."],
+    ["A typo or a wrong character", "Copy the code with the Copy button instead of typing it. Watch for O and 0, or I and 1."],
+    game.id === "blox-fruits"
+      ? ["Wrong letter case", "Blox Fruits codes are case-sensitive, so keep capital and small letters as shown."]
+      : ["Wrong server", "Pick the server your character is on. A code redeemed on another server does not reach your account."],
+    game.id === "blox-fruits"
+      ? ["The reward is not visible", "EXP boosts start at once, but a boost does not stack with another boost; the timers add up instead."]
+      : ["The reward is not in your bag", "HoYoverse sends code rewards by in-game mail. Open the mail and claim them."],
+    ["Level requirement not met", game.id === "blox-fruits" ? "Make sure the game has fully loaded before you open the settings menu." : "The account must meet the level requirement stated in the redemption steps."],
+  ];
+  return `<section class="code-problems"><h2>Why a ${esc(game.name)} code may not work</h2><div class="table-wrap"><table><thead><tr><th>Problem</th><th>What to check</th></tr></thead><tbody>${rows.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</tbody></table></div><p class="offer-src">Codes on this page were last checked on ${esc(checkedLabel)}.</p></section>`;
+}
+
+function hubGuideHtml(codes, checkedLabel, esc) {
+  const rows = codes.games.map((g) => `<tr><td><a href="${esc(codesPath(g))}">${esc(g.name)}</a></td><td>${g.codes.length}</td><td>${esc(g.currency)}</td><td>${esc(g.id === "blox-fruits" ? "In game: settings, then Redeem Codes" : "Official redemption page or the in-game menu")}</td></tr>`).join("");
+  return `<section class="codes-guide"><h2>Where to redeem codes for each game</h2><div class="table-wrap"><table><thead><tr><th>Game</th><th>Active codes</th><th>Typical rewards</th><th>Where to redeem</th></tr></thead><tbody>${rows}</tbody></table></div><p>Each game page has step-by-step redemption instructions, the expired codes and a short troubleshooting table. Last checked on ${esc(checkedLabel)}.</p></section>`;
+}
+
 function relatedBlock(links, esc) {
   return `<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">Related</h2><nav class="related">${links.map(([href, label]) => `<a href="${esc(href)}">${esc(label)}</a>`).join("")}</nav></section><!-- related:end -->`;
 }
@@ -373,6 +432,7 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
       main: `<section class="codes-games" aria-labelledby="codes-games-h"><div class="section-head"><h2 id="codes-games-h">Pick a game</h2><span>${codes.games.length} games</span></div>
       <nav class="codes-grid">${codes.games.map((g) => codesCard(g, checkedLabel, esc)).join("")}</nav>
       ${lootbarHub(esc)}</section>
+      ${hubGuideHtml(codes, checkedLabel, esc)}
       ${faqHtml(hubFaqs, esc)}
       ${relatedBlock([...codeLinks, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}`,
     }));
@@ -423,6 +483,8 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
         <p class="offer-src">Sources: ${sourceLinks(game.sources, esc)}. ${game.extraNote ? esc(game.extraNote) : ""}</p>
         </section>
         ${topup ? `${topup}\n        ` : ""}<section><h2>How to redeem</h2><p>${esc(game.redeemHow)}</p><p><a class="cta slim" href="${esc(game.redeem)}" rel="nofollow noopener" target="_blank">${game.redeem.includes("roblox.com") ? "Open Blox Fruits on Roblox" : `Official ${esc(game.name)} redemption page`}</a></p></section>
+        ${redeemStepsHtml(game, esc)}
+        ${codeProblemsHtml(game, dayLabel(checked), esc)}
         ${faqHtml(faqs, esc)}
         ${relatedBlock([[hubPath, "All game codes"], ...(game.id === "genshin-impact" ? [["/games/genshin-wish-calculator/", "Genshin wish calculator"], ["/games/genshin-pity-calculator/", "Genshin pity calculator"], ["/games/genshin-pull-calculator/", "Genshin pull calculator"], ["/games/genshin-primogem-calculator/", "Genshin Primogem calculator"]] : []), ...others, ["/games/free-games-this-week/", "Free games this week"], ...staticLinks], esc)}
         ${codesCopyScript()}`,

@@ -1391,6 +1391,18 @@ export function buildGamesSite(data, { today, extras } = {}) {
       <div class="section-head"><h2>Release dates by platform</h2><a href="/games/platforms/">All platforms</a></div>
       <nav class="related"><a href="/games/platforms/ps5/">PS5 release dates</a><a href="/games/platforms/xbox-series/">Xbox Series X|S release dates</a><a href="/games/platforms/switch-2/">Switch 2 release dates</a><a href="/games/platforms/switch/">Switch release dates</a><a href="/games/platforms/pc/">PC release dates</a><a href="/games/platforms/mobile/">Mobile release dates</a></nav>
     </section>
+    <section class="status-guide">
+      <h2>How to read release-date labels</h2>
+      <div class="table-wrap"><table><thead><tr><th>Label</th><th>What it means</th></tr></thead><tbody>
+        <tr><td>Confirmed</td><td>A publisher page or a cited public list names the exact day.</td></tr>
+        <tr><td>Scheduled</td><td>Public calendars agree on the day, but the publisher has not locked it, so it can still move.</td></tr>
+        <tr><td>Window</td><td>Only a month, quarter or season is known.</td></tr>
+        <tr><td>TBA</td><td>No date has been announced.</td></tr>
+      </tbody></table></div>
+      <p>Every game page names its sources and shows the delay history when a date has moved. Plibli does not invent a worldwide unlock hour.</p>
+      <h3>Where to go next</h3>
+      <nav class="related" aria-label="Plibli sections"><a href="/games/codes/">Active game codes</a><a href="/games/genshin-wish-calculator/">Genshin wish calculator</a><a href="/games/free-games-this-week/">Free games this week</a><a href="/games/play/pava-run/">Free browser games</a><a href="/games/roblox-username-generator/">Roblox username generator</a><a href="/games/about/">How Plibli checks dates and codes</a></nav>
+    </section>
     <section class="faq">
       <h2>Video game release calendar FAQ</h2>
       ${homeFaq().map((faq) => `<details><summary>${esc(faq.q)}</summary><p>${esc(faq.a)}</p></details>`).join("")}
