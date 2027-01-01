@@ -332,7 +332,6 @@ export function buildExtraPages(extras, { page, esc, formatDay, baseCrumbs, faqL
     ["/games/calendar/", "Video game release calendar"],
     ["/games/play/pava-frost-rush/", "Pava Frost Rush: free 3D skating game"],
     ["/games/play/dragon-maze/", "Dragon Maze: free browser maze game"],
-    ["/games/play/anna-and-the-dragon-2/", "Anna and the Dragon 2: 2.5D story adventure"],
     ["/games/play/pava-run/", "Pava Run: free browser runner game"],
   ];
 

@@ -54,7 +54,6 @@ export const MANUAL_PAGES = [
   { path: "/games/play/pavas-ice-rush/", lastmod: "2026-12-16" },
   { path: "/games/play/pava-on-ice/", lastmod: "2026-12-17" },
   { path: "/games/play/dragon-maze/", lastmod: "2026-12-17" },
-  { path: "/games/play/anna-and-the-dragon-2/", lastmod: "2027-01-01" },
   { path: "/games/roblox-username-generator/", lastmod: "2026-12-25" },
   { path: "/games/roblox-usernames-for-girls/", lastmod: "2026-12-25" },
   { path: "/games/roblox-usernames-for-boys/", lastmod: "2026-12-25" },
@@ -516,7 +515,6 @@ ${body}
       <a href="/games/fnati/">FNATI release date</a>
       <a href="/games/play/pava-frost-rush/">Play Pava Frost Rush</a>
       <a href="/games/play/dragon-maze/">Play Dragon Maze</a>
-      <a href="/games/play/anna-and-the-dragon-2/">Play Anna and the Dragon 2</a>
       <a href="/games/play/pava-run/">Play Pava Run</a>
       <a href="/games/faq/">Release date FAQ</a>
       <a href="/games/all/">All games</a>
@@ -653,15 +651,6 @@ const OUR_GAMES = [
     alt: "Anna and the Lost Dragon key art: a white-haired warrior before towering sandstone ruins with a giant stone face, a baby dragon and dragon eggs",
     kind: "3D maze",
     hook: "Run, dodge traps and find dragon eggs in ancient ruins.",
-    genre: "Adventure",
-  },
-  {
-    path: "/games/play/anna-and-the-dragon-2/",
-    name: "Anna and the Dragon 2",
-    art: "/games/art/anna-and-the-dragon-2.webp",
-    alt: "Anna and the Dragon 2 key art: Anna with a platinum braid and small gold crown rides a black horse before a sunlit Golden City, with an emerald dragon overhead",
-    kind: "2.5D story",
-    hook: "Travel four lands with Anna, the black horse and the emerald dragon.",
     genre: "Adventure",
   },
   {
@@ -1215,7 +1204,7 @@ function trustPages() {
         </section>
         <section>
           <h2>Original browser games</h2>
-          <p>Plibli also publishes original free games that run in the browser, including <a href="/games/play/orbit-gap/">Orbit Gap</a>, <a href="/games/play/pava-run/">Pava Run</a>, <a href="/games/play/pava-frost-rush/">Pava Frost Rush</a>, <a href="/games/play/pava-on-ice/">Pava on Ice</a>, <a href="/games/play/pavas-ice-rush/">Pava's Ice Rush</a>, <a href="/games/play/dragon-maze/">Anna and the Lost Dragon</a> and <a href="/games/play/anna-and-the-dragon-2/">Anna and the Dragon 2</a>. They need no download and no account.</p>
+          <p>Plibli also publishes original free games that run in the browser, including <a href="/games/play/orbit-gap/">Orbit Gap</a>, <a href="/games/play/pava-run/">Pava Run</a>, <a href="/games/play/pava-frost-rush/">Pava Frost Rush</a>, <a href="/games/play/pava-on-ice/">Pava on Ice</a>, <a href="/games/play/pavas-ice-rush/">Pava's Ice Rush</a> and <a href="/games/play/dragon-maze/">Anna and the Lost Dragon</a>. They need no download and no account.</p>
         </section>
         <section>
           <h2>Editorial independence</h2>
