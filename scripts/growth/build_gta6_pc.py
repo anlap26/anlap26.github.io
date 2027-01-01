@@ -66,7 +66,7 @@ SPECS = [
     ("Processor", "6 cores, e.g. Core i5-8400 / Ryzen 5 1600 to Ryzen 5 3600 / Core i5-10400", "8 cores preferred, e.g. Core i5-12400F / Ryzen 5 5600X"),
     ("Graphics card", "GTX 1660 / RX 5500 XT to RTX 2060 / RX 6600 (6 GB)", "RTX 3060 Ti / RX 6700 XT or better (8-12 GB)"),
     ("Memory (RAM)", "16 GB", "16-32 GB"),
-    ("Storage", "SSD, about 210-250 GB", "NVMe SSD, about 250 GB free"),
+    ("Storage", "SSD, about 210-250 GB", "NVMe SSD, about 250 GB"),
 ]
 
 FAQS = [
