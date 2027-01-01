@@ -38,6 +38,7 @@ NEW = [
     ("/games/codes/roblox/", "Roblox codes for new games", "Codes for newer Roblox games, from the developers' own posts."),
     ("/games/play/pava-frost-rush/", "Pava Frost Rush", "A browser skating game."),
     ("/games/play/pava-run/", "Pava Run", "A browser runner game."),
+    ("/games/gta-6-pc-tracker/", "GTA 6 PC tracker", "When is GTA 6 coming to PC? Status, reported dates, estimated PC specs and news."),
 ]
 
 CHANNELS = [

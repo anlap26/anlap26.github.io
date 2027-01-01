@@ -19,6 +19,7 @@ const GROWTH_PAGES = [
   "/games/which-genshin-character-are-you/",
   "/games/guess-the-game/",
   "/games/links/",
+  "/games/gta-6-pc-tracker/",
 ];
 const LASTMOD = "2027-01-01";
 
@@ -64,4 +65,29 @@ console.log(`Growth pages in sitemap: +${added}`);
       }
     }
   } catch {}
+}
+
+// GTA 6 PC tracker (1 Jan 2027): keep internal links after rebuilds of the generated pages.
+{
+  const LINK = "/games/gta-6-pc-tracker/";
+  const targets = [
+    ["games/games/gta-6/index.html", '<a href="/games/gta-6-pc-tracker/">When is GTA 6 coming to PC? PC tracker</a>'],
+    ["games/platforms/pc/index.html", '<a href="/games/gta-6-pc-tracker/">GTA 6 PC tracker: when is GTA 6 coming to PC?</a>'],
+    ["games/game-awards-2026/index.html", '<a href="/games/gta-6-pc-tracker/">GTA 6 PC tracker: when is GTA 6 coming to PC?</a>'],
+  ];
+  for (const [file, add] of targets) {
+    const fp = path.join(root, file);
+    try {
+      let html = await readFile(fp, "utf8");
+      if (html.includes('href="' + LINK + '"')) continue;
+      let at = html.indexOf("<!-- related:start -->");
+      if (at < 0) at = html.indexOf("<h2>PC releases month by month</h2>");
+      if (at < 0) { console.log("No related block in " + file); continue; }
+      const navEnd = html.indexOf("</nav>", at);
+      if (navEnd < 0) continue;
+      html = html.slice(0, navEnd) + add + html.slice(navEnd);
+      await writeFile(fp, html);
+      console.log("Linked GTA 6 PC tracker from " + file);
+    } catch (e) { console.log("Skip " + file + ": " + e.message); }
+  }
 }
