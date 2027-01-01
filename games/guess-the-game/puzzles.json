@@ -1,0 +1,1174 @@
+[
+ {
+  "emoji": "🧱⛏️🟩",
+  "hints": [
+   "This sandbox game is about placing and breaking blocks.",
+   "It sold more copies than any other video game.",
+   "Its worlds are made of cubic blocks, with Creepers and Endermen.",
+   "Made by Mojang."
+  ],
+  "answer": "Minecraft",
+  "aliases": [
+   "mc"
+  ]
+ },
+ {
+  "emoji": "🗡️🛡️🧝",
+  "hints": [
+   "An open-world adventure set in the kingdom of Hyrule.",
+   "The hero wears a green tunic in most games.",
+   "Princess Zelda and the Master Sword are part of the story.",
+   "A 2023 sequel is called Tears of the Kingdom."
+  ],
+  "answer": "The Legend of Zelda",
+  "aliases": [
+   "zelda",
+   "breath of the wild",
+   "tears of the kingdom",
+   "botw",
+   "totk"
+  ]
+ },
+ {
+  "emoji": "🚗💰🌴",
+  "hints": [
+   "An open-world crime series.",
+   "You can steal cars and escape the police.",
+   "The newest main game is set in the state of Leonida.",
+   "The sixth main game launched in November 2026."
+  ],
+  "answer": "Grand Theft Auto",
+  "aliases": [
+   "gta",
+   "gta 5",
+   "gta v",
+   "gta 6",
+   "gta vi"
+  ]
+ },
+ {
+  "emoji": "⚡🐭🔴",
+  "hints": [
+   "Catch creatures and train them to battle.",
+   "Gotta catch 'em all!",
+   "Pikachu is the mascot.",
+   "A 2025 game in the series is called Legends: Z-A."
+  ],
+  "answer": "Pokémon",
+  "aliases": [
+   "pokemon"
+  ]
+ },
+ {
+  "emoji": "🧙⚡🏰",
+  "hints": [
+   "A young wizard goes to a school of magic.",
+   "The hero has a lightning-shaped scar.",
+   "Hogwarts is the school.",
+   "A 2023 open-world game is called Hogwarts Legacy."
+  ],
+  "answer": "Harry Potter",
+  "aliases": [
+   "hogwarts legacy",
+   "hogwarts"
+  ]
+ },
+ {
+  "emoji": "🍄👑🐢",
+  "hints": [
+   "A plumber rescues a princess from a giant turtle.",
+   "He can grow big by eating a mushroom.",
+   "His brother is Luigi.",
+   "Nintendo's most famous character."
+  ],
+  "answer": "Super Mario",
+  "aliases": [
+   "mario",
+   "super mario bros",
+   "mario kart"
+  ]
+ },
+ {
+  "emoji": "👻🍬🟡",
+  "hints": [
+   "A yellow circle eats dots in a maze.",
+   "Four ghosts chase it: Blinky, Pinky, Inky and Clyde.",
+   "Power pellets let it eat the ghosts.",
+   "A 1980 arcade classic by Namco."
+  ],
+  "answer": "Pac-Man",
+  "aliases": [
+   "pacman"
+  ]
+ },
+ {
+  "emoji": "🔫💣🏜️",
+  "hints": [
+   "A team shooter with terrorists and counter-terrorists.",
+   "Rounds are won by planting or defusing a bomb.",
+   "Maps include Dust II.",
+   "Made by Valve."
+  ],
+  "answer": "Counter-Strike",
+  "aliases": [
+   "cs",
+   "cs2",
+   "csgo",
+   "cs go",
+   "counter strike 2"
+  ]
+ },
+ {
+  "emoji": "🚌🪂🏆",
+  "hints": [
+   "Up to 100 players jump from a flying bus.",
+   "The play area shrinks during the match.",
+   "You gather materials and build walls.",
+   "Made by Epic Games."
+  ],
+  "answer": "Fortnite",
+  "aliases": []
+ },
+ {
+  "emoji": "🧱🟥🟦",
+  "hints": [
+   "Falling blocks must be lined up to clear rows.",
+   "The blocks are made of four squares.",
+   "It is named after the Greek word for four.",
+   "A puzzle classic from 1984."
+  ],
+  "answer": "Tetris",
+  "aliases": []
+ },
+ {
+  "emoji": "🐺⚔️🐴",
+  "hints": [
+   "A monster hunter follows a destiny on the Continent.",
+   "The hero has white hair and two swords.",
+   "Geralt of Rivia is the main character.",
+   "Based on books by Andrzej Sapkowski."
+  ],
+  "answer": "The Witcher",
+  "aliases": [
+   "witcher 3",
+   "the witcher 3"
+  ]
+ },
+ {
+  "emoji": "💍🌋🧙",
+  "hints": [
+   "A long journey to destroy a powerful ring.",
+   "It is set in Middle-earth.",
+   "Frodo carries the One Ring.",
+   "Based on books by J. R. R. Tolkien."
+  ],
+  "answer": "The Lord of the Rings",
+  "aliases": [
+   "lord of the rings",
+   "lotr",
+   "shadow of mordor"
+  ]
+ },
+ {
+  "emoji": "🚀👽🔫",
+  "hints": [
+   "A space marine fights demons from Hell.",
+   "The hero is often called the Doom Slayer.",
+   "The soundtrack is famous for heavy metal.",
+   "A 2025 entry is called The Dark Ages."
+  ],
+  "answer": "Doom",
+  "aliases": [
+   "doom the dark ages"
+  ]
+ },
+ {
+  "emoji": "🌀🧡🤖",
+  "hints": [
+   "A test subject solves puzzles with a portal gun.",
+   "The villain is a sarcastic AI.",
+   "The cake is a lie.",
+   "Made by Valve."
+  ],
+  "answer": "Portal",
+  "aliases": [
+   "portal 2"
+  ]
+ },
+ {
+  "emoji": "⚽🚗🥅",
+  "hints": [
+   "Cars play football in an arena.",
+   "You boost, jump and fly to hit the ball.",
+   "Matches are short and fast.",
+   "Made by Psyonix."
+  ],
+  "answer": "Rocket League",
+  "aliases": []
+ },
+ {
+  "emoji": "🏈🎮🏟️",
+  "hints": [
+   "An American football simulation series.",
+   "Each yearly edition has new rosters.",
+   "It is named after a famous TV commentator and coach.",
+   "Made by EA."
+  ],
+  "answer": "Madden NFL",
+  "aliases": [
+   "madden"
+  ]
+ },
+ {
+  "emoji": "⚽🏟️🌍",
+  "hints": [
+   "A football simulation series released every year.",
+   "It was called FIFA until 2023.",
+   "The 2027 edition is part of the series.",
+   "Made by EA Sports."
+  ],
+  "answer": "EA Sports FC",
+  "aliases": [
+   "fifa",
+   "fc 25",
+   "fc 26",
+   "fc 27",
+   "ea fc"
+  ]
+ },
+ {
+  "emoji": "🏀👟🏆",
+  "hints": [
+   "A basketball simulation series.",
+   "It features NBA teams and legends.",
+   "The series is named after a famous player.",
+   "Made by 2K."
+  ],
+  "answer": "NBA 2K",
+  "aliases": [
+   "nba2k",
+   "nba 2k26"
+  ]
+ },
+ {
+  "emoji": "🏎️🏁🌴",
+  "hints": [
+   "An open-world racing series set in a festival.",
+   "Each game takes place in a different country or region.",
+   "You drive hundreds of licensed cars.",
+   "Made by Playground Games."
+  ],
+  "answer": "Forza Horizon",
+  "aliases": [
+   "forza",
+   "forza horizon 5",
+   "forza horizon 6"
+  ]
+ },
+ {
+  "emoji": "🍄🏁🏎️",
+  "hints": [
+   "Nintendo characters race in karts.",
+   "Banana peels and shells are used as weapons.",
+   "Rainbow Road is a famous track.",
+   "Mario and friends compete."
+  ],
+  "answer": "Mario Kart",
+  "aliases": [
+   "mario kart world",
+   "mario kart 8"
+  ]
+ },
+ {
+  "emoji": "🦸🦇🤡",
+  "hints": [
+   "A superhero in a bat suit protects a dark city.",
+   "The hero is Bruce Wayne.",
+   "The Joker is his famous enemy.",
+   "The Arkham series is a well-known game version."
+  ],
+  "answer": "Batman",
+  "aliases": [
+   "batman arkham",
+   "arkham"
+  ]
+ },
+ {
+  "emoji": "🕷️🕸️🏙️",
+  "hints": [
+   "A hero swings between skyscrapers.",
+   "He was bitten by a radioactive spider.",
+   "Peter Parker is his secret identity.",
+   "Insomniac made recent games about him."
+  ],
+  "answer": "Spider-Man",
+  "aliases": [
+   "spiderman",
+   "marvel's spider-man"
+  ]
+ },
+ {
+  "emoji": "🤠🐎🌄",
+  "hints": [
+   "An outlaw rides across the American frontier.",
+   "The story follows Arthur Morgan and the Van der Linde gang.",
+   "Red Dead Redemption 2 is set in 1899.",
+   "Made by Rockstar Games."
+  ],
+  "answer": "Red Dead Redemption",
+  "aliases": [
+   "red dead",
+   "rdr2",
+   "rdr"
+  ]
+ },
+ {
+  "emoji": "🧟🍄👧",
+  "hints": [
+   "A smuggler escorts a young girl across a ruined America.",
+   "The infected are called Clickers.",
+   "Joel and Ellie are the main characters.",
+   "Made by Naughty Dog."
+  ],
+  "answer": "The Last of Us",
+  "aliases": [
+   "last of us",
+   "tlou"
+  ]
+ },
+ {
+  "emoji": "🪓❄️👦",
+  "hints": [
+   "A warrior with red tattoos fights gods and monsters.",
+   "The hero is Kratos, once a Spartan.",
+   "In later games he raises his son Atreus in Norse lands.",
+   "Made by Santa Monica Studio."
+  ],
+  "answer": "God of War",
+  "aliases": [
+   "gow"
+  ]
+ },
+ {
+  "emoji": "🌊🏹🤖",
+  "hints": [
+   "A hunter explores a world reclaimed by nature and machines.",
+   "The hero is Aloy.",
+   "Robot dinosaurs roam the land.",
+   "Made by Guerrilla Games."
+  ],
+  "answer": "Horizon Zero Dawn",
+  "aliases": [
+   "horizon",
+   "horizon forbidden west"
+  ]
+ },
+ {
+  "emoji": "🥷🌸🗾",
+  "hints": [
+   "A samurai protects Tsushima from invaders.",
+   "The hero is Jin Sakai.",
+   "The story is set in 1274.",
+   "A 2025 sequel is called Ghost of Yōtei."
+  ],
+  "answer": "Ghost of Tsushima",
+  "aliases": [
+   "ghost of yotei",
+   "ghost of yōtei"
+  ]
+ },
+ {
+  "emoji": "💀🏴‍☠️🐒",
+  "hints": [
+   "A pirate crew searches for treasure.",
+   "The hero is Guybrush Threepwood.",
+   "Insult sword fighting is a famous feature.",
+   "A classic LucasArts adventure."
+  ],
+  "answer": "Monkey Island",
+  "aliases": [
+   "the secret of monkey island"
+  ]
+ },
+ {
+  "emoji": "🧭🤠📜",
+  "hints": [
+   "A treasure hunter explores ancient ruins.",
+   "The hero is Lara Croft.",
+   "She carries twin pistols.",
+   "A 2026 game in the series is called Legacy of Atlantis."
+  ],
+  "answer": "Tomb Raider",
+  "aliases": [
+   "lara croft"
+  ]
+ },
+ {
+  "emoji": "🐶🏠🌳",
+  "hints": [
+   "A village of animals where you decorate your home.",
+   "Villagers include Tom Nook and Isabelle.",
+   "You catch bugs and fish on an island.",
+   "A Nintendo life simulation."
+  ],
+  "answer": "Animal Crossing",
+  "aliases": [
+   "animal crossing new horizons",
+   "animal crossing switch 2"
+  ]
+ },
+ {
+  "emoji": "🌾🐔💍",
+  "hints": [
+   "You inherit a farm and restore it.",
+   "You plant crops, raise animals and befriend villagers.",
+   "You can marry a villager.",
+   "Made by ConcernedApe."
+  ],
+  "answer": "Stardew Valley",
+  "aliases": [
+   "stardew"
+  ]
+ },
+ {
+  "emoji": "⛏️🌲👾",
+  "hints": [
+   "You dig, build and fight in a colourful block world.",
+   "It is often compared with Minecraft.",
+   "Bosses include the Eye of Cthulhu.",
+   "Made by Re-Logic."
+  ],
+  "answer": "Terraria",
+  "aliases": []
+ },
+ {
+  "emoji": "🌲🪓😨",
+  "hints": [
+   "Survive in a forest full of mutants.",
+   "You build shelters and craft weapons.",
+   "Cannibals hunt you at night.",
+   "A survival horror game."
+  ],
+  "answer": "The Forest",
+  "aliases": [
+   "sons of the forest"
+  ]
+ },
+ {
+  "emoji": "🐉🔥🏔️",
+  "hints": [
+   "A dragon shouts and fights dragons.",
+   "The hero is the Dragonborn.",
+   "It is set in the province of Skyrim.",
+   "Made by Bethesda."
+  ],
+  "answer": "The Elder Scrolls V: Skyrim",
+  "aliases": [
+   "skyrim",
+   "elder scrolls",
+   "oblivion"
+  ]
+ },
+ {
+  "emoji": "☢️🏠🔫",
+  "hints": [
+   "Survivors live in a retro-future after a nuclear war.",
+   "Vaults sheltered people underground.",
+   "Vault Boy is the mascot.",
+   "Made by Bethesda."
+  ],
+  "answer": "Fallout",
+  "aliases": [
+   "fallout 4",
+   "fallout 76"
+  ]
+ },
+ {
+  "emoji": "🔫🚀👽",
+  "hints": [
+   "A space shooter with loot and billions of guns.",
+   "You play a Vault Hunter.",
+   "Claptrap is a talkative robot.",
+   "Made by Gearbox."
+  ],
+  "answer": "Borderlands",
+  "aliases": [
+   "borderlands 4"
+  ]
+ },
+ {
+  "emoji": "🎖️🔫🌍",
+  "hints": [
+   "A military shooter series released almost every year.",
+   "Zombies mode is popular.",
+   "Warzone is its battle royale.",
+   "Made by Activision."
+  ],
+  "answer": "Call of Duty",
+  "aliases": [
+   "cod",
+   "warzone",
+   "modern warfare"
+  ]
+ },
+ {
+  "emoji": "🦸🔫⏱️",
+  "hints": [
+   "A hero shooter with time-travelling agents.",
+   "Each hero has unique abilities.",
+   "Teams of five attack or defend.",
+   "Made by Blizzard."
+  ],
+  "answer": "Overwatch",
+  "aliases": [
+   "overwatch 2"
+  ]
+ },
+ {
+  "emoji": "🗡️🌀⏳",
+  "hints": [
+   "A prince can rewind time.",
+   "The hero uses the Dagger of Time.",
+   "He runs along walls.",
+   "Made by Ubisoft."
+  ],
+  "answer": "Prince of Persia",
+  "aliases": [
+   "prince of persia sands of time"
+  ]
+ },
+ {
+  "emoji": "🗡️🦅🏛️",
+  "hints": [
+   "An assassin fights in ancient Egypt, Greece or Baghdad.",
+   "The heroes belong to the Hidden Ones.",
+   "Leap of faith is a signature move.",
+   "Made by Ubisoft."
+  ],
+  "answer": "Assassin's Creed",
+  "aliases": [
+   "assassins creed",
+   "assassin's creed"
+  ]
+ },
+ {
+  "emoji": "🚗🌃🚓",
+  "hints": [
+   "Drive through a city while escaping the police.",
+   "It is an open-world driving series.",
+   "The games often feature licensed music.",
+   "Made by Criterion and EA."
+  ],
+  "answer": "Need for Speed",
+  "aliases": [
+   "nfs"
+  ]
+ },
+ {
+  "emoji": "🧱👷🔨",
+  "hints": [
+   "Build anything with plastic bricks.",
+   "The characters are minifigures.",
+   "Games include Star Wars and Harry Potter versions.",
+   "Based on a famous toy brand."
+  ],
+  "answer": "LEGO games",
+  "aliases": [
+   "lego",
+   "lego star wars"
+  ]
+ },
+ {
+  "emoji": "👻🔦🏚️",
+  "hints": [
+   "Ghost hunters trap ghosts in haunted places.",
+   "You use tools such as EMF readers.",
+   "You play with up to three friends.",
+   "A co-op horror game."
+  ],
+  "answer": "Phasmophobia",
+  "aliases": []
+ },
+ {
+  "emoji": "🐻🎤🍕",
+  "hints": [
+   "Survive nights as a security guard in a pizzeria.",
+   "Animatronic animals move at night.",
+   "Freddy Fazbear is the mascot.",
+   "Made by Scott Cawthon."
+  ],
+  "answer": "Five Nights at Freddy's",
+  "aliases": [
+   "fnaf",
+   "five nights at freddys"
+  ]
+ },
+ {
+  "emoji": "🔪🏕️😱",
+  "hints": [
+   "A killer hunts teenagers at a summer camp.",
+   "It is an asymmetric multiplayer horror game.",
+   "Jason Voorhees appears in the game.",
+   "One player controls the killer while the others try to escape."
+  ],
+  "answer": "Friday the 13th: The Game",
+  "aliases": [
+   "friday the 13th"
+  ]
+ },
+ {
+  "emoji": "📮👧🌊",
+  "hints": [
+   "A courier delivers packages across a ruined America.",
+   "The main character is Sam Porter Bridges.",
+   "You carry cargo on your back.",
+   "Made by Hideo Kojima."
+  ],
+  "answer": "Death Stranding",
+  "aliases": [
+   "death stranding 2"
+  ]
+ },
+ {
+  "emoji": "🤖🌆🔫",
+  "hints": [
+   "A mercenary with a robot arm fights in a dystopian city.",
+   "The hero is V.",
+   "Night City is the setting.",
+   "Based on a tabletop RPG."
+  ],
+  "answer": "Cyberpunk 2077",
+  "aliases": [
+   "cyberpunk"
+  ]
+ },
+ {
+  "emoji": "🌍🚀🛸",
+  "hints": [
+   "Explore a galaxy with over a thousand planets.",
+   "You fly a spaceship between star systems.",
+   "It is a space exploration game.",
+   "Made by Hello Games."
+  ],
+  "answer": "No Man's Sky",
+  "aliases": [
+   "no mans sky"
+  ]
+ },
+ {
+  "emoji": "🪐👨‍🚀🔪",
+  "hints": [
+   "Crewmates complete tasks on a spaceship.",
+   "One or more players are impostors.",
+   "Players vote to eject suspects.",
+   "A social deduction game."
+  ],
+  "answer": "Among Us",
+  "aliases": [
+   "amongus"
+  ]
+ },
+ {
+  "emoji": "🧠🧟🌻",
+  "hints": [
+   "Plants defend your house from zombies.",
+   "Sunflowers give you sun to plant more.",
+   "Peashooters shoot peas.",
+   "Made by PopCap."
+  ],
+  "answer": "Plants vs. Zombies",
+  "aliases": [
+   "plants vs zombies",
+   "pvz"
+  ]
+ },
+ {
+  "emoji": "🐦🐷🎯",
+  "hints": [
+   "Angry birds are launched from a slingshot.",
+   "They knock down pigs' structures.",
+   "The birds have different powers.",
+   "Made by Rovio."
+  ],
+  "answer": "Angry Birds",
+  "aliases": []
+ },
+ {
+  "emoji": "🍬🍭🎯",
+  "hints": [
+   "Match three candies in a row.",
+   "It has thousands of levels.",
+   "Tiffi is a mascot.",
+   "Made by King."
+  ],
+  "answer": "Candy Crush Saga",
+  "aliases": [
+   "candy crush"
+  ]
+ },
+ {
+  "emoji": "🏃‍♂️🚇🪙",
+  "hints": [
+   "A boy runs along train tracks and dodges trains.",
+   "You collect coins and use hoverboards.",
+   "An inspector and his dog chase you.",
+   "An endless runner."
+  ],
+  "answer": "Subway Surfers",
+  "aliases": []
+ },
+ {
+  "emoji": "🐉🥚🏝️",
+  "hints": [
+   "Dragons are raised and bred on islands.",
+   "You collect dragons with different elements.",
+   "The game is on mobile and Facebook.",
+   "Made by Socialpoint."
+  ],
+  "answer": "Dragon City",
+  "aliases": []
+ },
+ {
+  "emoji": "👑🏰⚔️",
+  "hints": [
+   "Build a village and lead a clan.",
+   "Barbarians and archers attack enemy bases.",
+   "The builder is a small worker.",
+   "Made by Supercell."
+  ],
+  "answer": "Clash of Clans",
+  "aliases": [
+   "coc"
+  ]
+ },
+ {
+  "emoji": "👑🃏⚔️",
+  "hints": [
+   "Real-time battles with cards and towers.",
+   "Two players destroy each other's towers.",
+   "It uses Clash characters.",
+   "Made by Supercell."
+  ],
+  "answer": "Clash Royale",
+  "aliases": []
+ },
+ {
+  "emoji": "🔥🪂🏝️",
+  "hints": [
+   "A survival shooter on an island.",
+   "Players parachute in and fight to be the last alive.",
+   "It started as a mod.",
+   "Made by Krafton."
+  ],
+  "answer": "PUBG: Battlegrounds",
+  "aliases": [
+   "pubg battlegrounds"
+  ]
+ },
+ {
+  "emoji": "🐉🗡️🔥",
+  "hints": [
+   "Hunt giant monsters and craft gear from their parts.",
+   "Weapons include great swords and bows.",
+   "Monsters include Rathalos.",
+   "Made by Capcom."
+  ],
+  "answer": "Monster Hunter",
+  "aliases": [
+   "monster hunter wilds",
+   "monster hunter world"
+  ]
+ },
+ {
+  "emoji": "🧟‍♂️🏙️🔫",
+  "hints": [
+   "Survivors fight zombies in a city.",
+   "It is a co-op zombie shooter.",
+   "It is a spiritual successor to Left 4 Dead, with cards that change each run.",
+   "Made by Turtle Rock."
+  ],
+  "answer": "Back 4 Blood",
+  "aliases": [
+   "back 4 blood"
+  ]
+ },
+ {
+  "emoji": "🧟🔫🏥",
+  "hints": [
+   "Four survivors escape a zombie outbreak.",
+   "It is a co-op campaign.",
+   "The infected include Witches and Tanks.",
+   "Made by Valve."
+  ],
+  "answer": "Left 4 Dead",
+  "aliases": [
+   "left 4 dead 2",
+   "l4d"
+  ]
+ },
+ {
+  "emoji": "🧬🧟🔫",
+  "hints": [
+   "A special forces team fights a zombie virus.",
+   "Chris Redfield is a main character.",
+   "The Umbrella Corporation created the virus.",
+   "Made by Capcom."
+  ],
+  "answer": "Resident Evil",
+  "aliases": [
+   "resident evil requiem",
+   "re"
+  ]
+ },
+ {
+  "emoji": "🔦📻🌫️",
+  "hints": [
+   "A man searches for his daughter in a foggy town.",
+   "The town is called Silent Hill.",
+   "Pyramid Head is an iconic monster.",
+   "A survival horror series by Konami."
+  ],
+  "answer": "Silent Hill",
+  "aliases": [
+   "silent hill 2"
+  ]
+ },
+ {
+  "emoji": "👻📷🏚️",
+  "hints": [
+   "Take photos of ghosts in haunted places.",
+   "The camera reveals spirits.",
+   "It is set in Japanese mansions.",
+   "A survival horror series."
+  ],
+  "answer": "Fatal Frame",
+  "aliases": [
+   "fatal frame 2",
+   "project zero"
+  ]
+ },
+ {
+  "emoji": "🏒🥅❄️",
+  "hints": [
+   "An ice hockey simulation.",
+   "Teams compete in the NHL.",
+   "It is released yearly.",
+   "Made by EA."
+  ],
+  "answer": "NHL",
+  "aliases": [
+   "nhl 26"
+  ]
+ },
+ {
+  "emoji": "🎾🏟️🏆",
+  "hints": [
+   "A tennis game with Mario characters.",
+   "Toads cheer in the stands.",
+   "It uses motion or simple controls.",
+   "A 2026 game is called Mario Tennis Fever."
+  ],
+  "answer": "Mario Tennis",
+  "aliases": [
+   "mario tennis fever"
+  ]
+ },
+ {
+  "emoji": "🥊🥋👊",
+  "hints": [
+   "Fighters battle one on one.",
+   "Characters include Ryu and Chun-Li.",
+   "Hadouken is a famous move.",
+   "Made by Capcom."
+  ],
+  "answer": "Street Fighter",
+  "aliases": [
+   "street fighter 6",
+   "sf6"
+  ]
+ },
+ {
+  "emoji": "🥋👊⚡",
+  "hints": [
+   "Fighters from many realms battle.",
+   "Scorpion says Get over here!",
+   "Fatalities end matches.",
+   "Made by NetherRealm."
+  ],
+  "answer": "Mortal Kombat",
+  "aliases": [
+   "mk",
+   "mortal kombat 1"
+  ]
+ },
+ {
+  "emoji": "👊🎮👾",
+  "hints": [
+   "A crossover fighting game with Nintendo and others.",
+   "Fighters knock each other off platforms.",
+   "It includes Mario, Link and Pikachu.",
+   "Made by Bandai Namco."
+  ],
+  "answer": "Super Smash Bros.",
+  "aliases": [
+   "smash bros",
+   "smash",
+   "super smash bros ultimate"
+  ]
+ },
+ {
+  "emoji": "🏰👑🛡️",
+  "hints": [
+   "Build an empire through the ages.",
+   "You research technologies and build wonders.",
+   "Leaders include Cleopatra and Gandhi.",
+   "Made by Firaxis."
+  ],
+  "answer": "Civilization",
+  "aliases": [
+   "civ",
+   "civilization vii",
+   "civ 7"
+  ]
+ },
+ {
+  "emoji": "⚔️🏰🐎",
+  "hints": [
+   "Lead armies in historical battles.",
+   "It combines turn-based campaign and real-time battles.",
+   "Total War is in the title.",
+   "Made by Creative Assembly."
+  ],
+  "answer": "Total War",
+  "aliases": [
+   "total war warhammer"
+  ]
+ },
+ {
+  "emoji": "🌾🚜🐄",
+  "hints": [
+   "Manage a farm with tractors and animals.",
+   "It is a farming simulation.",
+   "You harvest crops and sell them.",
+   "Made by Giants Software."
+  ],
+  "answer": "Farming Simulator",
+  "aliases": [
+   "farming simulator 25"
+  ]
+ },
+ {
+  "emoji": "🏙️🏗️🚓",
+  "hints": [
+   "Build and manage a city.",
+   "You zone land and manage traffic.",
+   "Traffic jams are every mayor's biggest headache.",
+   "Made by Colossal Order."
+  ],
+  "answer": "Cities: Skylines",
+  "aliases": [
+   "cities skylines"
+  ]
+ },
+ {
+  "emoji": "👨‍👩‍👧🏠💚",
+  "hints": [
+   "Control the lives of virtual people.",
+   "They live in houses you build.",
+   "A green diamond floats above them.",
+   "Made by Maxis."
+  ],
+  "answer": "The Sims",
+  "aliases": [
+   "sims",
+   "sims 4"
+  ]
+ },
+ {
+  "emoji": "🎵🎸🥁",
+  "hints": [
+   "Play songs with plastic instruments.",
+   "You hit notes in rhythm.",
+   "Plastic guitars with five coloured buttons are the controllers.",
+   "A rhythm game genre."
+  ],
+  "answer": "Guitar Hero",
+  "aliases": [
+   "guitar hero"
+  ]
+ },
+ {
+  "emoji": "💃🕺🎶",
+  "hints": [
+   "Dance along with on-screen moves.",
+   "It uses a camera or controllers.",
+   "Players copy dance moves shown on screen to score points.",
+   "Made by Ubisoft."
+  ],
+  "answer": "Just Dance",
+  "aliases": []
+ },
+ {
+  "emoji": "🐉💜🔥",
+  "hints": [
+   "A purple dragon saves his friends.",
+   "The hero is Spyro.",
+   "He charges and glides.",
+   "A remake trilogy is called Reignited."
+  ],
+  "answer": "Spyro the Dragon",
+  "aliases": [
+   "spyro"
+  ]
+ },
+ {
+  "emoji": "🦊💎🏃",
+  "hints": [
+   "A bandicoot spins to defeat enemies.",
+   "The hero is Crash.",
+   "He collects Wumpa fruit.",
+   "A platformer series."
+  ],
+  "answer": "Crash Bandicoot",
+  "aliases": [
+   "crash"
+  ]
+ },
+ {
+  "emoji": "🦔💍💨",
+  "hints": [
+   "A blue hedgehog runs very fast.",
+   "He collects golden rings.",
+   "Dr. Eggman is his enemy.",
+   "Made by Sega."
+  ],
+  "answer": "Sonic the Hedgehog",
+  "aliases": [
+   "sonic"
+  ]
+ },
+ {
+  "emoji": "🐉🎲🧙",
+  "hints": [
+   "A tabletop role-playing game.",
+   "Players roll a twenty-sided die.",
+   "A Dungeon Master tells the story.",
+   "Often shortened to D&D."
+  ],
+  "answer": "Dungeons & Dragons",
+  "aliases": [
+   "dnd",
+   "d&d",
+   "baldur's gate 3",
+   "baldurs gate 3"
+  ]
+ },
+ {
+  "emoji": "🗡️🛡️🔥",
+  "hints": [
+   "A dark fantasy action RPG known for difficulty.",
+   "Bonfires act as checkpoints.",
+   "You collect souls from enemies.",
+   "Made by FromSoftware."
+  ],
+  "answer": "Dark Souls",
+  "aliases": [
+   "dark souls 3",
+   "souls"
+  ]
+ },
+ {
+  "emoji": "💍🌑⚔️",
+  "hints": [
+   "An open-world dark fantasy with a shattered ring.",
+   "The player is a Tarnished.",
+   "It is set in the Lands Between.",
+   "Made by FromSoftware."
+  ],
+  "answer": "Elden Ring",
+  "aliases": [
+   "elden ring"
+  ]
+ },
+ {
+  "emoji": "🩸🐺⚔️",
+  "hints": [
+   "A shinobi seeks revenge in a reimagined Japan.",
+   "The hero is Wolf.",
+   "He has a prosthetic arm.",
+   "Made by FromSoftware."
+  ],
+  "answer": "Sekiro: Shadows Die Twice",
+  "aliases": [
+   "sekiro"
+  ]
+ },
+ {
+  "emoji": "✈️🌍🛫",
+  "hints": [
+   "Fly planes around the world.",
+   "It simulates real aircraft and airports.",
+   "Players fly in real time.",
+   "Made by Asobo Studio."
+  ],
+  "answer": "Microsoft Flight Simulator",
+  "aliases": [
+   "flight simulator",
+   "msfs"
+  ]
+ },
+ {
+  "emoji": "🚀🌕👨‍🚀",
+  "hints": [
+   "Build rockets and explore space.",
+   "You design rockets from parts.",
+   "The Kerbal astronauts are small green aliens.",
+   "A space flight simulation."
+  ],
+  "answer": "Kerbal Space Program",
+  "aliases": [
+   "ksp",
+   "kerbal"
+  ]
+ },
+ {
+  "emoji": "🌊🐠🤿",
+  "hints": [
+   "Underwater survival.",
+   "You crash on an alien ocean planet.",
+   "You build bases underwater.",
+   "Made by Unknown Worlds Entertainment."
+  ],
+  "answer": "Subnautica",
+  "aliases": [
+   "subnautica 2"
+  ]
+ },
+ {
+  "emoji": "🦕🏝️🔫",
+  "hints": [
+   "Survive on an island with dinosaurs.",
+   "You tame dinosaurs.",
+   "Tribes fight for control.",
+   "Made by Studio Wildcard."
+  ],
+  "answer": "ARK: Survival Evolved",
+  "aliases": [
+   "ark",
+   "ark survival"
+  ]
+ },
+ {
+  "emoji": "🍳🥘👨‍🍳",
+  "hints": [
+   "A chaotic co-op game about cooking in silly kitchens.",
+   "Overcooked is a chaotic co-op cooking game.",
+   "Players chop, cook and serve.",
+   "Kitchens include moving platforms."
+  ],
+  "answer": "Overcooked",
+  "aliases": [
+   "overcooked 2"
+  ]
+ }
+]
