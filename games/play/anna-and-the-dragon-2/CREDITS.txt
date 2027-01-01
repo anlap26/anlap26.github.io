@@ -1,0 +1,7 @@
+Anna and the Dragon 2 (https://plibli.com/play/anna-and-the-dragon-2/) - credits
+
+Game design, code and sounds: Plibli.
+Anna, the black horse, the emerald dragon, chapter scenes, cutscenes, artifacts and upgrade emblems:
+  original artwork created for this game with AI image tools, guided by the approved character reference.
+Sound: synthesised live in the browser with the Web Audio API.
+Fonts: Outfit and Cinzel from Google Fonts, SIL Open Font Licence 1.1.
