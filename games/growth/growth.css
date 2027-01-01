@@ -1,0 +1,122 @@
+/* Plibli growth pages: tools, small-game codes, quiz, daily puzzle, links hub. Uses the site palette. */
+.gr-page section { margin: 1.4rem 0; }
+.gr-hero {
+  padding: 1.05rem 1.1rem 1.15rem;
+  border-radius: 1.15rem;
+  border: 1px solid rgba(255, 214, 120, 0.28);
+  background:
+    radial-gradient(520px 180px at 0% 0%, rgba(255, 206, 92, 0.18), transparent 60%),
+    radial-gradient(420px 200px at 100% 0%, rgba(90, 210, 255, 0.14), transparent 55%),
+    linear-gradient(160deg, #17142a, #101628 58%, #0d1c28);
+}
+.gr-kicker { margin: 0; color: #ffd98a; letter-spacing: 0.14em; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; }
+.gr-hero h1 { margin: 0.35rem 0 0.45rem; }
+.gr-lead { color: #d5def6; max-width: 44rem; margin: 0; }
+.gr-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; margin: 0.7rem 0 0; color: #c5d2f4; font-size: 0.9rem; }
+.gr-meta span { padding: 0.15rem 0.6rem; border-radius: 999px; border: 1px solid #39405a; background: rgba(12, 16, 34, 0.6); }
+.gr-form { display: grid; gap: 0.85rem; margin-top: 1rem; }
+.gr-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.gr-seg label {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 2.8rem; padding: 0.45rem 0.6rem; border-radius: 0.85rem;
+  border: 1px solid #39405a; background: #11131f; font-weight: 700; cursor: pointer;
+}
+.gr-seg input { position: absolute; opacity: 0; pointer-events: none; }
+.gr-seg label:has(input:checked) { border-color: #ffd15a; background: linear-gradient(180deg, rgba(255, 209, 90, 0.18), rgba(17, 19, 31, 0.9)); color: #fff4cc; }
+.gr-seg label:has(input:focus-visible) { outline: 2px solid #9aefff; outline-offset: 2px; }
+.gr-grid { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); }
+.gr-grid label, .gr-extra label:not(.gr-check) { display: grid; gap: 0.28rem; font-weight: 650; font-size: 0.95rem; }
+.gr-grid input, .gr-grid select, .gr-extra select, .gr-share textarea, .gr-answer input {
+  font: inherit; width: 100%; min-height: 2.7rem; padding: 0.55rem 0.7rem; border-radius: 0.75rem;
+  border: 1px solid #39405a; background: #11131f; color: inherit;
+}
+.gr-check { display: flex; align-items: flex-start; gap: 0.55rem; font-weight: 600; }
+.gr-check input { width: 1.15rem; height: 1.15rem; margin-top: 0.15rem; flex: none; }
+.gr-extra { display: grid; gap: 0.65rem; }
+.gr-note { color: var(--muted); font-size: 0.88rem; margin: 0; }
+.gr-results { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.gr-stats { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+.gr-stat { padding: 0.8rem 0.85rem; border-radius: 0.95rem; border: 1px solid rgba(255, 255, 255, 0.1); background: rgba(12, 16, 34, 0.88); }
+.gr-stat span { display: block; color: var(--muted); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; }
+.gr-stat strong { display: block; margin-top: 0.15rem; font-family: var(--display); font-size: 1.7rem; letter-spacing: -0.03em; }
+.gr-stat small { color: #c5d2f4; }
+.gr-sentence { margin: 0; padding: 0.85rem 0.95rem; border-radius: 0.95rem; background: rgba(255, 209, 90, 0.08); border: 1px solid rgba(255, 209, 90, 0.28); }
+.gr-table { width: 100%; }
+.gr-table th, .gr-table td { white-space: normal; }
+.gr-table th:nth-child(n+2), .gr-table td:nth-child(n+2) { text-align: right; }
+.gr-share { display: grid; gap: 0.5rem; }
+.gr-share textarea { min-height: 7rem; resize: vertical; }
+.gr-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.gr-actions button, .gr-btn {
+  font: inherit; min-height: 2.7rem; padding: 0.5rem 0.95rem; border: 0; border-radius: 999px;
+  font-weight: 800; cursor: pointer; background: #f5c542; color: #07080f; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+}
+.gr-actions button.ghost, .gr-btn.ghost { background: transparent; color: inherit; border: 1px solid #39405a; }
+.gr-bar { height: 0.7rem; border-radius: 999px; background: #1b2036; overflow: hidden; border: 1px solid #39405a; }
+.gr-bar i { display: block; height: 100%; background: linear-gradient(90deg, #6ee7ff, #ffd15a); width: 0; transition: width 0.25s; }
+.tag-official { color: #9aefff; font-size: 0.78rem; font-weight: 700; }
+.tag-community { color: #ffd98a; font-size: 0.78rem; font-weight: 700; }
+.gr-cards { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); list-style: none; padding: 0; margin: 0.6rem 0 0; }
+.gr-card { display: grid; gap: 0.3rem; padding: 0.9rem 1rem; border-radius: 1rem; border: 1px solid #39405a; background: rgba(12, 16, 34, 0.88); text-decoration: none; color: inherit; }
+.gr-card:hover { border-color: #ffd15a; }
+.gr-card strong { font-family: var(--display); font-size: 1.08rem; }
+.gr-card span { color: var(--muted); font-size: 0.92rem; }
+.gr-card small { color: #9aefff; font-weight: 700; }
+.gr-related .related { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.gr-related .related a { display: inline-flex; padding: 0.4rem 0.7rem; border-radius: 999px; border: 1px solid #39405a; text-decoration: none; color: inherit; }
+.gr-steps { padding-left: 1.2rem; }
+.gr-steps li { margin: 0.3rem 0; }
+
+/* Codes for small and new Roblox games */
+.gr-codes { list-style: none; padding: 0; margin: 0.4rem 0; }
+.gr-codes li { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: baseline; border-bottom: 1px solid var(--line); padding: 0.6rem 0; }
+.gr-codes .code-reward { color: var(--muted); }
+.gr-codes em { display: block; font-size: 0.85rem; color: var(--muted); font-style: normal; }
+.gr-source { font-size: 0.9rem; color: var(--muted); }
+
+/* Quiz */
+.qz-progress { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.9rem; margin-bottom: 0.4rem; }
+.qz-q { font-family: var(--display); font-size: clamp(1.2rem, 4.5vw, 1.6rem); margin: 0.3rem 0 0.9rem; }
+.qz-options { display: grid; gap: 0.6rem; }
+.qz-options button {
+  font: inherit; text-align: left; min-height: 3.1rem; padding: 0.75rem 1rem; border-radius: 0.95rem;
+  border: 1px solid #39405a; background: #11131f; color: inherit; cursor: pointer; font-weight: 650;
+}
+.qz-options button:hover, .qz-options button:focus-visible { border-color: #ffd15a; background: rgba(255, 209, 90, 0.1); }
+.qz-back { margin-top: 0.8rem; }
+.qz-result { display: grid; gap: 0.9rem; }
+.qz-card-wrap { display: grid; gap: 0.8rem; justify-items: center; }
+.qz-card-wrap canvas { width: min(100%, 360px); height: auto; border-radius: 1.1rem; border: 1px solid rgba(255, 214, 120, 0.35); }
+.qz-result-text h2 { margin: 0 0 0.3rem; }
+.qz-traits { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; }
+.qz-traits li { padding: 0.2rem 0.65rem; border-radius: 999px; border: 1px solid #39405a; font-size: 0.9rem; }
+.qz-runners { color: var(--muted); }
+
+/* Daily puzzle */
+.dp-board { display: grid; gap: 0.9rem; margin-top: 1rem; }
+.dp-emoji { font-size: clamp(2.4rem, 12vw, 4rem); text-align: center; letter-spacing: 0.2em; padding: 0.8rem; border-radius: 1rem; background: rgba(12, 16, 34, 0.88); border: 1px solid #39405a; }
+.dp-clues { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.dp-clues li { padding: 0.65rem 0.85rem; border-radius: 0.8rem; border: 1px solid #39405a; background: #11131f; }
+.dp-clues li.locked { color: var(--muted); border-style: dashed; }
+.dp-clues li b { color: #ffd98a; margin-right: 0.35rem; }
+.dp-answer { display: grid; gap: 0.5rem; grid-template-columns: 1fr auto; }
+.dp-answer button { font: inherit; min-height: 2.7rem; padding: 0.5rem 1.1rem; border: 0; border-radius: 0.75rem; font-weight: 800; cursor: pointer; background: #f5c542; color: #07080f; }
+.dp-guesses { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; margin: 0; }
+.dp-guesses li { padding: 0.2rem 0.65rem; border-radius: 999px; border: 1px solid #6b3a4a; color: #ffb3c1; text-decoration: line-through; }
+.dp-status { min-height: 1.5rem; margin: 0; font-weight: 650; }
+.dp-end { display: grid; gap: 0.7rem; padding: 0.9rem 1rem; border-radius: 1rem; border: 1px solid rgba(255, 209, 90, 0.35); background: rgba(255, 209, 90, 0.07); }
+.dp-stats { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+.dp-share-grid { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1.2rem; letter-spacing: 0.1em; }
+
+/* Links hub */
+.lk-list { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
+.lk-list li { display: grid; gap: 0.2rem; padding: 0.85rem 1rem; border-radius: 1rem; border: 1px solid #39405a; background: rgba(12, 16, 34, 0.88); }
+.lk-list a { font-family: var(--display); font-size: 1.12rem; font-weight: 700; }
+.lk-list span { color: var(--muted); }
+.lk-table td:first-child { font-weight: 650; }
+.lk-table code { font-size: 0.85rem; word-break: break-all; }
+
+@media (max-width: 520px) {
+  .gr-seg { grid-template-columns: 1fr; }
+  .dp-answer { grid-template-columns: 1fr; }
+}
