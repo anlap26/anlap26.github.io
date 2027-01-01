@@ -1221,7 +1221,7 @@ function trustPages() {
       dateModified: "2026-12-18",
       crumbs: [...baseCrumbs(), { href: "/games/contact/", label: "Contact" }],
       intro: [
-        "Plibli does not publish a separate inbox. Write via a GitHub issue on anlap26/anlap26.github.io and put the topic in the title.",
+        "Plibli does not publish a separate inbox. For anything about https://plibli.com/, open a GitHub issue and put the topic in the title.",
         `This page was last updated on ${POLICY_DATE}.`,
       ],
       main: `<div class="trust">
@@ -1278,7 +1278,7 @@ function trustPages() {
         </section>
         <section>
           <h2>Contact</h2>
-          <p>For a privacy question or a correction, use the <a href="/games/contact/">contact page</a> or ${issue} on anlap26/anlap26.github.io. See also <a href="/games/about/">about Plibli</a>.</p>
+          <p>For a privacy question or a correction about <a href="https://plibli.com/">https://plibli.com/</a>, use the <a href="/games/contact/">contact page</a> or ${issue}. See also <a href="/games/about/">about Plibli</a>.</p>
         </section>
       </div>`,
     }),
