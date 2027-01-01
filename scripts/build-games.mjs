@@ -50,3 +50,6 @@ console.log(`Wrote ${pages.length} Plibli pages`);
 // scripts/publish-plibli.mjs (run by the anlap26/plibli deploy workflow), not here.
 const siteConfig = await readConfig(root);
 if (siteConfig.live) console.log(`Legacy pages pointed at ${siteConfig.domain}: ${await legacyPass(root, siteConfig.domain)}`);
+
+// Hand-built growth pages (tools, small-game codes, quiz, daily puzzle, links hub) stay in the sitemap after rebuilds.
+await import("./growth/restore.mjs");

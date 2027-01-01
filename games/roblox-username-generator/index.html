@@ -137,6 +137,7 @@
 </form>
 <p id="rbx-error" class="rbx-error" hidden></p>
 <ul id="rbx-list" class="rbx-list"></ul>
+<div class="rbx-actions"><button type="button" class="rbx-more" id="rbx-copy-all">Copy all names</button><button type="button" class="rbx-more" id="rbx-copy-favs">Copy favourites</button></div>
 <div class="rbx-fav"><h2>Your favourites</h2><ul id="rbx-favs" class="rbx-list"></ul><button type="button" id="rbx-clear">Clear favourites</button></div>
 </section>
 
@@ -218,6 +219,8 @@
   <nav class="rbx-related" aria-label="Related tools">
     <a href="/games/fnaf-name-generator/">FNaF name generator</a>
     <a href="/games/codes/blox-fruits-codes/">Blox Fruits codes</a>
+    <a href="/games/codes/roblox/">Roblox codes for new games</a>
+    <a href="/games/guess-the-game/">Guess the game: daily puzzle</a>
   </nav>
 </section>
 </main>
@@ -248,5 +251,18 @@
   </div>
 </footer>
 <script src="/games/roblox-username-generator/usernames.js" defer></script>
+<script>
+(function () {
+  function names(id) { return Array.prototype.map.call(document.querySelectorAll("#" + id + " .rbx-name"), function (b) { return b.textContent.trim(); }); }
+  function copy(text, btn) {
+    var old = btn.textContent;
+    function done() { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = old; }, 1200); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, done); else done();
+  }
+  var all = document.getElementById("rbx-copy-all"), fav = document.getElementById("rbx-copy-favs");
+  if (all) all.addEventListener("click", function () { var n = names("rbx-list"); if (n.length) copy(n.join(String.fromCharCode(10)), all); });
+  if (fav) fav.addEventListener("click", function () { var n = names("rbx-favs"); if (n.length) copy(n.join(String.fromCharCode(10)), fav); else { fav.textContent = "No favourites yet"; setTimeout(function () { fav.textContent = "Copy favourites"; }, 1200); } });
+})();
+</script>
 </body>
 </html>
