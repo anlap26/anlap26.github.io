@@ -336,6 +336,18 @@
       "generatedOn": "2027-01-01",
       "facts": [
         {
+          "label": "Brasileirão first",
+          "value": "Athletico Paranaense 0"
+        },
+        {
+          "label": "Brasileirão second",
+          "value": "Atlético-MG 0"
+        },
+        {
+          "label": "Brasileirão gap",
+          "value": "0"
+        },
+        {
           "label": "Liga MX first",
           "value": "Atlante 0"
         },
@@ -348,6 +360,30 @@
           "value": "0"
         },
         {
+          "label": "Liga Profesional first",
+          "value": "Argentinos Juniors 0"
+        },
+        {
+          "label": "Liga Profesional second",
+          "value": "Atlético Tucumán 0"
+        },
+        {
+          "label": "Liga Profesional gap",
+          "value": "0"
+        },
+        {
+          "label": "MLS first",
+          "value": "Atlanta United FC 0"
+        },
+        {
+          "label": "MLS second",
+          "value": "Charlotte FC 0"
+        },
+        {
+          "label": "MLS gap",
+          "value": "0"
+        },
+        {
           "label": "Bundesliga first",
           "value": "Bayer Leverkusen 31"
         },
@@ -357,18 +393,6 @@
         },
         {
           "label": "Bundesliga gap",
-          "value": "1"
-        },
-        {
-          "label": "Liga Profesional first",
-          "value": "Instituto (Córdoba) 34"
-        },
-        {
-          "label": "Liga Profesional second",
-          "value": "Boca Juniors 33"
-        },
-        {
-          "label": "Liga Profesional gap",
           "value": "1"
         },
         {
@@ -406,36 +430,12 @@
         {
           "label": "Serie B gap",
           "value": "2"
-        },
-        {
-          "label": "Championship first",
-          "value": "Middlesbrough 48"
-        },
-        {
-          "label": "Championship second",
-          "value": "Stoke City 45"
-        },
-        {
-          "label": "Championship gap",
-          "value": "3"
-        },
-        {
-          "label": "Primeira Liga first",
-          "value": "FC Porto 46"
-        },
-        {
-          "label": "Primeira Liga second",
-          "value": "Benfica 43"
-        },
-        {
-          "label": "Primeira Liga gap",
-          "value": "3"
         }
       ],
       "paragraphs": [
         "For each league table that has points, this piece subtracts second place from first place, then keeps the 8 smallest gaps. The rank column on the table decides who is first and second.",
-        "The smallest gap in this fetch is 0 points, in the Liga MX: Atlante on 0, Atlas on 0.",
-        "Liga MX: Atlante 0, Atlas 0, gap 0. Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. Liga Profesional: Instituto (Córdoba) 34, Boca Juniors 33, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Serie B: Palermo 42, Modena 40, gap 2. Championship: Middlesbrough 48, Stoke City 45, gap 3. Primeira Liga: FC Porto 46, Benfica 43, gap 3.",
+        "The smallest gap in this fetch is 0 points, in the Brasileirão: Athletico Paranaense on 0, Atlético-MG on 0.",
+        "Brasileirão: Athletico Paranaense 0, Atlético-MG 0, gap 0. Liga MX: Atlante 0, Atlas 0, gap 0. Liga Profesional: Argentinos Juniors 0, Atlético Tucumán 0, gap 0. MLS: Atlanta United FC 0, Charlotte FC 0, gap 0. Bundesliga: Bayer Leverkusen 31, SC Freiburg 30, gap 1. UEFA Conference League: AS Monaco 16, SC Freiburg 15, gap 1. UEFA Europa League: Juventus 16, Bayer Leverkusen 15, gap 1. Serie B: Palermo 42, Modena 40, gap 2.",
         "The gap is points already won. It is not games in hand, and it is not a title prediction."
       ],
       "clubs": [],
