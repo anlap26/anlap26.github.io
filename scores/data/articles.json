@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2027-01-01",
+  "generatedOn": "2027-01-02",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "League",
@@ -17,15 +17,15 @@
         },
         {
           "label": "Goals for, added across those clubs",
-          "value": "508"
+          "value": "512"
         },
         {
           "label": "Matches, counting each fixture once",
-          "value": "180.0"
+          "value": "181.0"
         },
         {
           "label": "Goals per match",
-          "value": "2.82"
+          "value": "2.83"
         },
         {
           "label": "Most goals for",
@@ -38,7 +38,7 @@
       ],
       "paragraphs": [
         "This piece uses the Premier League table from the latest Harbourline fetch. 20 clubs on that table have games played, goals for, goals against, and points filled in.",
-        "Added together, those clubs have 508 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 180.0 matches and 2.82 goals per match.",
+        "Added together, those clubs have 512 goals for. Each match is counted in two clubs' games-played figures, so halving the combined games played gives 181.0 matches and 2.83 goals per match.",
         "Brighton & Hove Albion have the most goals for on that table, 37. Brighton & Hove Albion have the fewest goals against, 12.",
         "These are the standings values at fetch time. They are not a forecast."
       ],
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -313,17 +313,17 @@
         },
         {
           "label": "Premier League goals per match",
-          "value": "2.82"
+          "value": "2.83"
         },
         {
           "label": "Premier League goals",
-          "value": "508"
+          "value": "512"
         }
       ],
       "paragraphs": [
         "The same goals-per-match sum was applied to 6 league tables in this fetch. Each match is counted once.",
         "UEFA Champions League is the highest of this set, at 3.69 goals per match.",
-        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.82 goals per match from 508 goals.",
+        "UEFA Champions League 3.69 goals per match from 399 goals. Bundesliga 3.50 goals per match from 441 goals. Serie A 3.11 goals per match from 498 goals. La Liga 3.05 goals per match from 524 goals. Ligue 1 2.92 goals per match from 368 goals. Premier League 2.83 goals per match from 512 goals.",
         "A league is missing from this list when its table did not include goals for, goals against, and games played."
       ],
       "clubs": [],
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "Brasileirão first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -595,111 +595,10 @@
       "events": []
     },
     {
-      "slug": "preview-leeds-united-everton-401879182",
-      "title": "Leeds United vs Everton pre-match comparison",
-      "firstPublished": "2026-12-31",
-      "generatedOn": "2027-01-01",
-      "facts": [
-        {
-          "label": "Match",
-          "value": "Leeds United vs Everton"
-        },
-        {
-          "label": "Competition",
-          "value": "Premier League"
-        },
-        {
-          "label": "Date",
-          "value": "Fri 01 Jan"
-        },
-        {
-          "label": "Kick-off",
-          "value": "22:00 Europe/Nicosia"
-        },
-        {
-          "label": "Leeds United position",
-          "value": "5"
-        },
-        {
-          "label": "Leeds United points",
-          "value": "30"
-        },
-        {
-          "label": "Leeds United played",
-          "value": "18"
-        },
-        {
-          "label": "Leeds United goals for",
-          "value": "27"
-        },
-        {
-          "label": "Leeds United goals against",
-          "value": "14"
-        },
-        {
-          "label": "Everton position",
-          "value": "14"
-        },
-        {
-          "label": "Everton points",
-          "value": "19"
-        },
-        {
-          "label": "Everton played",
-          "value": "18"
-        },
-        {
-          "label": "Everton goals for",
-          "value": "18"
-        },
-        {
-          "label": "Everton goals against",
-          "value": "25"
-        },
-        {
-          "label": "Stadium",
-          "value": "Elland Road"
-        },
-        {
-          "label": "Leeds United form",
-          "value": "WLWDW"
-        },
-        {
-          "label": "Everton form",
-          "value": "DLLWL"
-        }
-      ],
-      "paragraphs": [
-        "Leeds United against Everton is on the Premier League scoreboard for Fri 01 Jan at 22:00 Europe/Nicosia, at Elland Road.",
-        "Leeds United are 5th in the fetched table, with 30 points from 18 matches, 27 goals for and 14 against.",
-        "Everton are 14th, with 19 points from 18 matches, 18 goals for and 25 against.",
-        "Fetched recent results for Leeds United, most recent first: WLWDW.",
-        "Fetched recent results for Everton, most recent first: DLLWL.",
-        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
-      ],
-      "clubs": [
-        {
-          "slug": "leeds-united",
-          "name": "Leeds United"
-        },
-        {
-          "slug": "everton",
-          "name": "Everton"
-        }
-      ],
-      "events": [
-        {
-          "eventId": "401879182",
-          "leagueId": "epl",
-          "label": "Leeds United vs Everton"
-        }
-      ]
-    },
-    {
       "slug": "preview-brighton-hove-albion-manchester-united-401878728",
       "title": "Brighton & Hove Albion vs Manchester United pre-match comparison",
       "firstPublished": "2027-01-01",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "Match",
@@ -800,7 +699,7 @@
       "slug": "preview-arsenal-ipswich-town-401879185",
       "title": "Arsenal vs Ipswich Town pre-match comparison",
       "firstPublished": "2027-01-01",
-      "generatedOn": "2027-01-01",
+      "generatedOn": "2027-01-02",
       "facts": [
         {
           "label": "Match",
@@ -894,6 +793,107 @@
           "eventId": "401879185",
           "leagueId": "epl",
           "label": "Arsenal vs Ipswich Town"
+        }
+      ]
+    },
+    {
+      "slug": "preview-brentford-crystal-palace-401879184",
+      "title": "Brentford vs Crystal Palace pre-match comparison",
+      "firstPublished": "2027-01-02",
+      "generatedOn": "2027-01-02",
+      "facts": [
+        {
+          "label": "Match",
+          "value": "Brentford vs Crystal Palace"
+        },
+        {
+          "label": "Competition",
+          "value": "Premier League"
+        },
+        {
+          "label": "Date",
+          "value": "Sat 02 Jan"
+        },
+        {
+          "label": "Kick-off",
+          "value": "17:00 Europe/Nicosia"
+        },
+        {
+          "label": "Brentford position",
+          "value": "6"
+        },
+        {
+          "label": "Brentford points",
+          "value": "29"
+        },
+        {
+          "label": "Brentford played",
+          "value": "18"
+        },
+        {
+          "label": "Brentford goals for",
+          "value": "32"
+        },
+        {
+          "label": "Brentford goals against",
+          "value": "18"
+        },
+        {
+          "label": "Crystal Palace position",
+          "value": "19"
+        },
+        {
+          "label": "Crystal Palace points",
+          "value": "13"
+        },
+        {
+          "label": "Crystal Palace played",
+          "value": "18"
+        },
+        {
+          "label": "Crystal Palace goals for",
+          "value": "23"
+        },
+        {
+          "label": "Crystal Palace goals against",
+          "value": "41"
+        },
+        {
+          "label": "Stadium",
+          "value": "Gtech Community Stadium"
+        },
+        {
+          "label": "Brentford form",
+          "value": "WDLWD"
+        },
+        {
+          "label": "Crystal Palace form",
+          "value": "LDDWW"
+        }
+      ],
+      "paragraphs": [
+        "Brentford against Crystal Palace is on the Premier League scoreboard for Sat 02 Jan at 17:00 Europe/Nicosia, at Gtech Community Stadium.",
+        "Brentford are 6th in the fetched table, with 29 points from 18 matches, 32 goals for and 18 against.",
+        "Crystal Palace are 19th, with 13 points from 18 matches, 23 goals for and 41 against.",
+        "Fetched recent results for Brentford, most recent first: WDLWD.",
+        "Fetched recent results for Crystal Palace, most recent first: LDDWW.",
+        "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
+      ],
+      "clubs": [
+        {
+          "slug": "brentford",
+          "name": "Brentford"
+        },
+        {
+          "slug": "crystal-palace",
+          "name": "Crystal Palace"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "401879184",
+          "leagueId": "epl",
+          "label": "Brentford vs Crystal Palace"
         }
       ]
     }
