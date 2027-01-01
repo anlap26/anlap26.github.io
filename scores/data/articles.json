@@ -1,11 +1,11 @@
 {
-  "generatedOn": "2026-12-31",
+  "generatedOn": "2027-01-01",
   "articles": [
     {
       "slug": "epl-scoring",
       "title": "Premier League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "League",
@@ -49,7 +49,7 @@
       "slug": "laliga-scoring",
       "title": "La Liga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "League",
@@ -93,7 +93,7 @@
       "slug": "seriea-scoring",
       "title": "Serie A scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "League",
@@ -137,7 +137,7 @@
       "slug": "bundesliga-scoring",
       "title": "Bundesliga scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "League",
@@ -181,7 +181,7 @@
       "slug": "ligue1-scoring",
       "title": "Ligue 1 scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "League",
@@ -225,7 +225,7 @@
       "slug": "ucl-scoring",
       "title": "UEFA Champions League scoring trends: goals for and against",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "League",
@@ -269,7 +269,7 @@
       "slug": "where-the-goals-are",
       "title": "Where the goals are: league scoring compared",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "UEFA Champions League goals per match",
@@ -333,7 +333,7 @@
       "slug": "tightest-top-of-the-table",
       "title": "Tightest top of the table from the fetched standings",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "Liga MX first",
@@ -445,7 +445,7 @@
       "slug": "club-streaks",
       "title": "Club streaks from the fetched schedules",
       "firstPublished": "2026-12-02",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "Paris Saint-Germain",
@@ -598,7 +598,7 @@
       "slug": "preview-leeds-united-everton-401879182",
       "title": "Leeds United vs Everton pre-match comparison",
       "firstPublished": "2026-12-31",
-      "generatedOn": "2026-12-31",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "Match",
@@ -696,204 +696,204 @@
       ]
     },
     {
-      "slug": "preview-millwall-wolverhampton-wanderers-401879660",
-      "title": "Millwall vs Wolverhampton Wanderers pre-match comparison",
-      "firstPublished": "2026-12-31",
-      "generatedOn": "2026-12-31",
+      "slug": "preview-brighton-hove-albion-manchester-united-401878728",
+      "title": "Brighton & Hove Albion vs Manchester United pre-match comparison",
+      "firstPublished": "2027-01-01",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "Match",
-          "value": "Millwall vs Wolverhampton Wanderers"
+          "value": "Brighton & Hove Albion vs Manchester United"
         },
         {
           "label": "Competition",
-          "value": "Championship"
+          "value": "Premier League"
         },
         {
           "label": "Date",
-          "value": "Fri 01 Jan"
+          "value": "Sat 02 Jan"
         },
         {
           "label": "Kick-off",
           "value": "14:30 Europe/Nicosia"
         },
         {
-          "label": "Millwall position",
-          "value": "16"
-        },
-        {
-          "label": "Millwall points",
-          "value": "30"
-        },
-        {
-          "label": "Millwall played",
-          "value": "24"
-        },
-        {
-          "label": "Millwall goals for",
-          "value": "35"
-        },
-        {
-          "label": "Millwall goals against",
-          "value": "38"
-        },
-        {
-          "label": "Wolverhampton Wanderers position",
+          "label": "Brighton & Hove Albion position",
           "value": "3"
         },
         {
-          "label": "Wolverhampton Wanderers points",
-          "value": "44"
+          "label": "Brighton & Hove Albion points",
+          "value": "34"
         },
         {
-          "label": "Wolverhampton Wanderers played",
-          "value": "24"
+          "label": "Brighton & Hove Albion played",
+          "value": "18"
         },
         {
-          "label": "Wolverhampton Wanderers goals for",
-          "value": "40"
+          "label": "Brighton & Hove Albion goals for",
+          "value": "37"
         },
         {
-          "label": "Wolverhampton Wanderers goals against",
-          "value": "26"
+          "label": "Brighton & Hove Albion goals against",
+          "value": "12"
+        },
+        {
+          "label": "Manchester United position",
+          "value": "15"
+        },
+        {
+          "label": "Manchester United points",
+          "value": "17"
+        },
+        {
+          "label": "Manchester United played",
+          "value": "18"
+        },
+        {
+          "label": "Manchester United goals for",
+          "value": "25"
+        },
+        {
+          "label": "Manchester United goals against",
+          "value": "35"
         },
         {
           "label": "Stadium",
-          "value": "The Den"
+          "value": "American Express Stadium"
         },
         {
-          "label": "Millwall form",
-          "value": "WWDDD"
+          "label": "Brighton & Hove Albion form",
+          "value": "DWWDW"
         },
         {
-          "label": "Wolverhampton Wanderers form",
-          "value": "DDLDW"
+          "label": "Manchester United form",
+          "value": "WWLLWLLL"
         }
       ],
       "paragraphs": [
-        "Millwall against Wolverhampton Wanderers is on the Championship scoreboard for Fri 01 Jan at 14:30 Europe/Nicosia, at The Den.",
-        "Millwall are 16th in the fetched table, with 30 points from 24 matches, 35 goals for and 38 against.",
-        "Wolverhampton Wanderers are 3rd, with 44 points from 24 matches, 40 goals for and 26 against.",
-        "Fetched recent results for Millwall, most recent first: WWDDD.",
-        "Fetched recent results for Wolverhampton Wanderers, most recent first: DDLDW.",
+        "Brighton & Hove Albion against Manchester United is on the Premier League scoreboard for Sat 02 Jan at 14:30 Europe/Nicosia, at American Express Stadium.",
+        "Brighton & Hove Albion are 3rd in the fetched table, with 34 points from 18 matches, 37 goals for and 12 against.",
+        "Manchester United are 15th, with 17 points from 18 matches, 25 goals for and 35 against.",
+        "Fetched recent results for Brighton & Hove Albion, most recent first: DWWDW.",
+        "Fetched recent results for Manchester United, most recent first: WWLLWLLL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "millwall",
-          "name": "Millwall"
+          "slug": "brighton-hove-albion",
+          "name": "Brighton & Hove Albion"
         },
         {
-          "slug": "wolverhampton-wanderers",
-          "name": "Wolverhampton Wanderers"
+          "slug": "manchester-united",
+          "name": "Manchester United"
         }
       ],
       "events": [
         {
-          "eventId": "401879660",
-          "leagueId": "elc",
-          "label": "Millwall vs Wolverhampton Wanderers"
+          "eventId": "401878728",
+          "leagueId": "epl",
+          "label": "Brighton & Hove Albion vs Manchester United"
         }
       ]
     },
     {
-      "slug": "preview-birmingham-city-portsmouth-401879665",
-      "title": "Birmingham City vs Portsmouth pre-match comparison",
-      "firstPublished": "2026-12-31",
-      "generatedOn": "2026-12-31",
+      "slug": "preview-arsenal-ipswich-town-401879185",
+      "title": "Arsenal vs Ipswich Town pre-match comparison",
+      "firstPublished": "2027-01-01",
+      "generatedOn": "2027-01-01",
       "facts": [
         {
           "label": "Match",
-          "value": "Birmingham City vs Portsmouth"
+          "value": "Arsenal vs Ipswich Town"
         },
         {
           "label": "Competition",
-          "value": "Championship"
+          "value": "Premier League"
         },
         {
           "label": "Date",
-          "value": "Fri 01 Jan"
+          "value": "Sat 02 Jan"
         },
         {
           "label": "Kick-off",
           "value": "17:00 Europe/Nicosia"
         },
         {
-          "label": "Birmingham City position",
-          "value": "5"
+          "label": "Arsenal position",
+          "value": "1"
         },
         {
-          "label": "Birmingham City points",
+          "label": "Arsenal points",
+          "value": "41"
+        },
+        {
+          "label": "Arsenal played",
+          "value": "18"
+        },
+        {
+          "label": "Arsenal goals for",
+          "value": "31"
+        },
+        {
+          "label": "Arsenal goals against",
+          "value": "16"
+        },
+        {
+          "label": "Ipswich Town position",
+          "value": "20"
+        },
+        {
+          "label": "Ipswich Town points",
+          "value": "13"
+        },
+        {
+          "label": "Ipswich Town played",
+          "value": "18"
+        },
+        {
+          "label": "Ipswich Town goals for",
+          "value": "18"
+        },
+        {
+          "label": "Ipswich Town goals against",
           "value": "39"
         },
         {
-          "label": "Birmingham City played",
-          "value": "24"
-        },
-        {
-          "label": "Birmingham City goals for",
-          "value": "42"
-        },
-        {
-          "label": "Birmingham City goals against",
-          "value": "30"
-        },
-        {
-          "label": "Portsmouth position",
-          "value": "17"
-        },
-        {
-          "label": "Portsmouth points",
-          "value": "30"
-        },
-        {
-          "label": "Portsmouth played",
-          "value": "24"
-        },
-        {
-          "label": "Portsmouth goals for",
-          "value": "29"
-        },
-        {
-          "label": "Portsmouth goals against",
-          "value": "32"
-        },
-        {
           "label": "Stadium",
-          "value": "St. Andrew's Stadium"
+          "value": "Emirates Stadium"
         },
         {
-          "label": "Birmingham City form",
-          "value": "LWLWD"
+          "label": "Arsenal form",
+          "value": "WDWWDDDD"
         },
         {
-          "label": "Portsmouth form",
-          "value": "LDLLW"
+          "label": "Ipswich Town form",
+          "value": "LDLLL"
         }
       ],
       "paragraphs": [
-        "Birmingham City against Portsmouth is on the Championship scoreboard for Fri 01 Jan at 17:00 Europe/Nicosia, at St. Andrew's Stadium.",
-        "Birmingham City are 5th in the fetched table, with 39 points from 24 matches, 42 goals for and 30 against.",
-        "Portsmouth are 17th, with 30 points from 24 matches, 29 goals for and 32 against.",
-        "Fetched recent results for Birmingham City, most recent first: LWLWD.",
-        "Fetched recent results for Portsmouth, most recent first: LDLLW.",
+        "Arsenal against Ipswich Town is on the Premier League scoreboard for Sat 02 Jan at 17:00 Europe/Nicosia, at Emirates Stadium.",
+        "Arsenal are 1st in the fetched table, with 41 points from 18 matches, 31 goals for and 16 against.",
+        "Ipswich Town are 20th, with 13 points from 18 matches, 18 goals for and 39 against.",
+        "Fetched recent results for Arsenal, most recent first: WDWWDDDD.",
+        "Fetched recent results for Ipswich Town, most recent first: LDLLL.",
         "This comparison repeats the table and the results already fetched. It does not pick a score. The prediction archive, when it has a call for this fixture, is a separate page."
       ],
       "clubs": [
         {
-          "slug": "birmingham-city",
-          "name": "Birmingham City"
+          "slug": "arsenal",
+          "name": "Arsenal"
         },
         {
-          "slug": "portsmouth",
-          "name": "Portsmouth"
+          "slug": "ipswich-town",
+          "name": "Ipswich Town"
         }
       ],
       "events": [
         {
-          "eventId": "401879665",
-          "leagueId": "elc",
-          "label": "Birmingham City vs Portsmouth"
+          "eventId": "401879185",
+          "leagueId": "epl",
+          "label": "Arsenal vs Ipswich Town"
         }
       ]
     }
