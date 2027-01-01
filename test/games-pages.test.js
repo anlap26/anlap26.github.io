@@ -119,7 +119,10 @@ test("free games and codes pages have schema, sources and related links", () => 
   for (const game of extras.codes.games) {
     const html = pages.get(`/games/codes/${game.id}-codes/`).html;
     assert.match(html, /"@type":"ItemList"/);
-    assert.match(html, /checked \d+ December 2026/);
+    const checked = extras.codes.checked;
+    const months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    const [year, month] = checked.split("-");
+    assert.match(html, new RegExp(`checked \\d+ ${months[Number(month) - 1]} ${year}`));
     for (const code of game.codes) assert.ok(html.includes(code.code), `${game.id} ${code.code}`);
     assert.match(html, /related:start/);
   }
