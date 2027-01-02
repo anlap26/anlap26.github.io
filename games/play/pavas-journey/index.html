@@ -1252,10 +1252,10 @@
   // PHYSICS & GAMEPLAY LOOP
   // =========================================================================
   function isOverGap(z) {
-    return level.gaps.some(g => z > g.z0 + 1.5 && z < g.z1 - 1.5);
+    return level ? level.gaps.some(g => z > g.z0 + 1.5 && z < g.z1 - 1.5) : false;
   }
   function isOnIce(z) {
-    return level.iceZones.some(iz => z >= iz.z0 && z <= iz.z1);
+    return level ? level.iceZones.some(iz => z >= iz.z0 && z <= iz.z1) : false;
   }
 
   function finishLevel(won) {
