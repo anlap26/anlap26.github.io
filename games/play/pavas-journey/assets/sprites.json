@@ -18,25 +18,25 @@
       "frames": 6,
       "fps": 10
     },
-    "stumble": {
-      "file": "assets/pava-stumble.webp",
-      "frames": 8,
-      "fps": 10
-    },
-    "duck": {
-      "file": "assets/pava-duck.webp",
-      "frames": 8,
-      "fps": 12
-    },
     "fly": {
       "file": "assets/pava-fly.webp",
       "frames": 8,
       "fps": 14
     },
+    "duck": {
+      "file": "assets/pava-duck.webp",
+      "frames": 8,
+      "fps": 13
+    },
     "skate": {
       "file": "assets/pava-skate.webp",
       "frames": 8,
       "fps": 10
+    },
+    "stumble": {
+      "file": "assets/pava-stumble.webp",
+      "frames": 8,
+      "fps": 12
     },
     "fan": {
       "file": "assets/pava-fan.webp",
@@ -76,6 +76,15 @@
     "snowball": [
       179,
       180
+    ],
+    "fir": [
+      198,
+      440
+    ],
+    "lantern": [
+      84,
+      360
     ]
-  }
+  },
+  "view": "behind"
 }

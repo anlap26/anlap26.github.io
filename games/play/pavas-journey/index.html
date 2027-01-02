@@ -53,7 +53,7 @@
     z-index: 10;
   }
   .hud.hidden { display: none; }
-  .hud-left { display: flex; flex-direction: column; gap: 6px; min-width: 148px; }
+  .hud-left { display: flex; flex-direction: column; gap: 6px; min-width: 144px; }
   .hud-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
   .pill {
     background: rgba(11, 24, 56, 0.76);
@@ -71,7 +71,7 @@
   .lvl-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: #b8d8ff; }
   .hearts { font-size: 13px; letter-spacing: 1px; color: #ff6b81; }
   .prog-track {
-    width: 136px; height: 7px; border-radius: 99px;
+    width: 132px; height: 7px; border-radius: 99px;
     background: rgba(255,255,255,0.16); overflow: hidden; position: relative;
   }
   .prog-fill {
@@ -82,7 +82,7 @@
   .bars-box { display: flex; flex-direction: column; gap: 4px; }
   .mini-bar-row { display: flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 800; letter-spacing: 0.5px; color: #d8ebff; }
   .mini-bar-row span.lbl { width: 32px; text-transform: uppercase; }
-  .mini-track { width: 96px; height: 6px; border-radius: 99px; background: rgba(255,255,255,0.16); overflow: hidden; }
+  .mini-track { width: 92px; height: 6px; border-radius: 99px; background: rgba(255,255,255,0.16); overflow: hidden; }
   .mini-fill-fly { height: 100%; width: 100%; border-radius: 99px; background: linear-gradient(90deg, #54d2ff, #a3f0ff); }
   .mini-fill-fan { height: 100%; width: 0%; border-radius: 99px; background: linear-gradient(90deg, #f6b93b, #ffe58f); }
   .mini-fill-fan.ready { background: linear-gradient(90deg, #ff9f43, #fff099); box-shadow: 0 0 10px #ffd666; }
@@ -95,20 +95,29 @@
   .item-stat img { width: 16px; height: 16px; object-fit: contain; }
   .item-stat .v { color: #ffe699; font-weight: 900; }
 
+  .hud-btns { display: flex; gap: 6px; align-items: center; }
   .btn-pause {
     pointer-events: auto;
     background: rgba(11, 24, 56, 0.72);
     border: 1.5px solid rgba(255, 224, 145, 0.35);
     color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 0.6px;
-    padding: 4px 10px; border-radius: 999px; cursor: pointer;
+    padding: 5px 10px; border-radius: 999px; cursor: pointer;
     text-transform: uppercase;
   }
+  .btn-mute {
+    pointer-events: auto;
+    background: rgba(11, 24, 56, 0.72);
+    border: 1.5px solid rgba(255, 224, 145, 0.35);
+    color: #fff; font-size: 13px; line-height: 1;
+    padding: 5px 9px; border-radius: 999px; cursor: pointer;
+  }
+  .btn-mute.muted { opacity: 0.6; }
 
-  /* ON-SCREEN CONTROLS (strictly at the very bottom, below Pava's trail!) */
+  /* ON-SCREEN CONTROLS — corner placement so Pava in center is NEVER covered */
   .controls {
     position: fixed;
-    left: 12px; right: 12px;
-    bottom: max(12px, env(safe-area-inset-bottom));
+    left: 14px; right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
@@ -116,12 +125,11 @@
     z-index: 15;
   }
   .controls.hidden { display: none; }
-  .ctrl-group { display: flex; gap: 10px; align-items: flex-end; }
   .ctrl-btn {
     pointer-events: auto;
-    width: 64px; height: 64px;
+    width: 66px; height: 66px;
     border-radius: 50%;
-    border: 2px solid rgba(255, 232, 168, 0.6);
+    border: 2px solid rgba(255, 232, 168, 0.62);
     background: rgba(11, 24, 56, 0.72);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
@@ -131,23 +139,22 @@
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38);
     cursor: pointer; touch-action: none;
     transition: transform 0.08s ease, background 0.12s ease, border-color 0.15s ease;
-    position: relative;
   }
-  .ctrl-btn .ico { font-size: 18px; line-height: 1; margin-bottom: 2px; }
+  .ctrl-btn .ico { font-size: 20px; line-height: 1; margin-bottom: 2px; }
   .ctrl-btn:active, .ctrl-btn.active {
     transform: scale(0.92);
     background: rgba(246, 185, 59, 0.85);
     color: #132145;
   }
-  .ctrl-btn.btn-fly { border-color: rgba(116, 219, 255, 0.75); }
-  .ctrl-btn.btn-fly.active { background: rgba(84, 210, 255, 0.88); color: #091d38; }
-  .ctrl-btn.btn-tail { border-color: rgba(255, 200, 100, 0.45); opacity: 0.72; }
+  .ctrl-btn.btn-fly { border-color: rgba(116, 219, 255, 0.78); }
+  .ctrl-btn.btn-fly.active { background: rgba(84, 210, 255, 0.9); color: #091d38; }
+  .ctrl-btn.btn-tail { border-color: rgba(255, 200, 100, 0.45); opacity: 0.74; }
   .ctrl-btn.btn-tail.ready {
     opacity: 1;
     border-color: #ffe28a;
-    background: linear-gradient(160deg, rgba(246, 185, 59, 0.88), rgba(214, 118, 28, 0.88));
+    background: linear-gradient(160deg, rgba(246, 185, 59, 0.92), rgba(214, 118, 28, 0.92));
     color: #141c38;
-    box-shadow: 0 0 20px rgba(255, 214, 102, 0.75);
+    box-shadow: 0 0 22px rgba(255, 214, 102, 0.8);
     animation: pulseTail 1.1s infinite ease-in-out;
   }
   @keyframes pulseTail {
@@ -161,349 +168,257 @@
     display: flex; align-items: center; justify-content: center;
     padding: 16px;
     z-index: 25;
-    background: rgba(7, 15, 36, 0.34);
+    background: rgba(7, 15, 36, 0.38);
     transition: opacity 0.22s ease;
   }
   .overlay.hidden { opacity: 0; pointer-events: none; }
   .card {
-    background: linear-gradient(165deg, rgba(13, 28, 66, 0.92), rgba(20, 36, 74, 0.88));
+    background: linear-gradient(165deg, rgba(13, 28, 66, 0.93), rgba(20, 36, 74, 0.90));
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border: 1.5px solid rgba(255, 215, 118, 0.55);
     border-radius: 24px;
-    padding: 22px 20px;
-    max-width: 354px; width: 100%;
-    text-align: center; color: #fff;
-    box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55);
+    padding: 20px 18px;
+    max-width: 390px; width: 100%;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.52);
     max-height: 92vh; overflow-y: auto;
   }
-  .title {
-    font-size: 27px; font-weight: 900; letter-spacing: 0.8px;
-    color: #fff; text-shadow: 0 3px 12px rgba(255, 194, 92, 0.35);
-    margin-bottom: 4px;
+  .badge {
+    display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1px;
+    text-transform: uppercase; color: #ffe28a;
+    background: rgba(255, 215, 118, 0.14);
+    border: 1px solid rgba(255, 215, 118, 0.35);
+    padding: 4px 10px; border-radius: 999px; margin-bottom: 8px;
   }
-  .subtitle { font-size: 13px; color: #cfe6ff; line-height: 1.4; margin-bottom: 14px; }
+  .card h1 { font-size: 27px; font-weight: 900; letter-spacing: -0.4px; margin-bottom: 4px; color: #fff8e6; }
+  .subtitle { font-size: 13px; color: #bfd6f6; margin-bottom: 14px; line-height: 1.38; }
 
-  .chapter-box {
-    background: rgba(255, 255, 255, 0.07);
-    border: 1.5px solid rgba(152, 212, 255, 0.45);
-    border-radius: 16px;
-    padding: 12px;
-    margin-bottom: 12px;
-    text-align: left;
+  .chapters-row {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 14px;
   }
-  .chapter-head {
-    display: flex; justify-content: space-between; align-items: center;
-    margin-bottom: 10px;
+  .chap {
+    border-radius: 12px; padding: 7px 4px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 10px; font-weight: 800; color: #8da5c8;
   }
-  .chapter-name { font-size: 15px; font-weight: 900; color: #e8f5ff; }
-  .chapter-badge {
-    font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px;
-    padding: 3px 8px; border-radius: 99px;
-    background: rgba(116, 185, 255, 0.25); color: #9ad8ff;
+  .chap .c-ico { font-size: 16px; display: block; margin-bottom: 2px; }
+  .chap .c-st { font-size: 9px; font-weight: 700; opacity: 0.78; display: block; margin-top: 2px; }
+  .chap.active {
+    background: linear-gradient(160deg, rgba(116, 185, 255, 0.28), rgba(255, 224, 130, 0.18));
+    border-color: rgba(255, 224, 130, 0.75);
+    color: #fff;
   }
-  .level-list { display: flex; flex-direction: column; gap: 8px; }
-  .level-btn {
-    width: 100%; border: 1.5px solid rgba(255, 224, 145, 0.5);
-    border-radius: 14px; padding: 11px 13px;
-    background: linear-gradient(135deg, rgba(28, 55, 110, 0.88), rgba(18, 36, 78, 0.92));
-    color: #fff; cursor: pointer;
+
+  .levels-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+  .lvl-btn {
     display: flex; align-items: center; justify-content: space-between;
-    text-align: left; transition: transform 0.1s ease, border-color 0.15s ease;
+    padding: 12px 14px; border-radius: 16px;
+    background: linear-gradient(135deg, rgba(255, 231, 160, 0.16), rgba(116, 185, 255, 0.14));
+    border: 1.5px solid rgba(255, 222, 138, 0.55);
+    color: #fff; cursor: pointer; text-align: left;
+    transition: transform 0.1s ease, background 0.15s ease;
   }
-  .level-btn:active { transform: scale(0.98); }
-  .level-btn:hover { border-color: #ffe28a; }
-  .lvl-info .n { font-size: 15px; font-weight: 900; color: #fff; }
-  .lvl-info .d { font-size: 11px; color: #b7d7ff; margin-top: 2px; }
-  .lvl-stars { font-size: 17px; letter-spacing: 2px; color: #ffd666; }
-  .lvl-stars .dim { color: rgba(255,255,255,0.22); }
+  .lvl-btn:active { transform: scale(0.98); }
+  .lvl-btn .l-name { font-size: 15px; font-weight: 900; color: #fff8e6; }
+  .lvl-btn .l-meta { font-size: 11px; color: #b8d8ff; margin-top: 2px; }
+  .lvl-btn .l-stars { font-size: 17px; letter-spacing: 2px; color: #ffd666; }
 
-  .locked-row {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px;
+  .ctrl-hint {
+    font-size: 11px; color: #c4daf7; line-height: 1.45;
+    background: rgba(255,255,255,0.06); border-radius: 12px; padding: 8px 10px;
     margin-bottom: 12px;
   }
-  .locked-ch {
-    background: rgba(255,255,255,0.05);
-    border: 1px dashed rgba(255,255,255,0.18);
-    border-radius: 12px; padding: 8px 4px; text-align: center;
+  .btn-primary {
+    width: 100%; padding: 13px 16px; border-radius: 14px; border: none;
+    background: linear-gradient(135deg, #ffd666, #f39c12);
+    color: #132145; font-size: 16px; font-weight: 900; letter-spacing: 0.4px;
+    cursor: pointer; box-shadow: 0 8px 20px rgba(243, 156, 18, 0.35);
   }
-  .locked-ch .em { font-size: 17px; opacity: 0.65; }
-  .locked-ch .nm { font-size: 11px; font-weight: 800; color: #cbd9ee; margin-top: 2px; }
-  .locked-ch .cs { font-size: 9px; color: #8da6c8; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 1px; }
+  .btn-secondary {
+    padding: 10px 14px; border-radius: 12px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff; font-size: 13px; font-weight: 800; cursor: pointer;
+  }
+  .end-stars { font-size: 38px; letter-spacing: 6px; color: #ffd666; margin: 6px 0 10px; text-shadow: 0 0 18px rgba(255,214,102,0.55); }
+  .end-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 10px 0 16px;
+  }
+  .end-stat {
+    background: rgba(255,255,255,0.08); border-radius: 12px; padding: 8px 4px;
+    font-size: 12px; font-weight: 900; color: #ffe699;
+  }
+  .end-stat img { width: 22px; height: 22px; display: block; margin: 0 auto 4px; object-fit: contain; }
+  .end-actions { display: flex; gap: 8px; }
+  .end-actions .btn-primary { flex: 1; }
 
-  .tips-mini { font-size: 11px; color: #b9d7f8; line-height: 1.45; opacity: 0.92; }
-
-  /* STARS RESULT */
-  .stars-big { font-size: 40px; letter-spacing: 8px; margin: 6px 0 12px; color: #ffd666; text-shadow: 0 4px 16px rgba(255, 214, 102, 0.5); }
-  .stars-big .dim { color: rgba(255,255,255,0.2); text-shadow: none; }
-  .result-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-    margin-bottom: 14px;
-  }
-  .rbox {
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.14);
-    border-radius: 12px; padding: 8px 4px;
-    display: flex; flex-direction: column; align-items: center; gap: 3px;
-  }
-  .rbox img { width: 22px; height: 22px; object-fit: contain; }
-  .rbox .v { font-size: 16px; font-weight: 900; color: #ffd666; }
-  .rbox .k { font-size: 9px; text-transform: uppercase; color: #b7d7ff; letter-spacing: 0.5px; }
-  .result-note { font-size: 12px; color: #cfe6ff; margin-bottom: 14px; }
-
-  .btn-row { display: flex; flex-direction: column; gap: 8px; }
-  .btn {
-    display: inline-block; width: 100%; border: none; border-radius: 999px;
-    padding: 12px 20px; font-size: 15px; font-weight: 900; letter-spacing: 0.6px;
-    text-transform: uppercase; color: #132145;
-    background: linear-gradient(180deg, #ffe28a, #f6b93b);
-    box-shadow: 0 6px 18px rgba(246, 185, 59, 0.42);
-    cursor: pointer; transition: transform 0.1s ease;
-  }
-  .btn:active { transform: scale(0.97); }
-  .btn.secondary {
-    background: rgba(255, 255, 255, 0.12);
-    color: #e6f2ff;
-    border: 1.5px solid rgba(255, 255, 255, 0.25);
-    box-shadow: none;
-  }
-  .btn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-
-  .banner-toast {
-    position: fixed;
-    top: max(112px, 16vh);
-    left: 50%; transform: translateX(-50%);
-    background: rgba(11, 24, 56, 0.82);
-    border: 1.5px solid rgba(255, 224, 145, 0.65);
-    color: #ffe89e;
-    font-weight: 900; font-size: 14px; letter-spacing: 0.7px; text-transform: uppercase;
+  .toast {
+    position: fixed; left: 50%; top: 18%; transform: translateX(-50%) scale(0.92);
+    background: linear-gradient(135deg, rgba(255, 214, 102, 0.94), rgba(243, 156, 18, 0.94));
+    color: #132145; font-weight: 900; font-size: 14px; letter-spacing: 0.5px;
     padding: 7px 16px; border-radius: 999px;
-    pointer-events: none; z-index: 18;
-    opacity: 0; transition: opacity 0.25s ease;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+    pointer-events: none; opacity: 0; z-index: 20;
+    transition: opacity 0.18s ease, transform 0.18s ease;
     white-space: nowrap;
   }
-  .banner-toast.show { opacity: 1; }
+  .toast.show { opacity: 1; transform: translateX(-50%) scale(1); }
 
-  .hud-actions { display: flex; align-items: center; gap: 6px; pointer-events: auto; }
-  .btn-mute {
-    pointer-events: auto;
-    background: rgba(11, 24, 56, 0.78);
-    border: 1.5px solid rgba(255, 224, 145, 0.42);
-    color: #fff; font-size: 14px; font-weight: 800;
-    border-radius: 999px; min-width: 34px; height: 28px; padding: 0 9px;
-    cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
-  }
-  .btn-mute:active { transform: scale(0.94); }
-  .btn-mute.muted { opacity: 0.65; border-color: rgba(255,255,255,0.22); }
-  .menu-top-bar { display: flex; justify-content: flex-end; margin-bottom: 4px; }
-  .menu-mute-btn {
-    background: rgba(255,255,255,0.09); border: 1px solid rgba(255,224,145,0.35);
-    color: #e6f2ff; font-size: 11px; font-weight: 800; border-radius: 999px;
-    padding: 4px 10px; cursor: pointer;
-  }
-
-  /* Landscape: keep result card on the right so it never covers Pava on the left */
-  @media (orientation: landscape) and (min-width: 560px) {
-    #resultOverlay {
-      justify-content: flex-end;
-      padding: 12px max(22px, 4vw) 12px 12px;
-      background: linear-gradient(90deg, rgba(7, 15, 36, 0.04) 0%, rgba(7, 15, 36, 0.14) 38%, rgba(7, 15, 36, 0.48) 100%);
-    }
-    #resultOverlay .card {
-      max-width: min(350px, 54vw);
-      padding: 14px 16px;
-    }
-    #resultOverlay .title { font-size: 21px; margin-bottom: 2px; }
-    #resultOverlay .stars-big { font-size: 28px; letter-spacing: 6px; margin: 2px 0 8px; }
-    #resultOverlay .result-grid { margin-bottom: 8px; gap: 5px; }
-    #resultOverlay .rbox { padding: 5px 4px; }
-    #resultOverlay .rbox .v { font-size: 14px; }
-    #resultOverlay .result-note { font-size: 11px; margin-bottom: 8px; }
-    #resultOverlay .btn { padding: 9px 14px; font-size: 13px; }
+  @media (max-height: 450px) {
+    .ctrl-btn { width: 56px; height: 56px; font-size: 9px; }
+    .ctrl-btn .ico { font-size: 17px; }
+    .card { padding: 14px 16px; }
+    .card h1 { font-size: 22px; }
   }
 </style>
 </head>
 <body>
 <canvas id="game"></canvas>
 
-<!-- HUD -->
+<div id="toast" class="toast">TAIL FAN!</div>
+
 <div id="hud" class="hud hidden">
   <div class="hud-left">
     <div class="pill">
       <div class="lvl-row">
-        <span class="lvl-tag" id="hudLevel">Winter 1-1</span>
-        <span class="hearts" id="hudHearts">♥♥♥</span>
+        <span id="hudLvl" class="lvl-tag">WINTER 1-1</span>
+        <span id="hudHearts" class="hearts">♥♥♥</span>
       </div>
-      <div class="prog-track"><div class="prog-fill" id="hudProg"></div></div>
+      <div class="prog-track"><div id="progFill" class="prog-fill"></div></div>
     </div>
     <div class="pill bars-box">
-      <div class="mini-bar-row">
-        <span class="lbl">Wing</span>
-        <div class="mini-track"><div class="mini-fill-fly" id="hudFlyBar"></div></div>
-      </div>
-      <div class="mini-bar-row">
-        <span class="lbl">Tail</span>
-        <div class="mini-track"><div class="mini-fill-fan" id="hudFanBar"></div></div>
-      </div>
+      <div class="mini-bar-row"><span class="lbl">Wing</span><div class="mini-track"><div id="flyFill" class="mini-fill-fly"></div></div></div>
+      <div class="mini-bar-row"><span class="lbl">Tail</span><div class="mini-track"><div id="fanFill" class="mini-fill-fan"></div></div></div>
     </div>
   </div>
   <div class="hud-right">
     <div class="pill items-pill">
-      <span class="item-stat"><img src="assets/pickup-coin.webp" alt=""/><span class="v" id="cntCoin">0</span></span>
-      <span class="item-stat"><img src="assets/pickup-egg.webp" alt=""/><span class="v" id="cntEgg">0</span></span>
-      <span class="item-stat"><img src="assets/pickup-corn.webp" alt=""/><span class="v" id="cntCorn">0</span></span>
-      <span class="item-stat"><img src="assets/pickup-pomegranate.webp" alt=""/><span class="v" id="cntPom">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-coin.webp" alt="" /><span id="cntCoin" class="v">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-egg.webp" alt="" /><span id="cntEgg" class="v">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-corn.webp" alt="" /><span id="cntCorn" class="v">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-pomegranate.webp" alt="" /><span id="cntPom" class="v">0</span></span>
     </div>
-    <div class="hud-actions"><button class="btn-mute" id="btnMute" aria-label="Toggle sound" title="Toggle sound">🔊</button><button class="btn-pause" id="btnMenuTop">Chapters</button></div>
+    <div class="hud-btns">
+      <button id="btnMute" class="btn-mute" title="Toggle Sound">🔊</button>
+      <button id="btnPause" class="btn-pause">Menu</button>
+    </div>
   </div>
 </div>
 
-<div id="toast" class="banner-toast">ICE SKATE!</div>
-
-<!-- ON-SCREEN MOBILE CONTROLS -->
 <div id="controls" class="controls hidden">
-  <div class="ctrl-group">
-    <button class="ctrl-btn" id="btnDuck" aria-label="Duck"><span class="ico">↓</span><span>Duck</span></button>
-    <button class="ctrl-btn btn-tail" id="btnTail" aria-label="Tail Fan"><span class="ico">✦</span><span>Tail</span></button>
-  </div>
-  <div class="ctrl-group">
-    <button class="ctrl-btn btn-fly" id="btnFly" aria-label="Fly"><span class="ico">🪶</span><span>Fly</span></button>
-    <button class="ctrl-btn" id="btnJump" aria-label="Jump"><span class="ico">↑</span><span>Jump</span></button>
-  </div>
+  <button id="btnTail" class="ctrl-btn btn-tail"><span class="ico">🦚</span><span>Tail</span></button>
+  <button id="btnFly" class="ctrl-btn btn-fly"><span class="ico">🪽</span><span>Fly</span></button>
 </div>
 
-<!-- CHAPTER / LEVEL SELECT OVERLAY -->
+<!-- MENU OVERLAY -->
 <div id="menuOverlay" class="overlay">
   <div class="card">
-    <div class="menu-top-bar"><button class="menu-mute-btn" id="btnMuteMenu" aria-label="Toggle sound">🔊 Sound On</button></div>
-    <div class="title">PAVA'S JOURNEY</div>
-    <div class="subtitle">Guide Pava across winter peaks — jump, glide, fly, skate on ice and unleash her tail fan.</div>
-
-    <div class="chapter-box">
-      <div class="chapter-head">
-        <span class="chapter-name">❄️ Chapter 1 — Winter</span>
-        <span class="chapter-badge" id="winterStarsBadge">0 / 6 ★</span>
-      </div>
-      <div class="level-list">
-        <button class="level-btn" data-level="0" id="lvlBtn0">
-          <div class="lvl-info">
-            <div class="n">Level 1 · Sunrise Trail</div>
-            <div class="d">Ice patches, snowy logs &amp; first chasm</div>
-          </div>
-          <div class="lvl-stars" id="starsLvl0"><span class="dim">★★★</span></div>
-        </button>
-        <button class="level-btn" data-level="1" id="lvlBtn1">
-          <div class="lvl-info">
-            <div class="n">Level 2 · Frost Peak</div>
-            <div class="d">Rolling snowballs, high ledges &amp; fast ice</div>
-          </div>
-          <div class="lvl-stars" id="starsLvl1"><span class="dim">★★★</span></div>
-        </button>
-      </div>
+    <div class="badge">Chapter 1 · Winter</div>
+    <h1>Pava's Journey</h1>
+    <p class="subtitle">Run behind Pava along snowy mountain trails, skate on ice, soar over chasms, and unleash her Tail Fan superpower!</p>
+    <div class="chapters-row">
+      <div class="chap active"><span class="c-ico">❄️</span>Winter<span class="c-st">2 Levels</span></div>
+      <div class="chap"><span class="c-ico">🌸</span>Spring<span class="c-st">Coming Soon</span></div>
+      <div class="chap"><span class="c-ico">☀️</span>Summer<span class="c-st">Coming Soon</span></div>
+      <div class="chap"><span class="c-ico">🍂</span>Autumn<span class="c-st">Coming Soon</span></div>
     </div>
-
-    <div class="locked-row">
-      <div class="locked-ch"><div class="em">🌸</div><div class="nm">Spring</div><div class="cs">Coming Soon</div></div>
-      <div class="locked-ch"><div class="em">☀️</div><div class="nm">Summer</div><div class="cs">Coming Soon</div></div>
-      <div class="locked-ch"><div class="em">🍂</div><div class="nm">Autumn</div><div class="cs">Coming Soon</div></div>
+    <div class="levels-list">
+      <button class="lvl-btn" data-lvl="0">
+        <div>
+          <div class="l-name">1-1 · Sunrise Trail</div>
+          <div class="l-meta">3-lane snowy path · Ice skating &amp; first chasm</div>
+        </div>
+        <div id="menuStars0" class="l-stars">☆☆☆</div>
+      </button>
+      <button class="lvl-btn" data-lvl="1">
+        <div>
+          <div class="l-name">1-2 · Frost Peak</div>
+          <div class="l-meta">Faster mountain run · Rolling snowballs &amp; icy cliffs</div>
+        </div>
+        <div id="menuStars1" class="l-stars">☆☆☆</div>
+      </button>
     </div>
-
-    <div class="tips-mini">Keys: Space/↑ Jump (hold Glide) · Shift/E Fly · ↓ Duck · F Tail Fan</div>
+    <div class="ctrl-hint">
+      <b>Touch:</b> Swipe <b>← →</b> Lanes · <b>↑</b> / Tap Jump (Hold Glide) · <b>↓</b> Duck · <b>Fly</b> &amp; <b>Tail</b> buttons<br/>
+      <b>Keys:</b> ← → / A D · ↑ W Space · ↓ S Duck · Shift/E Fly · F Tail
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button id="btnQuickPlay" class="btn-primary" style="flex:1;">Play Sunrise Trail</button>
+      <button id="btnMuteMenu" class="btn-secondary">🔊 Sound On</button>
+    </div>
   </div>
 </div>
 
-<!-- LEVEL COMPLETE / GAME OVER OVERLAY -->
-<div id="resultOverlay" class="overlay hidden">
+<!-- END / COMPLETE OVERLAY -->
+<div id="endOverlay" class="overlay hidden">
   <div class="card">
-    <div class="title" id="resTitle">LEVEL COMPLETE!</div>
-    <div class="stars-big" id="resStars">★★★</div>
-    <div class="result-grid">
-      <div class="rbox"><img src="assets/pickup-coin.webp" alt=""/><span class="v" id="resCoin">0</span><span class="k">Coins</span></div>
-      <div class="rbox"><img src="assets/pickup-egg.webp" alt=""/><span class="v" id="resEgg">0</span><span class="k">Eggs</span></div>
-      <div class="rbox"><img src="assets/pickup-corn.webp" alt=""/><span class="v" id="resCorn">0</span><span class="k">Corn</span></div>
-      <div class="rbox"><img src="assets/pickup-pomegranate.webp" alt=""/><span class="v" id="resPom">0</span><span class="k">Pomegr.</span></div>
+    <div id="endBadge" class="badge">Level Complete!</div>
+    <h1 id="endTitle">Sunrise Trail</h1>
+    <div id="endStars" class="end-stars">★★★</div>
+    <p id="endMsg" class="subtitle">Pava crossed the snowy finish arch!</p>
+    <div class="end-grid">
+      <div class="end-stat"><img src="assets/pickup-coin.webp" alt="" /><span id="endCoin">0</span></div>
+      <div class="end-stat"><img src="assets/pickup-egg.webp" alt="" /><span id="endEgg">0</span></div>
+      <div class="end-stat"><img src="assets/pickup-corn.webp" alt="" /><span id="endCorn">0</span></div>
+      <div class="end-stat"><img src="assets/pickup-pomegranate.webp" alt="" /><span id="endPom">0</span></div>
     </div>
-    <div class="result-note" id="resNote">Clean run! No hits taken.</div>
-    <div class="btn-row">
-      <button class="btn" id="btnNext">Next Level</button>
-      <div class="btn-pair">
-        <button class="btn secondary" id="btnRetry">Retry</button>
-        <button class="btn secondary" id="btnChapters">Chapters</button>
-      </div>
+    <div class="end-actions">
+      <button id="btnEndMenu" class="btn-secondary">Chapters</button>
+      <button id="btnEndReplay" class="btn-secondary">Replay</button>
+      <button id="btnEndNext" class="btn-primary">Next Level</button>
     </div>
   </div>
 </div>
 
 <script>
 (() => {
+  const params = new URLSearchParams(location.search);
+  const DEMO_MODE = params.get('demo') === '1';
+  const SHORT_DEMO = params.get('short') === '1';
+  const START_LVL = parseInt(params.get('lvl') || '0', 10) || 0;
+
   const canvas = document.getElementById('game');
   const ctx = canvas.getContext('2d');
+  let W = window.innerWidth, H = window.innerHeight, DPR = Math.min(window.devicePixelRatio || 1, 2);
 
-  const hudEl = document.getElementById('hud');
-  const controlsEl = document.getElementById('controls');
-  const menuOverlay = document.getElementById('menuOverlay');
-  const resultOverlay = document.getElementById('resultOverlay');
-  const toastEl = document.getElementById('toast');
-
-  const hudLevelEl = document.getElementById('hudLevel');
-  const hudHeartsEl = document.getElementById('hudHearts');
-  const hudProgEl = document.getElementById('hudProg');
-  const hudFlyBar = document.getElementById('hudFlyBar');
-  const hudFanBar = document.getElementById('hudFanBar');
-  const cntCoinEl = document.getElementById('cntCoin');
-  const cntEggEl = document.getElementById('cntEgg');
-  const cntCornEl = document.getElementById('cntCorn');
-  const cntPomEl = document.getElementById('cntPom');
-
-  const btnDuck = document.getElementById('btnDuck');
-  const btnTail = document.getElementById('btnTail');
-  const btnFly = document.getElementById('btnFly');
-  const btnJump = document.getElementById('btnJump');
-
-  const params = new URLSearchParams(location.search);
-  const DEMO = params.get('demo') === '1';
-  const SHORT_DEMO = params.get('short') === '1';
-  const START_LEVEL = params.has('level') ? Math.max(0, Math.min(1, Number(params.get('level')) || 0)) : -1;
-
-  let W = 390, H = 844, DPR = 2;
   function resize() {
-    DPR = Math.min(window.devicePixelRatio || 1, 2);
     W = window.innerWidth;
     H = window.innerHeight;
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
     canvas.width = Math.round(W * DPR);
     canvas.height = Math.round(H * DPR);
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   }
-  resize();
   window.addEventListener('resize', resize);
+  resize();
 
   // Saved stars in localStorage
   const STORE_KEY = 'pava_journey_stars_v1';
   function loadStars() {
     try {
       const d = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
-      return { 0: Number(d[0] || 0), 1: Number(d[1] || 0) };
-    } catch { return { 0: 0, 1: 0 }; }
+      return (d && typeof d === 'object') ? d : {};
+    } catch { return {}; }
   }
   function saveStar(lvlIdx, stars) {
     const cur = loadStars();
-    if (stars > (cur[lvlIdx] || 0)) {
+    if ((cur[lvlIdx] || 0) < stars) {
       cur[lvlIdx] = stars;
       try { localStorage.setItem(STORE_KEY, JSON.stringify(cur)); } catch {}
     }
-    refreshMenuStars();
   }
   function starHtml(n) {
-    let s = '';
-    for (let i = 0; i < 3; i++) s += i < n ? '★' : '<span class="dim">★</span>';
-    return s;
+    return '★'.repeat(n) + '☆'.repeat(Math.max(0, 3 - n));
   }
   function refreshMenuStars() {
     const st = loadStars();
-    document.getElementById('starsLvl0').innerHTML = starHtml(st[0]);
-    document.getElementById('starsLvl1').innerHTML = starHtml(st[1]);
-    document.getElementById('winterStarsBadge').textContent = (st[0] + st[1]) + ' / 6 ★';
+    const s0 = document.getElementById('menuStars0');
+    const s1 = document.getElementById('menuStars1');
+    if (s0) s0.textContent = starHtml(st[0] || 0);
+    if (s1) s1.textContent = starHtml(st[1] || 0);
   }
   refreshMenuStars();
 
@@ -528,13 +443,8 @@
   syncMuteUI();
 
   const SFX = (() => {
-    let ac = null;
-    let master = null;
-    let noiseBuf = null;
-    let windGain = null;
-    let stepAcc = 0;
-    let flapAcc = 0;
-    let skateAcc = 0;
+    let ac = null, master = null, noiseBuf = null, windGain = null;
+    let stepAcc = 0, flapAcc = 0, skateAcc = 0;
 
     function ensure() {
       if (isMuted) return null;
@@ -546,7 +456,6 @@
           master = ac.createGain();
           master.gain.value = 0.65;
           master.connect(ac.destination);
-          // Shared 2-second white noise buffer for wind, snow steps, ice swish, wing flaps
           const len = ac.sampleRate * 2;
           noiseBuf = ac.createBuffer(1, len, ac.sampleRate);
           const data = noiseBuf.getChannelData(0);
@@ -556,110 +465,76 @@
             last = (last + 0.06 * w) / 1.06;
             data[i] = w * 0.5 + last * 1.4;
           }
-          // Soft winter wind ambience loop
           const src = ac.createBufferSource();
           src.buffer = noiseBuf;
           src.loop = true;
           const bp = ac.createBiquadFilter();
-          bp.type = 'bandpass';
-          bp.frequency.value = 340;
-          bp.Q.value = 1.6;
+          bp.type = 'bandpass'; bp.frequency.value = 340; bp.Q.value = 1.6;
           const lfo = ac.createOscillator();
           const lfoG = ac.createGain();
-          lfo.frequency.value = 0.17;
-          lfoG.gain.value = 110;
-          lfo.connect(lfoG);
-          lfoG.connect(bp.frequency);
-          windGain = ac.createGain();
-          windGain.gain.value = 0.0001;
-          src.connect(bp);
-          bp.connect(windGain);
-          windGain.connect(master);
-          src.start();
-          lfo.start();
-        } catch {
-          return null;
-        }
+          lfo.frequency.value = 0.17; lfoG.gain.value = 110;
+          lfo.connect(lfoG); lfoG.connect(bp.frequency);
+          windGain = ac.createGain(); windGain.gain.value = 0.0001;
+          src.connect(bp); bp.connect(windGain); windGain.connect(master);
+          src.start(); lfo.start();
+        } catch { return null; }
       }
-      if (ac.state === 'suspended') {
-        ac.resume().catch(() => {});
-      }
+      if (ac.state === 'suspended') ac.resume().catch(() => {});
       return ac;
     }
 
     function setWind(active) {
       if (!ac || !windGain) return;
       const target = (!isMuted && active) ? 0.032 : 0.0001;
-      try {
-        windGain.gain.setTargetAtTime(target, ac.currentTime, 0.25);
-      } catch {}
+      try { windGain.gain.setTargetAtTime(target, ac.currentTime, 0.25); } catch {}
     }
 
     function tone(freq0, freq1, dur, type, vol, delay = 0) {
       const a = ensure();
       if (!a) return;
       const t0 = a.currentTime + delay;
-      const osc = a.createOscillator();
-      const g = a.createGain();
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
       osc.type = type;
       osc.frequency.setValueAtTime(freq0, t0);
       if (freq1 !== freq0) osc.frequency.exponentialRampToValueAtTime(Math.max(20, freq1), t0 + dur);
       g.gain.setValueAtTime(0.0001, t0);
       g.gain.linearRampToValueAtTime(vol, t0 + 0.012);
       g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-      osc.connect(g);
-      g.connect(master);
-      osc.start(t0);
-      osc.stop(t0 + dur + 0.02);
+      osc.connect(g); g.connect(master);
+      osc.start(t0); osc.stop(t0 + dur + 0.02);
     }
 
     function noiseBurst(freq, q, dur, vol, type = 'bandpass', delay = 0) {
       const a = ensure();
       if (!a || !noiseBuf) return;
       const t0 = a.currentTime + delay;
-      const src = a.createBufferSource();
+      const src = ac.createBufferSource();
       src.buffer = noiseBuf;
-      const flt = a.createBiquadFilter();
-      flt.type = type;
-      flt.frequency.setValueAtTime(freq, t0);
-      flt.Q.value = q;
-      const g = a.createGain();
+      const flt = ac.createBiquadFilter();
+      flt.type = type; flt.frequency.setValueAtTime(freq, t0); flt.Q.value = q;
+      const g = ac.createGain();
       g.gain.setValueAtTime(0.0001, t0);
       g.gain.linearRampToValueAtTime(vol, t0 + 0.01);
       g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-      src.connect(flt);
-      flt.connect(g);
-      g.connect(master);
+      src.connect(flt); flt.connect(g); g.connect(master);
       src.start(t0, Math.random() * 1.2, dur + 0.03);
     }
 
     return {
       unlock() { ensure(); },
       setWind,
-      step() {
-        noiseBurst(950 + Math.random() * 350, 1.8, 0.055, 0.075, 'bandpass');
-      },
-      skateSwish() {
-        noiseBurst(2600 + Math.random() * 500, 2.2, 0.17, 0.055, 'highpass');
-      },
-      jump() {
-        tone(270, 560, 0.14, 'sine', 0.12);
-        noiseBurst(700, 1.2, 0.07, 0.06, 'bandpass');
-      },
-      wingFlap() {
-        noiseBurst(420, 1.0, 0.11, 0.11, 'lowpass');
-        tone(190, 120, 0.09, 'triangle', 0.05);
-      },
+      step() { noiseBurst(950 + Math.random() * 350, 1.8, 0.055, 0.075, 'bandpass'); },
+      lane() { noiseBurst(1200, 1.2, 0.08, 0.07, 'bandpass'); tone(340, 480, 0.07, 'sine', 0.06); },
+      skateSwish() { noiseBurst(2600 + Math.random() * 500, 2.2, 0.17, 0.055, 'highpass'); },
+      jump() { tone(270, 560, 0.14, 'sine', 0.12); noiseBurst(700, 1.2, 0.07, 0.06, 'bandpass'); },
+      duck() { noiseBurst(600, 1.4, 0.09, 0.07, 'lowpass'); tone(260, 180, 0.09, 'triangle', 0.06); },
+      wingFlap() { noiseBurst(420, 1.0, 0.11, 0.11, 'lowpass'); tone(190, 120, 0.09, 'triangle', 0.05); },
       pickup(kind) {
-        if (kind === 'coin') {
-          tone(880, 1320, 0.12, 'sine', 0.12);
-          tone(1320, 1760, 0.14, 'triangle', 0.08, 0.05);
-        } else if (kind === 'egg') {
-          tone(659, 988, 0.16, 'sine', 0.12);
-          tone(988, 1319, 0.18, 'sine', 0.09, 0.07);
-        } else if (kind === 'corn') {
-          tone(587, 880, 0.11, 'triangle', 0.11);
-        } else if (kind === 'pomegranate') {
+        if (kind === 'coin') { tone(880, 1320, 0.12, 'sine', 0.12); tone(1320, 1760, 0.14, 'triangle', 0.08, 0.05); }
+        else if (kind === 'egg') { tone(659, 988, 0.16, 'sine', 0.12); tone(988, 1319, 0.18, 'sine', 0.09, 0.07); }
+        else if (kind === 'corn') { tone(587, 880, 0.11, 'triangle', 0.11); }
+        else if (kind === 'pomegranate') {
           tone(523, 523, 0.22, 'sine', 0.10, 0);
           tone(659, 659, 0.22, 'sine', 0.09, 0.04);
           tone(784, 784, 0.24, 'triangle', 0.09, 0.08);
@@ -672,21 +547,13 @@
         tone(523, 1047, 0.28, 'sine', 0.10, 0.07);
         tone(659, 1319, 0.32, 'sine', 0.09, 0.14);
       },
-      smash() {
-        noiseBurst(380, 0.8, 0.14, 0.14, 'lowpass');
-        tone(220, 95, 0.12, 'triangle', 0.12);
-      },
-      hit() {
-        tone(185, 62, 0.22, 'sawtooth', 0.11);
-        noiseBurst(320, 0.8, 0.18, 0.13, 'lowpass');
-      },
+      smash() { noiseBurst(380, 0.8, 0.14, 0.14, 'lowpass'); tone(220, 95, 0.12, 'triangle', 0.12); },
+      hit() { tone(185, 62, 0.22, 'sawtooth', 0.11); noiseBurst(320, 0.8, 0.18, 0.13, 'lowpass'); },
       finish(won) {
         if (won) {
-          const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
-          notes.forEach((n, i) => tone(n, n, 0.26, i === 4 ? 'triangle' : 'sine', 0.11, i * 0.09));
+          [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => tone(n, n, 0.26, i === 4 ? 'triangle' : 'sine', 0.11, i * 0.09));
         } else {
-          const notes = [392, 349.23, 293.66];
-          notes.forEach((n, i) => tone(n, n * 0.96, 0.24, 'triangle', 0.09, i * 0.14));
+          [392, 349.23, 293.66].forEach((n, i) => tone(n, n * 0.96, 0.24, 'triangle', 0.09, i * 0.14));
         }
       },
       tick(dt, p, isPlaying) {
@@ -694,35 +561,27 @@
         if (!isPlaying || isMuted) return;
         if (p.onGround && !p.skating && !p.inGapFall) {
           stepAcc += dt;
-          if (stepAcc >= 0.26) { stepAcc = 0; this.step(); }
-        } else {
-          stepAcc = 0.18;
-        }
+          if (stepAcc >= 0.24) { stepAcc = 0; this.step(); }
+        } else stepAcc = 0.16;
         if (p.skating) {
           skateAcc += dt;
-          if (skateAcc >= 0.52) { skateAcc = 0; this.skateSwish(); }
-        } else {
-          skateAcc = 0.45;
-        }
+          if (skateAcc >= 0.50) { skateAcc = 0; this.skateSwish(); }
+        } else skateAcc = 0.42;
         if (p.flying) {
           flapAcc += dt;
-          if (flapAcc >= 0.23) { flapAcc = 0; this.wingFlap(); }
-        } else {
-          flapAcc = 0.18;
-        }
+          if (flapAcc >= 0.22) { flapAcc = 0; this.wingFlap(); }
+        } else flapAcc = 0.16;
       }
     };
   })();
 
+  let state = 'menu'; // menu | playing | complete | gameover
   function toggleMute(e) {
     if (e) { e.preventDefault(); e.stopPropagation(); }
     isMuted = !isMuted;
     try { localStorage.setItem(MUTE_KEY, isMuted ? '1' : '0'); } catch {}
     syncMuteUI();
-    if (!isMuted) {
-      SFX.unlock();
-      SFX.pickup('coin');
-    }
+    if (!isMuted) { SFX.unlock(); SFX.pickup('coin'); }
     SFX.setWind(state === 'playing');
   }
   if (btnMute) btnMute.addEventListener('click', toggleMute);
@@ -730,14 +589,16 @@
   window.addEventListener('pointerdown', () => SFX.unlock(), { passive: true });
   window.addEventListener('keydown', () => SFX.unlock(), { passive: true });
 
-  // Assets
-  const assets = {};
+  // =========================================================================
+  // ASSETS LOADING
+  // =========================================================================
   let meta = null;
+  const imgs = {};
   function loadImage(src) {
     return new Promise((res, rej) => {
       const im = new Image();
       im.onload = () => res(im);
-      im.onerror = () => rej(new Error('Failed: ' + src));
+      im.onerror = () => rej(new Error('Failed to load ' + src));
       im.src = src;
     });
   }
@@ -746,16 +607,8 @@
     meta = await fetch('assets/sprites.json').then(r => r.json());
     const manifest = {
       sky: 'assets/bg-sky.webp',
-      trees: 'assets/bg-mid-trees.webp',
-      trail: 'assets/bg-trail.webp',
-      run: meta.animations.run.file,
-      jump: meta.animations.jump.file,
-      glide: meta.animations.glide.file,
-      fly: meta.animations.fly.file,
-      skate: meta.animations.skate.file,
-      fan: meta.animations.fan.file,
-      stumble: meta.animations.stumble.file,
-      duck: meta.animations.duck.file,
+      fir: 'assets/prop-fir.webp',
+      lantern: 'assets/prop-lantern.webp',
       log: 'assets/obs-log.webp',
       rock: 'assets/obs-rock.webp',
       branch: 'assets/obs-branch.webp',
@@ -764,388 +617,392 @@
       egg: 'assets/pickup-egg.webp',
       corn: 'assets/pickup-corn.webp',
       pomegranate: 'assets/pickup-pomegranate.webp',
-      chasmGorge: 'assets/chasm-gorge.webp',
-      cliffEdge: 'assets/cliff-edge.webp',
-      snowLedge: 'assets/snow-ledge.webp',
     };
+    for (const [k, a] of Object.entries(meta.animations)) {
+      manifest['pava_' + k] = a.file;
+    }
     await Promise.all(Object.entries(manifest).map(async ([k, src]) => {
-      assets[k] = await loadImage(src);
+      imgs[k] = await loadImage(src);
     }));
-    state = 'menu';
-    if (START_LEVEL >= 0) {
-      startLevel(START_LEVEL);
+    initSnowflakes();
+    if (DEMO_MODE) {
+      startLevel(START_LVL);
     }
+    requestAnimationFrame(loop);
   }
 
-  // Layout geometry: Pava framed nicely above bottom controls
-  function getLayout() {
+  // =========================================================================
+  // PERSPECTIVE PROJECTION (2.5D BEHIND-THE-RUNNER)
+  // =========================================================================
+  const Z_MAX = 135;
+  const CAM_DEPTH = 15.5;
+
+  function getCam() {
     const isPortrait = H > W;
-    const surfaceRatio = meta ? meta.trailSurfaceRatio : 0.6812;
-    let pavaSize, groundY, trailDrawH, pavaX;
-    if (isPortrait) {
-      pavaSize = Math.round(Math.max(195, Math.min(W * 0.72, H * 0.33, 305)));
-      groundY = Math.round(H * 0.755);
-      trailDrawH = Math.round(Math.max(H * 0.38, (H - groundY) / (1 - surfaceRatio) + 28));
-      pavaX = Math.round(Math.max(W * 0.39, pavaSize * 0.49 + 8));
-    } else {
-      pavaSize = Math.round(Math.max(150, Math.min(H * 0.48, W * 0.23, 300)));
-      groundY = Math.round(H * 0.78);
-      trailDrawH = Math.round(Math.max(H * 0.42, (H - groundY) / (1 - surfaceRatio) + 20));
-      pavaX = Math.round(W * 0.22);
-    }
-    const trailTopY = Math.round(groundY - trailDrawH * surfaceRatio);
-    return { isPortrait, trailDrawH, trailTopY, groundY, pavaSize, pavaX };
+    const horizonY = H * (isPortrait ? 0.37 : 0.37);
+    const groundBaseY = H * (isPortrait ? 0.80 : 0.83);
+    const laneWidth = isPortrait
+      ? Math.min(W * 0.275, H * 0.165)
+      : Math.min(W * 0.21, H * 0.30);
+    const pavaSize = Math.round(isPortrait
+      ? Math.min(W * 0.45, H * 0.255)
+      : Math.min(W * 0.26, H * 0.40));
+    const camX = pava.laneX * 0.28;
+    return { isPortrait, horizonY, groundBaseY, laneWidth, pavaSize, camX };
+  }
+
+  function project(cam, laneX, zRel, yWorld = 0) {
+    const d = Math.max(1.2, zRel + CAM_DEPTH);
+    const scale = CAM_DEPTH / d;
+    const syGround = cam.horizonY + (cam.groundBaseY - cam.horizonY) * scale;
+    const sx = W * 0.5 + (laneX - cam.camX) * cam.laneWidth * scale;
+    const sy = syGround - yWorld * scale;
+    return { sx, sy, syGround, scale };
   }
 
   // =========================================================================
-  // LEVEL DEFINITIONS (Chapter 1: Winter — 2 Hand-Designed Levels with Finish)
+  // GAME STATE & LEVEL DESIGN (Chapter 1 Winter: Sunrise Trail & Frost Peak)
   // =========================================================================
-  function buildLevelData(lvlIdx) {
-    const L = getLayout();
-    const ps = L.pavaSize;
-    const obstacles = [];
-    const pickups = [];
-    const iceZones = [];
-    const gaps = [];
-    const ledges = [];
-
-    const addObs = (type, wx) => {
-      const sz = meta.props[type];
-      let w, h, yOff = 0, vx = 0;
-      if (type === 'log') {
-        w = Math.round(ps * 0.48); h = Math.round(w * (sz[1] / sz[0]));
-      } else if (type === 'rock') {
-        w = Math.round(ps * 0.36); h = Math.round(w * (sz[1] / sz[0]));
-      } else if (type === 'branch') {
-        w = Math.round(ps * 0.64); h = Math.round(w * (sz[1] / sz[0]));
-        yOff = Math.round(ps * 0.44);
-      } else if (type === 'snowball') {
-        w = Math.round(ps * 0.25); h = w;
-        vx = lvlIdx === 0 ? -105 : -145;
-      }
-      obstacles.push({ type, wx, w, h, yOff, vx, rot: 0, smashed: false, hit: false });
-    };
-
-    const addItem = (kind, wx, yOff) => {
-      pickups.push({ kind, wx, yOff, bob: (wx * 0.02) % 6.28, taken: false });
-    };
-
-    const addCurve = (kind, xStart, count, spacing, baseY, ampY) => {
-      for (let i = 0; i < count; i++) {
-        const t = count > 1 ? i / (count - 1) : 0.5;
-        const y = baseY + Math.sin(t * Math.PI) * ampY;
-        addItem(kind, xStart + i * spacing, y);
-      }
-    };
-
-    if (lvlIdx === 0) {
-      // LEVEL 1: SUNRISE TRAIL (~50 s full, or ~21 s in SHORT_DEMO)
-      const baseSpeed = 305;
-
-      // Opening warm-up: coins + corn
-      addCurve('coin', 460, 4, 52, 52, 18);
-      addObs('log', 860);
-      addCurve('corn', 810, 3, 55, 130, 38);
-
-      // Ice skating section 1 (figure skater arabesque with curved coins & pomegranate!)
-      iceZones.push({ x0: 1120, x1: 2020 });
-      addCurve('coin', 1200, 6, 62, 56, 48);
-      addItem('pomegranate', 1620, 68);
-      addCurve('coin', 1720, 4, 58, 52, 34);
-
-      // Low branch to duck under + eggs
-      addObs('branch', 2340);
-      addItem('egg', 2320, 42);
-      addItem('egg', 2390, 42);
-
-      // First snowy chasm + elevated snow ledge (requires FLY / GLIDE)
-      gaps.push({ x0: 2740, x1: 3180 });
-      ledges.push({ x0: 2880, x1: 3090, yOff: 135 });
-      addCurve('coin', 2790, 3, 56, 175, 36);
-      addItem('pomegranate', 2985, 185);
-      addItem('egg', 3120, 145);
-
-      // Rolling snowball + ice rock (perfect moment for TAIL FAN superpower!)
-      addObs('snowball', 3820);
-      addCurve('corn', 3480, 3, 56, 56, 18);
-      addObs('rock', 3960);
-      addItem('pomegranate', 3960, 150);
-      addObs('log', 4320);
-      addCurve('coin', 4260, 3, 58, 135, 35);
-
-      if (SHORT_DEMO) {
-        // Short 20s showcase ends right after the tail-fan smash!
-        addCurve('egg', 4620, 3, 60, 56, 22);
-        return {
-          name: 'Winter 1-1', title: 'Sunrise Trail', baseSpeed,
-          finishX: 5050, obstacles, pickups, iceZones, gaps, ledges
-        };
-      }
-
-      // Second half of Level 1 (~50 s total)
-      iceZones.push({ x0: 4720, x1: 5720 });
-      addCurve('coin', 4800, 6, 65, 58, 52);
-      addItem('egg', 5240, 74);
-      addObs('branch', 5450);
-      addCurve('corn', 5410, 3, 54, 42, 0);
-
-      gaps.push({ x0: 6040, x1: 6540 });
-      ledges.push({ x0: 6180, x1: 6410, yOff: 150 });
-      addCurve('coin', 6100, 4, 62, 195, 35);
-      addItem('pomegranate', 6295, 200);
-
-      addObs('snowball', 7250);
-      addObs('log', 7380);
-      addCurve('egg', 7330, 3, 55, 138, 32);
-
-      addObs('branch', 7860);
-      addCurve('corn', 7810, 4, 52, 42, 0);
-
-      iceZones.push({ x0: 8220, x1: 9300 });
-      addCurve('coin', 8320, 7, 62, 56, 56);
-      addItem('pomegranate', 8820, 82);
-      addObs('rock', 9060);
-      addCurve('egg', 9010, 3, 55, 155, 30);
-
-      gaps.push({ x0: 9650, x1: 10180 });
-      addCurve('coin', 9720, 5, 76, 170, 55);
-      addItem('pomegranate', 9910, 225);
-
-      addObs('snowball', 10950);
-      addObs('log', 11100);
-      addObs('branch', 11620);
-      addCurve('corn', 11570, 4, 54, 42, 0);
-
-      iceZones.push({ x0: 12050, x1: 13200 });
-      addCurve('coin', 12160, 7, 68, 56, 48);
-      addItem('pomegranate', 12680, 96);
-      addItem('egg', 12980, 62);
-
-      addObs('rock', 13680);
-      addCurve('coin', 13620, 4, 55, 150, 35);
-      addCurve('egg', 14120, 3, 62, 60, 22);
-
-      return {
-        name: 'Winter 1-1', title: 'Sunrise Trail', baseSpeed,
-        finishX: 14650, obstacles, pickups, iceZones, gaps, ledges
-      };
-    } else {
-      // LEVEL 2: FROST PEAK (~65 s, faster, more snowballs, double chasms, steeper curves)
-      const baseSpeed = 345;
-
-      addCurve('coin', 460, 5, 54, 54, 24);
-      addObs('log', 860);
-      addObs('snowball', 1480);
-      addCurve('corn', 1120, 3, 56, 130, 36);
-
-      iceZones.push({ x0: 1620, x1: 2780 });
-      addCurve('coin', 1700, 7, 66, 56, 58);
-      addObs('branch', 2260);
-      addItem('pomegranate', 2260, 42);
-      addCurve('egg', 2460, 4, 62, 62, 34);
-
-      gaps.push({ x0: 3100, x1: 3680 });
-      ledges.push({ x0: 3260, x1: 3500, yOff: 155 });
-      addCurve('coin', 3160, 5, 72, 195, 45);
-      addItem('pomegranate', 3380, 208);
-
-      addObs('rock', 4120);
-      addObs('snowball', 4850);
-      addCurve('corn', 4080, 3, 56, 155, 32);
-      addObs('branch', 5060);
-      addItem('egg', 5020, 42);
-      addItem('egg', 5095, 42);
-
-      iceZones.push({ x0: 5480, x1: 6820 });
-      addCurve('coin', 5580, 8, 66, 58, 60);
-      addItem('pomegranate', 6180, 105);
-      addObs('log', 6420);
-      addCurve('egg', 6380, 3, 55, 145, 34);
-
-      gaps.push({ x0: 7180, x1: 7780 });
-      ledges.push({ x0: 7310, x1: 7500, yOff: 135 });
-      ledges.push({ x0: 7560, x1: 7740, yOff: 190 });
-      addItem('egg', 7400, 185);
-      addItem('pomegranate', 7650, 240);
-
-      addObs('snowball', 8620);
-      addObs('rock', 8740);
-      addCurve('corn', 8680, 4, 54, 160, 34);
-      addObs('branch', 9320);
-      addCurve('coin', 9280, 4, 52, 42, 0);
-
-      iceZones.push({ x0: 9740, x1: 11200 });
-      addCurve('coin', 9860, 8, 68, 56, 56);
-      addObs('snowball', 11250);
-      addItem('pomegranate', 10520, 92);
-      addObs('branch', 10840);
-      addItem('egg', 10840, 42);
-
-      gaps.push({ x0: 11580, x1: 12220 });
-      ledges.push({ x0: 11780, x1: 12020, yOff: 170 });
-      addCurve('coin', 11660, 6, 72, 205, 42);
-      addItem('pomegranate', 11900, 224);
-
-      addObs('log', 12720);
-      addObs('rock', 13260);
-      addCurve('corn', 13210, 4, 54, 160, 32);
-      addObs('snowball', 14250);
-      addObs('branch', 14420);
-      addCurve('egg', 14370, 3, 55, 42, 0);
-
-      iceZones.push({ x0: 14850, x1: 16450 });
-      addCurve('coin', 14960, 9, 68, 58, 62);
-      addItem('pomegranate', 15650, 108);
-      addObs('rock', 16040);
-      addCurve('egg', 15990, 3, 55, 160, 32);
-
-      gaps.push({ x0: 16820, x1: 17440 });
-      addCurve('coin', 16900, 5, 86, 185, 52);
-      addItem('pomegranate', 17130, 238);
-
-      addObs('snowball', 18420);
-      addObs('log', 18560);
-      addObs('branch', 19100);
-      addCurve('corn', 19040, 4, 54, 42, 0);
-
-      iceZones.push({ x0: 19520, x1: 20900 });
-      addCurve('coin', 19660, 8, 72, 58, 52);
-      addItem('pomegranate', 20320, 95);
-      addCurve('egg', 20600, 3, 62, 62, 24);
-
-      return {
-        name: 'Winter 1-2', title: 'Frost Peak', baseSpeed,
-        finishX: 21500, obstacles, pickups, iceZones, gaps, ledges
-      };
-    }
-  }
-
-  // =========================================================================
-  // GAME STATE
-  // =========================================================================
-  let state = 'loading'; // loading | menu | playing | complete | gameover
-  let currentLevelIdx = 0;
-  let lvl = null;
-  let worldX = 0;
-  let speed = 305;
-  let elapsed = 0;
-  let hearts = 3;
-  let hitsTaken = 0;
-  let invulnTimer = 0;
-  let stumbleTimer = 0;
-  let shakeTimer = 0;
+  let levelIdx = 0;
+  let level = null;
+  let counts = { coin: 0, egg: 0, corn: 0, pomegranate: 0 };
+  let totalCollectibles = 1;
+  let particles = [];
+  let snowflakes = [];
   let toastTimer = 0;
-
-  let scrollSky = 0, scrollTrees = 0, scrollTrail = 0, scrollFg = 0;
-
-  const counts = { coin: 0, egg: 0, corn: 0, pomegranate: 0 };
-  let totalLevelItems = 1;
+  let shakeTimer = 0;
 
   const pava = {
-    yOff: 0,
+    z: 0,
+    speed: 24,
+    lane: 0,         // -1, 0, +1
+    laneX: 0,        // smooth interpolated lane position
+    bankTilt: 0,     // smooth lean tilt during lane switches
+    y: 0,            // height above track (px at scale 1.0)
     vy: 0,
     onGround: true,
     gliding: false,
     flying: false,
-    skating: false,
     ducking: false,
-    duckTime: 0,
-    animTime: 0,
-    jumpBuffer: 0,
-    coyote: 0,
-    flyEnergy: 100,   // 0..100
-    fanCharge: 35,    // 0..100 (fills from pickups)
-    fanTimer: 0,      // >0 when tail-fan superpower active
+    duckTimer: 0,
+    skating: false,
     inGapFall: false,
+    stumbleTimer: 0,
+    invulnTimer: 0,
+    hearts: 3,
+    wingStamina: 100,
+    tailCharge: 0,
+    tailActive: 0,
+    anim: 'run',
+    animT: 0,
+    jumpHeld: false,
+    flyHeld: false,
+    duckHeld: false,
   };
 
-  let jumpHeld = false;
-  let flyHeld = false;
-  let duckHeld = false;
-  let lastJumpTapT = 0;
-
-  let particles = [];
-  let floaters = [];
-  let snowflakes = [];
-  let fgBokeh = [];
-
-  function initAmbient() {
+  function initSnowflakes() {
     snowflakes = [];
-    for (let i = 0; i < 62; i++) {
+    for (let i = 0; i < 42; i++) {
       snowflakes.push({
-        x: Math.random() * W, y: Math.random() * H,
-        r: 1.0 + Math.random() * 2.5,
-        vy: 24 + Math.random() * 44,
-        vx: -16 - Math.random() * 28,
-        alpha: 0.25 + Math.random() * 0.62,
-        wobble: Math.random() * Math.PI * 2,
-      });
-    }
-    fgBokeh = [];
-    for (let i = 0; i < 12; i++) {
-      fgBokeh.push({
-        x: Math.random() * W * 1.4,
-        yFrac: 0.56 + Math.random() * 0.34,
-        r: 6 + Math.random() * 14,
-        warm: Math.random() < 0.55,
-        alpha: 0.08 + Math.random() * 0.14,
+        x: Math.random() * 1600,
+        y: Math.random() * 1000,
+        r: 1.2 + Math.random() * 2.3,
+        vx: -14 - Math.random() * 20,
+        vy: 28 + Math.random() * 44,
+        a: 0.35 + Math.random() * 0.55,
       });
     }
   }
-  initAmbient();
 
   function showToast(msg) {
-    toastEl.textContent = msg;
-    toastEl.classList.add('show');
-    toastTimer = 1.6;
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    toastTimer = 1.45;
   }
 
-  function spawnBurst(x, y, color, count = 10, dir = 0) {
+  function spawnBurst(sx, sy, color, count = 12) {
     for (let i = 0; i < count; i++) {
-      const a = Math.random() * Math.PI * 2;
-      const spd = 45 + Math.random() * 130;
+      const ang = Math.random() * Math.PI * 2;
+      const spd = 45 + Math.random() * 145;
       particles.push({
-        x, y,
-        vx: Math.cos(a) * spd + dir * 70,
-        vy: Math.sin(a) * spd - 60,
-        r: 2 + Math.random() * 3.5,
-        life: 0.38 + Math.random() * 0.26,
-        maxLife: 0.64,
+        x: sx, y: sy,
+        vx: Math.cos(ang) * spd,
+        vy: Math.sin(ang) * spd - 45,
+        r: 2.5 + Math.random() * 3.8,
+        life: 0.38 + Math.random() * 0.32,
+        maxLife: 0.70,
         color,
       });
     }
   }
 
+  function buildScenery(finishZ) {
+    const props = [];
+    for (let z = 12; z <= finishZ + 120; z += 11) {
+      const idx = Math.round(z / 11);
+      // Left & right decorated fir trees
+      props.push({
+        kind: 'fir',
+        z: z + (idx % 3) * 1.4,
+        laneX: -2.35 - (idx % 3) * 0.55,
+        sizeMul: 0.88 + ((idx * 17) % 10) * 0.035,
+      });
+      props.push({
+        kind: 'fir',
+        z: z + ((idx + 1) % 3) * 1.6,
+        laneX: 2.35 + ((idx + 1) % 3) * 0.55,
+        sizeMul: 0.88 + ((idx * 23) % 10) * 0.035,
+      });
+      // Outer forest treeline for lush depth
+      if (idx % 2 === 0) {
+        props.push({ kind: 'fir', z: z + 4, laneX: -4.4 - (idx % 2) * 0.8, sizeMul: 1.18 });
+        props.push({ kind: 'fir', z: z + 6, laneX: 4.4 + (idx % 2) * 0.8, sizeMul: 1.18 });
+      }
+      // Warm glowing wooden lanterns along trail edge every 33 units
+      if (idx % 3 === 1) {
+        const side = (idx % 6 === 1) ? -1.98 : 1.98;
+        props.push({ kind: 'lantern', z: z + 2, laneX: side, sizeMul: 1.0 });
+      }
+    }
+    return props;
+  }
+
+  function buildLevelData(idx) {
+    const obstacles = [];
+    const pickups = [];
+    const iceZones = [];
+    const gaps = [];
+
+    const addObs = (type, z, lane, extra = {}) => {
+      obstacles.push({
+        type, z, lane,
+        span: extra.span || 1, // 1 = single lane, 3 = all lanes
+        vz: type === 'snowball' ? (idx === 0 ? -9 : -13) : 0,
+        rot: 0, smashed: false, hit: false,
+      });
+    };
+    const addItem = (kind, z, lane, y = 26) => {
+      pickups.push({ kind, z, lane, y, bob: (z * 0.35) % 6.28, taken: false });
+    };
+    const addLine = (kind, zStart, count, dz, lane, y = 26, arcY = 0) => {
+      for (let i = 0; i < count; i++) {
+        const t = count > 1 ? i / (count - 1) : 0.5;
+        addItem(kind, zStart + i * dz, lane, y + Math.sin(t * Math.PI) * arcY);
+      }
+    };
+
+    if (idx === 0) {
+      // LEVEL 1: SUNRISE TRAIL (~50 s full at speed 24 -> finishZ = 1200; or ~20 s in SHORT_DEMO -> finishZ = 480)
+      const baseSpeed = 24;
+
+      // 1. Opening sprint: coins center, then lane change right for corn & rock dodge
+      addLine('coin', 28, 5, 8, 0, 26);
+      addObs('rock', 82, 0);
+      addLine('corn', 76, 4, 8, 1, 26);
+
+      // 2. Snowy log to jump over (center + right) with arc of coins
+      addObs('log', 128, 1);
+      addLine('coin', 118, 4, 7, 1, 34, 72);
+
+      // 3. Ice skating section 1 (figure skater arabesque on one foot!)
+      iceZones.push({ z0: 158, z1: 238 });
+      addLine('coin', 166, 4, 9, 0, 28);
+      addItem('pomegranate', 202, -1, 32);
+      addLine('egg', 210, 3, 9, -1, 28);
+
+      // 4. Low overhead branch across all 3 lanes -> DUCK!
+      addObs('branch', 268, 0, { span: 3 });
+      addLine('corn', 260, 3, 8, -1, 18);
+
+      // 5. Dramatic snowy chasm -> FLY or JUMP+GLIDE!
+      gaps.push({ z0: 306, z1: 344 });
+      addLine('coin', 308, 5, 8, 0, 95, 42);
+      addItem('pomegranate', 326, 0, 138);
+
+      // 6. Rolling snowball & rocks -> TAIL FAN superpower showcase!
+      addObs('snowball', 415, 0);
+      addObs('rock', 402, -1);
+      addObs('log', 430, 0);
+      addLine('egg', 392, 4, 9, 0, 28);
+
+      if (SHORT_DEMO) {
+        addLine('coin', 452, 3, 8, 0, 28);
+        return {
+          name: 'Winter 1-1', title: 'Sunrise Trail', baseSpeed,
+          finishZ: 488, obstacles, pickups, iceZones, gaps,
+          scenery: buildScenery(488),
+        };
+      }
+
+      // Second half of Level 1 (~50 s total)
+      addObs('rock', 485, 0);
+      addObs('rock', 485, 1);
+      addLine('corn', 475, 4, 9, -1, 26);
+
+      addObs('branch', 540, 0, { span: 3 });
+      addLine('coin', 532, 3, 8, 0, 18);
+
+      // Ice skating section 2 with rocks to weave around
+      iceZones.push({ z0: 575, z1: 670 });
+      addLine('coin', 585, 5, 9, 1, 28);
+      addObs('rock', 628, 1);
+      addItem('pomegranate', 632, 0, 32);
+      addLine('egg', 640, 3, 9, -1, 28);
+
+      // Chasm 2
+      gaps.push({ z0: 710, z1: 752 });
+      addLine('coin', 714, 5, 8, 0, 98, 45);
+      addItem('pomegranate', 732, 0, 142);
+
+      // Fast weave & jumps
+      addObs('snowball', 835, -1);
+      addObs('log', 810, 0);
+      addLine('corn', 804, 3, 7, 0, 36, 68);
+      addObs('rock', 865, 0);
+      addObs('rock', 865, -1);
+      addLine('coin', 858, 4, 8, 1, 28);
+
+      addObs('branch', 920, 0, { span: 3 });
+      addLine('egg', 912, 3, 8, 1, 18);
+
+      // Ice skating section 3
+      iceZones.push({ z0: 960, z1: 1040 });
+      addLine('coin', 970, 5, 9, 0, 28);
+      addItem('pomegranate', 1015, 0, 34);
+
+      // Final chasm & sprint to finish
+      gaps.push({ z0: 1072, z1: 1110 });
+      addLine('coin', 1076, 4, 8, 0, 98, 38);
+      addObs('snowball', 1170, 0);
+      addLine('egg', 1140, 4, 9, 0, 28);
+
+      return {
+        name: 'Winter 1-1', title: 'Sunrise Trail', baseSpeed,
+        finishZ: 1200, obstacles, pickups, iceZones, gaps,
+        scenery: buildScenery(1200),
+      };
+    } else {
+      // LEVEL 2: FROST PEAK (~65 s at speed 28 -> finishZ = 1820)
+      const baseSpeed = 28;
+
+      addLine('coin', 32, 5, 8, 0, 26);
+      addObs('rock', 82, 0); addObs('rock', 82, -1);
+      addLine('corn', 76, 4, 8, 1, 26);
+
+      addObs('log', 135, 1); addObs('log', 135, 0);
+      addLine('egg', 128, 4, 7, 1, 36, 72);
+
+      addObs('snowball', 225, 1);
+      addObs('branch', 210, 0, { span: 3 });
+      addLine('corn', 202, 3, 8, -1, 18);
+
+      // Ice zone 1
+      iceZones.push({ z0: 255, z1: 355 });
+      addLine('coin', 265, 5, 9, -1, 28);
+      addObs('rock', 310, -1);
+      addItem('pomegranate', 315, 0, 32);
+      addLine('coin', 322, 4, 8, 1, 28);
+
+      // Chasm 1
+      gaps.push({ z0: 395, z1: 444 });
+      addLine('coin', 398, 6, 8, 0, 102, 46);
+      addItem('pomegranate', 420, 0, 148);
+
+      // Snowball alley
+      addObs('snowball', 535, 0);
+      addObs('snowball', 575, -1);
+      addObs('rock', 510, 1);
+      addLine('egg', 500, 4, 9, 0, 28);
+
+      addObs('log', 610, -1); addObs('log', 610, 0); addObs('log', 610, 1);
+      addLine('coin', 602, 4, 7, 0, 36, 74);
+
+      addObs('branch', 675, 0, { span: 3 });
+      addLine('corn', 668, 4, 8, 1, 18);
+
+      // Ice zone 2
+      iceZones.push({ z0: 720, z1: 830 });
+      addObs('rock', 765, 1); addObs('rock', 765, 0);
+      addLine('coin', 745, 5, 9, -1, 28);
+      addItem('pomegranate', 795, 0, 34);
+      addObs('rock', 815, -1);
+
+      // Chasm 2
+      gaps.push({ z0: 875, z1: 928 });
+      addLine('egg', 880, 5, 9, 0, 104, 46);
+      addItem('pomegranate', 902, 0, 150);
+
+      // Mid-peak gauntlet
+      addObs('snowball', 1025, 1);
+      addObs('snowball', 1055, 0);
+      addObs('log', 1015, -1);
+      addLine('coin', 985, 5, 8, 0, 28);
+
+      addObs('branch', 1105, 0, { span: 3 });
+      addObs('rock', 1150, 0); addObs('rock', 1150, 1);
+      addLine('corn', 1142, 4, 8, -1, 26);
+
+      // Chasm 3
+      gaps.push({ z0: 1205, z1: 1255 });
+      addLine('coin', 1210, 5, 8, 0, 102, 44);
+
+      // Ice zone 3
+      iceZones.push({ z0: 1300, z1: 1410 });
+      addLine('egg', 1315, 4, 9, 1, 28);
+      addObs('rock', 1358, 1);
+      addItem('pomegranate', 1365, 0, 34);
+      addLine('coin', 1375, 4, 8, -1, 28);
+
+      // Final climb
+      addObs('snowball', 1510, -1);
+      addObs('snowball', 1545, 1);
+      addObs('log', 1500, 0);
+      addLine('coin', 1492, 4, 7, 0, 36, 72);
+
+      addObs('branch', 1590, 0, { span: 3 });
+      addLine('corn', 1582, 4, 8, 0, 18);
+
+      gaps.push({ z0: 1645, z1: 1695 });
+      addLine('coin', 1650, 5, 8, 0, 104, 46);
+      addItem('pomegranate', 1672, 0, 150);
+
+      addObs('snowball', 1785, 0);
+      addLine('egg', 1740, 4, 9, 0, 28);
+
+      return {
+        name: 'Winter 1-2', title: 'Frost Peak', baseSpeed,
+        finishZ: 1820, obstacles, pickups, iceZones, gaps,
+        scenery: buildScenery(1820),
+      };
+    }
+  }
+
   function startLevel(idx) {
-    currentLevelIdx = idx;
-    lvl = buildLevelData(idx);
-    totalLevelItems = Math.max(1, lvl.pickups.length);
-    worldX = 0;
-    speed = lvl.baseSpeed;
-    elapsed = 0;
-    hearts = 3;
-    hitsTaken = 0;
-    invulnTimer = 0;
-    stumbleTimer = 0;
-    shakeTimer = 0;
-    counts.coin = 0; counts.egg = 0; counts.corn = 0; counts.pomegranate = 0;
-
-    pava.yOff = 0; pava.vy = 0; pava.onGround = true;
-    pava.gliding = false; pava.flying = false; pava.skating = false;
-    pava.ducking = false; pava.duckTime = 0; pava.animTime = 0;
-    pava.jumpBuffer = 0; pava.coyote = 0;
-    pava.flyEnergy = 100; pava.fanCharge = 35; pava.fanTimer = 0;
-    pava.inGapFall = false;
-
-    jumpHeld = false; flyHeld = false; duckHeld = false;
-    particles = []; floaters = [];
-
+    levelIdx = idx;
+    level = buildLevelData(idx);
+    totalCollectibles = Math.max(1, level.pickups.length);
+    counts = { coin: 0, egg: 0, corn: 0, pomegranate: 0 };
+    particles = [];
+    Object.assign(pava, {
+      z: 0, speed: level.baseSpeed,
+      lane: 0, laneX: 0, bankTilt: 0,
+      y: 0, vy: 0, onGround: true,
+      gliding: false, flying: false, ducking: false, duckTimer: 0,
+      skating: false, inGapFall: false,
+      stumbleTimer: 0, invulnTimer: 0,
+      hearts: 3, wingStamina: 100, tailCharge: 0, tailActive: 0,
+      anim: 'run', animT: 0,
+      jumpHeld: false, flyHeld: false, duckHeld: false,
+    });
     state = 'playing';
-    menuOverlay.classList.add('hidden');
-    resultOverlay.classList.add('hidden');
-    hudEl.classList.remove('hidden');
-    controlsEl.classList.remove('hidden');
-    hudLevelEl.textContent = lvl.name;
+    document.getElementById('menuOverlay').classList.add('hidden');
+    document.getElementById('endOverlay').classList.add('hidden');
+    document.getElementById('hud').classList.remove('hidden');
+    document.getElementById('controls').classList.remove('hidden');
+    document.getElementById('hudLvl').textContent = level.name;
+    SFX.unlock();
+    SFX.setWind(true);
     updateHud();
   }
 
@@ -1153,931 +1010,982 @@
     state = 'menu';
     SFX.setWind(false);
     refreshMenuStars();
-    hudEl.classList.add('hidden');
-    controlsEl.classList.add('hidden');
-    resultOverlay.classList.add('hidden');
-    menuOverlay.classList.remove('hidden');
-    toastEl.classList.remove('show');
+    document.getElementById('menuOverlay').classList.remove('hidden');
+    document.getElementById('endOverlay').classList.add('hidden');
+    document.getElementById('hud').classList.add('hidden');
+    document.getElementById('controls').classList.add('hidden');
   }
 
   function updateHud() {
-    if (!lvl) return;
-    hudHeartsEl.textContent = '♥'.repeat(Math.max(0, hearts)) + '♡'.repeat(Math.max(0, 3 - hearts));
-    const pct = Math.max(0, Math.min(100, (worldX / lvl.finishX) * 100));
-    hudProgEl.style.width = pct.toFixed(1) + '%';
-    hudFlyBar.style.width = Math.max(0, Math.min(100, pava.flyEnergy)).toFixed(0) + '%';
-    const fanPct = pava.fanTimer > 0 ? (pava.fanTimer / 3.2) * 100 : pava.fanCharge;
-    hudFanBar.style.width = Math.max(0, Math.min(100, fanPct)).toFixed(0) + '%';
-    const fanReady = pava.fanCharge >= 100 && pava.fanTimer <= 0;
-    hudFanBar.classList.toggle('ready', fanReady || pava.fanTimer > 0);
-    btnTail.classList.toggle('ready', fanReady);
-    cntCoinEl.textContent = String(counts.coin);
-    cntEggEl.textContent = String(counts.egg);
-    cntCornEl.textContent = String(counts.corn);
-    cntPomEl.textContent = String(counts.pomegranate);
+    if (!level) return;
+    const pct = Math.max(0, Math.min(100, (pava.z / level.finishZ) * 100));
+    document.getElementById('progFill').style.width = pct.toFixed(1) + '%';
+    document.getElementById('hudHearts').textContent = '♥'.repeat(Math.max(0, pava.hearts)) + '♡'.repeat(Math.max(0, 3 - pava.hearts));
+    document.getElementById('flyFill').style.width = Math.max(0, Math.min(100, pava.wingStamina)).toFixed(0) + '%';
+    const fanPct = pava.tailActive > 0 ? (pava.tailActive / 5.5) * 100 : pava.tailCharge;
+    const fanEl = document.getElementById('fanFill');
+    fanEl.style.width = Math.max(0, Math.min(100, fanPct)).toFixed(0) + '%';
+    const ready = pava.tailCharge >= 100 || pava.tailActive > 0;
+    fanEl.classList.toggle('ready', ready);
+    document.getElementById('btnTail').classList.toggle('ready', ready);
+    document.getElementById('cntCoin').textContent = counts.coin;
+    document.getElementById('cntEgg').textContent = counts.egg;
+    document.getElementById('cntCorn').textContent = counts.corn;
+    document.getElementById('cntPom').textContent = counts.pomegranate;
   }
 
   // =========================================================================
-  // ACTIONS & INPUT
+  // ACTIONS & CONTROLS
   // =========================================================================
-  function doJump() {
-    const L = getLayout();
-    pava.vy = Math.max(660, L.pavaSize * 2.55);
-    pava.onGround = false;
-    pava.gliding = false;
-    pava.skating = false;
-    pava.ducking = false;
-    pava.jumpBuffer = 0;
-    pava.coyote = 0;
-    spawnBurst(L.pavaX, L.groundY - Math.max(0, pava.yOff) - 2, '#eef7ff', 9, -1);
-    SFX.jump();
+  function switchLane(dir) {
+    if (state !== 'playing' || pava.inGapFall) return;
+    const next = Math.max(-1, Math.min(1, pava.lane + dir));
+    if (next !== pava.lane) {
+      pava.lane = next;
+      pava.bankTilt = dir * 0.24; // ~14 deg lean into turn
+      SFX.lane();
+      const cam = getCam();
+      const p = project(cam, pava.laneX, 0, pava.y);
+      spawnBurst(p.sx, p.sy, '#e8f4ff', 7);
+    }
   }
 
   function triggerJump() {
-    if (state !== 'playing') return;
-    const now = performance.now();
-    // Double-tap jump in mid-air starts flying!
-    if (!pava.onGround && now - lastJumpTapT < 340 && pava.flyEnergy > 14) {
-      flyHeld = true;
-      btnFly.classList.add('active');
+    if (state !== 'playing' || pava.inGapFall) return;
+    if (pava.onGround) {
+      pava.vy = 540;
+      pava.onGround = false;
+      pava.ducking = false;
+      pava.duckTimer = 0;
+      SFX.jump();
+      const cam = getCam();
+      const p = project(cam, pava.laneX, 0, 0);
+      spawnBurst(p.sx, p.sy, '#ffffff', 9);
     }
-    lastJumpTapT = now;
-    if (pava.onGround || pava.coyote > 0) {
-      doJump();
-    } else {
-      pava.jumpBuffer = 0.14;
-    }
+  }
+
+  function triggerDuck() {
+    if (state !== 'playing' || pava.inGapFall) return;
+    pava.ducking = true;
+    pava.duckTimer = 0.72;
+    if (!pava.onGround) pava.vy = Math.min(pava.vy, -380); // fast-drop into duck
+    SFX.duck();
   }
 
   function triggerTailFan() {
     if (state !== 'playing') return;
-    if (pava.fanCharge >= 100 && pava.fanTimer <= 0) {
-      pava.fanCharge = 0;
-      pava.fanTimer = 3.2;
-      pava.ducking = false;
-      shakeTimer = 0.18;
-      const L = getLayout();
-      spawnBurst(L.pavaX - 18, L.groundY - pava.yOff - L.pavaSize * 0.45, '#ffd666', 22, 0);
-      showToast('✦ TAIL FAN SUPERPOWER! ✦');
+    if (pava.tailCharge >= 100 && pava.tailActive <= 0) {
+      pava.tailCharge = 0;
+      pava.tailActive = 5.5;
       SFX.tailFan();
+      showToast('TAIL FAN SUPERPOWER!');
+      const cam = getCam();
+      const p = project(cam, pava.laneX, 0, pava.y + 70);
+      spawnBurst(p.sx, p.sy, '#ffd666', 24);
       updateHud();
     }
   }
 
+  // Menu & overlay buttons
+  document.querySelectorAll('.lvl-btn').forEach(b => {
+    b.addEventListener('click', () => startLevel(parseInt(b.dataset.lvl, 10)));
+  });
+  document.getElementById('btnQuickPlay').addEventListener('click', () => startLevel(0));
+  document.getElementById('btnPause').addEventListener('click', goMenu);
+  document.getElementById('btnEndMenu').addEventListener('click', goMenu);
+  document.getElementById('btnEndReplay').addEventListener('click', () => startLevel(levelIdx));
+  document.getElementById('btnEndNext').addEventListener('click', () => {
+    if (levelIdx === 0) startLevel(1);
+    else goMenu();
+  });
+
+  // Hold button helper
   function bindHoldButton(el, onDown, onUp) {
-    const start = (e) => { e.preventDefault(); e.stopPropagation(); el.classList.add('active'); onDown(); };
-    const end = (e) => { e.preventDefault(); e.stopPropagation(); el.classList.remove('active'); onUp(); };
-    el.addEventListener('pointerdown', start);
-    el.addEventListener('pointerup', end);
-    el.addEventListener('pointercancel', end);
-    el.addEventListener('pointerleave', end);
+    const down = (e) => { e.preventDefault(); e.stopPropagation(); el.classList.add('active'); onDown(); };
+    const up = (e) => { e.preventDefault(); e.stopPropagation(); el.classList.remove('active'); onUp(); };
+    el.addEventListener('pointerdown', down);
+    el.addEventListener('pointerup', up);
+    el.addEventListener('pointercancel', up);
+    el.addEventListener('pointerleave', up);
   }
+  bindHoldButton(document.getElementById('btnFly'), () => { pava.flyHeld = true; }, () => { pava.flyHeld = false; });
+  document.getElementById('btnTail').addEventListener('pointerdown', (e) => {
+    e.preventDefault(); e.stopPropagation(); triggerTailFan();
+  });
 
-  bindHoldButton(btnJump, () => { jumpHeld = true; triggerJump(); }, () => { jumpHeld = false; flyHeld = false; btnFly.classList.remove('active'); });
-  bindHoldButton(btnFly, () => {
-    flyHeld = true;
-    if (state === 'playing' && pava.onGround && pava.flyEnergy > 12) {
-      pava.onGround = false;
-      pava.vy = 340;
-    }
-  }, () => { flyHeld = false; });
-  bindHoldButton(btnDuck, () => { duckHeld = true; }, () => { duckHeld = false; });
-  btnTail.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); triggerTailFan(); });
-
-  // Canvas swipe/tap fallback (never interferes with buttons)
-  let touchStartY = 0;
+  // Touch / pointer swipe + tap-to-jump/glide on canvas
+  let touchStart = null;
+  let swipeHandled = false;
   canvas.addEventListener('pointerdown', (e) => {
     if (state !== 'playing') return;
-    touchStartY = e.clientY;
-    jumpHeld = true;
-    triggerJump();
+    touchStart = { x: e.clientX, y: e.clientY, t: performance.now() };
+    swipeHandled = false;
+    pava.jumpHeld = true;
   });
   canvas.addEventListener('pointermove', (e) => {
-    if (state !== 'playing' || !jumpHeld) return;
-    if (e.clientY - touchStartY > 36) {
-      duckHeld = true;
-      jumpHeld = false;
+    if (!touchStart || swipeHandled || state !== 'playing') return;
+    const dx = e.clientX - touchStart.x;
+    const dy = e.clientY - touchStart.y;
+    if (Math.hypot(dx, dy) >= 24) {
+      swipeHandled = true;
+      if (Math.abs(dx) > Math.abs(dy)) {
+        switchLane(dx > 0 ? 1 : -1);
+      } else if (dy < 0) {
+        triggerJump();
+      } else {
+        triggerDuck();
+      }
     }
   });
-  canvas.addEventListener('pointerup', () => { jumpHeld = false; duckHeld = false; flyHeld = false; });
-  canvas.addEventListener('pointercancel', () => { jumpHeld = false; duckHeld = false; flyHeld = false; });
+  canvas.addEventListener('pointerup', () => {
+    if (touchStart && !swipeHandled && state === 'playing') {
+      triggerJump(); // clean tap = jump
+    }
+    touchStart = null;
+    pava.jumpHeld = false;
+  });
+  canvas.addEventListener('pointercancel', () => { touchStart = null; pava.jumpHeld = false; });
 
+  // Keyboard controls
   window.addEventListener('keydown', (e) => {
+    if (e.code === 'KeyM') { toggleMute(); return; }
     if (state !== 'playing') return;
-    if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') {
+    if (e.repeat && (e.code === 'ArrowLeft' || e.code === 'KeyA' || e.code === 'ArrowRight' || e.code === 'KeyD')) return;
+    if (e.code === 'ArrowLeft' || e.code === 'KeyA') switchLane(-1);
+    else if (e.code === 'ArrowRight' || e.code === 'KeyD') switchLane(1);
+    else if (e.code === 'ArrowUp' || e.code === 'KeyW' || e.code === 'Space') {
       e.preventDefault();
-      if (!e.repeat) { jumpHeld = true; triggerJump(); }
+      if (!pava.jumpHeld) triggerJump();
+      pava.jumpHeld = true;
     } else if (e.code === 'ArrowDown' || e.code === 'KeyS') {
-      e.preventDefault(); duckHeld = true; btnDuck.classList.add('active');
+      pava.duckHeld = true;
+      triggerDuck();
     } else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight' || e.code === 'KeyE') {
-      e.preventDefault(); flyHeld = true; btnFly.classList.add('active');
-      if (pava.onGround && pava.flyEnergy > 12) { pava.onGround = false; pava.vy = 340; }
+      pava.flyHeld = true;
     } else if (e.code === 'KeyF') {
-      e.preventDefault(); triggerTailFan();
+      triggerTailFan();
     }
   });
   window.addEventListener('keyup', (e) => {
-    if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') { jumpHeld = false; }
-    else if (e.code === 'ArrowDown' || e.code === 'KeyS') { duckHeld = false; btnDuck.classList.remove('active'); }
-    else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight' || e.code === 'KeyE') { flyHeld = false; btnFly.classList.remove('active'); }
-  });
-
-  // Menu & Result buttons
-  document.getElementById('lvlBtn0').addEventListener('click', () => startLevel(0));
-  document.getElementById('lvlBtn1').addEventListener('click', () => startLevel(1));
-  document.getElementById('btnMenuTop').addEventListener('click', goMenu);
-  document.getElementById('btnRetry').addEventListener('click', () => startLevel(currentLevelIdx));
-  document.getElementById('btnChapters').addEventListener('click', goMenu);
-  document.getElementById('btnNext').addEventListener('click', () => {
-    if (currentLevelIdx === 0) startLevel(1);
-    else startLevel(0);
+    if (e.code === 'ArrowUp' || e.code === 'KeyW' || e.code === 'Space') pava.jumpHeld = false;
+    if (e.code === 'ArrowDown' || e.code === 'KeyS') pava.duckHeld = false;
+    if (e.code === 'ShiftLeft' || e.code === 'ShiftRight' || e.code === 'KeyE') pava.flyHeld = false;
   });
 
   // =========================================================================
-  // SMART DEMO AI (when ?demo=1, cleanly showcases skate, jump, duck, fly, glide, tail-fan!)
+  // SMART DEMO AI (for ?demo=1 headless verification & showcase recording)
   // =========================================================================
-  function runDemoAI() {
-    if (!DEMO || state !== 'playing' || !lvl) return;
-    duckHeld = false;
-    flyHeld = false;
-    jumpHeld = false;
+  let aiLaneCd = 0;
+  function runDemoAI(dt) {
+    if (!DEMO_MODE || state !== 'playing') return;
+    aiLaneCd = Math.max(0, aiLaneCd - dt);
+    pava.flyHeld = false;
+    pava.jumpHeld = false;
 
-    // 1. Activate Tail Fan right before snowball/rock cluster when charged!
-    if (pava.fanCharge >= 100 && pava.fanTimer <= 0 && pava.onGround) {
-      const ahead = lvl.obstacles.find(o => !o.smashed && o.wx > worldX + 80 && o.wx < worldX + 520 && (o.type === 'snowball' || o.type === 'rock' || o.type === 'log'));
-      if (ahead) triggerTailFan();
+    // 1. Trigger Tail Fan as soon as charged when obstacles are ahead
+    if (pava.tailCharge >= 100 && pava.tailActive <= 0) {
+      const obsAhead = level.obstacles.some(o => !o.smashed && o.z > pava.z + 6 && o.z < pava.z + 80);
+      if (obsAhead) triggerTailFan();
     }
 
-    // 2. Check upcoming gap -> FLY across and then GLIDE down!
-    for (const g of lvl.gaps) {
-      if (worldX > g.x0 - 110 && worldX < g.x1 - 40) {
-        if (pava.onGround && worldX > g.x0 - 95) {
-          doJump();
-        }
-        if (worldX < g.x0 + (g.x1 - g.x0) * 0.65 && pava.yOff < 175 && pava.flyEnergy > 15) {
-          flyHeld = true;
-        } else {
-          jumpHeld = true; // horizontal glide!
-        }
-        return;
+    // 2. Check upcoming chasm -> jump & fly across!
+    const nearGap = level.gaps.find(g => pava.z >= g.z0 - 11 && pava.z <= g.z1 + 2);
+    if (nearGap) {
+      if (pava.onGround && pava.z >= nearGap.z0 - 10) triggerJump();
+      if (pava.y < 105 && pava.wingStamina > 12) pava.flyHeld = true;
+      else pava.jumpHeld = true; // glide nicely across
+      if (pava.lane !== 0 && aiLaneCd <= 0) { switchLane(pava.lane > 0 ? -1 : 1); aiLaneCd = 0.25; }
+      return;
+    }
+
+    // 3. Check upcoming obstacles
+    let urgent = null;
+    for (const o of level.obstacles) {
+      if (o.smashed) continue;
+      const dz = o.z - pava.z;
+      const lookAhead = o.type === 'snowball' ? 38 : 24;
+      if (dz > -2 && dz < lookAhead) {
+        const blocksLane = (o.span === 3) || (o.lane === pava.lane);
+        if (blocksLane && (!urgent || dz < urgent.dz)) urgent = { o, dz };
       }
     }
-
-    // 3. If Tail Fan is active, smash straight through ground obstacles!
-    if (pava.fanTimer > 0) return;
-
-    // 4. React to nearest obstacle
-    for (const o of lvl.obstacles) {
-      if (o.smashed || o.hit) continue;
-      const dx = o.wx - worldX;
+    if (urgent && pava.tailActive <= 0) {
+      const { o, dz } = urgent;
       if (o.type === 'branch') {
-        if (dx > -o.w * 1.35 && dx < 220) {
-          duckHeld = true;
-          return;
-        }
+        if (dz < 16) triggerDuck();
+      } else if (o.type === 'log') {
+        if (dz < 11.5 && dz > 2.5 && pava.onGround) triggerJump();
       } else {
-        if (dx > 20 && dx < 145 && pava.onGround) {
-          doJump();
-          jumpHeld = true;
-          return;
+        // rock or snowball -> switch to an open lane!
+        if (aiLaneCd <= 0) {
+          const blocked = new Set();
+          for (const ob of level.obstacles) {
+            if (!ob.smashed && Math.abs(ob.z - o.z) < 16) blocked.add(ob.lane);
+          }
+          const candidates = [0, -1, 1].filter(l => l !== pava.lane && !blocked.has(l));
+          if (candidates.length) {
+            const target = candidates[0];
+            switchLane(target > pava.lane ? 1 : -1);
+            aiLaneCd = 0.28;
+          } else if (dz < 12 && pava.onGround) {
+            triggerJump();
+          }
         }
       }
+      return;
     }
-    if (!pava.onGround && pava.vy < 0 && pava.yOff > 45) {
-      jumpHeld = true;
+
+    // 4. Gently steer toward upcoming collectibles if lane is clear
+    if (aiLaneCd <= 0) {
+      const nextItem = level.pickups.find(c => !c.taken && c.z > pava.z + 8 && c.z < pava.z + 34);
+      if (nextItem && nextItem.lane !== pava.lane) {
+        const blocked = level.obstacles.some(o => !o.smashed && o.lane === nextItem.lane && o.z > pava.z && o.z < pava.z + 28);
+        if (!blocked) {
+          switchLane(nextItem.lane > pava.lane ? 1 : -1);
+          aiLaneCd = 0.35;
+        }
+      }
     }
   }
 
   // =========================================================================
-  // LEVEL END
+  // PHYSICS & GAMEPLAY LOOP
   // =========================================================================
+  function isOverGap(z) {
+    return level.gaps.some(g => z > g.z0 + 1.5 && z < g.z1 - 1.5);
+  }
+  function isOnIce(z) {
+    return level.iceZones.some(iz => z >= iz.z0 && z <= iz.z1);
+  }
+
   function finishLevel(won) {
     state = won ? 'complete' : 'gameover';
     SFX.setWind(false);
     SFX.finish(won);
-    controlsEl.classList.add('hidden');
-    const collected = counts.coin + counts.egg + counts.corn + counts.pomegranate;
-    const ratio = collected / totalLevelItems;
+    document.getElementById('controls').classList.add('hidden');
+    document.getElementById('endOverlay').classList.remove('hidden');
+    document.getElementById('endCoin').textContent = counts.coin;
+    document.getElementById('endEgg').textContent = counts.egg;
+    document.getElementById('endCorn').textContent = counts.corn;
+    document.getElementById('endPom').textContent = counts.pomegranate;
+    document.getElementById('endTitle').textContent = level.title;
 
-    let stars = 0;
     if (won) {
-      stars = 1;
-      if (ratio >= 0.45 || hitsTaken <= 1) stars = 2;
-      if (ratio >= 0.62 && hitsTaken === 0) stars = 3;
-      saveStar(currentLevelIdx, stars);
-    }
-
-    document.getElementById('resTitle').textContent = won ? (lvl.title + ' Clear!') : 'Out of Hearts';
-    document.getElementById('resStars').innerHTML = starHtml(stars);
-    document.getElementById('resCoin').textContent = String(counts.coin);
-    document.getElementById('resEgg').textContent = String(counts.egg);
-    document.getElementById('resCorn').textContent = String(counts.corn);
-    document.getElementById('resPom').textContent = String(counts.pomegranate);
-    document.getElementById('resNote').textContent = won
-      ? (hitsTaken === 0
-          ? 'Clean run! Collected ' + collected + ' of ' + totalLevelItems + ' treats.'
-          : 'Finished with ' + hitsTaken + ' bump' + (hitsTaken > 1 ? 's' : '') + ' · ' + collected + '/' + totalLevelItems + ' treats.')
-      : 'Pava stumbled too many times. Try again!';
-
-    const btnNext = document.getElementById('btnNext');
-    if (won && currentLevelIdx === 0) {
-      btnNext.style.display = 'inline-block';
-      btnNext.textContent = 'Next Level · Frost Peak';
-    } else if (won) {
-      btnNext.style.display = 'inline-block';
-      btnNext.textContent = 'Replay Sunrise Trail';
+      const got = counts.coin + counts.egg + counts.corn + counts.pomegranate;
+      const ratio = got / totalCollectibles;
+      const stars = (pava.hearts === 3 && ratio >= 0.42) ? 3 : (ratio >= 0.22 || pava.hearts >= 2 ? 2 : 1);
+      saveStar(levelIdx, stars);
+      document.getElementById('endBadge').textContent = 'Level Complete!';
+      document.getElementById('endStars').textContent = starHtml(stars);
+      document.getElementById('endMsg').textContent = stars === 3
+        ? 'Perfect mountain run! Pava reached the finish arch in style!'
+        : 'Pava crossed the snowy finish arch!';
+      document.getElementById('btnEndNext').textContent = levelIdx === 0 ? 'Next: Frost Peak' : 'Chapters';
     } else {
-      btnNext.style.display = 'none';
+      document.getElementById('endBadge').textContent = 'Try Again';
+      document.getElementById('endStars').textContent = '☆☆☆';
+      document.getElementById('endMsg').textContent = 'Pava stumbled in the snow — ready for another run?';
+      document.getElementById('btnEndNext').textContent = 'Retry';
+      document.getElementById('btnEndNext').onclick = () => startLevel(levelIdx);
     }
-
-    resultOverlay.classList.remove('hidden');
   }
 
-  // =========================================================================
-  // PHYSICS & UPDATE
-  // =========================================================================
-  function isOverGap(wx) {
-    for (const g of lvl.gaps) {
-      if (wx > g.x0 + 18 && wx < g.x1 - 18) return true;
-    }
-    return false;
-  }
-  function isOnIce(wx) {
-    for (const iz of lvl.iceZones) {
-      if (wx >= iz.x0 && wx <= iz.x1) return true;
-    }
-    return false;
-  }
-  function getLedgeUnder(wx, yOff, prevYOff) {
-    for (const ld of lvl.ledges) {
-      if (wx >= ld.x0 - 16 && wx <= ld.x1 + 16) {
-        if (prevYOff >= ld.yOff - 10 && yOff <= ld.yOff + 14) return ld;
-      }
-    }
-    return null;
-  }
-
-  function takeHit(L) {
-    if (invulnTimer > 0 || pava.fanTimer > 0) return;
-    hearts -= 1;
-    hitsTaken += 1;
-    invulnTimer = 1.4;
-    stumbleTimer = 0.42;
-    shakeTimer = 0.25;
-    spawnBurst(L.pavaX + 12, L.groundY - pava.yOff - 24, '#ffffff', 16, -1);
+  function takeHit() {
+    if (pava.invulnTimer > 0 || pava.tailActive > 0) return;
+    pava.hearts -= 1;
+    pava.stumbleTimer = 0.65;
+    pava.invulnTimer = 1.4;
+    shakeTimer = 0.26;
     SFX.hit();
+    const cam = getCam();
+    const p = project(cam, pava.laneX, 0, pava.y + 60);
+    spawnBurst(p.sx, p.sy, '#ff9f43', 16);
     updateHud();
-    if (hearts <= 0) {
-      finishLevel(false);
-    }
+    if (pava.hearts <= 0) finishLevel(false);
   }
 
   function update(dt) {
-    dt = Math.min(dt, 0.05);
-    const L = getLayout();
-
-    // Ambient snow always animates
+    // Snowflakes always drift
     for (const s of snowflakes) {
-      s.wobble += dt * 1.9;
-      s.x += (s.vx - (state === 'playing' ? speed * 0.2 : 24)) * dt + Math.sin(s.wobble) * 10 * dt;
+      s.x += s.vx * dt;
       s.y += s.vy * dt;
-      if (s.y > H + 8) { s.y = -8; s.x = Math.random() * (W + 120); }
-      if (s.x < -12) s.x = W + 12;
+      if (s.y > H + 10) { s.y = -10; s.x = Math.random() * (W + 120); }
+      if (s.x < -10) s.x = W + 10;
+    }
+
+    // Particles
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const pt = particles[i];
+      pt.x += pt.vx * dt;
+      pt.y += pt.vy * dt;
+      pt.vy += 320 * dt;
+      pt.life -= dt;
+      if (pt.life <= 0) particles.splice(i, 1);
     }
 
     if (toastTimer > 0) {
       toastTimer -= dt;
-      if (toastTimer <= 0) toastEl.classList.remove('show');
+      if (toastTimer <= 0) document.getElementById('toast').classList.remove('show');
     }
-
-    if (state === 'menu') {
-      const idleSpeed = 52;
-      scrollSky += idleSpeed * 0.14 * dt;
-      scrollTrees += idleSpeed * 0.34 * dt;
-      scrollTrail += idleSpeed * 0.85 * dt;
-      pava.animTime += dt * 0.55;
-      return;
-    }
-
-    if (state !== 'playing') {
-      if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
-      return;
-    }
-
-    runDemoAI();
-
-    elapsed += dt;
-    if (invulnTimer > 0) invulnTimer = Math.max(0, invulnTimer - dt);
-    if (stumbleTimer > 0) stumbleTimer = Math.max(0, stumbleTimer - dt);
     if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
 
-    // Tail fan superpower timer
-    if (pava.fanTimer > 0) {
-      pava.fanTimer = Math.max(0, pava.fanTimer - dt);
+    if (state !== 'playing') return;
+
+    runDemoAI(dt);
+
+    // Smooth lane interpolation + bank tilt decay
+    const diffLane = pava.lane - pava.laneX;
+    pava.laneX += diffLane * Math.min(1, dt * 15);
+    pava.bankTilt += (diffLane * 0.36 - pava.bankTilt) * Math.min(1, dt * 12);
+
+    // Timers
+    if (pava.stumbleTimer > 0) pava.stumbleTimer = Math.max(0, pava.stumbleTimer - dt);
+    if (pava.invulnTimer > 0) pava.invulnTimer = Math.max(0, pava.invulnTimer - dt);
+    if (pava.tailActive > 0) {
+      pava.tailActive = Math.max(0, pava.tailActive - dt);
       if (Math.random() < 0.45) {
-        particles.push({
-          x: L.pavaX - 24 + (Math.random() - 0.5) * 34,
-          y: L.groundY - pava.yOff - L.pavaSize * (0.25 + Math.random() * 0.4),
-          vx: -90 - Math.random() * 60,
-          vy: -20 + (Math.random() - 0.5) * 50,
-          r: 2 + Math.random() * 2.5,
-          life: 0.35, maxLife: 0.35,
-          color: Math.random() < 0.6 ? '#ffe066' : '#ffb84d',
-        });
+        const cam = getCam();
+        const p = project(cam, pava.laneX, 0, pava.y + 65);
+        spawnBurst(p.sx + (Math.random() - 0.5) * 70, p.sy + (Math.random() - 0.5) * 40, '#ffe28a', 1);
       }
     }
 
-    // Ice skating detection
-    const wasSkating = pava.skating;
-    const onIceNow = pava.onGround && !pava.inGapFall && isOnIce(worldX) && pava.yOff <= 4;
-    pava.skating = onIceNow && !duckHeld && pava.fanTimer <= 0 && stumbleTimer <= 0;
-    if (pava.skating && !wasSkating) {
-      showToast('❄️ ICE SKATE!');
-      SFX.skateSwish();
-    }
-
-    // Speed: faster on ice or during tail fan!
-    let targetSpeed = lvl.baseSpeed;
-    if (pava.skating) targetSpeed *= 1.28;
-    else if (pava.fanTimer > 0) targetSpeed *= 1.18;
-    else if (stumbleTimer > 0) targetSpeed *= 0.65;
-    speed += (targetSpeed - speed) * Math.min(1, dt * 6);
-
-    worldX += speed * dt;
-    scrollSky += speed * 0.08 * dt;
-    scrollTrees += speed * 0.30 * dt;
-    scrollTrail += speed * dt;
-    scrollFg += speed * 1.35 * dt;
-
-    for (const b of fgBokeh) {
-      b.x -= speed * 1.35 * dt;
-      if (b.x < -b.r * 2) { b.x = W + b.r * 2 + Math.random() * 140; b.yFrac = 0.56 + Math.random() * 0.34; }
-    }
-
-    // Ducking
-    const wantDuck = duckHeld && pava.onGround && pava.fanTimer <= 0 && stumbleTimer <= 0;
-    if (wantDuck) {
-      pava.ducking = true;
-      pava.duckTime += dt;
-    } else {
+    // Duck timer
+    if (pava.duckTimer > 0) {
+      pava.duckTimer = Math.max(0, pava.duckTimer - dt);
+      if (pava.duckTimer <= 0 && !pava.duckHeld) pava.ducking = false;
+    } else if (!pava.duckHeld) {
       pava.ducking = false;
-      pava.duckTime = 0;
     }
 
-    // Jump buffer & coyote
-    if (pava.jumpBuffer > 0) pava.jumpBuffer -= dt;
-    if (pava.onGround) pava.coyote = 0.09;
-    else if (pava.coyote > 0) pava.coyote -= dt;
-    if (pava.jumpBuffer > 0 && (pava.onGround || pava.coyote > 0)) doJump();
+    // Forward speed (slightly faster on ice or during tail fan!)
+    const overGap = isOverGap(pava.z);
+    const onIceNow = !overGap && pava.onGround && isOnIce(pava.z);
+    if (onIceNow && !pava.skating) {
+      SFX.skateSwish();
+      showToast('ICE SKATING!');
+    }
+    pava.skating = onIceNow;
 
-    // Vertical physics: FLY, GLIDE, or normal gravity
-    const prevYOff = pava.yOff;
+    let spd = level.baseSpeed;
+    if (pava.skating) spd *= 1.14;
+    if (pava.tailActive > 0) spd *= 1.15;
+    if (pava.stumbleTimer > 0) spd *= 0.72;
+    pava.speed = spd;
+    pava.z += pava.speed * dt;
+
+    // Vertical physics: Flying / Gliding / Gravity
     pava.flying = false;
     pava.gliding = false;
 
-    if (!pava.onGround) {
-      if (flyHeld && pava.flyEnergy > 2) {
-        // Powered flight upward/sustained!
+    if (!pava.inGapFall) {
+      if (pava.flyHeld && pava.wingStamina > 2) {
         pava.flying = true;
-        pava.flyEnergy = Math.max(0, pava.flyEnergy - 44 * dt);
-        const targetVy = 260;
-        pava.vy += (targetVy - pava.vy) * Math.min(1, dt * 8);
-        const maxAlt = Math.round(H * 0.44);
-        if (pava.yOff > maxAlt) pava.vy = Math.min(pava.vy, 0);
-      } else if (jumpHeld && pava.vy < 0) {
-        // Sleek horizontal glide!
-        pava.gliding = true;
-        pava.vy -= 440 * dt;
-        if (pava.vy < -105) pava.vy = -105;
+        pava.onGround = false;
+        pava.ducking = false;
+        pava.vy = Math.min(280, pava.vy + 1450 * dt);
+        pava.y = Math.min(185, pava.y + pava.vy * dt);
+        if (pava.y >= 185) pava.vy = Math.min(pava.vy, 0);
+        pava.wingStamina = Math.max(0, pava.wingStamina - 34 * dt);
       } else {
-        pava.vy -= 1780 * dt;
-      }
-      pava.yOff += pava.vy * dt;
-
-      // Check landing on elevated snow ledge
-      if (pava.vy <= 0) {
-        const ld = getLedgeUnder(worldX, pava.yOff, prevYOff);
-        if (ld) {
-          pava.yOff = ld.yOff;
-          pava.vy = 0;
-          pava.onGround = true;
-          spawnBurst(L.pavaX, L.groundY - ld.yOff, '#eaf6ff', 7, -1);
+        if (!pava.onGround && pava.vy < 0 && pava.jumpHeld) {
+          pava.gliding = true;
+          pava.vy = Math.max(pava.vy - 460 * dt, -115);
+        } else {
+          pava.vy -= 1420 * dt;
+        }
+        pava.y += pava.vy * dt;
+        if (pava.onGround) {
+          pava.wingStamina = Math.min(100, pava.wingStamina + 28 * dt);
         }
       }
 
-      // Check landing on ground (only if NOT over a gap)
-      if (!pava.onGround && pava.yOff <= 0) {
-        if (isOverGap(worldX)) {
+      // Ground / Gap landing check
+      if (pava.y <= 0) {
+        if (overGap) {
           pava.inGapFall = true;
-          if (pava.yOff < -130) {
-            // Fell into chasm -> lose a heart & rescue hop out!
-            takeHit(L);
-            if (state === 'playing') {
-              pava.inGapFall = false;
-              pava.yOff = 120;
-              pava.vy = 320;
-              pava.flyEnergy = Math.max(pava.flyEnergy, 60);
+        } else {
+          pava.y = 0;
+          pava.vy = 0;
+          pava.onGround = true;
+        }
+      }
+    } else {
+      // Falling into chasm -> recover onto far side at cost of 1 heart
+      pava.vy -= 1500 * dt;
+      pava.y += pava.vy * dt;
+      if (pava.y < -150) {
+        const g = level.gaps.find(gp => pava.z >= gp.z0 - 2 && pava.z <= gp.z1 + 8);
+        if (g) pava.z = g.z1 + 3;
+        pava.y = 20; pava.vy = 0; pava.inGapFall = false; pava.onGround = false;
+        takeHit();
+      }
+    }
+
+    // Update rolling snowballs & obstacle collisions
+    for (const o of level.obstacles) {
+      if (o.smashed) continue;
+      if (o.type === 'snowball' && o.z - pava.z < 95) {
+        o.z += o.vz * dt;
+        o.rot -= dt * 7.5;
+      }
+      const dz = Math.abs(o.z - pava.z);
+      if (dz < 3.4) {
+        const inLane = (o.span === 3) || (Math.abs(o.lane - pava.laneX) < 0.56);
+        if (inLane) {
+          if (pava.tailActive > 0) {
+            o.smashed = true;
+            SFX.smash();
+            const cam = getCam();
+            const pt = project(cam, o.lane, Math.max(0, o.z - pava.z), 40);
+            spawnBurst(pt.sx, pt.sy, '#ffe28a', 18);
+          } else if (!o.hit) {
+            let cleared = false;
+            if (o.type === 'log' && pava.y > 30) cleared = true;
+            if (o.type === 'rock' && pava.y > 68) cleared = true;
+            if (o.type === 'snowball' && pava.y > 62) cleared = true;
+            if (o.type === 'branch' && (pava.ducking || pava.y > 125)) cleared = true;
+            if (!cleared) {
+              o.hit = true;
+              takeHit();
             }
           }
-        } else {
-          pava.yOff = 0;
-          pava.vy = 0;
-          pava.onGround = true;
-          pava.inGapFall = false;
-          spawnBurst(L.pavaX, L.groundY - 2, '#eaf6ff', 8, -1);
         }
-      }
-    } else {
-      // Check if we walked off a ledge or into a gap!
-      if (pava.yOff > 5) {
-        const stillOnLedge = lvl.ledges.some(ld => worldX >= ld.x0 - 16 && worldX <= ld.x1 + 16 && Math.abs(pava.yOff - ld.yOff) < 16);
-        if (!stillOnLedge) {
-          pava.onGround = false;
-          pava.vy = 0;
-        }
-      } else if (isOverGap(worldX)) {
-        pava.onGround = false;
-        pava.vy = 0;
-      }
-      // Recharge Wing Stamina on ground / ice
-      pava.flyEnergy = Math.min(100, pava.flyEnergy + 34 * dt);
-
-      // Ice sparkle spray while skating!
-      if (pava.skating && Math.random() < 0.55) {
-        particles.push({
-          x: L.pavaX - 10,
-          y: L.groundY - 2,
-          vx: -110 - Math.random() * 80,
-          vy: -25 - Math.random() * 45,
-          r: 1.8 + Math.random() * 2.2,
-          life: 0.34, maxLife: 0.34,
-          color: Math.random() < 0.5 ? '#c7f0ff' : '#ffffff',
-        });
       }
     }
 
-    pava.animTime += dt;
-    SFX.tick(dt, pava, true);
-
-    // Update rolling snowballs
-    for (const o of lvl.obstacles) {
-      if (o.smashed) continue;
-      if (o.type === 'snowball' && o.wx - worldX < W + 220 && o.wx - worldX > -220) {
-        o.wx += o.vx * dt;
-        o.rot -= (Math.abs(o.vx) / Math.max(18, o.w * 0.5)) * dt;
-      }
-    }
-
-    // Pava hitbox (world coordinates)
-    const pLeft = worldX - L.pavaSize * 0.16;
-    const pRight = worldX + L.pavaSize * 0.16;
-    const pBot = pava.yOff + 4;
-    const pTop = pava.yOff + L.pavaSize * (pava.ducking ? 0.35 : 0.62);
-
-    // Collect pickups
-    for (const c of lvl.pickups) {
+    // Collectibles
+    for (const c of level.pickups) {
       if (c.taken) continue;
-      c.bob += dt * 4.4;
-      if (Math.abs(c.wx - worldX) > 70) continue;
-      const dx = c.wx - worldX;
-      const dy = c.yOff - (pava.yOff + L.pavaSize * 0.34);
-      if (dx * dx + dy * dy < Math.pow(L.pavaSize * 0.25, 2)) {
-        c.taken = true;
-        counts[c.kind] += 1;
-        const chargeGain = c.kind === 'pomegranate' ? 18 : (c.kind === 'egg' ? 12 : 9);
-        if (pava.fanTimer <= 0) pava.fanCharge = Math.min(100, pava.fanCharge + chargeGain);
-        pava.flyEnergy = Math.min(100, pava.flyEnergy + 5);
-        const sx = L.pavaX + (c.wx - worldX);
-        const sy = L.groundY - c.yOff;
-        const col = c.kind === 'pomegranate' ? '#ff6b81' : (c.kind === 'egg' ? '#fff3d6' : '#ffe066');
-        spawnBurst(sx, sy, col, 10, 0);
-        floaters.push({ x: sx, y: sy - 10, text: c.kind === 'pomegranate' ? '+2 ✦' : '+1', color: col, life: 0.65, maxLife: 0.65 });
-        SFX.pickup(c.kind);
-      }
-    }
-
-    // Obstacle collisions (Tail Fan shatters obstacles!)
-    for (const o of lvl.obstacles) {
-      if (o.smashed || o.hit) continue;
-      const oLeft = o.wx + o.w * 0.14;
-      const oRight = o.wx + o.w * 0.86;
-      const oBot = o.yOff + 4;
-      const oTop = o.yOff + o.h * 0.84;
-      if (pRight > oLeft && pLeft < oRight && pTop > oBot && pBot < oTop) {
-        if (pava.fanTimer > 0) {
-          // SMASH!
-          o.smashed = true;
-          shakeTimer = 0.14;
-          const sx = L.pavaX + (o.wx - worldX) + o.w * 0.5;
-          const sy = L.groundY - o.yOff - o.h * 0.5;
-          spawnBurst(sx, sy, '#ffe28a', 18, 1);
-          spawnBurst(sx, sy, '#e6f5ff', 12, 1);
-          floaters.push({ x: sx, y: sy - 18, text: 'SMASH!', color: '#ffe066', life: 0.75, maxLife: 0.75 });
-          SFX.smash();
-        } else {
-          o.hit = true;
-          takeHit(L);
+      const dz = Math.abs(c.z - pava.z);
+      if (dz < 4.5 && Math.abs(c.lane - pava.laneX) < 0.68) {
+        const pavaMidY = pava.y + (pava.ducking ? 36 : 62);
+        if (Math.abs(c.y - pavaMidY) < 62) {
+          c.taken = true;
+          counts[c.kind] = (counts[c.kind] || 0) + 1;
+          const chargeAdd = c.kind === 'pomegranate' ? 50 : (c.kind === 'egg' ? 14 : 6);
+          if (pava.tailActive <= 0) {
+            const wasReady = pava.tailCharge >= 100;
+            pava.tailCharge = Math.min(100, pava.tailCharge + chargeAdd);
+            if (!wasReady && pava.tailCharge >= 100) showToast('TAIL FAN READY!');
+          }
+          SFX.pickup(c.kind);
+          const cam = getCam();
+          const pt = project(cam, c.lane, Math.max(0, c.z - pava.z), c.y);
+          const col = c.kind === 'pomegranate' ? '#ff6b81' : (c.kind === 'coin' ? '#ffd666' : '#fff2b2');
+          spawnBurst(pt.sx, pt.sy, col, c.kind === 'pomegranate' ? 16 : 9);
         }
       }
     }
 
-    // Particles & floaters
-    for (let i = particles.length - 1; i >= 0; i--) {
-      const p = particles[i];
-      p.life -= dt;
-      if (p.life <= 0) { particles.splice(i, 1); continue; }
-      p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 320 * dt;
-    }
-    for (let i = floaters.length - 1; i >= 0; i--) {
-      const f = floaters[i];
-      f.life -= dt;
-      if (f.life <= 0) { floaters.splice(i, 1); continue; }
-      f.y -= 44 * dt;
-    }
+    // Choose Pava animation
+    let nextAnim = 'run';
+    if (pava.stumbleTimer > 0) nextAnim = 'stumble';
+    else if (pava.flying) nextAnim = 'fly';
+    else if (pava.gliding) nextAnim = 'glide';
+    else if (pava.tailActive > 0) nextAnim = 'fan';
+    else if (!pava.onGround) nextAnim = 'jump';
+    else if (pava.ducking) nextAnim = 'duck';
+    else if (pava.skating) nextAnim = 'skate';
+    if (nextAnim !== pava.anim) { pava.anim = nextAnim; pava.animT = 0; }
+    pava.animT += dt;
 
-    // Finish line check!
-    if (worldX >= lvl.finishX) {
-      spawnBurst(L.pavaX, L.groundY - 80, '#ffd666', 28, 0);
-      finishLevel(true);
-      return;
-    }
-
+    SFX.tick(dt, pava, true);
     updateHud();
-  }
 
-  // =========================================================================
-  // RENDERING
-  // =========================================================================
-  function drawTiledX(img, scrollX, drawY, drawH) {
-    const scale = drawH / img.height;
-    const tileW = Math.ceil(img.width * scale);
-    const offset = -((scrollX % tileW) + tileW) % tileW;
-    for (let x = offset; x < W + tileW; x += tileW) {
-      ctx.drawImage(img, Math.floor(x), Math.floor(drawY), tileW + 1, Math.ceil(drawH));
+    // Finish line check
+    if (pava.z >= level.finishZ) {
+      finishLevel(true);
     }
   }
 
-  function draw() {
-    if (state === 'loading' || !assets.sky) return;
-    const L = getLayout();
+  // =========================================================================
+  // RENDERING (2.5D PSEUDO-3D PERSPECTIVE TRACK + DEPTH-SORTED SPRITES)
+  // =========================================================================
+  function drawSkyAndMountains(cam) {
+    const sky = imgs.sky;
+    if (sky) {
+      const targetH = cam.horizonY + H * 0.10;
+      const sc = Math.max((W + 60) / sky.width, targetH / sky.height);
+      const dw = sky.width * sc;
+      const dh = sky.height * sc;
+      const dx = (W - dw) * 0.5 - cam.camX * 18;
+      ctx.drawImage(sky, dx, cam.horizonY + H * 0.05 - dh, dw, dh);
+    } else {
+      const g = ctx.createLinearGradient(0, 0, 0, cam.horizonY);
+      g.addColorStop(0, '#5a6ca8'); g.addColorStop(1, '#ffcf9e');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, cam.horizonY);
+    }
+
+    // Alpine snow valley floor below horizon
+    const valleyG = ctx.createLinearGradient(0, cam.horizonY, 0, H);
+    valleyG.addColorStop(0, '#d8c9d8');
+    valleyG.addColorStop(0.18, '#c7d6ec');
+    valleyG.addColorStop(0.55, '#dde9f7');
+    valleyG.addColorStop(1, '#eef5fc');
+    ctx.fillStyle = valleyG;
+    ctx.fillRect(0, cam.horizonY, W, H - cam.horizonY);
+  }
+
+  function drawPerspectiveTrack(cam) {
+    const SEG_STEP = 2.6;
+    const zStart = Math.floor((pava.z - 11) / SEG_STEP) * SEG_STEP;
+    const zEnd = pava.z + Z_MAX;
+
+    // Pre-draw visible chasms as ONE smooth perspective trapezoid (zero stair-stepping!)
+    if (level) {
+      for (const g of level.gaps) {
+        const z0 = Math.max(-CAM_DEPTH + 1.4, g.z0 - pava.z);
+        const z1 = Math.min(Z_MAX, g.z1 - pava.z);
+        if (z1 <= z0) continue;
+        const pL0 = project(cam, -1.72, z0, 0);
+        const pR0 = project(cam,  1.72, z0, 0);
+        const pL1 = project(cam, -1.72, z1, 0);
+        const pR1 = project(cam,  1.72, z1, 0);
+
+        const cg = ctx.createLinearGradient(0, pL1.sy, 0, Math.min(H, pL0.sy + 60));
+        cg.addColorStop(0, '#1c3563');
+        cg.addColorStop(0.45, '#102145');
+        cg.addColorStop(1, '#071128');
+        ctx.fillStyle = cg;
+        ctx.beginPath();
+        ctx.moveTo(pL1.sx, pL1.sy);
+        ctx.lineTo(pR1.sx, pR1.sy);
+        ctx.lineTo(pR0.sx, Math.min(H + 10, pR0.sy + 20));
+        ctx.lineTo(pL0.sx, Math.min(H + 10, pL0.sy + 20));
+        ctx.closePath();
+        ctx.fill();
+
+        const wL0 = project(cam, -1.96, z0, 0);
+        const wR0 = project(cam,  1.96, z0, 0);
+        const wL1 = project(cam, -1.96, z1, 0);
+        const wR1 = project(cam,  1.96, z1, 0);
+        ctx.fillStyle = '#385784';
+        ctx.beginPath();
+        ctx.moveTo(wL1.sx, wL1.sy); ctx.lineTo(pL1.sx, pL1.sy);
+        ctx.lineTo(pL0.sx, Math.min(H + 10, pL0.sy + 20)); ctx.lineTo(wL0.sx, Math.min(H + 10, wL0.sy + 20));
+        ctx.closePath(); ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(pR1.sx, pR1.sy); ctx.lineTo(wR1.sx, wR1.sy);
+        ctx.lineTo(wR0.sx, Math.min(H + 10, wR0.sy + 20)); ctx.lineTo(pR0.sx, Math.min(H + 10, pR0.sy + 20));
+        ctx.closePath(); ctx.fill();
+
+        const lipH = Math.max(4, 15 * pL1.scale);
+        ctx.fillStyle = '#e8f3ff';
+        ctx.beginPath();
+        ctx.moveTo(pL1.sx, pL1.sy); ctx.lineTo(pR1.sx, pR1.sy);
+        ctx.lineTo(pR1.sx, pR1.sy + lipH); ctx.lineTo(pL1.sx, pL1.sy + lipH);
+        ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = '#9dd4f7';
+        const icicleCount = 9;
+        for (let i = 0; i < icicleCount; i++) {
+          const t = (i + 0.5) / icicleCount;
+          const ix = pL1.sx + (pR1.sx - pL1.sx) * t;
+          const iw = Math.max(2, (pR1.sx - pL1.sx) / (icicleCount * 2.4));
+          const ih = lipH * (1.2 + (i % 3) * 0.55);
+          ctx.beginPath();
+          ctx.moveTo(ix - iw, pL1.sy + lipH * 0.8);
+          ctx.lineTo(ix + iw, pL1.sy + lipH * 0.8);
+          ctx.lineTo(ix, pL1.sy + lipH * 0.8 + ih);
+          ctx.closePath(); ctx.fill();
+        }
+      }
+    }
+
+    // Draw solid track segments from far to near
+    for (let wz = Math.floor(zEnd / SEG_STEP) * SEG_STEP; wz >= zStart; wz -= SEG_STEP) {
+      const z0 = wz - pava.z;
+      const z1 = wz + SEG_STEP - pava.z;
+      if (z1 <= -CAM_DEPTH + 1.2) continue;
+      const zNear = Math.max(-CAM_DEPTH + 1.3, z0);
+
+      const pL0 = project(cam, -1.62, zNear, 0);
+      const pR0 = project(cam,  1.62, zNear, 0);
+      const pL1 = project(cam, -1.62, z1, 0);
+      const pR1 = project(cam,  1.62, z1, 0);
+
+      const midZ = wz + SEG_STEP * 0.5;
+      const segGap = level && level.gaps.some(g => midZ >= g.z0 && midZ <= g.z1);
+      const segIce = level && !segGap && level.iceZones.some(iz => midZ >= iz.z0 && midZ <= iz.z1);
+      const stripe = Math.floor(wz / SEG_STEP) % 2 === 0;
+
+      if (segGap) continue;
+
+      // Snowy side banks (curbs)
+      const bL0 = project(cam, -1.96, zNear, 12);
+      const bR0 = project(cam,  1.96, zNear, 12);
+      const bL1 = project(cam, -1.96, z1, 12);
+      const bR1 = project(cam,  1.96, z1, 12);
+
+      ctx.fillStyle = stripe ? '#bfd4ec' : '#c9dcf2';
+      // Left bank
+      ctx.beginPath();
+      ctx.moveTo(bL1.sx, bL1.sy); ctx.lineTo(pL1.sx, pL1.sy);
+      ctx.lineTo(pL0.sx, pL0.sy); ctx.lineTo(bL0.sx, bL0.sy);
+      ctx.closePath(); ctx.fill();
+      // Right bank
+      ctx.beginPath();
+      ctx.moveTo(pR1.sx, pR1.sy); ctx.lineTo(bR1.sx, bR1.sy);
+      ctx.lineTo(bR0.sx, bR0.sy); ctx.lineTo(pR0.sx, pR0.sy);
+      ctx.closePath(); ctx.fill();
+
+      // Main snowy trail quad
+      if (segIce) {
+        ctx.fillStyle = stripe ? '#a7daf8' : '#bbe4fc';
+      } else {
+        ctx.fillStyle = stripe ? '#eef4fb' : '#e2ecf8';
+      }
+      ctx.beginPath();
+      ctx.moveTo(pL1.sx, pL1.sy); ctx.lineTo(pR1.sx, pR1.sy);
+      ctx.lineTo(pR0.sx, pR0.sy); ctx.lineTo(pL0.sx, pL0.sy);
+      ctx.closePath(); ctx.fill();
+
+      // Subtle packed-snow 3-lane divider lines (-0.54 and +0.54)
+      ctx.strokeStyle = segIce ? 'rgba(255,255,255,0.65)' : 'rgba(154,182,216,0.45)';
+      ctx.lineWidth = Math.max(1, 2.4 * pL0.scale);
+      for (const divX of [-0.54, 0.54]) {
+        const d0 = project(cam, divX, zNear, 0);
+        const d1 = project(cam, divX, z1, 0);
+        ctx.beginPath();
+        ctx.moveTo(d1.sx, d1.sy);
+        ctx.lineTo(d0.sx, d0.sy);
+        ctx.stroke();
+      }
+
+      // Ice specular shimmer streak
+      if (segIce && stripe) {
+        const s0 = project(cam, -0.8, zNear, 0);
+        const s1 = project(cam,  0.4, z1, 0);
+        ctx.strokeStyle = 'rgba(255,255,255,0.52)';
+        ctx.lineWidth = Math.max(1, 4.5 * pL0.scale);
+        ctx.beginPath();
+        ctx.moveTo(s0.sx, s0.sy); ctx.lineTo(s1.sx, s1.sy);
+        ctx.stroke();
+      }
+    }
+
+    // Smooth sunrise alpine mist blending mountains into snow valley
+    const hazeG = ctx.createLinearGradient(0, cam.horizonY - 26, 0, cam.horizonY + 46);
+    hazeG.addColorStop(0, 'rgba(255, 222, 194, 0)');
+    hazeG.addColorStop(0.45, 'rgba(232, 222, 232, 0.85)');
+    hazeG.addColorStop(1, 'rgba(210, 223, 240, 0)');
+    ctx.fillStyle = hazeG;
+    ctx.fillRect(0, cam.horizonY - 26, W, 72);
+  }
+
+  function drawFinishArch(cam, zRel) {
+    const pL = project(cam, -1.72, zRel, 0);
+    const pR = project(cam,  1.72, zRel, 0);
+    const sc = pL.scale;
+    const postW = Math.max(4, 20 * sc);
+    const archH = Math.max(18, 225 * sc);
+    const topY = pL.sy - archH;
+
+    // Snow-dusted wooden pillars
+    ctx.fillStyle = '#5c3d28';
+    ctx.fillRect(pL.sx - postW * 0.5, topY, postW, archH);
+    ctx.fillRect(pR.sx - postW * 0.5, topY, postW, archH);
+
+    // Crossbeam
+    const beamH = Math.max(6, 36 * sc);
+    ctx.fillStyle = '#6f4a30';
+    ctx.fillRect(pL.sx - postW * 0.8, topY, (pR.sx - pL.sx) + postW * 1.6, beamH);
+    // Snow cap on beam
+    ctx.fillStyle = '#f2f7ff';
+    ctx.fillRect(pL.sx - postW * 0.8, topY - beamH * 0.22, (pR.sx - pL.sx) + postW * 1.6, beamH * 0.3);
+
+    // Golden FINISH banner
+    const bx = pL.sx + postW * 0.4;
+    const bw = Math.max(10, (pR.sx - pL.sx) - postW * 0.8);
+    const bh = Math.max(8, 42 * sc);
+    ctx.fillStyle = '#f6b93b';
+    ctx.fillRect(bx, topY + beamH * 0.85, bw, bh);
+    ctx.strokeStyle = '#fff5cc';
+    ctx.lineWidth = Math.max(1, 2.5 * sc);
+    ctx.strokeRect(bx, topY + beamH * 0.85, bw, bh);
+
+    if (sc > 0.16) {
+      ctx.fillStyle = '#142042';
+      ctx.font = '900 ' + Math.round(Math.max(8, 24 * sc)) + 'px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('FINISH', (pL.sx + pR.sx) * 0.5, topY + beamH * 0.85 + bh * 0.52);
+    }
+  }
+
+  function drawPava(cam) {
+    const p = project(cam, pava.laneX, 0, pava.y);
+    const sz = cam.pavaSize;
+    const baseRatio = (meta ? meta.baselineY / meta.frameSize : 0.927);
+
+    // Soft ground shadow directly on track (hidden over gaps)
+    if (!isOverGap(pava.z)) {
+      const shScale = Math.max(0.32, 1 - pava.y / 260);
+      ctx.save();
+      ctx.fillStyle = 'rgba(18, 34, 66, 0.30)';
+      ctx.beginPath();
+      ctx.ellipse(p.sx, p.syGround + 3, sz * 0.24 * shScale, sz * 0.065 * shScale, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // Golden aura when Tail Fan superpower is active
+    if (pava.tailActive > 0) {
+      ctx.save();
+      const rg = ctx.createRadialGradient(p.sx, p.sy - sz * 0.45, sz * 0.08, p.sx, p.sy - sz * 0.45, sz * 0.68);
+      rg.addColorStop(0, 'rgba(255, 224, 120, 0.55)');
+      rg.addColorStop(0.55, 'rgba(255, 178, 56, 0.24)');
+      rg.addColorStop(1, 'rgba(255, 178, 56, 0)');
+      ctx.fillStyle = rg;
+      ctx.beginPath();
+      ctx.arc(p.sx, p.sy - sz * 0.45, sz * 0.68, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    const animMeta = meta.animations[pava.anim] || meta.animations.run;
+    const sheet = imgs['pava_' + pava.anim] || imgs.pava_run;
+    if (!sheet) return;
+    const fs = meta.frameSize;
+    const frameIdx = Math.floor(pava.animT * animMeta.fps) % animMeta.frames;
+
+    // Blink briefly during post-hit invulnerability
+    if (pava.invulnTimer > 0 && Math.floor(pava.invulnTimer * 14) % 2 === 0) return;
 
     ctx.save();
-    if (shakeTimer > 0) {
-      const mag = shakeTimer * 16;
-      ctx.translate((Math.random() - 0.5) * mag, (Math.random() - 0.5) * mag);
-    }
-    ctx.clearRect(0, 0, W, H);
-
-    // LAYER 0: Sunrise Sky + Mountains
-    const skyH = Math.round(L.isPortrait ? H * 1.02 : H * 1.25);
-    const skyBottomTarget = L.trailTopY + L.trailDrawH * 0.62;
-    drawTiledX(assets.sky, scrollSky, Math.round(skyBottomTarget - skyH), skyH);
-
-    const mistGrad = ctx.createLinearGradient(0, L.trailTopY - 160, 0, L.trailTopY + 90);
-    mistGrad.addColorStop(0, 'rgba(255, 212, 198, 0)');
-    mistGrad.addColorStop(1, 'rgba(255, 224, 210, 0.24)');
-    ctx.fillStyle = mistGrad;
-    ctx.fillRect(0, L.trailTopY - 160, W, 250);
-
-    // LAYER 1: Pine Forest
-    const treesH = Math.round(L.isPortrait ? Math.max(H * 0.40, L.trailTopY * 0.80) : H * 0.62);
-    const treesY = Math.round(L.trailTopY + L.trailDrawH * 0.66 - treesH);
-    drawTiledX(assets.trees, scrollTrees, treesY, treesH);
-
-    // LAYER 2: Snowy Trail
-    drawTiledX(assets.trail, scrollTrail, L.trailTopY, L.trailDrawH);
-
-    if (lvl) {
-      // Draw Gaps / Chasms carved into the trail using painted alpine gorge & cliff assets
-      for (const g of lvl.gaps) {
-        const gx0 = L.pavaX + (g.x0 - worldX);
-        const gx1 = L.pavaX + (g.x1 - worldX);
-        if (gx1 < -120 || gx0 > W + 120) continue;
-        const gw = gx1 - gx0;
-        const gorgeTop = L.groundY - 8;
-        const gorgeH = Math.max(120, H - gorgeTop + 16);
-
-        // Painted misty gorge depth clipped inside the chasm opening
-        ctx.save();
-        ctx.beginPath();
-        ctx.rect(gx0 + 4, gorgeTop, Math.max(0, gw - 8), gorgeH);
-        ctx.clip();
-        if (assets.chasmGorge) {
-          const gi = assets.chasmGorge;
-          const drawH = Math.max(gorgeH + 14, 230);
-          const drawW = Math.max(gw + 80, drawH * (gi.width / gi.height));
-          const parallaxX = ((g.x0 - worldX) * 0.08) % 40;
-          ctx.drawImage(gi, gx0 + gw * 0.5 - drawW * 0.5 + parallaxX, gorgeTop - 10, drawW, drawH);
-        } else {
-          ctx.fillStyle = '#0c1836';
-          ctx.fillRect(gx0, gorgeTop, gw, gorgeH);
-        }
-        // Soft snowy rim shadow + rising sunrise mist inside gorge
-        const mist = ctx.createLinearGradient(0, gorgeTop, 0, H);
-        mist.addColorStop(0, 'rgba(210, 224, 245, 0.55)');
-        mist.addColorStop(0.08, 'rgba(18, 34, 68, 0.42)');
-        mist.addColorStop(0.55, 'rgba(115, 168, 232, 0.14)');
-        mist.addColorStop(1, 'rgba(170, 206, 248, 0.34)');
-        ctx.fillStyle = mist;
-        ctx.fillRect(gx0, gorgeTop, gw, gorgeH);
-        ctx.restore();
-
-        // Painted rocky snow-capped cliff edges on left & right lips
-        if (assets.cliffEdge) {
-          const ci = assets.cliffEdge;
-          const ch = Math.max(150, Math.min(250, gorgeH + 18));
-          const cw = ch * (ci.width / ci.height);
-          // Left cliff edge overhanging into chasm
-          ctx.drawImage(ci, gx0 - cw * 0.72, L.groundY - 16, cw, ch);
-          // Right cliff edge (horizontally mirrored)
-          ctx.save();
-          ctx.translate(gx1 + cw * 0.72, L.groundY - 16);
-          ctx.scale(-1, 1);
-          ctx.drawImage(ci, 0, 0, cw, ch);
-          ctx.restore();
-        }
-      }
-
-      // Draw Ice Patches (shimmering frozen skating lanes!)
-      for (const iz of lvl.iceZones) {
-        const ix0 = L.pavaX + (iz.x0 - worldX);
-        const ix1 = L.pavaX + (iz.x1 - worldX);
-        if (ix1 < -40 || ix0 > W + 40) continue;
-        const iw = ix1 - ix0;
-        const iceGrad = ctx.createLinearGradient(0, L.groundY - 10, 0, L.groundY + 26);
-        iceGrad.addColorStop(0, 'rgba(175, 232, 255, 0.88)');
-        iceGrad.addColorStop(0.5, 'rgba(116, 200, 245, 0.78)');
-        iceGrad.addColorStop(1, 'rgba(84, 165, 224, 0.42)');
-        ctx.fillStyle = iceGrad;
-        ctx.beginPath();
-        ctx.roundRect(ix0, L.groundY - 8, iw, 28, 12);
-        ctx.fill();
-        // Diagonal specular glints on ice
-        ctx.save();
-        ctx.beginPath();
-        ctx.roundRect(ix0, L.groundY - 8, iw, 28, 12);
-        ctx.clip();
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.52)';
-        ctx.lineWidth = 4;
-        for (let sx = ix0 + 20; sx < ix1; sx += 72) {
-          ctx.beginPath();
-          ctx.moveTo(sx, L.groundY - 10);
-          ctx.lineTo(sx - 18, L.groundY + 22);
-          ctx.stroke();
-        }
-        ctx.restore();
-      }
-
-      // Draw Elevated Snow Ledges (painted alpine snow rock + icicles)
-      for (const ld of lvl.ledges) {
-        const lx0 = L.pavaX + (ld.x0 - worldX);
-        const lx1 = L.pavaX + (ld.x1 - worldX);
-        if (lx1 < -60 || lx0 > W + 60) continue;
-        const lw = lx1 - lx0;
-        const ly = L.groundY - ld.yOff;
-        if (assets.snowLedge) {
-          const li = assets.snowLedge;
-          const drawW = lw + 22;
-          const drawH = Math.max(46, Math.min(72, drawW * (li.height / li.width)));
-          ctx.drawImage(li, lx0 - 11, ly - 8, drawW, drawH);
-        } else {
-          ctx.fillStyle = '#3d5278';
-          ctx.beginPath();
-          ctx.roundRect(lx0, ly + 4, lw, 20, 8);
-          ctx.fill();
-          ctx.fillStyle = '#f2f8ff';
-          ctx.beginPath();
-          ctx.roundRect(lx0 - 3, ly - 3, lw + 6, 12, 6);
-          ctx.fill();
-        }
-      }
-
-      // Draw Finish Line Archway
-      const fx = L.pavaX + (lvl.finishX - worldX);
-      if (fx > -120 && fx < W + 160) {
-        const archH = Math.round(L.pavaSize * 0.92);
-        const topY = L.groundY - archH;
-        // Wooden posts
-        ctx.fillStyle = '#5c3a21';
-        ctx.fillRect(fx - 8, topY, 12, archH + 6);
-        ctx.fillRect(fx + 32, topY + 6, 10, archH);
-        // Golden banner
-        const bGrad = ctx.createLinearGradient(fx - 26, topY, fx + 54, topY + 34);
-        bGrad.addColorStop(0, '#ffe28a');
-        bGrad.addColorStop(1, '#f6b93b');
-        ctx.fillStyle = bGrad;
-        ctx.beginPath();
-        ctx.roundRect(fx - 26, topY - 4, 84, 30, 8);
-        ctx.fill();
-        ctx.strokeStyle = '#3b2412';
-        ctx.lineWidth = 2;
-        ctx.stroke();
-        ctx.fillStyle = '#1d2948';
-        ctx.font = '900 13px -apple-system, BlinkMacSystemFont, sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillText('FINISH', fx + 16, topY + 16);
-      }
-
-      // Draw Collectibles (appropriately small & crisp!)
-      const itemTargetH = { coin: 34, egg: 34, corn: 38, pomegranate: 36 };
-      for (const c of lvl.pickups) {
-        if (c.taken) continue;
-        const sx = L.pavaX + (c.wx - worldX);
-        if (sx < -50 || sx > W + 50) continue;
-        const sy = L.groundY - c.yOff + Math.sin(c.bob) * 4;
-        const img = assets[c.kind];
-        const ch = itemTargetH[c.kind] || 34;
-        const cw = ch * (img.width / img.height);
-        // Soft subtle glow
-        const glowR = ch * 0.72;
-        const g = ctx.createRadialGradient(sx, sy, 2, sx, sy, glowR);
-        const col = c.kind === 'pomegranate' ? 'rgba(255, 110, 130, 0.42)' : 'rgba(255, 224, 120, 0.42)';
-        g.addColorStop(0, col);
-        g.addColorStop(1, 'rgba(255, 224, 120, 0)');
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(sx, sy, glowR, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.drawImage(img, sx - cw / 2, sy - ch / 2, cw, ch);
-      }
-
-      // Draw Obstacles
-      for (const o of lvl.obstacles) {
-        if (o.smashed) continue;
-        const ox = L.pavaX + (o.wx - worldX);
-        if (ox + o.w < -40 || ox > W + 60) continue;
-        const img = assets[o.type];
-        const oy = L.groundY - o.yOff - o.h;
-        if (o.yOff === 0) {
-          ctx.fillStyle = 'rgba(24, 38, 70, 0.34)';
-          ctx.beginPath();
-          ctx.ellipse(ox + o.w * 0.5, L.groundY + 3, o.w * 0.44, 6.5, 0, 0, Math.PI * 2);
-          ctx.fill();
-        }
-        if (o.type === 'snowball') {
-          ctx.save();
-          ctx.translate(ox + o.w / 2, oy + o.h / 2 + 2);
-          ctx.rotate(o.rot);
-          ctx.drawImage(img, -o.w / 2, -o.h / 2, o.w, o.h);
-          ctx.restore();
-        } else {
-          ctx.drawImage(img, ox, oy + (o.yOff === 0 ? 4 : 0), o.w, o.h);
-        }
-      }
-    }
-
-    // Draw Pava Contact Shadow (hidden over gaps)
-    if (!lvl || !isOverGap(worldX) || pava.yOff > 20) {
-      const shadowScale = Math.max(0.32, 1 - Math.max(0, pava.yOff) / 260);
-      const shadowAlpha = Math.max(0.10, 0.36 * shadowScale);
-      ctx.fillStyle = 'rgba(24, 38, 70, ' + shadowAlpha.toFixed(3) + ')';
-      ctx.beginPath();
-      ctx.ellipse(L.pavaX, L.groundY + 3, L.pavaSize * 0.24 * shadowScale, 6 * shadowScale, 0, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    // Tail Fan Superpower golden aura behind Pava
-    if (pava.fanTimer > 0) {
-      const pulse = 1 + Math.sin(elapsed * 16) * 0.08;
-      const ax = L.pavaX - 10;
-      const ay = L.groundY - pava.yOff - L.pavaSize * 0.45;
-      const rad = L.pavaSize * 0.52 * pulse;
-      const aura = ctx.createRadialGradient(ax, ay, rad * 0.15, ax, ay, rad);
-      aura.addColorStop(0, 'rgba(255, 224, 110, 0.48)');
-      aura.addColorStop(0.6, 'rgba(255, 174, 66, 0.24)');
-      aura.addColorStop(1, 'rgba(255, 174, 66, 0)');
-      ctx.fillStyle = aura;
-      ctx.beginPath();
-      ctx.arc(ax, ay, rad, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    // Select Pava Sprite Sheet & Frame
-    const fs = meta.frameSize;
-    const footRatio = meta.baselineY / fs;
-    let sheet = assets.run;
-    let frameIdx = 0;
-    let verticalAlign = 'feet'; // feet | center
-
-    if (stumbleTimer > 0 || state === 'gameover') {
-      sheet = assets.stumble;
-      const n = meta.animations.stumble.frames;
-      frameIdx = Math.min(n - 1, Math.floor((0.42 - stumbleTimer) * meta.animations.stumble.fps * 1.4));
-    } else if (pava.fanTimer > 0 && !pava.flying && !pava.gliding) {
-      sheet = assets.fan;
-      const n = meta.animations.fan.frames;
-      frameIdx = Math.floor(pava.animTime * meta.animations.fan.fps) % n;
-    } else if (!pava.onGround) {
-      if (pava.flying) {
-        sheet = assets.fly;
-        const n = meta.animations.fly.frames;
-        frameIdx = Math.floor(pava.animTime * meta.animations.fly.fps) % n;
-        verticalAlign = 'center';
-      } else if (pava.gliding) {
-        sheet = assets.glide;
-        const n = meta.animations.glide.frames;
-        frameIdx = Math.floor(pava.animTime * meta.animations.glide.fps) % n;
-        verticalAlign = 'center';
-      } else {
-        sheet = assets.jump;
-        if (pava.vy > 360) frameIdx = 1;
-        else if (pava.vy > 140) frameIdx = 2;
-        else if (pava.vy > -80) frameIdx = 4;
-        else if (pava.vy > -320) frameIdx = 5;
-        else frameIdx = 6;
-      }
-    } else if (pava.ducking) {
-      sheet = assets.duck;
-      const n = meta.animations.duck.frames;
-      const t = Math.floor(pava.duckTime * meta.animations.duck.fps);
-      frameIdx = t < 2 ? t : 2 + ((t - 2) % (n - 2));
-    } else if (pava.skating) {
-      sheet = assets.skate;
-      const n = meta.animations.skate.frames;
-      frameIdx = Math.floor(pava.animTime * meta.animations.skate.fps) % n;
-    } else {
-      sheet = assets.run;
-      const n = meta.animations.run.frames;
-      const runFps = meta.animations.run.fps * (speed / 305);
-      frameIdx = Math.floor(pava.animTime * runFps) % n;
-    }
-
-    const drawX = Math.round(L.pavaX - L.pavaSize / 2);
-    const drawY = verticalAlign === 'center'
-      ? Math.round(L.groundY - pava.yOff - L.pavaSize * 0.72)
-      : Math.round(L.groundY - pava.yOff - L.pavaSize * footRatio);
-
-    // Invulnerability blink after a hit
-    const blinkDim = invulnTimer > 0 && Math.floor(invulnTimer * 14) % 2 === 1;
-    if (blinkDim) ctx.globalAlpha = 0.58;
-    ctx.drawImage(sheet, frameIdx * fs, 0, fs, fs, drawX, drawY, L.pavaSize, L.pavaSize);
-    ctx.globalAlpha = 1;
-
-    // Particles
-    for (const p of particles) {
-      ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
-      ctx.fillStyle = p.color;
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    ctx.globalAlpha = 1;
-
-    // Floaters
-    for (const f of floaters) {
-      ctx.globalAlpha = Math.max(0, f.life / f.maxLife);
-      ctx.font = '900 16px -apple-system, BlinkMacSystemFont, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillStyle = f.color || '#ffe066';
-      ctx.strokeStyle = 'rgba(15, 25, 55, 0.8)';
-      ctx.lineWidth = 3;
-      ctx.strokeText(f.text, f.x, f.y);
-      ctx.fillText(f.text, f.x, f.y);
-    }
-    ctx.globalAlpha = 1;
-
-    // Foreground bokeh & snow
-    for (const b of fgBokeh) {
-      const by = H * b.yFrac;
-      const g = ctx.createRadialGradient(b.x, by, 1, b.x, by, b.r);
-      g.addColorStop(0, (b.warm ? 'rgba(255,226,138,' : 'rgba(225,242,255,') + b.alpha.toFixed(2) + ')');
-      g.addColorStop(1, 'rgba(255,255,255,0)');
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.arc(b.x, by, b.r, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    for (const s of snowflakes) {
-      ctx.fillStyle = 'rgba(255, 255, 255, ' + s.alpha.toFixed(2) + ')';
-      ctx.beginPath();
-      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
+    ctx.translate(p.sx, p.sy);
+    ctx.rotate(pava.bankTilt);
+    // Align feet on baselineY cleanly on track!
+    const drawY = (pava.anim === 'glide' || pava.anim === 'fly' || pava.anim === 'jump')
+      ? -sz * 0.78
+      : -sz * baseRatio;
+    ctx.drawImage(sheet, frameIdx * fs, 0, fs, fs, -sz * 0.5, drawY, sz, sz);
     ctx.restore();
   }
 
+  function draw() {
+    ctx.save();
+    if (shakeTimer > 0) {
+      const m = shakeTimer * 24;
+      ctx.translate((Math.random() - 0.5) * m, (Math.random() - 0.5) * m);
+    }
+
+    const cam = getCam();
+    drawSkyAndMountains(cam);
+    drawPerspectiveTrack(cam);
+
+    // Collect all depth-sorted renderables (far -> near)
+    const items = [];
+
+    if (level) {
+      // Roadside trees & lanterns
+      for (const sc of level.scenery) {
+        const zRel = sc.z - pava.z;
+        if (zRel > -4 && zRel < Z_MAX) {
+          items.push({ zRel, type: 'scenery', obj: sc });
+        }
+      }
+
+      // Finish arch
+      const fRel = level.finishZ - pava.z;
+      if (fRel > -4 && fRel < Z_MAX) {
+        items.push({ zRel: fRel, type: 'finish' });
+      }
+
+      // Obstacles
+      for (const o of level.obstacles) {
+        if (o.smashed) continue;
+        const zRel = o.z - pava.z;
+        if (zRel > -4 && zRel < Z_MAX) {
+          items.push({ zRel, type: 'obs', obj: o });
+        }
+      }
+
+      // Pickups
+      for (const c of level.pickups) {
+        if (c.taken) continue;
+        const zRel = c.z - pava.z;
+        if (zRel > -3 && zRel < Z_MAX) {
+          items.push({ zRel, type: 'pickup', obj: c });
+        }
+      }
+    }
+
+    // Pava herself at zRel = 0!
+    if (meta && imgs.pava_run) {
+      items.push({ zRel: 0, type: 'pava' });
+    }
+
+    // Sort far-to-near (largest zRel first)
+    items.sort((a, b) => b.zRel - a.zRel);
+
+    const nowS = performance.now() * 0.001;
+
+    for (const it of items) {
+      if (it.type === 'pava') {
+        drawPava(cam);
+        continue;
+      }
+      if (it.type === 'finish') {
+        drawFinishArch(cam, it.zRel);
+        continue;
+      }
+      if (it.type === 'scenery') {
+        const scObj = it.obj;
+        const im = imgs[scObj.kind];
+        if (!im) continue;
+        const p = project(cam, scObj.laneX, it.zRel, 0);
+        const baseH = scObj.kind === 'fir' ? cam.pavaSize * 2.15 * scObj.sizeMul : cam.pavaSize * 1.38;
+        const dh = baseH * p.scale;
+        const dw = dh * (im.width / im.height);
+        // Atmospheric sunrise fog fade in far distance
+        const alpha = Math.min(1, Math.max(0.15, 1 - (it.zRel / Z_MAX) * 0.72));
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        // Lantern warm glow halo
+        if (scObj.kind === 'lantern') {
+          const gx = p.sx + (scObj.laneX < 0 ? dw * 0.12 : -dw * 0.12);
+          const gy = p.sy - dh * 0.68;
+          const rg = ctx.createRadialGradient(gx, gy, 1, gx, gy, dh * 0.42);
+          rg.addColorStop(0, 'rgba(255, 210, 110, 0.55)');
+          rg.addColorStop(1, 'rgba(255, 180, 60, 0)');
+          ctx.fillStyle = rg;
+          ctx.beginPath();
+          ctx.arc(gx, gy, dh * 0.42, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.drawImage(im, p.sx - dw * 0.5, p.sy - dh * 0.96, dw, dh);
+        ctx.restore();
+        continue;
+      }
+      if (it.type === 'obs') {
+        const o = it.obj;
+        const im = imgs[o.type];
+        if (!im) continue;
+        const p = project(cam, o.lane, it.zRel, 0);
+        const sc = p.scale;
+
+        if (o.type === 'branch') {
+          // Overhead low snow-covered branch spanning 3 lanes with side wooden posts!
+          const pL = project(cam, -1.65, it.zRel, 0);
+          const pR = project(cam,  1.65, it.zRel, 0);
+          const postW = Math.max(3, 12 * sc);
+          const clearH = 74 * sc; // clear ducking height underneath
+          const spanW = (pR.sx - pL.sx) + postW;
+          const bh = Math.max(12, spanW * (im.height / im.width) * 0.68);
+          const topY = pL.sy - clearH - bh * 0.85;
+
+          // Support posts
+          ctx.fillStyle = '#4f3524';
+          ctx.fillRect(pL.sx - postW * 0.5, topY + bh * 0.2, postW, pL.sy - (topY + bh * 0.2));
+          ctx.fillRect(pR.sx - postW * 0.5, topY + bh * 0.2, postW, pR.sy - (topY + bh * 0.2));
+
+          // Ground shadow under branch
+          ctx.fillStyle = 'rgba(18, 34, 66, 0.20)';
+          ctx.fillRect(pL.sx, pL.sy - 3 * sc, pR.sx - pL.sx, 7 * sc);
+
+          ctx.drawImage(im, pL.sx - postW * 0.5, topY, spanW, bh);
+        } else {
+          // Single-lane ground obstacle: log, rock, or rolling snowball
+          let dw, dh;
+          if (o.type === 'log') {
+            dw = cam.laneWidth * 0.94 * sc;
+            dh = dw * (im.height / im.width) * 1.25;
+          } else if (o.type === 'rock') {
+            dw = cam.laneWidth * 0.78 * sc;
+            dh = dw * (im.height / im.width);
+          } else {
+            dw = cam.laneWidth * 0.66 * sc;
+            dh = dw;
+          }
+          // Ground shadow
+          ctx.fillStyle = 'rgba(18, 34, 66, 0.28)';
+          ctx.beginPath();
+          ctx.ellipse(p.sx, p.sy + 2 * sc, dw * 0.45, Math.max(2, dh * 0.14), 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (o.type === 'snowball') {
+            ctx.save();
+            ctx.translate(p.sx, p.sy - dh * 0.48);
+            ctx.rotate(o.rot);
+            ctx.drawImage(im, -dw * 0.5, -dh * 0.5, dw, dh);
+            ctx.restore();
+          } else {
+            ctx.drawImage(im, p.sx - dw * 0.5, p.sy - dh * 0.92, dw, dh);
+          }
+        }
+        continue;
+      }
+      if (it.type === 'pickup') {
+        const c = it.obj;
+        const im = imgs[c.kind];
+        if (!im) continue;
+        const bobY = Math.sin(nowS * 4.5 + c.bob) * 6;
+        const p = project(cam, c.lane, it.zRel, c.y + bobY);
+        const sc = p.scale;
+        const baseSz = c.kind === 'pomegranate' ? 48 : 38;
+        const dh = baseSz * sc;
+        const dw = dh * (im.width / im.height);
+
+        // Warm golden shimmer glow
+        ctx.save();
+        const rg = ctx.createRadialGradient(p.sx, p.sy, 1, p.sx, p.sy, dh * 0.85);
+        rg.addColorStop(0, c.kind === 'pomegranate' ? 'rgba(255, 110, 130, 0.48)' : 'rgba(255, 224, 120, 0.45)');
+        rg.addColorStop(1, 'rgba(255, 224, 120, 0)');
+        ctx.fillStyle = rg;
+        ctx.beginPath();
+        ctx.arc(p.sx, p.sy, dh * 0.85, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.drawImage(im, p.sx - dw * 0.5, p.sy - dh * 0.5, dw, dh);
+        ctx.restore();
+      }
+    }
+
+    // Burst particles
+    for (const pt of particles) {
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, pt.life / pt.maxLife);
+      ctx.fillStyle = pt.color;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // Falling snow particles
+    ctx.fillStyle = '#ffffff';
+    for (const s of snowflakes) {
+      ctx.globalAlpha = s.a;
+      ctx.beginPath();
+      ctx.arc(s.x % (W + 40), s.y % (H + 40), s.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    ctx.restore();
+  }
+
+  // Expose lightweight debug hook for headless verification
+  window.__pavaDebug = () => ({
+    state, levelIdx,
+    z: pava.z, finishZ: level ? level.finishZ : 0,
+    lane: pava.lane, laneX: pava.laneX, y: pava.y,
+    anim: pava.anim, hearts: pava.hearts,
+    skating: pava.skating, flying: pava.flying, gliding: pava.gliding,
+    tailActive: pava.tailActive, tailCharge: pava.tailCharge,
+    counts: { ...counts },
+  });
+
   let lastT = performance.now();
   function loop(now) {
-    const dt = (now - lastT) / 1000;
+    const dt = Math.min(0.05, (now - lastT) / 1000);
     lastT = now;
     update(dt);
-    window.__pavaState = {
-      state, elapsed, worldX,
-      finishX: lvl ? lvl.finishX : 0,
-      yOff: pava.yOff, onGround: pava.onGround,
-      gliding: pava.gliding, flying: pava.flying,
-      skating: pava.skating, ducking: pava.ducking,
-      fanTimer: pava.fanTimer, fanCharge: pava.fanCharge,
-      flyEnergy: pava.flyEnergy, hearts, hitsTaken,
-      counts: { ...counts },
-    };
     draw();
     requestAnimationFrame(loop);
   }
 
-  boot().catch(err => console.error(err));
-  requestAnimationFrame(loop);
+  boot().catch(err => console.error('Boot failed:', err));
 })();
 </script>
 </body>
