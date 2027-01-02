@@ -290,13 +290,6 @@
       "path": "/scores/football/players/mathys-tel-325042/"
     },
     {
-      "id": "330352",
-      "name": "Mario Rivas",
-      "club": "Real Madrid",
-      "clubId": "86",
-      "path": "/scores/football/players/mario-rivas-330352/"
-    },
-    {
       "id": "231388",
       "name": "Kylian Mbappé",
       "club": "Real Madrid",
@@ -316,6 +309,13 @@
       "club": "Real Madrid",
       "clubId": "86",
       "path": "/scores/football/players/rodrygo-267804/"
+    },
+    {
+      "id": "346612",
+      "name": "Endrick",
+      "club": "Real Madrid",
+      "clubId": "86",
+      "path": "/scores/football/players/endrick-346612/"
     },
     {
       "id": "217289",
@@ -732,60 +732,6 @@
       "path": "/scores/football/matches/manchester-city-vs-tottenham-hotspur-401879180/"
     },
     {
-      "eventId": "401882750",
-      "leagueId": "laliga",
-      "label": "Rayo Vallecano vs Atlético Madrid",
-      "path": "/scores/football/matches/rayo-vallecano-vs-atletico-madrid-401882750/"
-    },
-    {
-      "eventId": "401882753",
-      "leagueId": "laliga",
-      "label": "Levante vs Valencia",
-      "path": "/scores/football/matches/levante-vs-valencia-401882753/"
-    },
-    {
-      "eventId": "401882748",
-      "leagueId": "laliga",
-      "label": "Real Sociedad vs Osasuna",
-      "path": "/scores/football/matches/real-sociedad-vs-osasuna-401882748/"
-    },
-    {
-      "eventId": "401882754",
-      "leagueId": "laliga",
-      "label": "Espanyol vs Barcelona",
-      "path": "/scores/football/matches/espanyol-vs-barcelona-401882754/"
-    },
-    {
-      "eventId": "401882747",
-      "leagueId": "laliga",
-      "label": "Villarreal vs Sevilla",
-      "path": "/scores/football/matches/villarreal-vs-sevilla-401882747/"
-    },
-    {
-      "eventId": "401882749",
-      "leagueId": "laliga",
-      "label": "Real Madrid vs Getafe",
-      "path": "/scores/football/matches/real-madrid-vs-getafe-401882749/"
-    },
-    {
-      "eventId": "401882752",
-      "leagueId": "laliga",
-      "label": "Málaga vs Elche",
-      "path": "/scores/football/matches/malaga-vs-elche-401882752/"
-    },
-    {
-      "eventId": "401882751",
-      "leagueId": "laliga",
-      "label": "Racing Santander vs Athletic Club",
-      "path": "/scores/football/matches/racing-santander-vs-athletic-club-401882751/"
-    },
-    {
-      "eventId": "401882755",
-      "leagueId": "laliga",
-      "label": "Celta Vigo vs Deportivo",
-      "path": "/scores/football/matches/celta-vigo-vs-deportivo-401882755/"
-    },
-    {
       "eventId": "401875057",
       "leagueId": "seriea",
       "label": "Cagliari vs Genoa",
@@ -844,6 +790,60 @@
       "leagueId": "seriea",
       "label": "Bologna vs Juventus",
       "path": "/scores/football/matches/bologna-vs-juventus-401875000/"
+    },
+    {
+      "eventId": "401882750",
+      "leagueId": "laliga",
+      "label": "Rayo Vallecano vs Atlético Madrid",
+      "path": "/scores/football/matches/rayo-vallecano-vs-atletico-madrid-401882750/"
+    },
+    {
+      "eventId": "401882753",
+      "leagueId": "laliga",
+      "label": "Levante vs Valencia",
+      "path": "/scores/football/matches/levante-vs-valencia-401882753/"
+    },
+    {
+      "eventId": "401882748",
+      "leagueId": "laliga",
+      "label": "Real Sociedad vs Osasuna",
+      "path": "/scores/football/matches/real-sociedad-vs-osasuna-401882748/"
+    },
+    {
+      "eventId": "401882754",
+      "leagueId": "laliga",
+      "label": "Espanyol vs Barcelona",
+      "path": "/scores/football/matches/espanyol-vs-barcelona-401882754/"
+    },
+    {
+      "eventId": "401882747",
+      "leagueId": "laliga",
+      "label": "Villarreal vs Sevilla",
+      "path": "/scores/football/matches/villarreal-vs-sevilla-401882747/"
+    },
+    {
+      "eventId": "401882749",
+      "leagueId": "laliga",
+      "label": "Real Madrid vs Getafe",
+      "path": "/scores/football/matches/real-madrid-vs-getafe-401882749/"
+    },
+    {
+      "eventId": "401882752",
+      "leagueId": "laliga",
+      "label": "Málaga vs Elche",
+      "path": "/scores/football/matches/malaga-vs-elche-401882752/"
+    },
+    {
+      "eventId": "401882751",
+      "leagueId": "laliga",
+      "label": "Racing Santander vs Athletic Club",
+      "path": "/scores/football/matches/racing-santander-vs-athletic-club-401882751/"
+    },
+    {
+      "eventId": "401882755",
+      "leagueId": "laliga",
+      "label": "Celta Vigo vs Deportivo",
+      "path": "/scores/football/matches/celta-vigo-vs-deportivo-401882755/"
     },
     {
       "eventId": "401876367",
