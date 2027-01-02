@@ -1,0 +1,81 @@
+{
+  "frameSize": 384,
+  "baselineY": 356,
+  "trailSurfaceRatio": 0.6812,
+  "animations": {
+    "run": {
+      "file": "assets/pava-run.webp",
+      "frames": 10,
+      "fps": 14
+    },
+    "jump": {
+      "file": "assets/pava-jump.webp",
+      "frames": 8,
+      "fps": 12
+    },
+    "glide": {
+      "file": "assets/pava-glide.webp",
+      "frames": 6,
+      "fps": 10
+    },
+    "stumble": {
+      "file": "assets/pava-stumble.webp",
+      "frames": 8,
+      "fps": 10
+    },
+    "duck": {
+      "file": "assets/pava-duck.webp",
+      "frames": 8,
+      "fps": 12
+    },
+    "fly": {
+      "file": "assets/pava-fly.webp",
+      "frames": 8,
+      "fps": 14
+    },
+    "skate": {
+      "file": "assets/pava-skate.webp",
+      "frames": 8,
+      "fps": 10
+    },
+    "fan": {
+      "file": "assets/pava-fan.webp",
+      "frames": 8,
+      "fps": 14
+    }
+  },
+  "props": {
+    "log": [
+      260,
+      94
+    ],
+    "rock": [
+      220,
+      206
+    ],
+    "branch": [
+      340,
+      122
+    ],
+    "coin": [
+      85,
+      128
+    ],
+    "egg": [
+      91,
+      128
+    ],
+    "corn": [
+      54,
+      128
+    ],
+    "pomegranate": [
+      114,
+      128
+    ],
+    "snowball": [
+      179,
+      180
+    ]
+  }
+}

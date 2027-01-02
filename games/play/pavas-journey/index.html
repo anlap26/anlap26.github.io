@@ -1,0 +1,2084 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- plibli-redirect:start -->
+<meta http-equiv="refresh" content="0;url=https://plibli.com/play/pavas-journey/">
+<script>location.replace("https://plibli.com/play/pavas-journey/"+location.search+location.hash)</script>
+<!-- plibli-redirect:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Pava's Journey — Winter Chapter | Plibli</title>
+<meta name="description" content="Guide Pava the peahen across snowy alpine trails in Chapter 1: Winter. Jump, glide, fly, skate on ice, unleash her tail fan and collect treats across two handcrafted levels.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://plibli.com/play/pavas-journey/">
+<meta name="theme-color" content="#0b1428">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pava's Journey — Winter Chapter | Plibli">
+<meta property="og:description" content="Guide Pava the peahen across snowy alpine trails in Chapter 1: Winter. Jump, glide, fly, skate on ice and unleash her tail fan.">
+<meta property="og:url" content="https://plibli.com/play/pavas-journey/">
+<meta property="og:image" content="https://plibli.com/play/pavas-journey/og-pavas-journey.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pava the peahen soaring over a snowy alpine chasm at sunrise with winter pines and glowing lanterns">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pava's Journey — Winter Chapter | Plibli">
+<meta name="twitter:description" content="Guide Pava the peahen across snowy alpine trails in Chapter 1: Winter.">
+<meta name="twitter:image" content="https://plibli.com/play/pavas-journey/og-pavas-journey.jpg">
+<link rel="icon" href="/games/favicon.ico" sizes="16x16 32x32">
+<link rel="icon" href="/games/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/games/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/games/apple-touch-icon.png">
+<link rel="manifest" href="/games/site.webmanifest">
+<script data-goatcounter="https://plibli.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; user-select: none; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: #0b1428;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    touch-action: none;
+  }
+  canvas { display: block; width: 100vw; height: 100vh; }
+
+  /* HUD */
+  .hud {
+    position: fixed;
+    top: max(10px, env(safe-area-inset-top));
+    left: 10px; right: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .hud.hidden { display: none; }
+  .hud-left { display: flex; flex-direction: column; gap: 6px; min-width: 148px; }
+  .hud-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  .pill {
+    background: rgba(11, 24, 56, 0.76);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(255, 224, 145, 0.42);
+    border-radius: 16px;
+    padding: 6px 10px;
+    color: #fff;
+    font-weight: 800;
+    font-size: 13px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.32);
+  }
+  .lvl-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+  .lvl-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: #b8d8ff; }
+  .hearts { font-size: 13px; letter-spacing: 1px; color: #ff6b81; }
+  .prog-track {
+    width: 136px; height: 7px; border-radius: 99px;
+    background: rgba(255,255,255,0.16); overflow: hidden; position: relative;
+  }
+  .prog-fill {
+    height: 100%; width: 0%; border-radius: 99px;
+    background: linear-gradient(90deg, #74b9ff, #ffeaa7);
+    transition: width 0.08s linear;
+  }
+  .bars-box { display: flex; flex-direction: column; gap: 4px; }
+  .mini-bar-row { display: flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 800; letter-spacing: 0.5px; color: #d8ebff; }
+  .mini-bar-row span.lbl { width: 32px; text-transform: uppercase; }
+  .mini-track { width: 96px; height: 6px; border-radius: 99px; background: rgba(255,255,255,0.16); overflow: hidden; }
+  .mini-fill-fly { height: 100%; width: 100%; border-radius: 99px; background: linear-gradient(90deg, #54d2ff, #a3f0ff); }
+  .mini-fill-fan { height: 100%; width: 0%; border-radius: 99px; background: linear-gradient(90deg, #f6b93b, #ffe58f); }
+  .mini-fill-fan.ready { background: linear-gradient(90deg, #ff9f43, #fff099); box-shadow: 0 0 10px #ffd666; }
+
+  .items-pill {
+    display: grid; grid-template-columns: repeat(2, auto); gap: 4px 10px;
+    padding: 6px 11px;
+  }
+  .item-stat { display: inline-flex; align-items: center; gap: 4px; font-variant-numeric: tabular-nums; font-size: 13px; }
+  .item-stat img { width: 16px; height: 16px; object-fit: contain; }
+  .item-stat .v { color: #ffe699; font-weight: 900; }
+
+  .btn-pause {
+    pointer-events: auto;
+    background: rgba(11, 24, 56, 0.72);
+    border: 1.5px solid rgba(255, 224, 145, 0.35);
+    color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 0.6px;
+    padding: 4px 10px; border-radius: 999px; cursor: pointer;
+    text-transform: uppercase;
+  }
+
+  /* ON-SCREEN CONTROLS (strictly at the very bottom, below Pava's trail!) */
+  .controls {
+    position: fixed;
+    left: 12px; right: 12px;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    pointer-events: none;
+    z-index: 15;
+  }
+  .controls.hidden { display: none; }
+  .ctrl-group { display: flex; gap: 10px; align-items: flex-end; }
+  .ctrl-btn {
+    pointer-events: auto;
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 232, 168, 0.6);
+    background: rgba(11, 24, 56, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #fff;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 10px; letter-spacing: 0.6px; text-transform: uppercase;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38);
+    cursor: pointer; touch-action: none;
+    transition: transform 0.08s ease, background 0.12s ease, border-color 0.15s ease;
+    position: relative;
+  }
+  .ctrl-btn .ico { font-size: 18px; line-height: 1; margin-bottom: 2px; }
+  .ctrl-btn:active, .ctrl-btn.active {
+    transform: scale(0.92);
+    background: rgba(246, 185, 59, 0.85);
+    color: #132145;
+  }
+  .ctrl-btn.btn-fly { border-color: rgba(116, 219, 255, 0.75); }
+  .ctrl-btn.btn-fly.active { background: rgba(84, 210, 255, 0.88); color: #091d38; }
+  .ctrl-btn.btn-tail { border-color: rgba(255, 200, 100, 0.45); opacity: 0.72; }
+  .ctrl-btn.btn-tail.ready {
+    opacity: 1;
+    border-color: #ffe28a;
+    background: linear-gradient(160deg, rgba(246, 185, 59, 0.88), rgba(214, 118, 28, 0.88));
+    color: #141c38;
+    box-shadow: 0 0 20px rgba(255, 214, 102, 0.75);
+    animation: pulseTail 1.1s infinite ease-in-out;
+  }
+  @keyframes pulseTail {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.07); }
+  }
+
+  /* OVERLAYS */
+  .overlay {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    padding: 16px;
+    z-index: 25;
+    background: rgba(7, 15, 36, 0.34);
+    transition: opacity 0.22s ease;
+  }
+  .overlay.hidden { opacity: 0; pointer-events: none; }
+  .card {
+    background: linear-gradient(165deg, rgba(13, 28, 66, 0.92), rgba(20, 36, 74, 0.88));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1.5px solid rgba(255, 215, 118, 0.55);
+    border-radius: 24px;
+    padding: 22px 20px;
+    max-width: 354px; width: 100%;
+    text-align: center; color: #fff;
+    box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55);
+    max-height: 92vh; overflow-y: auto;
+  }
+  .title {
+    font-size: 27px; font-weight: 900; letter-spacing: 0.8px;
+    color: #fff; text-shadow: 0 3px 12px rgba(255, 194, 92, 0.35);
+    margin-bottom: 4px;
+  }
+  .subtitle { font-size: 13px; color: #cfe6ff; line-height: 1.4; margin-bottom: 14px; }
+
+  .chapter-box {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1.5px solid rgba(152, 212, 255, 0.45);
+    border-radius: 16px;
+    padding: 12px;
+    margin-bottom: 12px;
+    text-align: left;
+  }
+  .chapter-head {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px;
+  }
+  .chapter-name { font-size: 15px; font-weight: 900; color: #e8f5ff; }
+  .chapter-badge {
+    font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px;
+    padding: 3px 8px; border-radius: 99px;
+    background: rgba(116, 185, 255, 0.25); color: #9ad8ff;
+  }
+  .level-list { display: flex; flex-direction: column; gap: 8px; }
+  .level-btn {
+    width: 100%; border: 1.5px solid rgba(255, 224, 145, 0.5);
+    border-radius: 14px; padding: 11px 13px;
+    background: linear-gradient(135deg, rgba(28, 55, 110, 0.88), rgba(18, 36, 78, 0.92));
+    color: #fff; cursor: pointer;
+    display: flex; align-items: center; justify-content: space-between;
+    text-align: left; transition: transform 0.1s ease, border-color 0.15s ease;
+  }
+  .level-btn:active { transform: scale(0.98); }
+  .level-btn:hover { border-color: #ffe28a; }
+  .lvl-info .n { font-size: 15px; font-weight: 900; color: #fff; }
+  .lvl-info .d { font-size: 11px; color: #b7d7ff; margin-top: 2px; }
+  .lvl-stars { font-size: 17px; letter-spacing: 2px; color: #ffd666; }
+  .lvl-stars .dim { color: rgba(255,255,255,0.22); }
+
+  .locked-row {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px;
+    margin-bottom: 12px;
+  }
+  .locked-ch {
+    background: rgba(255,255,255,0.05);
+    border: 1px dashed rgba(255,255,255,0.18);
+    border-radius: 12px; padding: 8px 4px; text-align: center;
+  }
+  .locked-ch .em { font-size: 17px; opacity: 0.65; }
+  .locked-ch .nm { font-size: 11px; font-weight: 800; color: #cbd9ee; margin-top: 2px; }
+  .locked-ch .cs { font-size: 9px; color: #8da6c8; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 1px; }
+
+  .tips-mini { font-size: 11px; color: #b9d7f8; line-height: 1.45; opacity: 0.92; }
+
+  /* STARS RESULT */
+  .stars-big { font-size: 40px; letter-spacing: 8px; margin: 6px 0 12px; color: #ffd666; text-shadow: 0 4px 16px rgba(255, 214, 102, 0.5); }
+  .stars-big .dim { color: rgba(255,255,255,0.2); text-shadow: none; }
+  .result-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
+    margin-bottom: 14px;
+  }
+  .rbox {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 12px; padding: 8px 4px;
+    display: flex; flex-direction: column; align-items: center; gap: 3px;
+  }
+  .rbox img { width: 22px; height: 22px; object-fit: contain; }
+  .rbox .v { font-size: 16px; font-weight: 900; color: #ffd666; }
+  .rbox .k { font-size: 9px; text-transform: uppercase; color: #b7d7ff; letter-spacing: 0.5px; }
+  .result-note { font-size: 12px; color: #cfe6ff; margin-bottom: 14px; }
+
+  .btn-row { display: flex; flex-direction: column; gap: 8px; }
+  .btn {
+    display: inline-block; width: 100%; border: none; border-radius: 999px;
+    padding: 12px 20px; font-size: 15px; font-weight: 900; letter-spacing: 0.6px;
+    text-transform: uppercase; color: #132145;
+    background: linear-gradient(180deg, #ffe28a, #f6b93b);
+    box-shadow: 0 6px 18px rgba(246, 185, 59, 0.42);
+    cursor: pointer; transition: transform 0.1s ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn.secondary {
+    background: rgba(255, 255, 255, 0.12);
+    color: #e6f2ff;
+    border: 1.5px solid rgba(255, 255, 255, 0.25);
+    box-shadow: none;
+  }
+  .btn-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+  .banner-toast {
+    position: fixed;
+    top: max(112px, 16vh);
+    left: 50%; transform: translateX(-50%);
+    background: rgba(11, 24, 56, 0.82);
+    border: 1.5px solid rgba(255, 224, 145, 0.65);
+    color: #ffe89e;
+    font-weight: 900; font-size: 14px; letter-spacing: 0.7px; text-transform: uppercase;
+    padding: 7px 16px; border-radius: 999px;
+    pointer-events: none; z-index: 18;
+    opacity: 0; transition: opacity 0.25s ease;
+    white-space: nowrap;
+  }
+  .banner-toast.show { opacity: 1; }
+
+  .hud-actions { display: flex; align-items: center; gap: 6px; pointer-events: auto; }
+  .btn-mute {
+    pointer-events: auto;
+    background: rgba(11, 24, 56, 0.78);
+    border: 1.5px solid rgba(255, 224, 145, 0.42);
+    color: #fff; font-size: 14px; font-weight: 800;
+    border-radius: 999px; min-width: 34px; height: 28px; padding: 0 9px;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  }
+  .btn-mute:active { transform: scale(0.94); }
+  .btn-mute.muted { opacity: 0.65; border-color: rgba(255,255,255,0.22); }
+  .menu-top-bar { display: flex; justify-content: flex-end; margin-bottom: 4px; }
+  .menu-mute-btn {
+    background: rgba(255,255,255,0.09); border: 1px solid rgba(255,224,145,0.35);
+    color: #e6f2ff; font-size: 11px; font-weight: 800; border-radius: 999px;
+    padding: 4px 10px; cursor: pointer;
+  }
+
+  /* Landscape: keep result card on the right so it never covers Pava on the left */
+  @media (orientation: landscape) and (min-width: 560px) {
+    #resultOverlay {
+      justify-content: flex-end;
+      padding: 12px max(22px, 4vw) 12px 12px;
+      background: linear-gradient(90deg, rgba(7, 15, 36, 0.04) 0%, rgba(7, 15, 36, 0.14) 38%, rgba(7, 15, 36, 0.48) 100%);
+    }
+    #resultOverlay .card {
+      max-width: min(350px, 54vw);
+      padding: 14px 16px;
+    }
+    #resultOverlay .title { font-size: 21px; margin-bottom: 2px; }
+    #resultOverlay .stars-big { font-size: 28px; letter-spacing: 6px; margin: 2px 0 8px; }
+    #resultOverlay .result-grid { margin-bottom: 8px; gap: 5px; }
+    #resultOverlay .rbox { padding: 5px 4px; }
+    #resultOverlay .rbox .v { font-size: 14px; }
+    #resultOverlay .result-note { font-size: 11px; margin-bottom: 8px; }
+    #resultOverlay .btn { padding: 9px 14px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<!-- HUD -->
+<div id="hud" class="hud hidden">
+  <div class="hud-left">
+    <div class="pill">
+      <div class="lvl-row">
+        <span class="lvl-tag" id="hudLevel">Winter 1-1</span>
+        <span class="hearts" id="hudHearts">♥♥♥</span>
+      </div>
+      <div class="prog-track"><div class="prog-fill" id="hudProg"></div></div>
+    </div>
+    <div class="pill bars-box">
+      <div class="mini-bar-row">
+        <span class="lbl">Wing</span>
+        <div class="mini-track"><div class="mini-fill-fly" id="hudFlyBar"></div></div>
+      </div>
+      <div class="mini-bar-row">
+        <span class="lbl">Tail</span>
+        <div class="mini-track"><div class="mini-fill-fan" id="hudFanBar"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hud-right">
+    <div class="pill items-pill">
+      <span class="item-stat"><img src="assets/pickup-coin.webp" alt=""/><span class="v" id="cntCoin">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-egg.webp" alt=""/><span class="v" id="cntEgg">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-corn.webp" alt=""/><span class="v" id="cntCorn">0</span></span>
+      <span class="item-stat"><img src="assets/pickup-pomegranate.webp" alt=""/><span class="v" id="cntPom">0</span></span>
+    </div>
+    <div class="hud-actions"><button class="btn-mute" id="btnMute" aria-label="Toggle sound" title="Toggle sound">🔊</button><button class="btn-pause" id="btnMenuTop">Chapters</button></div>
+  </div>
+</div>
+
+<div id="toast" class="banner-toast">ICE SKATE!</div>
+
+<!-- ON-SCREEN MOBILE CONTROLS -->
+<div id="controls" class="controls hidden">
+  <div class="ctrl-group">
+    <button class="ctrl-btn" id="btnDuck" aria-label="Duck"><span class="ico">↓</span><span>Duck</span></button>
+    <button class="ctrl-btn btn-tail" id="btnTail" aria-label="Tail Fan"><span class="ico">✦</span><span>Tail</span></button>
+  </div>
+  <div class="ctrl-group">
+    <button class="ctrl-btn btn-fly" id="btnFly" aria-label="Fly"><span class="ico">🪶</span><span>Fly</span></button>
+    <button class="ctrl-btn" id="btnJump" aria-label="Jump"><span class="ico">↑</span><span>Jump</span></button>
+  </div>
+</div>
+
+<!-- CHAPTER / LEVEL SELECT OVERLAY -->
+<div id="menuOverlay" class="overlay">
+  <div class="card">
+    <div class="menu-top-bar"><button class="menu-mute-btn" id="btnMuteMenu" aria-label="Toggle sound">🔊 Sound On</button></div>
+    <div class="title">PAVA'S JOURNEY</div>
+    <div class="subtitle">Guide Pava across winter peaks — jump, glide, fly, skate on ice and unleash her tail fan.</div>
+
+    <div class="chapter-box">
+      <div class="chapter-head">
+        <span class="chapter-name">❄️ Chapter 1 — Winter</span>
+        <span class="chapter-badge" id="winterStarsBadge">0 / 6 ★</span>
+      </div>
+      <div class="level-list">
+        <button class="level-btn" data-level="0" id="lvlBtn0">
+          <div class="lvl-info">
+            <div class="n">Level 1 · Sunrise Trail</div>
+            <div class="d">Ice patches, snowy logs &amp; first chasm</div>
+          </div>
+          <div class="lvl-stars" id="starsLvl0"><span class="dim">★★★</span></div>
+        </button>
+        <button class="level-btn" data-level="1" id="lvlBtn1">
+          <div class="lvl-info">
+            <div class="n">Level 2 · Frost Peak</div>
+            <div class="d">Rolling snowballs, high ledges &amp; fast ice</div>
+          </div>
+          <div class="lvl-stars" id="starsLvl1"><span class="dim">★★★</span></div>
+        </button>
+      </div>
+    </div>
+
+    <div class="locked-row">
+      <div class="locked-ch"><div class="em">🌸</div><div class="nm">Spring</div><div class="cs">Coming Soon</div></div>
+      <div class="locked-ch"><div class="em">☀️</div><div class="nm">Summer</div><div class="cs">Coming Soon</div></div>
+      <div class="locked-ch"><div class="em">🍂</div><div class="nm">Autumn</div><div class="cs">Coming Soon</div></div>
+    </div>
+
+    <div class="tips-mini">Keys: Space/↑ Jump (hold Glide) · Shift/E Fly · ↓ Duck · F Tail Fan</div>
+  </div>
+</div>
+
+<!-- LEVEL COMPLETE / GAME OVER OVERLAY -->
+<div id="resultOverlay" class="overlay hidden">
+  <div class="card">
+    <div class="title" id="resTitle">LEVEL COMPLETE!</div>
+    <div class="stars-big" id="resStars">★★★</div>
+    <div class="result-grid">
+      <div class="rbox"><img src="assets/pickup-coin.webp" alt=""/><span class="v" id="resCoin">0</span><span class="k">Coins</span></div>
+      <div class="rbox"><img src="assets/pickup-egg.webp" alt=""/><span class="v" id="resEgg">0</span><span class="k">Eggs</span></div>
+      <div class="rbox"><img src="assets/pickup-corn.webp" alt=""/><span class="v" id="resCorn">0</span><span class="k">Corn</span></div>
+      <div class="rbox"><img src="assets/pickup-pomegranate.webp" alt=""/><span class="v" id="resPom">0</span><span class="k">Pomegr.</span></div>
+    </div>
+    <div class="result-note" id="resNote">Clean run! No hits taken.</div>
+    <div class="btn-row">
+      <button class="btn" id="btnNext">Next Level</button>
+      <div class="btn-pair">
+        <button class="btn secondary" id="btnRetry">Retry</button>
+        <button class="btn secondary" id="btnChapters">Chapters</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const canvas = document.getElementById('game');
+  const ctx = canvas.getContext('2d');
+
+  const hudEl = document.getElementById('hud');
+  const controlsEl = document.getElementById('controls');
+  const menuOverlay = document.getElementById('menuOverlay');
+  const resultOverlay = document.getElementById('resultOverlay');
+  const toastEl = document.getElementById('toast');
+
+  const hudLevelEl = document.getElementById('hudLevel');
+  const hudHeartsEl = document.getElementById('hudHearts');
+  const hudProgEl = document.getElementById('hudProg');
+  const hudFlyBar = document.getElementById('hudFlyBar');
+  const hudFanBar = document.getElementById('hudFanBar');
+  const cntCoinEl = document.getElementById('cntCoin');
+  const cntEggEl = document.getElementById('cntEgg');
+  const cntCornEl = document.getElementById('cntCorn');
+  const cntPomEl = document.getElementById('cntPom');
+
+  const btnDuck = document.getElementById('btnDuck');
+  const btnTail = document.getElementById('btnTail');
+  const btnFly = document.getElementById('btnFly');
+  const btnJump = document.getElementById('btnJump');
+
+  const params = new URLSearchParams(location.search);
+  const DEMO = params.get('demo') === '1';
+  const SHORT_DEMO = params.get('short') === '1';
+  const START_LEVEL = params.has('level') ? Math.max(0, Math.min(1, Number(params.get('level')) || 0)) : -1;
+
+  let W = 390, H = 844, DPR = 2;
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = Math.round(W * DPR);
+    canvas.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  // Saved stars in localStorage
+  const STORE_KEY = 'pava_journey_stars_v1';
+  function loadStars() {
+    try {
+      const d = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+      return { 0: Number(d[0] || 0), 1: Number(d[1] || 0) };
+    } catch { return { 0: 0, 1: 0 }; }
+  }
+  function saveStar(lvlIdx, stars) {
+    const cur = loadStars();
+    if (stars > (cur[lvlIdx] || 0)) {
+      cur[lvlIdx] = stars;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(cur)); } catch {}
+    }
+    refreshMenuStars();
+  }
+  function starHtml(n) {
+    let s = '';
+    for (let i = 0; i < 3; i++) s += i < n ? '★' : '<span class="dim">★</span>';
+    return s;
+  }
+  function refreshMenuStars() {
+    const st = loadStars();
+    document.getElementById('starsLvl0').innerHTML = starHtml(st[0]);
+    document.getElementById('starsLvl1').innerHTML = starHtml(st[1]);
+    document.getElementById('winterStarsBadge').textContent = (st[0] + st[1]) + ' / 6 ★';
+  }
+  refreshMenuStars();
+
+  // =========================================================================
+  // WEB AUDIO SFX ENGINE (synthesized, zero external audio files, autoplay-safe)
+  // =========================================================================
+  const MUTE_KEY = 'pava_journey_muted_v1';
+  let isMuted = false;
+  try { isMuted = localStorage.getItem(MUTE_KEY) === '1'; } catch {}
+  const btnMute = document.getElementById('btnMute');
+  const btnMuteMenu = document.getElementById('btnMuteMenu');
+
+  function syncMuteUI() {
+    if (btnMute) {
+      btnMute.textContent = isMuted ? '🔇' : '🔊';
+      btnMute.classList.toggle('muted', isMuted);
+    }
+    if (btnMuteMenu) {
+      btnMuteMenu.textContent = isMuted ? '🔇 Muted' : '🔊 Sound On';
+    }
+  }
+  syncMuteUI();
+
+  const SFX = (() => {
+    let ac = null;
+    let master = null;
+    let noiseBuf = null;
+    let windGain = null;
+    let stepAcc = 0;
+    let flapAcc = 0;
+    let skateAcc = 0;
+
+    function ensure() {
+      if (isMuted) return null;
+      if (!ac) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        try {
+          ac = new AC();
+          master = ac.createGain();
+          master.gain.value = 0.65;
+          master.connect(ac.destination);
+          // Shared 2-second white noise buffer for wind, snow steps, ice swish, wing flaps
+          const len = ac.sampleRate * 2;
+          noiseBuf = ac.createBuffer(1, len, ac.sampleRate);
+          const data = noiseBuf.getChannelData(0);
+          let last = 0;
+          for (let i = 0; i < len; i++) {
+            const w = Math.random() * 2 - 1;
+            last = (last + 0.06 * w) / 1.06;
+            data[i] = w * 0.5 + last * 1.4;
+          }
+          // Soft winter wind ambience loop
+          const src = ac.createBufferSource();
+          src.buffer = noiseBuf;
+          src.loop = true;
+          const bp = ac.createBiquadFilter();
+          bp.type = 'bandpass';
+          bp.frequency.value = 340;
+          bp.Q.value = 1.6;
+          const lfo = ac.createOscillator();
+          const lfoG = ac.createGain();
+          lfo.frequency.value = 0.17;
+          lfoG.gain.value = 110;
+          lfo.connect(lfoG);
+          lfoG.connect(bp.frequency);
+          windGain = ac.createGain();
+          windGain.gain.value = 0.0001;
+          src.connect(bp);
+          bp.connect(windGain);
+          windGain.connect(master);
+          src.start();
+          lfo.start();
+        } catch {
+          return null;
+        }
+      }
+      if (ac.state === 'suspended') {
+        ac.resume().catch(() => {});
+      }
+      return ac;
+    }
+
+    function setWind(active) {
+      if (!ac || !windGain) return;
+      const target = (!isMuted && active) ? 0.032 : 0.0001;
+      try {
+        windGain.gain.setTargetAtTime(target, ac.currentTime, 0.25);
+      } catch {}
+    }
+
+    function tone(freq0, freq1, dur, type, vol, delay = 0) {
+      const a = ensure();
+      if (!a) return;
+      const t0 = a.currentTime + delay;
+      const osc = a.createOscillator();
+      const g = a.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq0, t0);
+      if (freq1 !== freq0) osc.frequency.exponentialRampToValueAtTime(Math.max(20, freq1), t0 + dur);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.linearRampToValueAtTime(vol, t0 + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      osc.connect(g);
+      g.connect(master);
+      osc.start(t0);
+      osc.stop(t0 + dur + 0.02);
+    }
+
+    function noiseBurst(freq, q, dur, vol, type = 'bandpass', delay = 0) {
+      const a = ensure();
+      if (!a || !noiseBuf) return;
+      const t0 = a.currentTime + delay;
+      const src = a.createBufferSource();
+      src.buffer = noiseBuf;
+      const flt = a.createBiquadFilter();
+      flt.type = type;
+      flt.frequency.setValueAtTime(freq, t0);
+      flt.Q.value = q;
+      const g = a.createGain();
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.linearRampToValueAtTime(vol, t0 + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      src.connect(flt);
+      flt.connect(g);
+      g.connect(master);
+      src.start(t0, Math.random() * 1.2, dur + 0.03);
+    }
+
+    return {
+      unlock() { ensure(); },
+      setWind,
+      step() {
+        noiseBurst(950 + Math.random() * 350, 1.8, 0.055, 0.075, 'bandpass');
+      },
+      skateSwish() {
+        noiseBurst(2600 + Math.random() * 500, 2.2, 0.17, 0.055, 'highpass');
+      },
+      jump() {
+        tone(270, 560, 0.14, 'sine', 0.12);
+        noiseBurst(700, 1.2, 0.07, 0.06, 'bandpass');
+      },
+      wingFlap() {
+        noiseBurst(420, 1.0, 0.11, 0.11, 'lowpass');
+        tone(190, 120, 0.09, 'triangle', 0.05);
+      },
+      pickup(kind) {
+        if (kind === 'coin') {
+          tone(880, 1320, 0.12, 'sine', 0.12);
+          tone(1320, 1760, 0.14, 'triangle', 0.08, 0.05);
+        } else if (kind === 'egg') {
+          tone(659, 988, 0.16, 'sine', 0.12);
+          tone(988, 1319, 0.18, 'sine', 0.09, 0.07);
+        } else if (kind === 'corn') {
+          tone(587, 880, 0.11, 'triangle', 0.11);
+        } else if (kind === 'pomegranate') {
+          tone(523, 523, 0.22, 'sine', 0.10, 0);
+          tone(659, 659, 0.22, 'sine', 0.09, 0.04);
+          tone(784, 784, 0.24, 'triangle', 0.09, 0.08);
+          tone(1047, 1047, 0.28, 'sine', 0.10, 0.12);
+        }
+      },
+      tailFan() {
+        noiseBurst(520, 0.9, 0.34, 0.16, 'bandpass');
+        tone(392, 784, 0.24, 'triangle', 0.11, 0);
+        tone(523, 1047, 0.28, 'sine', 0.10, 0.07);
+        tone(659, 1319, 0.32, 'sine', 0.09, 0.14);
+      },
+      smash() {
+        noiseBurst(380, 0.8, 0.14, 0.14, 'lowpass');
+        tone(220, 95, 0.12, 'triangle', 0.12);
+      },
+      hit() {
+        tone(185, 62, 0.22, 'sawtooth', 0.11);
+        noiseBurst(320, 0.8, 0.18, 0.13, 'lowpass');
+      },
+      finish(won) {
+        if (won) {
+          const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
+          notes.forEach((n, i) => tone(n, n, 0.26, i === 4 ? 'triangle' : 'sine', 0.11, i * 0.09));
+        } else {
+          const notes = [392, 349.23, 293.66];
+          notes.forEach((n, i) => tone(n, n * 0.96, 0.24, 'triangle', 0.09, i * 0.14));
+        }
+      },
+      tick(dt, p, isPlaying) {
+        setWind(isPlaying);
+        if (!isPlaying || isMuted) return;
+        if (p.onGround && !p.skating && !p.inGapFall) {
+          stepAcc += dt;
+          if (stepAcc >= 0.26) { stepAcc = 0; this.step(); }
+        } else {
+          stepAcc = 0.18;
+        }
+        if (p.skating) {
+          skateAcc += dt;
+          if (skateAcc >= 0.52) { skateAcc = 0; this.skateSwish(); }
+        } else {
+          skateAcc = 0.45;
+        }
+        if (p.flying) {
+          flapAcc += dt;
+          if (flapAcc >= 0.23) { flapAcc = 0; this.wingFlap(); }
+        } else {
+          flapAcc = 0.18;
+        }
+      }
+    };
+  })();
+
+  function toggleMute(e) {
+    if (e) { e.preventDefault(); e.stopPropagation(); }
+    isMuted = !isMuted;
+    try { localStorage.setItem(MUTE_KEY, isMuted ? '1' : '0'); } catch {}
+    syncMuteUI();
+    if (!isMuted) {
+      SFX.unlock();
+      SFX.pickup('coin');
+    }
+    SFX.setWind(state === 'playing');
+  }
+  if (btnMute) btnMute.addEventListener('click', toggleMute);
+  if (btnMuteMenu) btnMuteMenu.addEventListener('click', toggleMute);
+  window.addEventListener('pointerdown', () => SFX.unlock(), { passive: true });
+  window.addEventListener('keydown', () => SFX.unlock(), { passive: true });
+
+  // Assets
+  const assets = {};
+  let meta = null;
+  function loadImage(src) {
+    return new Promise((res, rej) => {
+      const im = new Image();
+      im.onload = () => res(im);
+      im.onerror = () => rej(new Error('Failed: ' + src));
+      im.src = src;
+    });
+  }
+
+  async function boot() {
+    meta = await fetch('assets/sprites.json').then(r => r.json());
+    const manifest = {
+      sky: 'assets/bg-sky.webp',
+      trees: 'assets/bg-mid-trees.webp',
+      trail: 'assets/bg-trail.webp',
+      run: meta.animations.run.file,
+      jump: meta.animations.jump.file,
+      glide: meta.animations.glide.file,
+      fly: meta.animations.fly.file,
+      skate: meta.animations.skate.file,
+      fan: meta.animations.fan.file,
+      stumble: meta.animations.stumble.file,
+      duck: meta.animations.duck.file,
+      log: 'assets/obs-log.webp',
+      rock: 'assets/obs-rock.webp',
+      branch: 'assets/obs-branch.webp',
+      snowball: 'assets/obs-snowball.webp',
+      coin: 'assets/pickup-coin.webp',
+      egg: 'assets/pickup-egg.webp',
+      corn: 'assets/pickup-corn.webp',
+      pomegranate: 'assets/pickup-pomegranate.webp',
+      chasmGorge: 'assets/chasm-gorge.webp',
+      cliffEdge: 'assets/cliff-edge.webp',
+      snowLedge: 'assets/snow-ledge.webp',
+    };
+    await Promise.all(Object.entries(manifest).map(async ([k, src]) => {
+      assets[k] = await loadImage(src);
+    }));
+    state = 'menu';
+    if (START_LEVEL >= 0) {
+      startLevel(START_LEVEL);
+    }
+  }
+
+  // Layout geometry: Pava framed nicely above bottom controls
+  function getLayout() {
+    const isPortrait = H > W;
+    const surfaceRatio = meta ? meta.trailSurfaceRatio : 0.6812;
+    let pavaSize, groundY, trailDrawH, pavaX;
+    if (isPortrait) {
+      pavaSize = Math.round(Math.max(195, Math.min(W * 0.72, H * 0.33, 305)));
+      groundY = Math.round(H * 0.755);
+      trailDrawH = Math.round(Math.max(H * 0.38, (H - groundY) / (1 - surfaceRatio) + 28));
+      pavaX = Math.round(Math.max(W * 0.39, pavaSize * 0.49 + 8));
+    } else {
+      pavaSize = Math.round(Math.max(150, Math.min(H * 0.48, W * 0.23, 300)));
+      groundY = Math.round(H * 0.78);
+      trailDrawH = Math.round(Math.max(H * 0.42, (H - groundY) / (1 - surfaceRatio) + 20));
+      pavaX = Math.round(W * 0.22);
+    }
+    const trailTopY = Math.round(groundY - trailDrawH * surfaceRatio);
+    return { isPortrait, trailDrawH, trailTopY, groundY, pavaSize, pavaX };
+  }
+
+  // =========================================================================
+  // LEVEL DEFINITIONS (Chapter 1: Winter — 2 Hand-Designed Levels with Finish)
+  // =========================================================================
+  function buildLevelData(lvlIdx) {
+    const L = getLayout();
+    const ps = L.pavaSize;
+    const obstacles = [];
+    const pickups = [];
+    const iceZones = [];
+    const gaps = [];
+    const ledges = [];
+
+    const addObs = (type, wx) => {
+      const sz = meta.props[type];
+      let w, h, yOff = 0, vx = 0;
+      if (type === 'log') {
+        w = Math.round(ps * 0.48); h = Math.round(w * (sz[1] / sz[0]));
+      } else if (type === 'rock') {
+        w = Math.round(ps * 0.36); h = Math.round(w * (sz[1] / sz[0]));
+      } else if (type === 'branch') {
+        w = Math.round(ps * 0.64); h = Math.round(w * (sz[1] / sz[0]));
+        yOff = Math.round(ps * 0.44);
+      } else if (type === 'snowball') {
+        w = Math.round(ps * 0.25); h = w;
+        vx = lvlIdx === 0 ? -105 : -145;
+      }
+      obstacles.push({ type, wx, w, h, yOff, vx, rot: 0, smashed: false, hit: false });
+    };
+
+    const addItem = (kind, wx, yOff) => {
+      pickups.push({ kind, wx, yOff, bob: (wx * 0.02) % 6.28, taken: false });
+    };
+
+    const addCurve = (kind, xStart, count, spacing, baseY, ampY) => {
+      for (let i = 0; i < count; i++) {
+        const t = count > 1 ? i / (count - 1) : 0.5;
+        const y = baseY + Math.sin(t * Math.PI) * ampY;
+        addItem(kind, xStart + i * spacing, y);
+      }
+    };
+
+    if (lvlIdx === 0) {
+      // LEVEL 1: SUNRISE TRAIL (~50 s full, or ~21 s in SHORT_DEMO)
+      const baseSpeed = 305;
+
+      // Opening warm-up: coins + corn
+      addCurve('coin', 460, 4, 52, 52, 18);
+      addObs('log', 860);
+      addCurve('corn', 810, 3, 55, 130, 38);
+
+      // Ice skating section 1 (figure skater arabesque with curved coins & pomegranate!)
+      iceZones.push({ x0: 1120, x1: 2020 });
+      addCurve('coin', 1200, 6, 62, 56, 48);
+      addItem('pomegranate', 1620, 68);
+      addCurve('coin', 1720, 4, 58, 52, 34);
+
+      // Low branch to duck under + eggs
+      addObs('branch', 2340);
+      addItem('egg', 2320, 42);
+      addItem('egg', 2390, 42);
+
+      // First snowy chasm + elevated snow ledge (requires FLY / GLIDE)
+      gaps.push({ x0: 2740, x1: 3180 });
+      ledges.push({ x0: 2880, x1: 3090, yOff: 135 });
+      addCurve('coin', 2790, 3, 56, 175, 36);
+      addItem('pomegranate', 2985, 185);
+      addItem('egg', 3120, 145);
+
+      // Rolling snowball + ice rock (perfect moment for TAIL FAN superpower!)
+      addObs('snowball', 3820);
+      addCurve('corn', 3480, 3, 56, 56, 18);
+      addObs('rock', 3960);
+      addItem('pomegranate', 3960, 150);
+      addObs('log', 4320);
+      addCurve('coin', 4260, 3, 58, 135, 35);
+
+      if (SHORT_DEMO) {
+        // Short 20s showcase ends right after the tail-fan smash!
+        addCurve('egg', 4620, 3, 60, 56, 22);
+        return {
+          name: 'Winter 1-1', title: 'Sunrise Trail', baseSpeed,
+          finishX: 5050, obstacles, pickups, iceZones, gaps, ledges
+        };
+      }
+
+      // Second half of Level 1 (~50 s total)
+      iceZones.push({ x0: 4720, x1: 5720 });
+      addCurve('coin', 4800, 6, 65, 58, 52);
+      addItem('egg', 5240, 74);
+      addObs('branch', 5450);
+      addCurve('corn', 5410, 3, 54, 42, 0);
+
+      gaps.push({ x0: 6040, x1: 6540 });
+      ledges.push({ x0: 6180, x1: 6410, yOff: 150 });
+      addCurve('coin', 6100, 4, 62, 195, 35);
+      addItem('pomegranate', 6295, 200);
+
+      addObs('snowball', 7250);
+      addObs('log', 7380);
+      addCurve('egg', 7330, 3, 55, 138, 32);
+
+      addObs('branch', 7860);
+      addCurve('corn', 7810, 4, 52, 42, 0);
+
+      iceZones.push({ x0: 8220, x1: 9300 });
+      addCurve('coin', 8320, 7, 62, 56, 56);
+      addItem('pomegranate', 8820, 82);
+      addObs('rock', 9060);
+      addCurve('egg', 9010, 3, 55, 155, 30);
+
+      gaps.push({ x0: 9650, x1: 10180 });
+      addCurve('coin', 9720, 5, 76, 170, 55);
+      addItem('pomegranate', 9910, 225);
+
+      addObs('snowball', 10950);
+      addObs('log', 11100);
+      addObs('branch', 11620);
+      addCurve('corn', 11570, 4, 54, 42, 0);
+
+      iceZones.push({ x0: 12050, x1: 13200 });
+      addCurve('coin', 12160, 7, 68, 56, 48);
+      addItem('pomegranate', 12680, 96);
+      addItem('egg', 12980, 62);
+
+      addObs('rock', 13680);
+      addCurve('coin', 13620, 4, 55, 150, 35);
+      addCurve('egg', 14120, 3, 62, 60, 22);
+
+      return {
+        name: 'Winter 1-1', title: 'Sunrise Trail', baseSpeed,
+        finishX: 14650, obstacles, pickups, iceZones, gaps, ledges
+      };
+    } else {
+      // LEVEL 2: FROST PEAK (~65 s, faster, more snowballs, double chasms, steeper curves)
+      const baseSpeed = 345;
+
+      addCurve('coin', 460, 5, 54, 54, 24);
+      addObs('log', 860);
+      addObs('snowball', 1480);
+      addCurve('corn', 1120, 3, 56, 130, 36);
+
+      iceZones.push({ x0: 1620, x1: 2780 });
+      addCurve('coin', 1700, 7, 66, 56, 58);
+      addObs('branch', 2260);
+      addItem('pomegranate', 2260, 42);
+      addCurve('egg', 2460, 4, 62, 62, 34);
+
+      gaps.push({ x0: 3100, x1: 3680 });
+      ledges.push({ x0: 3260, x1: 3500, yOff: 155 });
+      addCurve('coin', 3160, 5, 72, 195, 45);
+      addItem('pomegranate', 3380, 208);
+
+      addObs('rock', 4120);
+      addObs('snowball', 4850);
+      addCurve('corn', 4080, 3, 56, 155, 32);
+      addObs('branch', 5060);
+      addItem('egg', 5020, 42);
+      addItem('egg', 5095, 42);
+
+      iceZones.push({ x0: 5480, x1: 6820 });
+      addCurve('coin', 5580, 8, 66, 58, 60);
+      addItem('pomegranate', 6180, 105);
+      addObs('log', 6420);
+      addCurve('egg', 6380, 3, 55, 145, 34);
+
+      gaps.push({ x0: 7180, x1: 7780 });
+      ledges.push({ x0: 7310, x1: 7500, yOff: 135 });
+      ledges.push({ x0: 7560, x1: 7740, yOff: 190 });
+      addItem('egg', 7400, 185);
+      addItem('pomegranate', 7650, 240);
+
+      addObs('snowball', 8620);
+      addObs('rock', 8740);
+      addCurve('corn', 8680, 4, 54, 160, 34);
+      addObs('branch', 9320);
+      addCurve('coin', 9280, 4, 52, 42, 0);
+
+      iceZones.push({ x0: 9740, x1: 11200 });
+      addCurve('coin', 9860, 8, 68, 56, 56);
+      addObs('snowball', 11250);
+      addItem('pomegranate', 10520, 92);
+      addObs('branch', 10840);
+      addItem('egg', 10840, 42);
+
+      gaps.push({ x0: 11580, x1: 12220 });
+      ledges.push({ x0: 11780, x1: 12020, yOff: 170 });
+      addCurve('coin', 11660, 6, 72, 205, 42);
+      addItem('pomegranate', 11900, 224);
+
+      addObs('log', 12720);
+      addObs('rock', 13260);
+      addCurve('corn', 13210, 4, 54, 160, 32);
+      addObs('snowball', 14250);
+      addObs('branch', 14420);
+      addCurve('egg', 14370, 3, 55, 42, 0);
+
+      iceZones.push({ x0: 14850, x1: 16450 });
+      addCurve('coin', 14960, 9, 68, 58, 62);
+      addItem('pomegranate', 15650, 108);
+      addObs('rock', 16040);
+      addCurve('egg', 15990, 3, 55, 160, 32);
+
+      gaps.push({ x0: 16820, x1: 17440 });
+      addCurve('coin', 16900, 5, 86, 185, 52);
+      addItem('pomegranate', 17130, 238);
+
+      addObs('snowball', 18420);
+      addObs('log', 18560);
+      addObs('branch', 19100);
+      addCurve('corn', 19040, 4, 54, 42, 0);
+
+      iceZones.push({ x0: 19520, x1: 20900 });
+      addCurve('coin', 19660, 8, 72, 58, 52);
+      addItem('pomegranate', 20320, 95);
+      addCurve('egg', 20600, 3, 62, 62, 24);
+
+      return {
+        name: 'Winter 1-2', title: 'Frost Peak', baseSpeed,
+        finishX: 21500, obstacles, pickups, iceZones, gaps, ledges
+      };
+    }
+  }
+
+  // =========================================================================
+  // GAME STATE
+  // =========================================================================
+  let state = 'loading'; // loading | menu | playing | complete | gameover
+  let currentLevelIdx = 0;
+  let lvl = null;
+  let worldX = 0;
+  let speed = 305;
+  let elapsed = 0;
+  let hearts = 3;
+  let hitsTaken = 0;
+  let invulnTimer = 0;
+  let stumbleTimer = 0;
+  let shakeTimer = 0;
+  let toastTimer = 0;
+
+  let scrollSky = 0, scrollTrees = 0, scrollTrail = 0, scrollFg = 0;
+
+  const counts = { coin: 0, egg: 0, corn: 0, pomegranate: 0 };
+  let totalLevelItems = 1;
+
+  const pava = {
+    yOff: 0,
+    vy: 0,
+    onGround: true,
+    gliding: false,
+    flying: false,
+    skating: false,
+    ducking: false,
+    duckTime: 0,
+    animTime: 0,
+    jumpBuffer: 0,
+    coyote: 0,
+    flyEnergy: 100,   // 0..100
+    fanCharge: 35,    // 0..100 (fills from pickups)
+    fanTimer: 0,      // >0 when tail-fan superpower active
+    inGapFall: false,
+  };
+
+  let jumpHeld = false;
+  let flyHeld = false;
+  let duckHeld = false;
+  let lastJumpTapT = 0;
+
+  let particles = [];
+  let floaters = [];
+  let snowflakes = [];
+  let fgBokeh = [];
+
+  function initAmbient() {
+    snowflakes = [];
+    for (let i = 0; i < 62; i++) {
+      snowflakes.push({
+        x: Math.random() * W, y: Math.random() * H,
+        r: 1.0 + Math.random() * 2.5,
+        vy: 24 + Math.random() * 44,
+        vx: -16 - Math.random() * 28,
+        alpha: 0.25 + Math.random() * 0.62,
+        wobble: Math.random() * Math.PI * 2,
+      });
+    }
+    fgBokeh = [];
+    for (let i = 0; i < 12; i++) {
+      fgBokeh.push({
+        x: Math.random() * W * 1.4,
+        yFrac: 0.56 + Math.random() * 0.34,
+        r: 6 + Math.random() * 14,
+        warm: Math.random() < 0.55,
+        alpha: 0.08 + Math.random() * 0.14,
+      });
+    }
+  }
+  initAmbient();
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    toastTimer = 1.6;
+  }
+
+  function spawnBurst(x, y, color, count = 10, dir = 0) {
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2;
+      const spd = 45 + Math.random() * 130;
+      particles.push({
+        x, y,
+        vx: Math.cos(a) * spd + dir * 70,
+        vy: Math.sin(a) * spd - 60,
+        r: 2 + Math.random() * 3.5,
+        life: 0.38 + Math.random() * 0.26,
+        maxLife: 0.64,
+        color,
+      });
+    }
+  }
+
+  function startLevel(idx) {
+    currentLevelIdx = idx;
+    lvl = buildLevelData(idx);
+    totalLevelItems = Math.max(1, lvl.pickups.length);
+    worldX = 0;
+    speed = lvl.baseSpeed;
+    elapsed = 0;
+    hearts = 3;
+    hitsTaken = 0;
+    invulnTimer = 0;
+    stumbleTimer = 0;
+    shakeTimer = 0;
+    counts.coin = 0; counts.egg = 0; counts.corn = 0; counts.pomegranate = 0;
+
+    pava.yOff = 0; pava.vy = 0; pava.onGround = true;
+    pava.gliding = false; pava.flying = false; pava.skating = false;
+    pava.ducking = false; pava.duckTime = 0; pava.animTime = 0;
+    pava.jumpBuffer = 0; pava.coyote = 0;
+    pava.flyEnergy = 100; pava.fanCharge = 35; pava.fanTimer = 0;
+    pava.inGapFall = false;
+
+    jumpHeld = false; flyHeld = false; duckHeld = false;
+    particles = []; floaters = [];
+
+    state = 'playing';
+    menuOverlay.classList.add('hidden');
+    resultOverlay.classList.add('hidden');
+    hudEl.classList.remove('hidden');
+    controlsEl.classList.remove('hidden');
+    hudLevelEl.textContent = lvl.name;
+    updateHud();
+  }
+
+  function goMenu() {
+    state = 'menu';
+    SFX.setWind(false);
+    refreshMenuStars();
+    hudEl.classList.add('hidden');
+    controlsEl.classList.add('hidden');
+    resultOverlay.classList.add('hidden');
+    menuOverlay.classList.remove('hidden');
+    toastEl.classList.remove('show');
+  }
+
+  function updateHud() {
+    if (!lvl) return;
+    hudHeartsEl.textContent = '♥'.repeat(Math.max(0, hearts)) + '♡'.repeat(Math.max(0, 3 - hearts));
+    const pct = Math.max(0, Math.min(100, (worldX / lvl.finishX) * 100));
+    hudProgEl.style.width = pct.toFixed(1) + '%';
+    hudFlyBar.style.width = Math.max(0, Math.min(100, pava.flyEnergy)).toFixed(0) + '%';
+    const fanPct = pava.fanTimer > 0 ? (pava.fanTimer / 3.2) * 100 : pava.fanCharge;
+    hudFanBar.style.width = Math.max(0, Math.min(100, fanPct)).toFixed(0) + '%';
+    const fanReady = pava.fanCharge >= 100 && pava.fanTimer <= 0;
+    hudFanBar.classList.toggle('ready', fanReady || pava.fanTimer > 0);
+    btnTail.classList.toggle('ready', fanReady);
+    cntCoinEl.textContent = String(counts.coin);
+    cntEggEl.textContent = String(counts.egg);
+    cntCornEl.textContent = String(counts.corn);
+    cntPomEl.textContent = String(counts.pomegranate);
+  }
+
+  // =========================================================================
+  // ACTIONS & INPUT
+  // =========================================================================
+  function doJump() {
+    const L = getLayout();
+    pava.vy = Math.max(660, L.pavaSize * 2.55);
+    pava.onGround = false;
+    pava.gliding = false;
+    pava.skating = false;
+    pava.ducking = false;
+    pava.jumpBuffer = 0;
+    pava.coyote = 0;
+    spawnBurst(L.pavaX, L.groundY - Math.max(0, pava.yOff) - 2, '#eef7ff', 9, -1);
+    SFX.jump();
+  }
+
+  function triggerJump() {
+    if (state !== 'playing') return;
+    const now = performance.now();
+    // Double-tap jump in mid-air starts flying!
+    if (!pava.onGround && now - lastJumpTapT < 340 && pava.flyEnergy > 14) {
+      flyHeld = true;
+      btnFly.classList.add('active');
+    }
+    lastJumpTapT = now;
+    if (pava.onGround || pava.coyote > 0) {
+      doJump();
+    } else {
+      pava.jumpBuffer = 0.14;
+    }
+  }
+
+  function triggerTailFan() {
+    if (state !== 'playing') return;
+    if (pava.fanCharge >= 100 && pava.fanTimer <= 0) {
+      pava.fanCharge = 0;
+      pava.fanTimer = 3.2;
+      pava.ducking = false;
+      shakeTimer = 0.18;
+      const L = getLayout();
+      spawnBurst(L.pavaX - 18, L.groundY - pava.yOff - L.pavaSize * 0.45, '#ffd666', 22, 0);
+      showToast('✦ TAIL FAN SUPERPOWER! ✦');
+      SFX.tailFan();
+      updateHud();
+    }
+  }
+
+  function bindHoldButton(el, onDown, onUp) {
+    const start = (e) => { e.preventDefault(); e.stopPropagation(); el.classList.add('active'); onDown(); };
+    const end = (e) => { e.preventDefault(); e.stopPropagation(); el.classList.remove('active'); onUp(); };
+    el.addEventListener('pointerdown', start);
+    el.addEventListener('pointerup', end);
+    el.addEventListener('pointercancel', end);
+    el.addEventListener('pointerleave', end);
+  }
+
+  bindHoldButton(btnJump, () => { jumpHeld = true; triggerJump(); }, () => { jumpHeld = false; flyHeld = false; btnFly.classList.remove('active'); });
+  bindHoldButton(btnFly, () => {
+    flyHeld = true;
+    if (state === 'playing' && pava.onGround && pava.flyEnergy > 12) {
+      pava.onGround = false;
+      pava.vy = 340;
+    }
+  }, () => { flyHeld = false; });
+  bindHoldButton(btnDuck, () => { duckHeld = true; }, () => { duckHeld = false; });
+  btnTail.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); triggerTailFan(); });
+
+  // Canvas swipe/tap fallback (never interferes with buttons)
+  let touchStartY = 0;
+  canvas.addEventListener('pointerdown', (e) => {
+    if (state !== 'playing') return;
+    touchStartY = e.clientY;
+    jumpHeld = true;
+    triggerJump();
+  });
+  canvas.addEventListener('pointermove', (e) => {
+    if (state !== 'playing' || !jumpHeld) return;
+    if (e.clientY - touchStartY > 36) {
+      duckHeld = true;
+      jumpHeld = false;
+    }
+  });
+  canvas.addEventListener('pointerup', () => { jumpHeld = false; duckHeld = false; flyHeld = false; });
+  canvas.addEventListener('pointercancel', () => { jumpHeld = false; duckHeld = false; flyHeld = false; });
+
+  window.addEventListener('keydown', (e) => {
+    if (state !== 'playing') return;
+    if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') {
+      e.preventDefault();
+      if (!e.repeat) { jumpHeld = true; triggerJump(); }
+    } else if (e.code === 'ArrowDown' || e.code === 'KeyS') {
+      e.preventDefault(); duckHeld = true; btnDuck.classList.add('active');
+    } else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight' || e.code === 'KeyE') {
+      e.preventDefault(); flyHeld = true; btnFly.classList.add('active');
+      if (pava.onGround && pava.flyEnergy > 12) { pava.onGround = false; pava.vy = 340; }
+    } else if (e.code === 'KeyF') {
+      e.preventDefault(); triggerTailFan();
+    }
+  });
+  window.addEventListener('keyup', (e) => {
+    if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') { jumpHeld = false; }
+    else if (e.code === 'ArrowDown' || e.code === 'KeyS') { duckHeld = false; btnDuck.classList.remove('active'); }
+    else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight' || e.code === 'KeyE') { flyHeld = false; btnFly.classList.remove('active'); }
+  });
+
+  // Menu & Result buttons
+  document.getElementById('lvlBtn0').addEventListener('click', () => startLevel(0));
+  document.getElementById('lvlBtn1').addEventListener('click', () => startLevel(1));
+  document.getElementById('btnMenuTop').addEventListener('click', goMenu);
+  document.getElementById('btnRetry').addEventListener('click', () => startLevel(currentLevelIdx));
+  document.getElementById('btnChapters').addEventListener('click', goMenu);
+  document.getElementById('btnNext').addEventListener('click', () => {
+    if (currentLevelIdx === 0) startLevel(1);
+    else startLevel(0);
+  });
+
+  // =========================================================================
+  // SMART DEMO AI (when ?demo=1, cleanly showcases skate, jump, duck, fly, glide, tail-fan!)
+  // =========================================================================
+  function runDemoAI() {
+    if (!DEMO || state !== 'playing' || !lvl) return;
+    duckHeld = false;
+    flyHeld = false;
+    jumpHeld = false;
+
+    // 1. Activate Tail Fan right before snowball/rock cluster when charged!
+    if (pava.fanCharge >= 100 && pava.fanTimer <= 0 && pava.onGround) {
+      const ahead = lvl.obstacles.find(o => !o.smashed && o.wx > worldX + 80 && o.wx < worldX + 520 && (o.type === 'snowball' || o.type === 'rock' || o.type === 'log'));
+      if (ahead) triggerTailFan();
+    }
+
+    // 2. Check upcoming gap -> FLY across and then GLIDE down!
+    for (const g of lvl.gaps) {
+      if (worldX > g.x0 - 110 && worldX < g.x1 - 40) {
+        if (pava.onGround && worldX > g.x0 - 95) {
+          doJump();
+        }
+        if (worldX < g.x0 + (g.x1 - g.x0) * 0.65 && pava.yOff < 175 && pava.flyEnergy > 15) {
+          flyHeld = true;
+        } else {
+          jumpHeld = true; // horizontal glide!
+        }
+        return;
+      }
+    }
+
+    // 3. If Tail Fan is active, smash straight through ground obstacles!
+    if (pava.fanTimer > 0) return;
+
+    // 4. React to nearest obstacle
+    for (const o of lvl.obstacles) {
+      if (o.smashed || o.hit) continue;
+      const dx = o.wx - worldX;
+      if (o.type === 'branch') {
+        if (dx > -o.w * 1.35 && dx < 220) {
+          duckHeld = true;
+          return;
+        }
+      } else {
+        if (dx > 20 && dx < 145 && pava.onGround) {
+          doJump();
+          jumpHeld = true;
+          return;
+        }
+      }
+    }
+    if (!pava.onGround && pava.vy < 0 && pava.yOff > 45) {
+      jumpHeld = true;
+    }
+  }
+
+  // =========================================================================
+  // LEVEL END
+  // =========================================================================
+  function finishLevel(won) {
+    state = won ? 'complete' : 'gameover';
+    SFX.setWind(false);
+    SFX.finish(won);
+    controlsEl.classList.add('hidden');
+    const collected = counts.coin + counts.egg + counts.corn + counts.pomegranate;
+    const ratio = collected / totalLevelItems;
+
+    let stars = 0;
+    if (won) {
+      stars = 1;
+      if (ratio >= 0.45 || hitsTaken <= 1) stars = 2;
+      if (ratio >= 0.62 && hitsTaken === 0) stars = 3;
+      saveStar(currentLevelIdx, stars);
+    }
+
+    document.getElementById('resTitle').textContent = won ? (lvl.title + ' Clear!') : 'Out of Hearts';
+    document.getElementById('resStars').innerHTML = starHtml(stars);
+    document.getElementById('resCoin').textContent = String(counts.coin);
+    document.getElementById('resEgg').textContent = String(counts.egg);
+    document.getElementById('resCorn').textContent = String(counts.corn);
+    document.getElementById('resPom').textContent = String(counts.pomegranate);
+    document.getElementById('resNote').textContent = won
+      ? (hitsTaken === 0
+          ? 'Clean run! Collected ' + collected + ' of ' + totalLevelItems + ' treats.'
+          : 'Finished with ' + hitsTaken + ' bump' + (hitsTaken > 1 ? 's' : '') + ' · ' + collected + '/' + totalLevelItems + ' treats.')
+      : 'Pava stumbled too many times. Try again!';
+
+    const btnNext = document.getElementById('btnNext');
+    if (won && currentLevelIdx === 0) {
+      btnNext.style.display = 'inline-block';
+      btnNext.textContent = 'Next Level · Frost Peak';
+    } else if (won) {
+      btnNext.style.display = 'inline-block';
+      btnNext.textContent = 'Replay Sunrise Trail';
+    } else {
+      btnNext.style.display = 'none';
+    }
+
+    resultOverlay.classList.remove('hidden');
+  }
+
+  // =========================================================================
+  // PHYSICS & UPDATE
+  // =========================================================================
+  function isOverGap(wx) {
+    for (const g of lvl.gaps) {
+      if (wx > g.x0 + 18 && wx < g.x1 - 18) return true;
+    }
+    return false;
+  }
+  function isOnIce(wx) {
+    for (const iz of lvl.iceZones) {
+      if (wx >= iz.x0 && wx <= iz.x1) return true;
+    }
+    return false;
+  }
+  function getLedgeUnder(wx, yOff, prevYOff) {
+    for (const ld of lvl.ledges) {
+      if (wx >= ld.x0 - 16 && wx <= ld.x1 + 16) {
+        if (prevYOff >= ld.yOff - 10 && yOff <= ld.yOff + 14) return ld;
+      }
+    }
+    return null;
+  }
+
+  function takeHit(L) {
+    if (invulnTimer > 0 || pava.fanTimer > 0) return;
+    hearts -= 1;
+    hitsTaken += 1;
+    invulnTimer = 1.4;
+    stumbleTimer = 0.42;
+    shakeTimer = 0.25;
+    spawnBurst(L.pavaX + 12, L.groundY - pava.yOff - 24, '#ffffff', 16, -1);
+    SFX.hit();
+    updateHud();
+    if (hearts <= 0) {
+      finishLevel(false);
+    }
+  }
+
+  function update(dt) {
+    dt = Math.min(dt, 0.05);
+    const L = getLayout();
+
+    // Ambient snow always animates
+    for (const s of snowflakes) {
+      s.wobble += dt * 1.9;
+      s.x += (s.vx - (state === 'playing' ? speed * 0.2 : 24)) * dt + Math.sin(s.wobble) * 10 * dt;
+      s.y += s.vy * dt;
+      if (s.y > H + 8) { s.y = -8; s.x = Math.random() * (W + 120); }
+      if (s.x < -12) s.x = W + 12;
+    }
+
+    if (toastTimer > 0) {
+      toastTimer -= dt;
+      if (toastTimer <= 0) toastEl.classList.remove('show');
+    }
+
+    if (state === 'menu') {
+      const idleSpeed = 52;
+      scrollSky += idleSpeed * 0.14 * dt;
+      scrollTrees += idleSpeed * 0.34 * dt;
+      scrollTrail += idleSpeed * 0.85 * dt;
+      pava.animTime += dt * 0.55;
+      return;
+    }
+
+    if (state !== 'playing') {
+      if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
+      return;
+    }
+
+    runDemoAI();
+
+    elapsed += dt;
+    if (invulnTimer > 0) invulnTimer = Math.max(0, invulnTimer - dt);
+    if (stumbleTimer > 0) stumbleTimer = Math.max(0, stumbleTimer - dt);
+    if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
+
+    // Tail fan superpower timer
+    if (pava.fanTimer > 0) {
+      pava.fanTimer = Math.max(0, pava.fanTimer - dt);
+      if (Math.random() < 0.45) {
+        particles.push({
+          x: L.pavaX - 24 + (Math.random() - 0.5) * 34,
+          y: L.groundY - pava.yOff - L.pavaSize * (0.25 + Math.random() * 0.4),
+          vx: -90 - Math.random() * 60,
+          vy: -20 + (Math.random() - 0.5) * 50,
+          r: 2 + Math.random() * 2.5,
+          life: 0.35, maxLife: 0.35,
+          color: Math.random() < 0.6 ? '#ffe066' : '#ffb84d',
+        });
+      }
+    }
+
+    // Ice skating detection
+    const wasSkating = pava.skating;
+    const onIceNow = pava.onGround && !pava.inGapFall && isOnIce(worldX) && pava.yOff <= 4;
+    pava.skating = onIceNow && !duckHeld && pava.fanTimer <= 0 && stumbleTimer <= 0;
+    if (pava.skating && !wasSkating) {
+      showToast('❄️ ICE SKATE!');
+      SFX.skateSwish();
+    }
+
+    // Speed: faster on ice or during tail fan!
+    let targetSpeed = lvl.baseSpeed;
+    if (pava.skating) targetSpeed *= 1.28;
+    else if (pava.fanTimer > 0) targetSpeed *= 1.18;
+    else if (stumbleTimer > 0) targetSpeed *= 0.65;
+    speed += (targetSpeed - speed) * Math.min(1, dt * 6);
+
+    worldX += speed * dt;
+    scrollSky += speed * 0.08 * dt;
+    scrollTrees += speed * 0.30 * dt;
+    scrollTrail += speed * dt;
+    scrollFg += speed * 1.35 * dt;
+
+    for (const b of fgBokeh) {
+      b.x -= speed * 1.35 * dt;
+      if (b.x < -b.r * 2) { b.x = W + b.r * 2 + Math.random() * 140; b.yFrac = 0.56 + Math.random() * 0.34; }
+    }
+
+    // Ducking
+    const wantDuck = duckHeld && pava.onGround && pava.fanTimer <= 0 && stumbleTimer <= 0;
+    if (wantDuck) {
+      pava.ducking = true;
+      pava.duckTime += dt;
+    } else {
+      pava.ducking = false;
+      pava.duckTime = 0;
+    }
+
+    // Jump buffer & coyote
+    if (pava.jumpBuffer > 0) pava.jumpBuffer -= dt;
+    if (pava.onGround) pava.coyote = 0.09;
+    else if (pava.coyote > 0) pava.coyote -= dt;
+    if (pava.jumpBuffer > 0 && (pava.onGround || pava.coyote > 0)) doJump();
+
+    // Vertical physics: FLY, GLIDE, or normal gravity
+    const prevYOff = pava.yOff;
+    pava.flying = false;
+    pava.gliding = false;
+
+    if (!pava.onGround) {
+      if (flyHeld && pava.flyEnergy > 2) {
+        // Powered flight upward/sustained!
+        pava.flying = true;
+        pava.flyEnergy = Math.max(0, pava.flyEnergy - 44 * dt);
+        const targetVy = 260;
+        pava.vy += (targetVy - pava.vy) * Math.min(1, dt * 8);
+        const maxAlt = Math.round(H * 0.44);
+        if (pava.yOff > maxAlt) pava.vy = Math.min(pava.vy, 0);
+      } else if (jumpHeld && pava.vy < 0) {
+        // Sleek horizontal glide!
+        pava.gliding = true;
+        pava.vy -= 440 * dt;
+        if (pava.vy < -105) pava.vy = -105;
+      } else {
+        pava.vy -= 1780 * dt;
+      }
+      pava.yOff += pava.vy * dt;
+
+      // Check landing on elevated snow ledge
+      if (pava.vy <= 0) {
+        const ld = getLedgeUnder(worldX, pava.yOff, prevYOff);
+        if (ld) {
+          pava.yOff = ld.yOff;
+          pava.vy = 0;
+          pava.onGround = true;
+          spawnBurst(L.pavaX, L.groundY - ld.yOff, '#eaf6ff', 7, -1);
+        }
+      }
+
+      // Check landing on ground (only if NOT over a gap)
+      if (!pava.onGround && pava.yOff <= 0) {
+        if (isOverGap(worldX)) {
+          pava.inGapFall = true;
+          if (pava.yOff < -130) {
+            // Fell into chasm -> lose a heart & rescue hop out!
+            takeHit(L);
+            if (state === 'playing') {
+              pava.inGapFall = false;
+              pava.yOff = 120;
+              pava.vy = 320;
+              pava.flyEnergy = Math.max(pava.flyEnergy, 60);
+            }
+          }
+        } else {
+          pava.yOff = 0;
+          pava.vy = 0;
+          pava.onGround = true;
+          pava.inGapFall = false;
+          spawnBurst(L.pavaX, L.groundY - 2, '#eaf6ff', 8, -1);
+        }
+      }
+    } else {
+      // Check if we walked off a ledge or into a gap!
+      if (pava.yOff > 5) {
+        const stillOnLedge = lvl.ledges.some(ld => worldX >= ld.x0 - 16 && worldX <= ld.x1 + 16 && Math.abs(pava.yOff - ld.yOff) < 16);
+        if (!stillOnLedge) {
+          pava.onGround = false;
+          pava.vy = 0;
+        }
+      } else if (isOverGap(worldX)) {
+        pava.onGround = false;
+        pava.vy = 0;
+      }
+      // Recharge Wing Stamina on ground / ice
+      pava.flyEnergy = Math.min(100, pava.flyEnergy + 34 * dt);
+
+      // Ice sparkle spray while skating!
+      if (pava.skating && Math.random() < 0.55) {
+        particles.push({
+          x: L.pavaX - 10,
+          y: L.groundY - 2,
+          vx: -110 - Math.random() * 80,
+          vy: -25 - Math.random() * 45,
+          r: 1.8 + Math.random() * 2.2,
+          life: 0.34, maxLife: 0.34,
+          color: Math.random() < 0.5 ? '#c7f0ff' : '#ffffff',
+        });
+      }
+    }
+
+    pava.animTime += dt;
+    SFX.tick(dt, pava, true);
+
+    // Update rolling snowballs
+    for (const o of lvl.obstacles) {
+      if (o.smashed) continue;
+      if (o.type === 'snowball' && o.wx - worldX < W + 220 && o.wx - worldX > -220) {
+        o.wx += o.vx * dt;
+        o.rot -= (Math.abs(o.vx) / Math.max(18, o.w * 0.5)) * dt;
+      }
+    }
+
+    // Pava hitbox (world coordinates)
+    const pLeft = worldX - L.pavaSize * 0.16;
+    const pRight = worldX + L.pavaSize * 0.16;
+    const pBot = pava.yOff + 4;
+    const pTop = pava.yOff + L.pavaSize * (pava.ducking ? 0.35 : 0.62);
+
+    // Collect pickups
+    for (const c of lvl.pickups) {
+      if (c.taken) continue;
+      c.bob += dt * 4.4;
+      if (Math.abs(c.wx - worldX) > 70) continue;
+      const dx = c.wx - worldX;
+      const dy = c.yOff - (pava.yOff + L.pavaSize * 0.34);
+      if (dx * dx + dy * dy < Math.pow(L.pavaSize * 0.25, 2)) {
+        c.taken = true;
+        counts[c.kind] += 1;
+        const chargeGain = c.kind === 'pomegranate' ? 18 : (c.kind === 'egg' ? 12 : 9);
+        if (pava.fanTimer <= 0) pava.fanCharge = Math.min(100, pava.fanCharge + chargeGain);
+        pava.flyEnergy = Math.min(100, pava.flyEnergy + 5);
+        const sx = L.pavaX + (c.wx - worldX);
+        const sy = L.groundY - c.yOff;
+        const col = c.kind === 'pomegranate' ? '#ff6b81' : (c.kind === 'egg' ? '#fff3d6' : '#ffe066');
+        spawnBurst(sx, sy, col, 10, 0);
+        floaters.push({ x: sx, y: sy - 10, text: c.kind === 'pomegranate' ? '+2 ✦' : '+1', color: col, life: 0.65, maxLife: 0.65 });
+        SFX.pickup(c.kind);
+      }
+    }
+
+    // Obstacle collisions (Tail Fan shatters obstacles!)
+    for (const o of lvl.obstacles) {
+      if (o.smashed || o.hit) continue;
+      const oLeft = o.wx + o.w * 0.14;
+      const oRight = o.wx + o.w * 0.86;
+      const oBot = o.yOff + 4;
+      const oTop = o.yOff + o.h * 0.84;
+      if (pRight > oLeft && pLeft < oRight && pTop > oBot && pBot < oTop) {
+        if (pava.fanTimer > 0) {
+          // SMASH!
+          o.smashed = true;
+          shakeTimer = 0.14;
+          const sx = L.pavaX + (o.wx - worldX) + o.w * 0.5;
+          const sy = L.groundY - o.yOff - o.h * 0.5;
+          spawnBurst(sx, sy, '#ffe28a', 18, 1);
+          spawnBurst(sx, sy, '#e6f5ff', 12, 1);
+          floaters.push({ x: sx, y: sy - 18, text: 'SMASH!', color: '#ffe066', life: 0.75, maxLife: 0.75 });
+          SFX.smash();
+        } else {
+          o.hit = true;
+          takeHit(L);
+        }
+      }
+    }
+
+    // Particles & floaters
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const p = particles[i];
+      p.life -= dt;
+      if (p.life <= 0) { particles.splice(i, 1); continue; }
+      p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 320 * dt;
+    }
+    for (let i = floaters.length - 1; i >= 0; i--) {
+      const f = floaters[i];
+      f.life -= dt;
+      if (f.life <= 0) { floaters.splice(i, 1); continue; }
+      f.y -= 44 * dt;
+    }
+
+    // Finish line check!
+    if (worldX >= lvl.finishX) {
+      spawnBurst(L.pavaX, L.groundY - 80, '#ffd666', 28, 0);
+      finishLevel(true);
+      return;
+    }
+
+    updateHud();
+  }
+
+  // =========================================================================
+  // RENDERING
+  // =========================================================================
+  function drawTiledX(img, scrollX, drawY, drawH) {
+    const scale = drawH / img.height;
+    const tileW = Math.ceil(img.width * scale);
+    const offset = -((scrollX % tileW) + tileW) % tileW;
+    for (let x = offset; x < W + tileW; x += tileW) {
+      ctx.drawImage(img, Math.floor(x), Math.floor(drawY), tileW + 1, Math.ceil(drawH));
+    }
+  }
+
+  function draw() {
+    if (state === 'loading' || !assets.sky) return;
+    const L = getLayout();
+
+    ctx.save();
+    if (shakeTimer > 0) {
+      const mag = shakeTimer * 16;
+      ctx.translate((Math.random() - 0.5) * mag, (Math.random() - 0.5) * mag);
+    }
+    ctx.clearRect(0, 0, W, H);
+
+    // LAYER 0: Sunrise Sky + Mountains
+    const skyH = Math.round(L.isPortrait ? H * 1.02 : H * 1.25);
+    const skyBottomTarget = L.trailTopY + L.trailDrawH * 0.62;
+    drawTiledX(assets.sky, scrollSky, Math.round(skyBottomTarget - skyH), skyH);
+
+    const mistGrad = ctx.createLinearGradient(0, L.trailTopY - 160, 0, L.trailTopY + 90);
+    mistGrad.addColorStop(0, 'rgba(255, 212, 198, 0)');
+    mistGrad.addColorStop(1, 'rgba(255, 224, 210, 0.24)');
+    ctx.fillStyle = mistGrad;
+    ctx.fillRect(0, L.trailTopY - 160, W, 250);
+
+    // LAYER 1: Pine Forest
+    const treesH = Math.round(L.isPortrait ? Math.max(H * 0.40, L.trailTopY * 0.80) : H * 0.62);
+    const treesY = Math.round(L.trailTopY + L.trailDrawH * 0.66 - treesH);
+    drawTiledX(assets.trees, scrollTrees, treesY, treesH);
+
+    // LAYER 2: Snowy Trail
+    drawTiledX(assets.trail, scrollTrail, L.trailTopY, L.trailDrawH);
+
+    if (lvl) {
+      // Draw Gaps / Chasms carved into the trail using painted alpine gorge & cliff assets
+      for (const g of lvl.gaps) {
+        const gx0 = L.pavaX + (g.x0 - worldX);
+        const gx1 = L.pavaX + (g.x1 - worldX);
+        if (gx1 < -120 || gx0 > W + 120) continue;
+        const gw = gx1 - gx0;
+        const gorgeTop = L.groundY - 8;
+        const gorgeH = Math.max(120, H - gorgeTop + 16);
+
+        // Painted misty gorge depth clipped inside the chasm opening
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(gx0 + 4, gorgeTop, Math.max(0, gw - 8), gorgeH);
+        ctx.clip();
+        if (assets.chasmGorge) {
+          const gi = assets.chasmGorge;
+          const drawH = Math.max(gorgeH + 14, 230);
+          const drawW = Math.max(gw + 80, drawH * (gi.width / gi.height));
+          const parallaxX = ((g.x0 - worldX) * 0.08) % 40;
+          ctx.drawImage(gi, gx0 + gw * 0.5 - drawW * 0.5 + parallaxX, gorgeTop - 10, drawW, drawH);
+        } else {
+          ctx.fillStyle = '#0c1836';
+          ctx.fillRect(gx0, gorgeTop, gw, gorgeH);
+        }
+        // Soft snowy rim shadow + rising sunrise mist inside gorge
+        const mist = ctx.createLinearGradient(0, gorgeTop, 0, H);
+        mist.addColorStop(0, 'rgba(210, 224, 245, 0.55)');
+        mist.addColorStop(0.08, 'rgba(18, 34, 68, 0.42)');
+        mist.addColorStop(0.55, 'rgba(115, 168, 232, 0.14)');
+        mist.addColorStop(1, 'rgba(170, 206, 248, 0.34)');
+        ctx.fillStyle = mist;
+        ctx.fillRect(gx0, gorgeTop, gw, gorgeH);
+        ctx.restore();
+
+        // Painted rocky snow-capped cliff edges on left & right lips
+        if (assets.cliffEdge) {
+          const ci = assets.cliffEdge;
+          const ch = Math.max(150, Math.min(250, gorgeH + 18));
+          const cw = ch * (ci.width / ci.height);
+          // Left cliff edge overhanging into chasm
+          ctx.drawImage(ci, gx0 - cw * 0.72, L.groundY - 16, cw, ch);
+          // Right cliff edge (horizontally mirrored)
+          ctx.save();
+          ctx.translate(gx1 + cw * 0.72, L.groundY - 16);
+          ctx.scale(-1, 1);
+          ctx.drawImage(ci, 0, 0, cw, ch);
+          ctx.restore();
+        }
+      }
+
+      // Draw Ice Patches (shimmering frozen skating lanes!)
+      for (const iz of lvl.iceZones) {
+        const ix0 = L.pavaX + (iz.x0 - worldX);
+        const ix1 = L.pavaX + (iz.x1 - worldX);
+        if (ix1 < -40 || ix0 > W + 40) continue;
+        const iw = ix1 - ix0;
+        const iceGrad = ctx.createLinearGradient(0, L.groundY - 10, 0, L.groundY + 26);
+        iceGrad.addColorStop(0, 'rgba(175, 232, 255, 0.88)');
+        iceGrad.addColorStop(0.5, 'rgba(116, 200, 245, 0.78)');
+        iceGrad.addColorStop(1, 'rgba(84, 165, 224, 0.42)');
+        ctx.fillStyle = iceGrad;
+        ctx.beginPath();
+        ctx.roundRect(ix0, L.groundY - 8, iw, 28, 12);
+        ctx.fill();
+        // Diagonal specular glints on ice
+        ctx.save();
+        ctx.beginPath();
+        ctx.roundRect(ix0, L.groundY - 8, iw, 28, 12);
+        ctx.clip();
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.52)';
+        ctx.lineWidth = 4;
+        for (let sx = ix0 + 20; sx < ix1; sx += 72) {
+          ctx.beginPath();
+          ctx.moveTo(sx, L.groundY - 10);
+          ctx.lineTo(sx - 18, L.groundY + 22);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      // Draw Elevated Snow Ledges (painted alpine snow rock + icicles)
+      for (const ld of lvl.ledges) {
+        const lx0 = L.pavaX + (ld.x0 - worldX);
+        const lx1 = L.pavaX + (ld.x1 - worldX);
+        if (lx1 < -60 || lx0 > W + 60) continue;
+        const lw = lx1 - lx0;
+        const ly = L.groundY - ld.yOff;
+        if (assets.snowLedge) {
+          const li = assets.snowLedge;
+          const drawW = lw + 22;
+          const drawH = Math.max(46, Math.min(72, drawW * (li.height / li.width)));
+          ctx.drawImage(li, lx0 - 11, ly - 8, drawW, drawH);
+        } else {
+          ctx.fillStyle = '#3d5278';
+          ctx.beginPath();
+          ctx.roundRect(lx0, ly + 4, lw, 20, 8);
+          ctx.fill();
+          ctx.fillStyle = '#f2f8ff';
+          ctx.beginPath();
+          ctx.roundRect(lx0 - 3, ly - 3, lw + 6, 12, 6);
+          ctx.fill();
+        }
+      }
+
+      // Draw Finish Line Archway
+      const fx = L.pavaX + (lvl.finishX - worldX);
+      if (fx > -120 && fx < W + 160) {
+        const archH = Math.round(L.pavaSize * 0.92);
+        const topY = L.groundY - archH;
+        // Wooden posts
+        ctx.fillStyle = '#5c3a21';
+        ctx.fillRect(fx - 8, topY, 12, archH + 6);
+        ctx.fillRect(fx + 32, topY + 6, 10, archH);
+        // Golden banner
+        const bGrad = ctx.createLinearGradient(fx - 26, topY, fx + 54, topY + 34);
+        bGrad.addColorStop(0, '#ffe28a');
+        bGrad.addColorStop(1, '#f6b93b');
+        ctx.fillStyle = bGrad;
+        ctx.beginPath();
+        ctx.roundRect(fx - 26, topY - 4, 84, 30, 8);
+        ctx.fill();
+        ctx.strokeStyle = '#3b2412';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.fillStyle = '#1d2948';
+        ctx.font = '900 13px -apple-system, BlinkMacSystemFont, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('FINISH', fx + 16, topY + 16);
+      }
+
+      // Draw Collectibles (appropriately small & crisp!)
+      const itemTargetH = { coin: 34, egg: 34, corn: 38, pomegranate: 36 };
+      for (const c of lvl.pickups) {
+        if (c.taken) continue;
+        const sx = L.pavaX + (c.wx - worldX);
+        if (sx < -50 || sx > W + 50) continue;
+        const sy = L.groundY - c.yOff + Math.sin(c.bob) * 4;
+        const img = assets[c.kind];
+        const ch = itemTargetH[c.kind] || 34;
+        const cw = ch * (img.width / img.height);
+        // Soft subtle glow
+        const glowR = ch * 0.72;
+        const g = ctx.createRadialGradient(sx, sy, 2, sx, sy, glowR);
+        const col = c.kind === 'pomegranate' ? 'rgba(255, 110, 130, 0.42)' : 'rgba(255, 224, 120, 0.42)';
+        g.addColorStop(0, col);
+        g.addColorStop(1, 'rgba(255, 224, 120, 0)');
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(sx, sy, glowR, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.drawImage(img, sx - cw / 2, sy - ch / 2, cw, ch);
+      }
+
+      // Draw Obstacles
+      for (const o of lvl.obstacles) {
+        if (o.smashed) continue;
+        const ox = L.pavaX + (o.wx - worldX);
+        if (ox + o.w < -40 || ox > W + 60) continue;
+        const img = assets[o.type];
+        const oy = L.groundY - o.yOff - o.h;
+        if (o.yOff === 0) {
+          ctx.fillStyle = 'rgba(24, 38, 70, 0.34)';
+          ctx.beginPath();
+          ctx.ellipse(ox + o.w * 0.5, L.groundY + 3, o.w * 0.44, 6.5, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        if (o.type === 'snowball') {
+          ctx.save();
+          ctx.translate(ox + o.w / 2, oy + o.h / 2 + 2);
+          ctx.rotate(o.rot);
+          ctx.drawImage(img, -o.w / 2, -o.h / 2, o.w, o.h);
+          ctx.restore();
+        } else {
+          ctx.drawImage(img, ox, oy + (o.yOff === 0 ? 4 : 0), o.w, o.h);
+        }
+      }
+    }
+
+    // Draw Pava Contact Shadow (hidden over gaps)
+    if (!lvl || !isOverGap(worldX) || pava.yOff > 20) {
+      const shadowScale = Math.max(0.32, 1 - Math.max(0, pava.yOff) / 260);
+      const shadowAlpha = Math.max(0.10, 0.36 * shadowScale);
+      ctx.fillStyle = 'rgba(24, 38, 70, ' + shadowAlpha.toFixed(3) + ')';
+      ctx.beginPath();
+      ctx.ellipse(L.pavaX, L.groundY + 3, L.pavaSize * 0.24 * shadowScale, 6 * shadowScale, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Tail Fan Superpower golden aura behind Pava
+    if (pava.fanTimer > 0) {
+      const pulse = 1 + Math.sin(elapsed * 16) * 0.08;
+      const ax = L.pavaX - 10;
+      const ay = L.groundY - pava.yOff - L.pavaSize * 0.45;
+      const rad = L.pavaSize * 0.52 * pulse;
+      const aura = ctx.createRadialGradient(ax, ay, rad * 0.15, ax, ay, rad);
+      aura.addColorStop(0, 'rgba(255, 224, 110, 0.48)');
+      aura.addColorStop(0.6, 'rgba(255, 174, 66, 0.24)');
+      aura.addColorStop(1, 'rgba(255, 174, 66, 0)');
+      ctx.fillStyle = aura;
+      ctx.beginPath();
+      ctx.arc(ax, ay, rad, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Select Pava Sprite Sheet & Frame
+    const fs = meta.frameSize;
+    const footRatio = meta.baselineY / fs;
+    let sheet = assets.run;
+    let frameIdx = 0;
+    let verticalAlign = 'feet'; // feet | center
+
+    if (stumbleTimer > 0 || state === 'gameover') {
+      sheet = assets.stumble;
+      const n = meta.animations.stumble.frames;
+      frameIdx = Math.min(n - 1, Math.floor((0.42 - stumbleTimer) * meta.animations.stumble.fps * 1.4));
+    } else if (pava.fanTimer > 0 && !pava.flying && !pava.gliding) {
+      sheet = assets.fan;
+      const n = meta.animations.fan.frames;
+      frameIdx = Math.floor(pava.animTime * meta.animations.fan.fps) % n;
+    } else if (!pava.onGround) {
+      if (pava.flying) {
+        sheet = assets.fly;
+        const n = meta.animations.fly.frames;
+        frameIdx = Math.floor(pava.animTime * meta.animations.fly.fps) % n;
+        verticalAlign = 'center';
+      } else if (pava.gliding) {
+        sheet = assets.glide;
+        const n = meta.animations.glide.frames;
+        frameIdx = Math.floor(pava.animTime * meta.animations.glide.fps) % n;
+        verticalAlign = 'center';
+      } else {
+        sheet = assets.jump;
+        if (pava.vy > 360) frameIdx = 1;
+        else if (pava.vy > 140) frameIdx = 2;
+        else if (pava.vy > -80) frameIdx = 4;
+        else if (pava.vy > -320) frameIdx = 5;
+        else frameIdx = 6;
+      }
+    } else if (pava.ducking) {
+      sheet = assets.duck;
+      const n = meta.animations.duck.frames;
+      const t = Math.floor(pava.duckTime * meta.animations.duck.fps);
+      frameIdx = t < 2 ? t : 2 + ((t - 2) % (n - 2));
+    } else if (pava.skating) {
+      sheet = assets.skate;
+      const n = meta.animations.skate.frames;
+      frameIdx = Math.floor(pava.animTime * meta.animations.skate.fps) % n;
+    } else {
+      sheet = assets.run;
+      const n = meta.animations.run.frames;
+      const runFps = meta.animations.run.fps * (speed / 305);
+      frameIdx = Math.floor(pava.animTime * runFps) % n;
+    }
+
+    const drawX = Math.round(L.pavaX - L.pavaSize / 2);
+    const drawY = verticalAlign === 'center'
+      ? Math.round(L.groundY - pava.yOff - L.pavaSize * 0.72)
+      : Math.round(L.groundY - pava.yOff - L.pavaSize * footRatio);
+
+    // Invulnerability blink after a hit
+    const blinkDim = invulnTimer > 0 && Math.floor(invulnTimer * 14) % 2 === 1;
+    if (blinkDim) ctx.globalAlpha = 0.58;
+    ctx.drawImage(sheet, frameIdx * fs, 0, fs, fs, drawX, drawY, L.pavaSize, L.pavaSize);
+    ctx.globalAlpha = 1;
+
+    // Particles
+    for (const p of particles) {
+      ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // Floaters
+    for (const f of floaters) {
+      ctx.globalAlpha = Math.max(0, f.life / f.maxLife);
+      ctx.font = '900 16px -apple-system, BlinkMacSystemFont, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = f.color || '#ffe066';
+      ctx.strokeStyle = 'rgba(15, 25, 55, 0.8)';
+      ctx.lineWidth = 3;
+      ctx.strokeText(f.text, f.x, f.y);
+      ctx.fillText(f.text, f.x, f.y);
+    }
+    ctx.globalAlpha = 1;
+
+    // Foreground bokeh & snow
+    for (const b of fgBokeh) {
+      const by = H * b.yFrac;
+      const g = ctx.createRadialGradient(b.x, by, 1, b.x, by, b.r);
+      g.addColorStop(0, (b.warm ? 'rgba(255,226,138,' : 'rgba(225,242,255,') + b.alpha.toFixed(2) + ')');
+      g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(b.x, by, b.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    for (const s of snowflakes) {
+      ctx.fillStyle = 'rgba(255, 255, 255, ' + s.alpha.toFixed(2) + ')';
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    ctx.restore();
+  }
+
+  let lastT = performance.now();
+  function loop(now) {
+    const dt = (now - lastT) / 1000;
+    lastT = now;
+    update(dt);
+    window.__pavaState = {
+      state, elapsed, worldX,
+      finishX: lvl ? lvl.finishX : 0,
+      yOff: pava.yOff, onGround: pava.onGround,
+      gliding: pava.gliding, flying: pava.flying,
+      skating: pava.skating, ducking: pava.ducking,
+      fanTimer: pava.fanTimer, fanCharge: pava.fanCharge,
+      flyEnergy: pava.flyEnergy, hearts, hitsTaken,
+      counts: { ...counts },
+    };
+    draw();
+    requestAnimationFrame(loop);
+  }
+
+  boot().catch(err => console.error(err));
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
