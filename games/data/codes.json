@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "rule": "A code is listed only when at least two independent code trackers showed it as active on the check date. Plibli did not redeem-test them. Codes that trackers disagreed on are left out.",
   "games": [
     {
@@ -365,14 +365,17 @@
     }
   ],
   "announce": {
-    "date": "2026-12-30",
+    "date": "2027-01-02",
     "games": [
       {
-        "id": "genshin-impact",
+        "id": "throw-powers-for-superheroes",
+        "name": "Throw Powers for Superheroes",
         "codes": [
-          "TSARITSA"
+          "INVASION2",
+          "LANTERNxSYMBIOTE",
+          "DUNGEONISCOMING"
         ],
-        "note": "valid until 30 January 2027"
+        "note": "no expiry announced by the developer"
       }
     ]
   }

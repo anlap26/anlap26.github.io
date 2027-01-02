@@ -82,7 +82,7 @@ def related(links, heading="You might also like", anchor="related"):
     )
 
 
-def page(*, path, title, description, keywords, main, ld, scripts=(), styles=(), crumb_items=(), og_type="website", footer_note=""):
+def page(*, path, title, description, keywords, main, ld, scripts=(), styles=(), crumb_items=(), og_type="website", footer_note="", updated=None, updated_label=None):
     canon = canonical(path)
     graph = [
         {
@@ -93,7 +93,7 @@ def page(*, path, title, description, keywords, main, ld, scripts=(), styles=(),
             "description": description,
             "isPartOf": {"@id": "https://plibli.com/#website"},
             "inLanguage": "en",
-            "dateModified": UPDATED,
+            "dateModified": updated or UPDATED,
             "breadcrumb": {"@id": canon + "#breadcrumb"},
         },
         breadcrumb_ld(path, list(crumb_items)),
@@ -103,7 +103,7 @@ def page(*, path, title, description, keywords, main, ld, scripts=(), styles=(),
     script_tags = "\n".join(scripts)
     footer = FOOTER.replace(
         "Wish calculator last updated 25 December 2026.",
-        footer_note or f"Page updated {UPDATED_LABEL}.",
+        footer_note or f"Page updated {updated_label or UPDATED_LABEL}.",
     )
     return f"""<!doctype html>
 <html lang="en">

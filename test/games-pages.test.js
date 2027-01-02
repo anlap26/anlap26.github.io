@@ -9,6 +9,7 @@ const readData = async (name) => JSON.parse(await readFile(new URL(`../games/dat
 const extras = { freeGames: await readData("free-games.json"), codes: await readData("codes.json") };
 const site = buildGamesSite(data, { extras });
 const pages = new Map(site.pages.map((page) => [page.path, page]));
+const smallGames = JSON.parse(await readFile(new URL("../scripts/growth/small_codes.json", import.meta.url), "utf8"));
 
 test("header brand is the anime emblem", () => {
   for (const path of ["/games/", "/games/codes/", "/games/games/gta-6/"]) {
@@ -24,7 +25,7 @@ test("header brand is the anime emblem", () => {
 
 test("plibli pages are unique, linked, and labelled", () => {
   assert.ok(site.pages.length > 80);
-  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), ...MANUAL_PAGES.map((entry) => entry.path), "/games/privacy/"]);
+  const hrefs = new Set([...site.pages.map((page) => page.path), ...FNATI_GUIDES.map((guide) => guide.path), ...MANUAL_PAGES.map((entry) => entry.path), ...smallGames.map((game) => `/games/codes/${game.slug}/`), "/games/codes/roblox/", "/games/privacy/"]);
   for (const page of site.pages) {
     assert.match(page.html, /rel="canonical" href="https:\/\/anlap26\.github\.io\/games\//);
     assert.match(page.html, /Last updated \d{1,2} [A-Z][a-z]+ \d{4}/);

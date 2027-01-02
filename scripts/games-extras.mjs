@@ -291,6 +291,10 @@ export function codesAnnounceHtml(codes, esc, { hub = false } = {}) {
   const a = codes?.announce;
   if (!a || !a.games?.length) return "";
   const byId = new Map(codes.games.map((g) => [g.id, g]));
+  // Smaller Roblox games are stored separately; their announcement entries carry the game name.
+  for (const x of a.games) {
+    if (!byId.has(x.id) && typeof x.name === "string" && /^[a-z0-9-]+$/.test(x.id)) byId.set(x.id, { id: x.id, name: x.name });
+  }
   const d = Number(a.date.slice(8, 10));
   const mon = MONTHS[Number(a.date.slice(5, 7)) - 1].slice(0, 3);
   const checkedYmd = codesCheckedYmd(codes);

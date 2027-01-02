@@ -12,7 +12,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from layout import page, write_page, faq_html, faq_ld, related, esc, GAMES  # noqa: E402
 
-CHECKED = "1 January 2027"
+CHECKED = "2 January 2027"
+CHECKED_ISO = "2027-01-02"
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "small_codes.json")
 COPY_SCRIPT = '<script>(function(){if(window.__plibliCodeCopy)return;window.__plibliCodeCopy=1;function status(){var n=document.getElementById("code-copy-status");if(n)return n;n=document.createElement("div");n.id="code-copy-status";n.className="sr";n.setAttribute("role","status");n.setAttribute("aria-live","polite");document.body.appendChild(n);return n;}function mark(btn,code){var label=btn.querySelector(".code-copy-label");btn.classList.add("is-copied");if(label)label.textContent="Copied!";btn.setAttribute("aria-label","Copied! "+code);status().textContent="Copied "+code;clearTimeout(btn._timer);btn._timer=setTimeout(function(){btn.classList.remove("is-copied");if(label)label.textContent="Copy";btn.setAttribute("aria-label","Copy code "+code);},1600);}function fallback(code){var ta=document.createElement("textarea");ta.value=code;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.left="-9999px";document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand("copy");}catch(e){ok=false;}document.body.removeChild(ta);return ok;}document.addEventListener("click",function(e){var btn=e.target&&e.target.closest?e.target.closest(".code-copy"):null;if(!btn)return;var code=btn.getAttribute("data-copy")||"";var done=function(){mark(btn,code);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done).catch(function(){if(fallback(code))done();});}else if(fallback(code))done();});})();</script>'
 
@@ -28,7 +29,7 @@ def code_items(g):
         note = f' <em>{esc(c["source"])}</em>' if c.get("source") else ""
         out.append(
             f'<li><div class="code-line"><span class="code-pill"><code>{esc(c["code"])}</code>'
-            f'<button type="button" class="code-copy" data-copy="{esc(c["code"])}" aria-label="Copy code {esc(c["code"])}"><span class="code-copy-label">Copy</span></button></span></div>'
+            f'<button type="button" class="code-copy" data-copy="{esc(c["code"])}" aria-label="Copy code {esc(c["code"])}"><span class="code-copy-label">Copy</span></button></span>{' <span class="codes-new-badge">NEW</span>' if c.get("isNew") else ''}</div>'
             f'<span class="code-reward">{reward}{note}</span></li>'
         )
     return "\n".join(out)
@@ -101,7 +102,7 @@ def build_game(g, all_games):
 {COPY_SCRIPT}"""
     canon = "https://plibli.com/codes/" + g["slug"] + "/"
     ld = [
-        {"@type": "Article", "@id": canon + "#article", "headline": f"{name} codes (January 2027)", "description": g["description"], "dateModified": "2027-01-01", "datePublished": "2027-01-01", "author": {"@type": "Organization", "name": "Plibli", "url": "https://plibli.com/"}, "publisher": {"@type": "Organization", "name": "Plibli", "url": "https://plibli.com/"}, "mainEntityOfPage": canon},
+        {"@type": "Article", "@id": canon + "#article", "headline": f"{name} codes (January 2027)", "description": g["description"], "dateModified": CHECKED_ISO, "datePublished": "2027-01-01", "author": {"@type": "Organization", "name": "Plibli", "url": "https://plibli.com/"}, "publisher": {"@type": "Organization", "name": "Plibli", "url": "https://plibli.com/"}, "mainEntityOfPage": canon},
         {"@type": "ItemList", "name": f"{name} codes from the developer, checked {CHECKED}", "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["code"], "description": c.get("reward") or "Reward not stated by the developer"} for i, c in enumerate(g["codes"])]},
         faq_ld(faqs, path),
     ]
@@ -113,6 +114,8 @@ def build_game(g, all_games):
         main=main,
         ld=ld,
         styles=[],
+        updated=CHECKED_ISO,
+        updated_label=CHECKED,
         crumb_items=[("Codes", "/games/codes/"), (f"{name} codes", path)],
         og_type="article",
     )
@@ -181,6 +184,8 @@ def build_hub(games):
         keywords="roblox codes, new roblox games codes, roblox codes january 2027, throw an egg into space codes, half ragdoll codes, don't get kicked codes",
         main=main,
         ld=ld,
+        updated=CHECKED_ISO,
+        updated_label=CHECKED,
         crumb_items=[("Codes", "/games/codes/"), ("Roblox codes for new games", path)],
     )
     print(write_page(path, html))
